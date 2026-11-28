@@ -806,5 +806,27 @@
     "mailTo": "upsan77@gmail.com",
     "mailSentAt": "2026-11-27T22:22:19.136Z",
     "finishedAt": "2026-11-27T22:22:19.136Z"
+  },
+  {
+    "id": "20261128222144",
+    "agent": "ces",
+    "startedAt": "2026-11-28T22:21:44.993Z",
+    "date": "2026-11-29",
+    "source": "github",
+    "mode": "send",
+    "status": "error",
+    "log": "run-20261128222144.log",
+    "base": "2026-11-29_20261128222144",
+    "fetched": 10,
+    "selected": 0,
+    "usedHours": 48,
+    "feedErrors": [
+      "Google News CES 국내 기업 (KR): Status code 503",
+      "Google News CES 혁신상·전시 (KR): Status code 503",
+      "Google News CES 2027 (EN): Status code 503",
+      "Google News CES Las Vegas tech (EN): Status code 503"
+    ],
+    "error": "수집된 기사가 없습니다",
+    "finishedAt": "2026-11-28T22:21:54.050Z"
   }
 ]
