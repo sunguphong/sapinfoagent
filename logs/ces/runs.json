@@ -828,5 +828,26 @@
     ],
     "error": "수집된 기사가 없습니다",
     "finishedAt": "2026-11-28T22:21:54.050Z"
+  },
+  {
+    "id": "20261128224613",
+    "agent": "ces",
+    "startedAt": "2026-11-28T22:46:15.287Z",
+    "date": "2026-11-29",
+    "source": "pc-fallback",
+    "mode": "send",
+    "status": "success",
+    "log": "run-20261128224613.log",
+    "base": "2026-11-29_20261128224613",
+    "fetched": 140,
+    "selected": 50,
+    "usedHours": 48,
+    "feedErrors": [],
+    "picked": 12,
+    "html": "2026-11-29_20261128224613.html",
+    "mailId": "<a58e1924-28cf-5911-b4b8-a8eb483ce28e@gmail.com>",
+    "mailTo": "upsan77@gmail.com",
+    "mailSentAt": "2026-11-28T22:47:14.099Z",
+    "finishedAt": "2026-11-28T22:47:14.099Z"
   }
 ]
