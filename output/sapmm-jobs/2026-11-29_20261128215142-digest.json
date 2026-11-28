@@ -1,0 +1,247 @@
+{
+  "overview": "오늘 새로 올라온 SAP MM 관련 공고는 사람인의 석세스코리아컨설팅 'SAP SM 모듈 운영(FI·CO·SD·PP·MM)' 1건입니다. 경력 3년 이상 정규직 운영(SM) 포지션이며 12월 4일(금)에 마감됩니다. 계속 모집 중인 공고 중 MM이 명시된 것은 피앤티파트너스(경력 1년 이상) 1건입니다. CJ올리브네트웍스·딜로이트의 구축·AMS 모듈 컨설턴트 공고는 모듈이 명시되지 않아 MM 포함 여부를 확인해야 합니다. 동국제강그룹은 11월 27일 17명 규모의 정기 임원인사를 했습니다. 오너 4세 장선익 전무가 사장으로 승진해 경영부문장을 맡았고, 동국시스템즈 김오련 대표와 동국씨엠 이현식 신임 사장 등 사장 4명이 승진·선임됐습니다.",
+  "categories": [
+    {
+      "name": "운영(SM)·유지보수",
+      "items": [
+        {
+          "index": 35,
+          "title_ko": "석세스코리아컨설팅 · SAP SM 모듈 운영 담당자 (FI·CO·SD·PP·MM)",
+          "summary": "FI·CO·SD·PP·MM 모듈 운영(SM) 담당자를 뽑는 정규직 공고입니다. 근무지는 서울 마포구이고 경력 3년 이상, 대졸 이상을 요구합니다. 마감은 12월 4일(금)입니다.",
+          "why": "MM이 명시된 유일한 신규 공고로 경력 3년 이상·정규직·서울 마포 근무 조건이며, 12/4(금) 마감까지 5일 남았습니다.",
+          "article": {
+            "source": "사람인",
+            "title": "SAP SM 모듈 운영 (FI, CO, SD, PP, MM) 담당자",
+            "company": "주) 석세스코리아컨설팅",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55697233",
+            "published": "2026-11-28T00:00:00.000Z",
+            "snippet": "회사: 주) 석세스코리아컨설팅 / 조건: 서울 마포구 경력3년↑ 대졸↑ 정규직 / 마감: ~ 12/04(금) / 분야: SAP , SI·시스템통합 , ERP , CRM , SCM 외",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EC%A3%BC)%20%EC%84%9D%EC%84%B8%EC%8A%A4%EC%BD%94%EB%A6%AC%EC%95%84%EC%BB%A8%EC%84%A4%ED%8C%85"
+            },
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "계속 모집 중",
+      "items": [
+        {
+          "index": 52,
+          "title_ko": "피앤티파트너스 · SAP 컨설턴트 (FI/CO/MM/PP/SD/BC/ABAP)",
+          "summary": "MM을 포함한 여러 SAP 모듈 컨설턴트를 모집합니다. 근무지는 서울 서초구이고 경력 1년 이상이며, 업종은 공기업·공공기관 및 IT컨설팅입니다. 즉시 지원할 수 있습니다.",
+          "why": "MM이 명시돼 있고 경력 1년 이상이면 지원할 수 있지만, 사원 5명의 소규모 업체입니다.",
+          "article": {
+            "source": "잡코리아",
+            "title": "SAP 컨설턴트 (FI/CO/MM/PP/SD/BC/ABAP)",
+            "company": "㈜피앤티파트너스",
+            "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50446344",
+            "published": "2026-11-27T08:13:44.733Z",
+            "jkCompanyNo": "18218446",
+            "snippet": "회사: ㈜피앤티파트너스 / 서울 서초구 / 공기업·공공기관, IT컨설팅 / 즉시 지원 / 경력1년↑ / 회사정보: 사원수 5명 / 매출액 5억 / 영업이익 -",
+            "companyInfo": {
+              "title": "㈜피앤티파트너스",
+              "employees": "5명",
+              "revenue": "5억",
+              "operatingProfit": "",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/18218446"
+            },
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%E3%88%9C%ED%94%BC%EC%95%A4%ED%8B%B0%ED%8C%8C%ED%8A%B8%EB%84%88%EC%8A%A4"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 13,
+          "title_ko": "CJ올리브네트웍스 · SAP 모듈 컨설턴트",
+          "summary": "CJ올리브네트웍스의 SAP 모듈 컨설턴트 정규직 공고입니다. 경력 4~15년을 요구합니다. 공고 제목에 담당 모듈이 명시돼 있지 않습니다.",
+          "why": "사원 1,500명 규모의 대기업 계열 IT서비스사 정규직이지만, MM 포함 여부는 공고 본문에서 확인이 필요합니다.",
+          "article": {
+            "source": "원티드",
+            "title": "SAP 모듈 컨설턴트",
+            "company": "씨제이올리브네트웍스(CJ올리브네트웍스)",
+            "link": "https://www.wanted.co.kr/wd/359972",
+            "published": "2026-11-28T21:31:11.137Z",
+            "snippet": "회사: 씨제이올리브네트웍스(CJ올리브네트웍스) / 경력: 4~15년 / 정규직 / 회사정보: 사원수 1,500명 / 매출액 7,947억 7천만원 (2025년) / 영업이익 821억 5천만원 (2025년)",
+            "companyInfo": {
+              "title": "씨제이올리브네트웍스㈜",
+              "employees": "1,500명",
+              "revenue": "7,947억 7천만원 (2025년)",
+              "operatingProfit": "821억 5천만원 (2025년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/36272060"
+            },
+            "jobHistory": {
+              "count": 8,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EC%94%A8%EC%A0%9C%EC%9D%B4%EC%98%AC%EB%A6%AC%EB%B8%8C%EB%84%A4%ED%8A%B8%EC%9B%8D%EC%8A%A4(CJ%EC%98%AC%EB%A6%AC%EB%B8%8C%EB%84%A4%ED%8A%B8%EC%9B%8D%EC%8A%A4)"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 21,
+          "title_ko": "딜로이트 · 2026년 하반기 SAP 구축 컨설턴트",
+          "summary": "딜로이트의 SAP 구축 컨설턴트 정규직 공고로, 경력 3년 이상을 요구합니다. 대상 모듈은 명시돼 있지 않습니다.",
+          "why": "구축 프로젝트 경험을 쌓기 좋은 글로벌 컨설팅펌 정규직이며, MM 모집 여부를 확인해야 합니다.",
+          "article": {
+            "source": "원티드",
+            "title": "26년 하반기 SAP 구축 컨설턴트",
+            "company": "딜로이트(Deloitte)",
+            "link": "https://www.wanted.co.kr/wd/386705",
+            "published": "2026-11-28T21:31:11.137Z",
+            "snippet": "회사: 딜로이트(Deloitte) / 경력: 3~100년 / 정규직",
+            "jobHistory": {
+              "count": 4,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EB%94%9C%EB%A1%9C%EC%9D%B4%ED%8A%B8(Deloitte)"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 25,
+          "title_ko": "딜로이트 · SAP 모듈 유지보수(AMS) 전문인력",
+          "summary": "딜로이트의 SAP 모듈 유지보수(Application Management Service) 정규직 공고입니다. 경력 제한은 없으며, 대상 모듈은 명시돼 있지 않습니다.",
+          "why": "경력 무관 정규직 운영(AMS) 포지션이며, MM 포함 여부는 공고 본문에서 확인이 필요합니다.",
+          "article": {
+            "source": "원티드",
+            "title": "SAP 모듈 유지보수 (Application Management Service) 전문인력",
+            "company": "딜로이트(Deloitte)",
+            "link": "https://www.wanted.co.kr/wd/396016",
+            "published": "2026-11-28T21:31:11.137Z",
+            "snippet": "회사: 딜로이트(Deloitte) / 경력: 0~100년 / 정규직",
+            "jobHistory": {
+              "count": 4,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EB%94%9C%EB%A1%9C%EC%9D%B4%ED%8A%B8(Deloitte)"
+            },
+            "isNew": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "동국제강·동국씨엠·동국시스템즈 소식",
+      "items": [
+        {
+          "index": 88,
+          "title_ko": "[동국제강] 오너 4세 장선익 사장 승진…경영부문장 맡아",
+          "summary": "동국제강그룹이 11월 27일 정기 임원인사에서 장선익 전무를 사장으로 승진시켜 경영부문장에 보임했습니다. 경영과 생산 부문을 분리한 '투톱' 체제로 책임경영을 강화한다는 취지입니다. 장 사장은 구매실장 출신으로, 영업·경영지원까지 맡아 보폭을 넓힙니다.",
+          "why": "오너 4세로 경영 승계가 본격화한 신호입니다. 구매 출신 경영진이 전면에 나선 만큼 구매·자재 혁신 과제에 주목할 만합니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "동국제강 오너 4세 장선익 사장 승진…경영부문장 맡는다 - 연합뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13YXNLSzZMVGlsMlgxd3JoenFCTzlUOHRtbFVUOXdpNktrcFkwWjZHRGFHM0xWR3A1WlRIa0hTa3BteGdRNWt6a2pmZFpOR01VemdnUnVmdzhac2PSAWBBVV95cUxNa0FuTkxIeEtIaWt3Z0IyN0dKSXE5VWdZLTlkczZSOVpHNmxpZllQdlJPLV9Nb29XVTVOS3V6NnlNeUZCWmYyRlZwcm9iQlFFQnhQYjFYcGpMaWg1TERuRWY?oc=5",
+            "published": "2026-11-27T06:32:57.000Z",
+            "snippet": "동국제강 오너 4세 장선익 사장 승진…경영부문장 맡는다 연합뉴스",
+            "isNew": true
+          }
+        },
+        {
+          "index": 34,
+          "title_ko": "[동국제강그룹] 사장 4명 승진·선임…계열사 대표 교차 배치",
+          "summary": "이번 인사는 사장 4명을 포함한 경영진 17명 규모입니다. 장선익(동국제강), 이현식(동국씨엠), 최우일(인터지스), 김오련(동국시스템즈)이 사장으로 승진하거나 선임됐습니다. 철강 계열사 간 임원을 교류해 사업별 책임자를 재배치했습니다.",
+          "why": "그룹 전반에서 경영진을 쇄신하고 계열사 간 인력을 교류했다는 점에서, 조직과 시스템 통합 기조를 읽을 수 있습니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "동국제강 장선익 사장 승진…계열사 대표 교차 배치 - 자본시장뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wY05LUGkyd194YVhkYTF4bFA0UEtDVzJFcm9QZlZuTkZEOWZfQmtOUk5iOUdBbnZGam1QaEIzQTN3TGltZVl3UnAxcVJaUE0tdE1QOU1QT1Bfc1FMOHh3aElOekc4Nnc?oc=5",
+            "published": "2026-11-28T05:00:00.000Z",
+            "snippet": "동국제강 장선익 사장 승진…계열사 대표 교차 배치 자본시장뉴스",
+            "isNew": true
+          }
+        },
+        {
+          "index": 33,
+          "title_ko": "[동국시스템즈] 김오련 대표 사장 승진…포항 전산과 출신",
+          "summary": "동국시스템즈 김오련 대표가 사장으로 승진했습니다. 프로필 기사에 따르면 동국제강 포항 전산과 출신입니다.",
+          "why": "그룹 IT·SAP 운영을 맡는 계열사 대표가 승진했으므로, 그룹 내 IT 투자와 프로젝트 동향을 지켜볼 만합니다.",
+          "article": {
+            "source": "Google News 동국시스템즈",
+            "title": "[프로필] 동국시스템즈 김오련 사장…포항 전산과 출신 - 자본시장뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BVG9nQnZ2cEhkWVdNVFdCQmlWY2VNYTFDOWdTblhya2Y5dWJnSVFsaGQ1Uk9xSVdOQUpYaGpzUUtTZFYwUDhVbDVBQ21fQXNsaDBYWjl0WGxCOUhUQjgtRkZZYTd0TWs?oc=5",
+            "published": "2026-11-28T05:10:00.000Z",
+            "snippet": "[프로필] 동국시스템즈 김오련 사장…포항 전산과 출신 자본시장뉴스",
+            "isNew": true
+          }
+        },
+        {
+          "index": 29,
+          "title_ko": "[동국제강] 생산부문장에 이치광 전무, 포항공장장에 손권민 기획실장",
+          "summary": "경영·생산 분리 체제에 맞춰 생산부문장에 이치광 전무가 선임됐습니다. 포항공장장에는 손권민 기획실장이 보임됐습니다.",
+          "why": "생산 조직 책임자가 바뀌면서 공장 운영과 생산 체계가 재정비될 것으로 보입니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "동국제강 생산부문장에 이치광 전무…포항공장장에 손권민 기획실장 보임 - 경북매일",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZYmxRWmZMTUp2Rm50aExxYWtrZEttalFOaVI2OG5DNk1QTlY3d2NXLWZQOGNHb1dBajhLRzk4WWg3UlhVNXVva2IwUVpIbThvV3Z4TW9HWFVoUQ?oc=5",
+            "published": "2026-11-28T07:10:00.000Z",
+            "snippet": "동국제강 생산부문장에 이치광 전무…포항공장장에 손권민 기획실장 보임 경북매일",
+            "isNew": true
+          }
+        },
+        {
+          "index": 64,
+          "title_ko": "[인터지스] 최우일 대표 사장 승진…디지털·AI 물류 전환 본격화",
+          "summary": "동국제강 영업실장 출신인 인터지스 최우일 대표가 사장으로 승진했습니다. 인터지스는 디지털·AI 기반 물류 전환을 본격화할 계획입니다.",
+          "why": "그룹 물류 계열사의 디지털 전환 추진은 구매·물류 시스템 고도화 수요로 이어질 수 있습니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "인터지스 최우일 대표, 사장 승진…디지털·AI 물류 전환 본격화 - 해사신문",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JR01Pb3haY2tLMHRvYkN0RjdyNkN6YkowTktfbi1zYkhMVVVObmtPa0dCY3BIYXBOUzQtQTRXMzBxZzg4MWMzR015SVNrbzB4clNmTlFTcThqNDZHX2JoR2FzbUpMeTF2Rld3?oc=5",
+            "published": "2026-11-27T07:22:00.000Z",
+            "snippet": "인터지스 최우일 대표, 사장 승진…디지털·AI 물류 전환 본격화 해사신문",
+            "isNew": true
+          }
+        },
+        {
+          "index": 47,
+          "title_ko": "[동국제강] 불황 속 장선익 사장 체제…기존 경영진 대거 퇴진",
+          "summary": "철강 불황 속에 출범한 장선익 사장 체제를 두고 우려 섞인 시각이 나왔습니다. 이번 인사로 기존 경영진이 대거 물러났고, 지분 승계는 과제로 남았다는 분석입니다.",
+          "why": "업황 부진 속 세대교체로 원가 절감과 경영 효율화 압박이 커질 것으로 보입니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "〈단독〉동국제강, '불황 속 불안한' 오너 4세 장선익 사장 체제로… 기존 경영진까지 대거 퇴진 - 비즈체크",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PcEwycTJxNC1zZEFWcjY1aEhudDN4d1pyRnBzS3NlY1FIUlBZWHRHU1NxYmtPM2twVGtEOVh3UVg2UGppeTFubFBBWXFSNkdVbGtocVp6eWh4M3hyUzdzbk93MS1jT20yV05la0Jsdw?oc=5",
+            "published": "2026-11-27T08:23:11.000Z",
+            "snippet": "〈단독〉동국제강, '불황 속 불안한' 오너 4세 장선익 사장 체제로… 기존 경영진까지 대거 퇴진 비즈체크",
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "아주스틸 소식",
+      "items": [
+        {
+          "index": 95,
+          "title_ko": "[아주스틸] 이현식 대표, 동국씨엠 신임 사장으로 이동",
+          "summary": "아주스틸을 이끌던 이현식 대표가 동국씨엠 신임 사장으로 선임됐습니다. 이 사장은 아주스틸 통합을 이끈 영업통으로 소개됐습니다.",
+          "why": "아주스틸 통합 주역이 모회사 대표를 맡으면서 동국씨엠과 아주스틸 간 통합 경영이 더 강화될 것으로 보입니다.",
+          "article": {
+            "source": "Google News 동국씨엠",
+            "title": "동국씨엠, 신임 사장에 이현식 아주스틸 대표 - 스틸데일리",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SVDI3ZmRWWHlVREE2MTVCLWVKb3BzclhhUFVEU0NRc0JmMFFNVXJDb05BZFZqQ05KYkpvYjA0LVBaRTFuOENiSFhaU2NVNFpwSzFyZ3lTd1hSaG9BU1JXUlhRLW1KaUlFTVE5NVBsbG3SAXRBVV95cUxQNlNad3lSdDRhZ2hhOWxYUXVNekM2TWFVMGF5RjJsQzhQMlRNaDN0N1J5dDdlLWZ6a3hyTUltaXh2NzVVZU9ITXVqRWVKUUNJUFBrZEVucWlndHFVWVFTYkFFR19JSXIxMkFGZjM4UHFzTnFfVg?oc=5",
+            "published": "2026-11-27T06:15:00.000Z",
+            "snippet": "동국씨엠, 신임 사장에 이현식 아주스틸 대표 스틸데일리",
+            "isNew": true
+          }
+        },
+        {
+          "index": 86,
+          "title_ko": "[아주스틸] 동국씨엠 부산공장장 정수환, 아주스틸 부사장으로",
+          "summary": "동국씨엠 부산공장장이던 정수환 씨가 아주스틸 부사장으로 옮겼습니다. 계열사 간 임원 교류 인사의 하나입니다.",
+          "why": "모회사 생산 책임자가 투입된 것으로, 아주스틸 생산과 운영 체계를 동국씨엠과 맞춰 나갈 가능성을 보여줍니다.",
+          "article": {
+            "source": "Google News 동국씨엠",
+            "title": "동국씨엠 부산공장장 정수환, 아주스틸 부사장으로 - 스틸데일리",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0eFpXY08xbUpJXy1GVVZSaVhPSE8tWmRjeWhLNHVCeElOdnlwSTJpeHlvVXZqVXBDc2tsZFQ4WmtoSGF2dmE0Nlp5Q0xQVVp3TWhVV2llOHZGR0RrSjFoQ0c0bjNkZW1ObnNPaXZBX28tY3lI0gF0QVVfeXFMUHR4WldjTzFtSklfLUZVVlJpWE9ITy1aZGN5aEs0dUJ4SU52eXBJMml4eW9VdmpVcENza2xkVDhaa2hIYXZ2YTQ2WnlDTFBVWndNaFVXaWU4dkZHRGtKMWhDRzRuM2RlbU5uc09pdkFfby1jeUg?oc=5",
+            "published": "2026-11-27T06:34:08.000Z",
+            "snippet": "동국씨엠 부산공장장 정수환, 아주스틸 부사장으로 스틸데일리",
+            "isNew": true
+          }
+        }
+      ]
+    }
+  ]
+}
