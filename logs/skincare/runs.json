@@ -900,5 +900,26 @@
     ],
     "error": "수집된 기사가 없습니다",
     "finishedAt": "2026-11-28T22:52:03.725Z"
+  },
+  {
+    "id": "20261128231614",
+    "agent": "skincare",
+    "startedAt": "2026-11-28T23:16:14.637Z",
+    "date": "2026-11-29",
+    "source": "pc-fallback",
+    "mode": "send",
+    "status": "success",
+    "log": "run-20261128231614.log",
+    "base": "2026-11-29_20261128231614",
+    "fetched": 190,
+    "selected": 32,
+    "usedHours": 24,
+    "feedErrors": [],
+    "picked": 13,
+    "html": "2026-11-29_20261128231614.html",
+    "mailId": "<2a921dcf-90ee-bf53-ca13-f3b07025280b@gmail.com>",
+    "mailTo": "zheng0107@daum.net",
+    "mailSentAt": "2026-11-28T23:17:14.477Z",
+    "finishedAt": "2026-11-28T23:17:14.478Z"
   }
 ]
