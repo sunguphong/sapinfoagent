@@ -1,0 +1,15 @@
+2026-11-28T22:51:46.620Z run 20261128225146 start (agent=supervisor "총괄 에이전트", source=github, mode=send)
+2026-11-28T22:51:46.621Z waiting 494s until 08:00
+2026-11-28T23:00:01.590Z waiting for: skincare
+2026-11-28T23:17:27.761Z sap: sent
+2026-11-28T23:17:27.762Z realestate: sent
+2026-11-28T23:17:27.762Z stock: off
+2026-11-28T23:17:27.762Z skincare: sent - GitHub 실행이 실패해 PC 가 대신 발송 (수집된 기사가 없습니다)
+2026-11-28T23:17:27.762Z sapmm-jobs: sent
+2026-11-28T23:17:27.762Z ces: sent - GitHub 실행이 실패해 PC 가 대신 발송 (수집된 기사가 없습니다)
+2026-11-28T23:17:27.762Z smallbiz: sent
+2026-11-28T23:17:27.762Z pc: SAP MM 구인정보 · 원티드 PC 수집본: ok 06:31 수집 · 29건
+2026-11-28T23:17:27.762Z pc: 관리 웹 공개 주소: ok 응답 정상
+2026-11-28T23:17:27.765Z html saved: /home/runner/work/sapinfoagent/sapinfoagent/output/supervisor/2026-11-29_20261128225146.html
+2026-11-28T23:17:29.027Z mail sent: <c7e2002f-8b39-6137-e0e9-4587762e0cdf@gmail.com> -> upsan77@gmail.com
+2026-11-28T23:17:29.028Z done
