@@ -874,5 +874,26 @@
     "mailTo": "upsan77@gmail.com",
     "mailSentAt": "2026-11-27T21:47:49.641Z",
     "finishedAt": "2026-11-27T21:47:49.641Z"
+  },
+  {
+    "id": "20261128214656",
+    "agent": "sap",
+    "startedAt": "2026-11-28T21:46:56.868Z",
+    "date": "2026-11-29",
+    "source": "github",
+    "mode": "send",
+    "status": "success",
+    "log": "run-20261128214656.log",
+    "base": "2026-11-29_20261128214656",
+    "fetched": 97,
+    "selected": 26,
+    "usedHours": 24,
+    "feedErrors": [],
+    "picked": 14,
+    "html": "2026-11-29_20261128214656.html",
+    "mailId": "<99ce80e0-f980-72d6-82c2-993f9b858ce0@gmail.com>",
+    "mailTo": "upsan77@gmail.com",
+    "mailSentAt": "2026-11-28T21:47:38.553Z",
+    "finishedAt": "2026-11-28T21:47:38.553Z"
   }
 ]
