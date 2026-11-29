@@ -1,0 +1,248 @@
+{
+  "overview": "SAP이 소스 코드에 영향을 준 것으로 의심되는 보안 공격을 조사 중이며, 사고 이후 서명 키를 교체한 사실이 전해지면서 고객들의 철저한 해명 요구가 커지고 있습니다. 동시에 사상 최대 분기 매출에도 불구하고 AI 전환을 이유로 최소 1만 명 규모의 감원을 검토 중이라는 보도가 국내외에서 잇따랐습니다. 고객 사례로는 Mitsubishi Power의 S/4HANA 전환 가속, 파키스탄 공항공사의 SAP 통합 시스템 도입 계약이 눈에 띕니다. 이 밖에 CBAM 규제 대응 기능, AI 네이티브 아키텍처, 개발자 역할 변화에 관한 SAP 측 메시지와 실무 팁도 함께 나왔습니다.",
+  "categories": [
+    {
+      "name": "보안·이슈",
+      "items": [
+        {
+          "index": 12,
+          "title_ko": "SAP, 소스 코드에 영향을 준 것으로 의심되는 공격 조사 착수",
+          "summary": "SAP이 자사 소스 코드에 영향을 미쳤을 가능성이 있는 사이버 공격 의혹을 조사하고 있다고 Cybersecurity Dive가 보도했습니다. 독일 Handelsblatt도 이번 IT 보안 사고와 관련해 고객들이 빈틈없는 진상 규명을 요구하고 있다고 전했습니다.",
+          "why": "소스 코드 유출 여부는 고객 시스템의 취약점 노출과 직결되므로 SAP 보안 공지와 패치 동향을 면밀히 확인해야 합니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP investigates suspected attack impacting source code - Cybersecurity Dive",
+            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYnlqYmNpYnJYOHBBYzljanhaR3RiaW94OXVKYjVQbjAwZzJQUHlySHV1VURUbGhpUkRSX19SVDZOeUVPMTI5WHhGdkJwci16TVp0TjFhUENjVjZ2dFhndEg1TmhDSHBnMUJNSzlyTkdsWEQ4bUhTSHJBNzc3d2dVWEtqQ0xwa3YyTWc?oc=5",
+            "published": "2026-11-28T02:01:44.000Z",
+            "snippet": "SAP investigates suspected attack impacting source code Cybersecurity Dive"
+          }
+        },
+        {
+          "index": 2,
+          "title_ko": "SAP, 보안 사고 이후 서명 키 교체…사용자들 해명 요구",
+          "summary": "보안 사고 이후 SAP이 서명 키를 교체한 것으로 전해졌으며, 사용자들은 사고 경위와 영향 범위에 대한 설명을 요구하고 있습니다.",
+          "why": "서명 키 교체는 소프트웨어 다운로드·패치 검증 절차에 영향을 줄 수 있어 운영 환경의 검증 설정 점검이 필요합니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP Swapped Signing Keys After Breach; Users Demand Answers - FourWeekMBA",
+            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYWpsTkp6VVdkQWpFOWxnTFY3UjlKU3NpOU5qQ0RSSElTcFhCTmVialZIZk54QlhrNnNiTlVaY3JvLWVQM2FHVm1DUUtjV0FTOUhQX3dfMkFMVFNzdkh4bm11bWJURVQta3ZpRlJ6S3AxejR0b3Y0OTFnTllXc3F1MEt0ZGRXRnFiSnRoTWNaWQ?oc=5",
+            "published": "2026-11-29T18:44:25.000Z",
+            "snippet": "SAP Swapped Signing Keys After Breach; Users Demand Answers FourWeekMBA"
+          }
+        }
+      ]
+    },
+    {
+      "name": "비즈니스·시장",
+      "items": [
+        {
+          "index": 19,
+          "title_ko": "SAP, AI 전환에 최소 1만 개 일자리 감축 검토",
+          "summary": "SAP이 AI 중심으로 사업을 전환하면서 최소 1만 개 규모의 일자리 감축을 검토 중이라는 보도가 나왔습니다. 사상 최대 분기 매출을 기록한 가운데 나온 소식이라 업계의 관심이 쏠리고 있습니다.",
+          "why": "대규모 조직 개편은 지원 체계·파트너 생태계·컨설팅 수요 변화로 이어질 수 있어 향후 동향을 지켜볼 필요가 있습니다.",
+          "article": {
+            "source": "Google News 행사 (KR)",
+            "title": "SAP, AI 전환에 최소 1만 개 일자리 감축 검토 - 지디넷코리아",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qVl90Tjk5T0p6eXlFOGx0SVF5eXB4OElxZ0dCMWlnMUZMaWdBT1cyQzI3UmtDbTlNaDFBYTFfNW02MkRkU19VVlh1MThHeTBhamZldW1B?oc=5",
+            "published": "2026-11-27T01:47:08.000Z",
+            "snippet": "SAP, AI 전환에 최소 1만 개 일자리 감축 검토 지디넷코리아"
+          }
+        },
+        {
+          "index": 15,
+          "title_ko": "SAP, 인도 감원설에 침묵…\"AI로 역할과 기능이 바뀔 것\"",
+          "summary": "SAP은 인도 내 감원 여부에 대해 구체적인 언급을 피하면서, AI로 인해 직무와 기능이 변화할 것이라는 입장만 밝혔습니다.",
+          "why": "인도는 SAP 개발·지원의 핵심 거점이어서 변화가 지원 서비스 품질과 일정에 영향을 줄 수 있습니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP mum on India layoffs, says roles and functions will change due to AI - Moneycontrol.com",
+            "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOGI2Z21mTnlrN0d6TERjc2czT25qSmYxSTNtQlJfajhLUU8zSVpsZmdlRzRiNnViQ1FsVkM2VEsxNU80bXRNWmpJdDFZZHA5c1VPQ0E2emtUWXJ6Q2RockJEVS1Gd1FmM0tIQVp6VWhUSXcya0xnN0lQbm9BcjJnTkJHLUVPMVVuYzc1d2duaXRuV2tnUHE3WXRuQVNsNmxCNDBsNmJ0OUlvUmhQcVFQMmxtcFF6OWRycG1idjM1bFBfUkpNVk5sUkhSSFNrdzlHWGlQenZIbXdRYVNpbG8ySmgxeHo?oc=5",
+            "published": "2026-11-27T12:47:43.000Z",
+            "snippet": "SAP mum on India layoffs, says roles and functions will change due to AI Moneycontrol.com"
+          }
+        },
+        {
+          "index": 7,
+          "title_ko": "Mitsubishi Power, 전환 추진을 위해 SAP S/4HANA 이전 가속",
+          "summary": "Capgemini는 Mitsubishi Power가 사업 전환을 뒷받침하기 위해 SAP S/4HANA로의 이전을 가속하고 있다고 소개했습니다.",
+          "why": "대형 제조·에너지 기업의 S/4HANA 전환 사례는 유사 업종 프로젝트의 접근 방식을 참고하는 데 유용합니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "Mitsubishi Power accelerates move to SAP S/4HANA to help power transformation - Capgemini",
+            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcHVtYzF3bGFmSmlGdXJfalIwb0hKSUVSYW9rSGc3YmpRaTJheDZZYkE4em8zMTZ0R2Z3eWlBdUJoQTRvZU5ianFxNWZFbkVuWklPMWItU0luTHpuQkVmcDNoNmRXMFZ6RElNQWdVc0c2NmxvS1FvMF9UMTNqaGFsU1YxaVRPNFJBZzhaVXVIS2tWX3RKQXZ0Y3BpX3p5WG5TUlltdDAwcDBBTHM1Z2tDX0xkYmlPTlFuSEJTQ2gydEtoYlFQRG1WWlZB?oc=5",
+            "published": "2026-11-29T12:14:18.000Z",
+            "snippet": "Mitsubishi Power accelerates move to SAP S/4HANA to help power transformation Capgemini"
+          }
+        },
+        {
+          "index": 8,
+          "title_ko": "파키스탄 공항공사, EY Ford Rhodes와 SAP 도입 계약 체결",
+          "summary": "파키스탄 공항공사(PAA)가 통합 SAP 시스템 도입을 위해 EY Ford Rhodes와 계약을 맺었습니다.",
+          "why": "공공·인프라 기관의 SAP 도입 확대 흐름을 보여주는 사례입니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "PAA signs agreement with EY Ford Rhodes for SAP implementation - Dunya News",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQkM5cGx1YnZxam9fWlYzU29adGlCMTNpSHNTVFFveEZQemxnYTNtdFRJSlhITW0yQXA0bzhDVjJVcXVkR191TzJRb3htU2RJeWRDbVR4N2dfWWRhUUVqT2dZOVFwa1RBejRjSEZSVzJFUjJBTEY3bVRKMk9SRnJNWTFseGl3V3FNNlhBaGhBY0hIazUtSW5zYjhnUnVuYVlQWlF1ZdIBVkFVX3lxTE5PUkdJWHZDM3JJTFg2QXBrby00Qmc0b1h4VlVvdW1WX0tmYkplbXhRQ3V6Uk1YY0pSTVBaU1ZYb0ozbHhrNmlVMlZ6Q0c5NVk3d1p4RTd3?oc=5",
+            "published": "2026-11-29T11:03:45.000Z",
+            "snippet": "PAA signs agreement with EY Ford Rhodes for SAP implementation Dunya News"
+          }
+        }
+      ]
+    },
+    {
+      "name": "제품/기술",
+      "items": [
+        {
+          "index": 16,
+          "title_ko": "CBAM 규제 대응 완벽 정리: SAP 최신 릴리스가 신고 의무자에게 갖는 의미",
+          "summary": "SAP News Center가 EU 탄소국경조정제도(CBAM) 준수와 관련해 SAP 최신 릴리스가 신고 의무자에게 어떤 의미가 있는지 다뤘습니다.",
+          "why": "EU 수출 고객사는 CBAM 신고 대응이 필수인 만큼 SAP 기능 활용 방안을 검토할 시점입니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "Mastering CBAM Compliance: What SAP’s Latest Release Means for Declarants - SAP News Center",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObmo2akhvWEpuUE42cWphVlhOVy15ZEtGazdHY0RwUU9WdVk4R2dDVzVnNnpkUDJMTFVna0xXM3dGMjktX05WY2ZBelFnZXZWUE1odHRyeXJPU3lQVDZ4LXBIbmk2bEdDWmhwc2dkZ09JSEJfQXVwN3UwQU14dVBha0I5bkw2d0JXaGtjRDFqQlZOaVhMZG1DdVcxb0FOTllHTlE?oc=5",
+            "published": "2026-11-27T11:20:50.000Z",
+            "snippet": "Mastering CBAM Compliance: What SAP’s Latest Release Means for Declarants SAP News Center"
+          }
+        },
+        {
+          "index": 22,
+          "title_ko": "남아프리카 유통기업, 주말 하루 만에 SAP 시스템 리프레시 달성",
+          "summary": "남아프리카의 한 유통기업이 SAP 시스템 리프레시를 주말 한 번 만에 완료할 수 있게 된 사례가 SAP News Center에 소개됐습니다.",
+          "why": "시스템 복제·리프레시 시간 단축은 테스트 환경 운영 효율과 프로젝트 일정 관리에 직접 도움이 됩니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "Southern African Retailer Achieves Single-weekend SAP Refreshes - SAP News Center",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQzd1RUEzREtQZVQwWkNKc2t0UWZnbjdHdVQxdWo2SlJ6TGsyM0lZVDFDcWdUdm1Fb1dpSlFzdTBGRFplTTlKMTAyVjNqRkFSVFNKd3Jac3lNLUFjZFVzUEpySW5oT2tRQXJtLU5femdkeEotdnY5TmwwQVYxSlJpRjZmMDVZTU9DZ09GaWdvTDJHejFJeUNVcTlHLTdZU2V2b1E?oc=5",
+            "published": "2026-11-26T07:19:07.000Z",
+            "snippet": "Southern African Retailer Achieves Single-weekend SAP Refreshes SAP News Center"
+          }
+        }
+      ]
+    },
+    {
+      "name": "AI·BTP",
+      "items": [
+        {
+          "index": 21,
+          "title_ko": "발도르프의 별: SAP의 AI 네이티브 아키텍처",
+          "summary": "E3-Magazin이 SAP이 추진하는 AI 네이티브 아키텍처의 방향을 분석했습니다.",
+          "why": "SAP 제품 로드맵이 AI 중심 구조로 재편되는 흐름을 이해하면 고객 아키텍처 설계와 제안에 도움이 됩니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "Der Stern on Walldorf: SAP's AI-Native Architecture - E3-Magazin",
+            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBVUF9IdDFIWjVxazBjVnFsZU91aGozNlZRUzFmNDJCTEpmcWY0cjJUbVJVTGhZRlkyUE1IYUMtYXd1U3B5UEl6dWg3empLSVNGWTdlSW1zenVHNDFNdGFRYWdWQk1OSjJOQTZXVklOX254Z0Z1M0hr?oc=5",
+            "published": "2026-11-26T11:41:06.000Z",
+            "snippet": "Der Stern on Walldorf: SAP's AI-Native Architecture E3-Magazin"
+          }
+        },
+        {
+          "index": 24,
+          "title_ko": "코드는 줄이고 맥락은 늘리고: AI가 바꾸는 개발자의 역할",
+          "summary": "SAP News Center는 AI 도입으로 개발자의 업무가 코드 작성 중심에서 비즈니스 맥락 이해 중심으로 바뀌고 있다고 설명했습니다.",
+          "why": "ABAP·BTP 개발자들이 앞으로 어떤 역량을 키워야 할지 가늠하는 데 참고가 됩니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "Less Code, More Context: How AI Is Reshaping the Developer Role - SAP News Center",
+            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbzRmMU1WdGYtUmJNb1ptanpJVFozUTVlNmw1eTRQTXV3cHpYUUxjSE1PaVlFLUFPZXdDSHgxdjAtOU9nUDk1QVNMdUFjRlVMZDBHMHp2dENuMTR0bXZJN2pHMEIwUmxyQ09IUGhBTjUySVZ3clNvMGF1bm50XzRkTlJmc3BhVTU2NVpLc2dGMzE?oc=5",
+            "published": "2026-11-24T11:25:12.000Z",
+            "snippet": "Less Code, More Context: How AI Is Reshaping the Developer Role SAP News Center"
+          }
+        },
+        {
+          "index": 4,
+          "title_ko": "SAP Signavio AI 기능 활성화 여부 확인하는 방법",
+          "summary": "SAP Signavio의 AI 기능을 쓰기 전에 내 워크스페이스에서 해당 기능이 켜져 있는지 확인하는 점검 항목을 정리했습니다. 기능을 사용할 수 없을 때 누구에게 문의해야 하는지도 안내합니다.",
+          "why": "프로세스 개선 프로젝트에서 Signavio AI 활용 가능 여부를 빠르게 판단할 수 있습니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "How to Check If SAP Signavio AI Is Switched On for You",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/how-to-check-if-sap-signavio-ai-is-switched-on-for-you/ba-p/14531338",
+            "published": "2026-11-29T17:28:44.000Z",
+            "snippet": "Everyone wants to try the AI features in SAP Signavio. Half the time, though, the real question is not \"how do I use it?\" — it is \"is it even turned on for my workspace?\" These are the checks so you know exactly what you can try today, and who to ask if you cannot."
+          }
+        }
+      ]
+    },
+    {
+      "name": "국내 동향",
+      "items": [
+        {
+          "index": 30,
+          "title_ko": "이대진 메타코어글로벌 대표 \"SAP 장애관리, AI 기반 예측으로 대응\"",
+          "summary": "메타코어글로벌 이대진 대표가 데이터넷 인터뷰에서 AI 기반 예측으로 SAP 장애를 관리하는 접근법을 소개했습니다.",
+          "why": "국내 SAP 운영(AMS) 영역에서 AI 기반 장애 예측 솔루션이 확산되는 흐름을 보여줍니다.",
+          "article": {
+            "source": "Google News 행사 (KR)",
+            "title": "이대진 메타코어글로벌 대표 “SAP 장애관리, AI 기반 예측으로 대응” - 데이터넷",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41VFRfeTMtN0ZUSnp1a0lxUGlQZlVWVHBxekJPTlYtenZpNUQ0dWctMnZoUFJSZ0l1end3dFZaUHBLTU1feUJVNk4yOWdRSS1MWWxQcWdMR3ByalV0OFF3cS1VRVNiRmMyMmxvTw?oc=5",
+            "published": "2026-11-22T23:40:00.000Z",
+            "snippet": "이대진 메타코어글로벌 대표 “SAP 장애관리, AI 기반 예측으로 대응” 데이터넷"
+          }
+        }
+      ]
+    },
+    {
+      "name": "커뮤니티·기술팁",
+      "items": [
+        {
+          "index": 3,
+          "title_ko": "SAP S/4HANA Cloud Public Edition My Inbox 작업 목록 100건 제한 늘리는 방법",
+          "summary": "S/4HANA Cloud Public Edition의 표준 My Inbox 앱은 작업 목록이 기본 100건으로 제한되며, 표준 앱에서는 이 값을 직접 바꿀 수 없습니다. 대신 Custom Tiles 앱으로 제한값을 높인 별도 My Inbox 타일을 만드는 방법을 소개합니다.",
+          "why": "결재·워크플로 처리량이 많은 고객사의 불편을 표준 기능만으로 해결할 수 있는 실용 팁입니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "How to Increase the Task List Limit in My Inbox Beyond 100 in SAP S/4HANA Cloud Public Edition",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/how-to-increase-the-task-list-limit-in-my-inbox-beyond-100-in-sap-s-4hana/ba-p/14531342",
+            "published": "2026-11-29T17:57:28.000Z",
+            "snippet": "Are you facing a limitation where the My Inbox app displays only 100 tasks, even when more tasks are available?In SAP S/4HANA Cloud Public Edition, the standard My Inbox app has a default task list limit of 100. Although this limit cannot be changed directly in the standard app, you can use the Custom Tiles app to create an alternative My Inbox tile with a higher task list limit.In this blog, I wi"
+          }
+        },
+        {
+          "index": 6,
+          "title_ko": "비즈니스 트랜스포메이션 관리를 위한 SAP Enterprise Support Value Map: 개념과 접근 방법",
+          "summary": "많은 고객이 이미 보유하고도 잘 활용하지 못하는 SAP Enterprise Support의 Value Map 프로그램을 소개하고 이용 방법을 안내합니다. 전문가 지원과 기존 노하우를 활용해 전환 과정의 시행착오를 줄이는 데 초점을 둡니다.",
+          "why": "추가 비용 없이 고객사가 활용할 수 있는 SAP 지원 자원을 안내해 줄 때 유용합니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "SAP Enterprise Support Value Map for Business Transformation Management: What It Is and How to Acces",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/sap-enterprise-support-value-map-for-business-transformation-management/ba-p/14531306",
+            "published": "2026-11-29T14:05:06.000Z",
+            "snippet": "Business transformation rarely stalls for lack of good software. It stalls in the gap between a capable platform and a team still learning how to use it well — the stretch where people reinvent what others have already solved, make decisions without an expert to call, and lose momentum before value appears. SAP Enterprise Support closes that gap with a program many customers already own but have n"
+          }
+        }
+      ]
+    },
+    {
+      "name": "세미나·박람회·웨비나",
+      "items": [
+        {
+          "index": 0,
+          "title_ko": "[12.03] SAP Executive Exchange for Busan (Automotive)",
+          "summary": "2026년 12월 3일(목) 부산광역시 부산진구에서 열리는 자동차 산업 대상 SAP 임원 교류 행사로, 무료 강연·세미나입니다. 오늘 기준 외부 접수 마감 3일 전이며, 태그로 AI가 함께 표시되어 있습니다.",
+          "why": "부산·경남 지역 자동차 업계 고객과 SAP의 AI 전략을 공유하고 네트워킹할 수 있는 기회입니다.",
+          "article": {
+            "source": "온오프믹스 SAP 행사",
+            "title": "SAP Executive Exchange for Busan(Automotive)",
+            "link": "https://onoffmix.com/event/353329",
+            "published": "2026-11-29T21:46:32.393Z",
+            "snippet": "일시: 2026.12.3 (목) 0:00 ~ 23:59 / 장소: 부산광역시 부산진구 / 무료 강연/세미나 / 접수 상태(오늘 기준): 외부접수 마감 3일전 / 태그: #sap #AI #Busan"
+          }
+        },
+        {
+          "index": 25,
+          "title_ko": "[12.12] Delphi Computech 무료 SAP 커리어 라이브 웨비나 (인도)",
+          "summary": "2026년 12월 12일 인도의 Delphi Computech가 주최하는 무료 SAP 커리어 라이브 웨비나입니다. 구체적인 시간과 접수 방법은 기사 제목만으로는 확인되지 않습니다.",
+          "why": "SAP 커리어 진입·전환을 고민하는 인력에게 참고가 될 수 있는 행사입니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "Free Live SAP Career Webinar in India on 12 December 2026 by Delphi Computech - openPR.com",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPekllU0lhSnQ1enRQdl91YzVZWGlnWEtyNGo5cC1fc216SlJvNTBjbTh3OFd6NVhkMURfaC1DWmJ6VVBjLUpCYTRPeFUzeHF0SzkyLVJNNWkzWjZVb3J0NWdGWjVwT01VSWtORmp6SEs0d0pfa0g4dXllWFlRdmFGVGc2bEE1UG1JcVR1WEw2WHd6eTc3ajNpOVFtc280aEtwVEl3SXBn?oc=5",
+            "published": "2026-11-24T10:45:34.000Z",
+            "snippet": "Free Live SAP Career Webinar in India on 12 December 2026 by Delphi Computech openPR.com"
+          }
+        }
+      ]
+    }
+  ]
+}
