@@ -1,0 +1,287 @@
+{
+  "overview": "이재명 대통령이 부동산 시장이 여전히 고평가돼 있다며 '폭탄 돌리기'라는 인식을 재확인했고, 집값이 급락하면 공공매입을 검토하겠다고 밝혀 주목받았습니다. 서울 아파트 거래량은 1년 새 62% 급감했고 강남권 고가 아파트를 중심으로 하락폭이 커지면서 서울 집값 전망도 1년 4개월 만에 '하락 우세'로 돌아섰습니다. 대출금리가 다시 5%대로 올라섰고 종부세 부담까지 겹쳐 매수 심리는 더 위축됐지만, 전셋값은 버티는 가운데 서울 임대차 계약의 70%가 월세로 넘어갔습니다. 반면 군포·용인 기흥 등 경기 남부는 강세가 이어지고 있으며, 동탄도 서울 하락장 속에서 '불장'이라는 평가가 나오고 인근 병점까지 상승세가 번지고 있습니다.",
+  "categories": [
+    {
+      "name": "정책·규제",
+      "items": [
+        {
+          "index": 4,
+          "title_ko": "이 대통령 \"부동산 여전히 고평가…급락 땐 공공매입 검토\"",
+          "summary": "이재명 대통령이 최근 핵심지역 집값이 '놀라울 정도로' 떨어지고 있지만 부동산 시장은 여전히 고평가 상태이며, 부동산은 '위험한 폭탄 돌리기'라는 생각에 변함이 없다고 밝혔습니다. 동시에 집값이 폭락할 경우를 대비한 완충장치가 필요하다며 공공 매입임대 확대 등 공공 매입을 검토하겠다고 언급했습니다. 구체적인 시행 시기나 매입 대상·가격대는 아직 제시되지 않았습니다.",
+          "why": "정부가 집값 하락을 용인하면서도 급락 시 하방을 받쳐주겠다는 신호여서 매수 시점을 고민하는 실수요자의 판단에 직접 영향을 줍니다.",
+          "article": {
+            "source": "Google News 부동산 시장",
+            "title": "[오늘 부동산] 李 “부동산 시장 여전히 고평가…급락 땐 공공매입 검토” - 데일리안",
+            "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOblJyeUNLR19XOEJmeUk4cEhUV2ltZjVLaHdqdHcwQ2R2bnZtLUVseXhCbGZpcmhRUVFnTEF2cnRRSmtnVGJsd1hRMF80NFJ6endBTjVzT1JlczFtdHZpcUlobF8tMkV1YmIxbFVqenRQemltN3o5OWI5UG9KSUotNGpMZDVMa3BBUHpDSEw2TzM0ZmVETi05VGZPWjAxSW1pTFNxOU1FLVRiNmFHR2tmNks2SmgtWmdLY2x6elVFeXBmbmktLW5tcnlCNVBrYUwxZDhtMnRiUXhUa3l4WmdCWjFmVW8tNFFhLTNsbHRua1FURGo3YkpJZE95RjVOVzN1S0tZa19TQjRJbFdoNlFaaUVNelR3clB0?oc=5",
+            "published": "2026-11-29T21:12:00.000Z",
+            "snippet": "[오늘 부동산] 李 “부동산 시장 여전히 고평가…급락 땐 공공매입 검토” 데일리안"
+          }
+        },
+        {
+          "index": 24,
+          "title_ko": "유승민 \"전월세 물량 늘었다는 대통령 발언, 사실과 정반대\"",
+          "summary": "유승민 전 의원이 전월세 물량이 늘었다는 이 대통령의 발언에 대해 사실과 정반대이며 보고 싶은 숫자만 본다고 비판했습니다. 임대차 시장 수급 상황을 두고 정부와 야권의 해석이 엇갈리고 있습니다.",
+          "why": "전월세 수급에 대한 논쟁은 향후 임대차 대책 방향과 연결돼 세입자의 전세·월세 선택에 영향을 줄 수 있습니다.",
+          "article": {
+            "source": "Google News 정책·규제",
+            "title": "유승민 \"전월세 물량 늘었다는 李 대통령, 사실과 정반대… 보고 싶은 숫자만 봐\" - 데일리저널",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PZFNETlY1SkZ1Qks4OHZGRmlfNDh4aUtJTHRMQ3ZZOXhFNWFPdm5MVzNHNENPN0hBME5LLVhHd09Ka2NJdVJDT205WDlEYjBGckhuMEZrcU9fYTVSRWM2YU1kXzFNckFjeFE?oc=5",
+            "published": "2026-11-29T15:15:03.000Z",
+            "snippet": "유승민 \"전월세 물량 늘었다는 李 대통령, 사실과 정반대… 보고 싶은 숫자만 봐\" 데일리저널"
+          }
+        },
+        {
+          "index": 20,
+          "title_ko": "서울 아파트값 7% 오르면 은행 자본부담 최대 1% 늘린다",
+          "summary": "서울 아파트값이 일정 수준(7%) 이상 오를 경우 은행의 자본 부담을 최대 1%까지 늘리는 방안이 추진됩니다. 집값 급등기에 은행이 주택담보대출을 쉽게 늘리지 못하도록 건전성 규제로 묶는 장치입니다.",
+          "why": "집값 상승기에 은행 대출 여력이 줄어 주담대 한도나 금리 조건이 빡빡해질 수 있다는 점에서 대출을 계획하는 수요자가 알아둘 내용입니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "서울 아파트값 7% 오르면 은행 최대 자본부담 1% 늘린다 - 머니투데이 - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3cURORVczX3pQeTBURmhXUG44bHhKUjA5Yzk2UkIzeEU3MldabHN4SnBqU0k3a2c5YnZvM2h4MWRnekZ4elpZVTdPSnpzS0FKWG9fNWI4d2pFb2VQaHo2SXZ5TW5xOGZiZndETHh6UlXSAXBBVV95cUxQN3FETkVXM196UHkwVEZoV1BuOGx4SlIwOWM5NlJCM3hFNzJXWmxzeEpwalNJN2tnOWJ2bzNoeDFkZ3pGeHpaWVU3T0p6c0tBSlhvXzViOHdqRW9lUGh6Nkl2eU1ucThmYmZ3REx4elJV?oc=5",
+            "published": "2026-11-29T18:47:00.000Z",
+            "snippet": "서울 아파트값 7% 오르면 은행 최대 자본부담 1% 늘린다 - 머니투데이 머니투데이"
+          }
+        }
+      ]
+    },
+    {
+      "name": "시장·시세",
+      "items": [
+        {
+          "index": 9,
+          "title_ko": "서울 아파트 매매 1년 새 62% 급감…지방 미분양 5만 가구 돌파",
+          "summary": "서울 아파트 매매 거래량이 1년 전보다 62% 줄며 거래 절벽이 심화됐습니다. 지방에서는 미분양 주택이 5만 가구를 넘어서며 수도권과 지방 모두 수요 위축이 뚜렷합니다.",
+          "why": "거래 급감과 미분양 증가는 가격 협상력이 매수자 쪽으로 넘어가고 있다는 신호여서 매수 타이밍과 가격 판단에 참고가 됩니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "서울 아파트 매매 1년 새 62% 뚝…지방 미분양 5만 호 돌파 - 노컷뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xd2VTWXZuSzNKV3lTSWpwQnNYM1daLVRyMWVDS2JSVTJORmZZeFZwN3hYSklxa1R5LWtZYkM0WkVGQlNkUnNtVExnMFNtdkl5MFE?oc=5",
+            "published": "2026-11-29T21:00:00.000Z",
+            "snippet": "서울 아파트 매매 1년 새 62% 뚝…지방 미분양 5만 호 돌파 노컷뉴스"
+          }
+        },
+        {
+          "index": 7,
+          "title_ko": "10월 수도권 주택 착공 50% 급증…서울 아파트 매매는 '꽁꽁'",
+          "summary": "10월 수도권 주택 착공 물량이 큰 폭(약 50%)으로 늘어난 반면 서울 아파트 매매 거래는 여전히 얼어붙어 있습니다. 공급 지표는 개선됐지만 거래 시장은 회복되지 못하는 모습입니다.",
+          "why": "착공 증가는 2~3년 뒤 입주 물량으로 이어져 중장기 집값과 전셋값 흐름에 영향을 줍니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "10월 수도권 주택 착공 50% 뛰었다…서울 아파트 매매는 ‘꽁꽁’(30일 오전 6시 엠바고) - 데일리안",
+            "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZUhnRWRac09fZ0gzZkV5RFBoSnVhdFhEeTY3Tm9LYW9VSm5KWGJmMW0tOXozNFJEbXZvOHQxbHhqWHVOWmd1QnZpOTcwdGVid0tzTjFyaFI3VTduZTlVc2FPMElHZXY0UDVqbjROeHR0bVlXSS04LS1FU3pJbzFkVGVFdi1ib05JdEwwM09SX05BN1FYaHJ5Y3ZfSkVWb19YQXZ4RkpXanp4NDBLRld4cGVkSHVjSlNXUEhfSUhFREYxaU1sWHhKcE1NMmI3bWNvSzZ1S3FCVWZfQWcwS19TVEhqdFJvUUZ3WnR2ZzVR?oc=5",
+            "published": "2026-11-29T21:01:00.000Z",
+            "snippet": "10월 수도권 주택 착공 50% 뛰었다…서울 아파트 매매는 ‘꽁꽁’(30일 오전 6시 엠바고) 데일리안"
+          }
+        },
+        {
+          "index": 33,
+          "title_ko": "상위 50위권 고가 아파트, 3년 10개월 만에 최대폭 하락",
+          "summary": "전국 시가총액 상위 50위권 고가 아파트 가격이 3년 10개월 만에 가장 큰 폭으로 떨어졌습니다. 강남권 등 고가 단지를 중심으로 하락세가 두드러지고 있습니다.",
+          "why": "시장을 선도하는 고가 단지의 하락은 다른 지역 가격에도 시차를 두고 영향을 줄 수 있어 시장 방향 판단의 핵심 지표입니다.",
+          "article": {
+            "source": "Google News 동탄",
+            "title": "상위 50위권 고가 아파트 최대폭 하락…3년 10개월만 - 뉴스핌",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nN3ZKR3JkUDE5bTZRWlZHbEhpTjl0WkxqdVJuTnlqR0F3Rl9xQXBONk9lZU5iN3BkT2EzQmFEcXRGb0lLXzliUU1lWkVEcWZHUThpT0JOdUREZXph?oc=5",
+            "published": "2026-11-29T06:09:00.000Z",
+            "snippet": "상위 50위권 고가 아파트 최대폭 하락…3년 10개월만 뉴스핌"
+          }
+        },
+        {
+          "index": 31,
+          "title_ko": "서울 집값 전망 1년 4개월 만에 '하락 우세'…강남권 고가 아파트 급락",
+          "summary": "서울 집값 전망 지표가 1년 4개월 만에 하락 쪽이 우세한 것으로 바뀌었습니다. 강남권 고가 아파트값이 급락하면서 시장 심리가 빠르게 식고 있습니다.",
+          "why": "전망 심리 전환은 매도·매수 결정의 분위기를 바꾸는 요인이어서 내 집 마련 시점을 저울질하는 이들에게 의미가 큽니다.",
+          "article": {
+            "source": "Google News 동탄",
+            "title": "서울 집값 전망 1년 4개월 만에 ‘하락 우세’ … 강남권 고가 아파트값 급락 - 워크투데이",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81cmRUSlh2eHc1ZkVQMkFJa3IxMm9idDcxekdraFhKSUkzUnFVVDVUUW1tbVhWcWh1dE1RdzlPZHVqZWhRTVVaRXFnZkplOTJwWnZ4SVJXVm1oSThmaW9ETmhLbnRLNkc2SWYzYg?oc=5",
+            "published": "2026-11-29T09:19:52.000Z",
+            "snippet": "서울 집값 전망 1년 4개월 만에 ‘하락 우세’ … 강남권 고가 아파트값 급락 워크투데이"
+          }
+        },
+        {
+          "index": 14,
+          "title_ko": "종부세에 금리 인상까지…서울 아파트 매물 8만3000건 소화 '시험대'",
+          "summary": "종합부동산세 부과와 금리 인상이 겹치면서 서울 아파트 매물이 8만3000건 수준까지 쌓였습니다. 늘어난 매물이 시장에서 소화될 수 있을지가 향후 가격 흐름의 관건으로 꼽힙니다.",
+          "why": "매물 적체가 이어지면 가격 조정 압력이 커져 매수자에게 협상 여지가 생길 수 있습니다.",
+          "article": {
+            "source": "Google News 대출·금리",
+            "title": "종부세에 금리 인상까지…서울 아파트 매물 8만3000건 소화 '시험대' - 뉴스1",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1POU9DV0Z1SVREMGZ6ZW1SWVcwdVdCTGJYRTBOcGRwWURSc2NTWXFsVVJYR0RMbUIyN29Vak1hVWl2RFVDX2JJN1JsRHk1UXlFVjNsS3J1R25kR0k?oc=5",
+            "published": "2026-11-29T20:05:00.000Z",
+            "snippet": "종부세에 금리 인상까지…서울 아파트 매물 8만3000건 소화 '시험대' 뉴스1"
+          }
+        },
+        {
+          "index": 23,
+          "title_ko": "집값은 식는데 전셋값은 버틴다",
+          "summary": "대통령의 '폭탄 돌리기' 발언과 함께 매매가격은 하락세로 돌아섰지만 전셋값은 상대적으로 견조하게 유지되고 있습니다. 매매와 전세 시장의 흐름이 엇갈리는 양상입니다.",
+          "why": "매매가가 내리고 전세가가 버티면 전세가율이 올라 갭이 줄어드는 만큼, 세입자와 실수요자 모두 전략을 다시 점검할 필요가 있습니다.",
+          "article": {
+            "source": "Google News 부동산 시장",
+            "title": "李대통령 \"부동산은 폭탄 돌리기\"… 집값 식는데 전셋값은 버틴다 - 머니투데이 - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZMVlUQmZ6dElvdkd0SDIwVWRKempkRzZnVE5fU3RsRGtxeW5PcE1LR21uZG9LTTl4ZDdaV0ZFRGp0SWVIX2c3ZVl6OWEzbzZhWWxZcm00dDF0NTBycUZ5djJJN2dub0R2aWfSAW9BVV95cUxQS2JHWjFtdlNiMUo3NGxxd19PakgteERqOHV1OWdXXzkwWDZqZllic0xaRGg1Q3lBa1ZORUIxNHNLMDN1VUU0LUprZWNWTjRqMW9DQjJRQnBzWlM2SmY3TkctRXh2M212aVdjSUVRdzQ?oc=5",
+            "published": "2026-11-29T15:56:06.000Z",
+            "snippet": "李대통령 \"부동산은 폭탄 돌리기\"… 집값 식는데 전셋값은 버틴다 - 머니투데이 머니투데이"
+          }
+        },
+        {
+          "index": 10,
+          "title_ko": "올해 서울 전월세 계약 10건 중 7건은 '월세'",
+          "summary": "올해 서울 임대차 계약에서 월세 비중이 약 70%에 달한 것으로 나타났습니다. 전세의 월세화가 빠르게 진행되고 있습니다.",
+          "why": "월세 비중 확대는 세입자의 주거비 부담 증가로 이어져, 전세 유지와 매수 전환 사이의 계산법을 바꿉니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "올해 서울 전월세 계약 10명 중 7명은 ‘월세’ [부동산360] - 헤럴드경제",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3SDJhTFVUeXJZMC1tQy1uNFg3d1NXQ0FiQzE5Zkt5b2xqa0FBeFlxc3ZtLVJsSDlJQmE1bF8xY1JSTWpNYjJKSUItbFFNaWQ1VnlRNWt3?oc=5",
+            "published": "2026-11-29T21:00:00.000Z",
+            "snippet": "올해 서울 전월세 계약 10명 중 7명은 ‘월세’ [부동산360] 헤럴드경제"
+          }
+        },
+        {
+          "index": 26,
+          "title_ko": "\"AI 열풍 식으면 부동산도 도미노 타격\"…송희구가 본 집값 변곡점 조건",
+          "summary": "작가 송희구 씨는 AI 열풍이 식고 주가가 반토막 나면 주택 수요도 사라질 수 있다며 주식시장과 부동산의 연동성을 강조했습니다. 현재 부동산 시장이 '멈춤' 상태인 이유와 집값 변곡점의 조건을 짚었습니다.",
+          "why": "자산시장 전반의 흐름이 주택 수요에 미치는 영향을 이해하는 데 참고가 되는 시각입니다.",
+          "article": {
+            "source": "Google News 부동산 시장",
+            "title": "\"AI 열풍 식으면 부동산도 도미노 타격\"…송희구가 본 집값 변곡점의 조건 - 뉴시스",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WT2plNkozdUI5U3Z3UUJ5anQ3ZERnMWMtTkNkMlV6V2YxX3UzdGFfVlNBeTlpVHhZNVZKeFF2U1BGczdoNHFocnVVd3lnbV9lYzh1VFBCRjVzRFItZU9DedIBeEFVX3lxTE5CYVRZajVQdExscUdsU1VyNFZwZHBMUWpmbWdOSkFWSWVPcmFGMXZBTzFyZG5udUZ4bmJmeC1VVHFtT2lSU0hNNHZ0Uko5WThIMlkyRjRISzBMRm0tVmxzVFlWeDJUN3dyS1U3SU9weGpsWk9wS3dlcQ?oc=5",
+            "published": "2026-11-29T15:00:00.000Z",
+            "snippet": "\"AI 열풍 식으면 부동산도 도미노 타격\"…송희구가 본 집값 변곡점의 조건 뉴시스"
+          }
+        }
+      ]
+    },
+    {
+      "name": "금융·대출",
+      "items": [
+        {
+          "index": 25,
+          "title_ko": "대출금리 다시 '5% 시대'",
+          "summary": "주택담보대출 등 대출금리가 다시 5%대로 올라섰습니다. 금리 인상 기조 속에 차주의 이자 부담이 커지고 있습니다.",
+          "why": "금리 5%대는 대출 한도와 월 상환액을 크게 좌우하므로 대출을 끼고 집을 사려는 수요자에게 직접적인 부담 요인입니다.",
+          "article": {
+            "source": "Google News 대출·금리",
+            "title": "대출금리 다시 '5% 시대' - https://technovalue.com/",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9fNW5yV0dIX3pkY2JrOWhkNWpKTkdoQ3h4cjBDaHNNV2luTFBNSzRHcGY2bGRYVlZpZzZTVnl2ZTVnWC1ENWppZUhSWjFzdV9rdUktd1Ffcw?oc=5",
+            "published": "2026-11-29T15:10:09.000Z",
+            "snippet": "대출금리 다시 '5% 시대' https://technovalue.com/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "지역 동향",
+      "items": [
+        {
+          "index": 34,
+          "title_ko": "서울 주춤한 사이 경기 남부 '나 홀로 강세'…경기 아파트값 0.17% 상승",
+          "summary": "서울 집값이 주춤한 가운데 경기 아파트값은 0.17% 오르며 경기 남부 지역이 강세를 이어갔습니다. 군포와 용인 기흥 등은 반도체 벨트가 아닌 지역까지 상승폭이 커지고 있습니다.",
+          "why": "서울과 경기 남부의 흐름이 엇갈리고 있어 수도권 내 지역별로 매수 전략을 달리할 필요가 있습니다.",
+          "article": {
+            "source": "Google News 동탄",
+            "title": "서울 집값 주춤한 사이 경기 남부 ‘나 홀로 강세’… 경기 아파트값 0.17% 상승 - 경기신문",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IUkJVMDlBeWgtcTYyRTVmcnRHVjlyOUFwcmZnZnBxamxzS21DNXdIRDhtVWJBUkJ5Ty1LNlliVVJmSERGQ3FnVjJrRGFmQ1ZvT2VKZWc4NnA0SU5Xc1I4a3Vn?oc=5",
+            "published": "2026-11-29T06:03:16.000Z",
+            "snippet": "서울 집값 주춤한 사이 경기 남부 ‘나 홀로 강세’… 경기 아파트값 0.17% 상승 경기신문"
+          }
+        }
+      ]
+    },
+    {
+      "name": "분양·청약",
+      "items": [
+        {
+          "index": 27,
+          "title_ko": "세종 스마트시티 아파트 2191가구 공급…12월 7일부터 청약 접수",
+          "summary": "세종 스마트시티에서 아파트 2191가구가 공급되며 12월 7일부터 청약 접수가 시작됩니다. 대규모 물량이 한 번에 나오는 만큼 청약 수요의 관심이 예상됩니다.",
+          "why": "대단지 공급은 청약 기회를 넓히는 동시에 세종 지역 매매·전세 수급에도 영향을 줄 수 있습니다.",
+          "article": {
+            "source": "Google News 분양·청약",
+            "title": "세종 스마트시티 아파트 2191세대 공급…12월 7일부터 청약 접수 - 한국미디어일보",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOVW9UX1ZuMEdERk1WeXZkTjk0Sm93Ym42ajJnYndfRWRjUERfdTFjVTdmQzJ4LUpiQmRCOXpJY3lnM2tLSEJJWTNqVkNTSUpQZW13N1pXdkxzcVctRTQ2V0gtaG0wdE5rNDlnR3NiZnNVeFdxNzNZVG9xeHg4UGs?oc=5",
+            "published": "2026-11-29T14:51:00.000Z",
+            "snippet": "세종 스마트시티 아파트 2191세대 공급…12월 7일부터 청약 접수 한국미디어일보"
+          }
+        }
+      ]
+    },
+    {
+      "name": "동탄 소식",
+      "items": [
+        {
+          "index": 18,
+          "title_ko": "강남·한강벨트는 식는데 영통·동탄은 '불장'…왜?",
+          "summary": "강남과 한강벨트 등 서울 핵심지 집값이 식고 있는 반면 수원 영통과 화성 동탄은 강한 상승세를 보이고 있습니다. 서울과 경기 남부의 가격 흐름이 정반대로 움직이는 배경에 관심이 쏠리고 있습니다.",
+          "why": "동탄 실거주·매수 희망자에게 현재 가격 흐름과 과열 여부를 판단하는 데 핵심적인 정보입니다.",
+          "article": {
+            "source": "Google News 동탄",
+            "title": "‘도대체 왜?’…강남·한강벨트’는 다 식는데 영통·동탄은 ‘불장’ - 문화일보",
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fYnE5WlFvT3hOWHlKbW1GYVk1N1BlQ3N6Sng0M1lCcHJFYWpsR2ZBZ052QmhRVkZRbE94NnhwNGdsdU05SGh2bklRY1BFVlZ6?oc=5",
+            "published": "2026-11-29T19:59:09.000Z",
+            "snippet": "‘도대체 왜?’…강남·한강벨트’는 다 식는데 영통·동탄은 ‘불장’ 문화일보"
+          }
+        },
+        {
+          "index": 30,
+          "title_ko": "동탄 중흥S클래스, 조기 분양전환 두고 마찰",
+          "summary": "동탄 중흥S클래스 단지에서 조기 분양전환을 둘러싸고 갈등이 빚어지고 있습니다. 분양전환 시기와 조건을 두고 입주민과 사업자 간 이견이 있는 것으로 보입니다.",
+          "why": "임대 후 분양전환 단지 거주자에게는 분양가와 내 집 마련 시점이 걸린 문제여서 진행 상황을 지켜볼 필요가 있습니다.",
+          "article": {
+            "source": "Google News 동탄",
+            "title": "동탄 중흥S클래스 조기 분양전환 마찰 - 인천일보",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RYkdLczRhZ1dQRmdXWHZpX01NVTVPNUxXNG1KRE1ubVdpY3diVU9iOTZOQVVNaDVteXhUOUp3SzdIaHpvVDhHU01sdk5qMS1SX01aOXZRb2dTMHQxbTQ3ai1aNHJXak9MRXVyUkl3NVQ?oc=5",
+            "published": "2026-11-29T09:45:00.000Z",
+            "snippet": "동탄 중흥S클래스 조기 분양전환 마찰 인천일보"
+          }
+        },
+        {
+          "index": 44,
+          "title_ko": "동탄 묶이자 병점이 뛰었다…12월 병점역 5분 거리 공공분양 726가구",
+          "summary": "동탄이 규제로 묶이면서 인근 병점 집값이 2월 이후 10.38% 오르고 최근 12개월 거래량도 80% 늘어난 것으로 분석됐습니다. LH는 병점역 역세권에 '병점복합타운 주복1블록' 공공분양 726가구 입주자를 모집하며, 인근 단지 84㎡ 분양가는 병점 신축 시세 수준으로 평가됩니다.",
+          "why": "동탄 규제의 풍선효과로 인근 화성 지역이 대안으로 떠오르고 있어, 동탄 진입이 부담스러운 수요자에게 공공분양 청약 기회가 될 수 있습니다.",
+          "article": {
+            "source": "Google News 동탄 트램",
+            "title": "동탄 묶이자 병점이 뛰었다 — 12월 병점역 5분 공공분양 726가구, 옆 단지 84㎡ 분양가는 병점 신축 시세 수준 (2월 이후 +10.38%, 12개월 거래 80% 증가) - 네이버 프리미엄콘텐츠",
+            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lRHh3WXEwcUdJeHgtSjZWaENMNVVBVTlLNlBBNzBnTW11M0tZVFBmRHRnRTlXeVQ2N3pxdlF1clIwVEtFNUpiZXFIOXlzci1abjRnb2xvLW9QNlhORFZhTlFFWV9DSDktVUYtLUV1Y0FiYnhuNWN0R2N3LXE?oc=5",
+            "published": "2026-11-25T06:53:00.000Z",
+            "snippet": "동탄 묶이자 병점이 뛰었다 — 12월 병점역 5분 공공분양 726가구, 옆 단지 84㎡ 분양가는 병점 신축 시세 수준 (2월 이후 +10.38%, 12개월 거래 80% 증가) 네이버 프리미엄콘텐츠"
+          }
+        }
+      ]
+    },
+    {
+      "name": "GTX-C",
+      "items": [
+        {
+          "index": 40,
+          "title_ko": "우원개발, 한화와 1528억 원 규모 GTX-C 1구간 공사 계약",
+          "summary": "우원개발이 한화와 1528억 원 규모의 GTX-C 노선 1구간 공사 계약을 체결했다고 공시했습니다. 시공사 하도급 계약이 이어지며 GTX-C 공사가 구체적으로 진척되고 있습니다.",
+          "why": "공사 계약 진행은 GTX-C 개통 일정의 현실성을 가늠하는 지표로, 노선 인근 주거·투자 판단에 참고가 됩니다.",
+          "article": {
+            "source": "Google News GTX-C",
+            "title": "[공시]우원개발, 한화와 1528억원 규모 GTX-C 공사계약 - 현대경제신문",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xdk9MLUJxY1BXLTFBMlBSNW9Uc2tZVnFNVDVDeEsxOUotckU4dFhTX0xsZHJ2NTkxV3NCOVNCSmI4c0tKaHlXd1UybUZXcFVmeE11bkx5dzhaTzFOVTRaSmJQa0tUbEHSAWtBVV95cUxQbnVFbnhWb2ZESnRvWTdWTmw4enZNeGxmaWhVT0NhdlJKMEl3QU5nRUY1dUdzaDR5dHhTX0xzZ3lRWjRmMzQyeDNOZkNIVjNHTGNERnBuWFJmNU9hcnVpaTAxaURxNVZWT3JMbw?oc=5",
+            "published": "2026-11-26T07:26:38.000Z",
+            "snippet": "[공시]우원개발, 한화와 1528억원 규모 GTX-C 공사계약 현대경제신문"
+          }
+        },
+        {
+          "index": 39,
+          "title_ko": "동두천 학생기자, 시장에게 버스부터 GTX-C까지 묻다",
+          "summary": "동두천 학생기자들이 시장실을 찾아 지역 버스 문제부터 GTX-C 연장까지 교통 현안을 질문했습니다. GTX-C 북부 연장에 대한 지역 주민들의 관심이 높다는 점을 보여줍니다.",
+          "why": "GTX-C 노선 연장 논의는 수도권 북부 지역의 교통 여건과 주거 가치에 영향을 줄 수 있습니다.",
+          "article": {
+            "source": "Google News GTX-C",
+            "title": "동두천 학생기자가 시장실을 찾았다…버스부터 GTX-C까지 물었습니다 - 아주경제",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91bHVYOW9fakNPSGdtNEtaM2N4VWNhX2IwWjhHRFpLdlVKeHp1RHRpSEIxVW1rRV9rU0NYc2E4cnZFRVM0c2VuaFZxOVNfYXZ2YUJ2NEZuS1YyZ9IBWEFVX3lxTE81RmpZcXc4MUN2MExjMW5OQ0NnNUQ3ZHYtRm1FSTFDbUtKeTRja2Y4bFFZemZOeWZPLXp0YkhtRmRQNnpWemtnaGVlQ2lkN3NtNkZpeWV5ZC0?oc=5",
+            "published": "2026-11-26T07:31:03.000Z",
+            "snippet": "동두천 학생기자가 시장실을 찾았다…버스부터 GTX-C까지 물었습니다 아주경제"
+          }
+        }
+      ]
+    }
+  ]
+}
