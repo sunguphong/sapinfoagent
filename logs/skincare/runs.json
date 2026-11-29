@@ -921,5 +921,26 @@
     "mailTo": "zheng0107@daum.net",
     "mailSentAt": "2026-11-28T23:17:14.477Z",
     "finishedAt": "2026-11-28T23:17:14.478Z"
+  },
+  {
+    "id": "20261129225130",
+    "agent": "skincare",
+    "startedAt": "2026-11-29T22:51:30.909Z",
+    "date": "2026-11-30",
+    "source": "github",
+    "mode": "send",
+    "status": "success",
+    "log": "run-20261129225130.log",
+    "base": "2026-11-30_20261129225130",
+    "fetched": 139,
+    "selected": 31,
+    "usedHours": 24,
+    "feedErrors": [],
+    "picked": 15,
+    "html": "2026-11-30_20261129225130.html",
+    "mailId": "<a796799f-d14d-0129-9568-3f82f9b32c23@gmail.com>",
+    "mailTo": "zheng0107@daum.net",
+    "mailSentAt": "2026-11-29T22:52:12.775Z",
+    "finishedAt": "2026-11-29T22:52:12.775Z"
   }
 ]
