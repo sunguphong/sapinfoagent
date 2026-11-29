@@ -1,0 +1,131 @@
+{
+  "overview": "오늘 새로 올라온 SAP MM 관련 채용공고는 없습니다. 이미 안내한 공고 중 MM이 포함된 것은 석세스코리아컨설팅의 SAP SM 모듈 운영(FI·CO·SD·PP·MM) 정규직 공고와 피앤티파트너스의 SAP 모듈 컨설턴트(FI/CO/MM/PP/SD/BC/ABAP) 공고 2건입니다. 석세스코리아컨설팅 공고는 12/04(금)에 마감됩니다. 요구 경력은 1~3년 이상으로 낮은 편이며, 운영(SM) 성격 공고가 중심입니다. 동국 계열사 소식으로는 오너 4세 장선익 사장 승진을 포함한 동국제강그룹 정기 임원인사의 후속 분석 기사가 이어졌습니다. 기사들은 승계, 철근 구조조정, 아주스틸에서 돌아온 이현식 동국씨엠 사장의 과제 등을 다뤘습니다.",
+  "categories": [
+    {
+      "name": "계속 모집 중",
+      "items": [
+        {
+          "index": 41,
+          "title_ko": "석세스코리아컨설팅 · SAP SM 모듈 운영(FI·CO·SD·PP·MM) 담당자",
+          "summary": "FI·CO·SD·PP·MM 모듈 운영(SM) 담당자를 뽑는 공고입니다. 근무지는 서울 마포구이고, 경력 3년 이상·대졸 이상의 정규직입니다. 마감은 12/04(금)입니다.",
+          "why": "MM이 포함된 정규직 운영 포지션으로 마감이 4일 남아 지원을 서둘러야 합니다(경력 3년↑, 서울 마포구).",
+          "article": {
+            "source": "사람인",
+            "title": "SAP SM 모듈 운영 (FI, CO, SD, PP, MM) 담당자",
+            "company": "주) 석세스코리아컨설팅",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55697233",
+            "published": "2026-11-28T00:00:00.000Z",
+            "snippet": "회사: 주) 석세스코리아컨설팅 / 조건: 서울 마포구 경력3년↑ 대졸↑ 정규직 / 마감: ~ 12/04(금) / 분야: SAP , SI·시스템통합 , ERP , CRM , SCM 외",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EC%A3%BC)%20%EC%84%9D%EC%84%B8%EC%8A%A4%EC%BD%94%EB%A6%AC%EC%95%84%EC%BB%A8%EC%84%A4%ED%8C%85"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 58,
+          "title_ko": "피앤티파트너스 · SAP 컨설턴트(FI/CO/MM/PP/SD/BC/ABAP)",
+          "summary": "MM을 포함해 여러 SAP 모듈 컨설턴트를 모집하는 공고입니다. 근무지는 서울 서초구이고, 경력 1년 이상이며 즉시 지원할 수 있습니다. 공기업·공공기관 및 IT컨설팅 분야로 분류돼 있고, 고용형태와 마감일은 공고에 나와 있지 않습니다.",
+          "why": "경력 1년 이상이면 지원할 수 있어 진입 문턱이 낮습니다. 다만 사원수 5명의 소규모 회사이고 고용형태가 확인되지 않아 지원 전 조건 확인이 필요합니다.",
+          "article": {
+            "source": "잡코리아",
+            "title": "SAP 컨설턴트 (FI/CO/MM/PP/SD/BC/ABAP)",
+            "company": "㈜피앤티파트너스",
+            "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50446344",
+            "published": "2026-11-27T08:13:44.733Z",
+            "jkCompanyNo": "18218446",
+            "snippet": "회사: ㈜피앤티파트너스 / 서울 서초구 / 공기업·공공기관, IT컨설팅 / 즉시 지원 / 경력1년↑ / 회사정보: 사원수 5명 / 매출액 5억 / 영업이익 -",
+            "companyInfo": {
+              "title": "㈜피앤티파트너스",
+              "employees": "5명",
+              "revenue": "5억",
+              "operatingProfit": "",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/18218446"
+            },
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%E3%88%9C%ED%94%BC%EC%95%A4%ED%8B%B0%ED%8C%8C%ED%8A%B8%EB%84%88%EC%8A%A4"
+            },
+            "isNew": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "동국제강·동국씨엠·동국시스템즈 소식",
+      "items": [
+        {
+          "index": 110,
+          "title_ko": "[동국제강] 오너 4세 장선익 등 사장 4명 승진…17명 규모 정기 임원인사",
+          "summary": "동국제강그룹이 정기 임원인사를 단행했습니다. 장세주 회장의 장남인 오너 4세 장선익 전무가 동국제강 사장으로 승진해 경영부문을 지휘합니다. 사장 4명 승진·선임을 포함해 경영진 17명 규모의 인사가 이뤄졌으며, 여러 언론사가 같은 내용을 보도했습니다.",
+          "why": "구매실장 출신인 4세 경영인이 경영 전면에 나서면서 그룹 경영 승계와 경영진 쇄신이 본격화하는 신호로 볼 수 있습니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "동국제강그룹, '오너 4세' 장선익 등 4명 사장 승진…임원 인사 - 뉴스1",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkTkEzVnNueGVWUXdtVmZqMUVVUDd5OWx4UFJFdEhFR2FVMjQwN2ZYYnpOYktza2U5U3RfVFdla1h3YmNMWkstN2NyZmljZnhkUEFiZXQzaXlsd3h4QWFpTzhuaWg?oc=5",
+            "published": "2026-11-27T05:55:36.000Z",
+            "snippet": "동국제강그룹, '오너 4세' 장선익 등 4명 사장 승진…임원 인사 뉴스1",
+            "isNew": true
+          }
+        },
+        {
+          "index": 30,
+          "title_ko": "[동국제강] 임원인사에 담긴 세 가지 키워드…승계·책임·효율",
+          "summary": "스틸데일리가 이번 동국제강 임원인사를 해설한 기사입니다. 인사의 의미를 승계·책임·효율이라는 세 가지 키워드로 정리했습니다.",
+          "why": "이번 인사가 경영 승계와 책임경영, 조직 효율화를 동시에 겨냥했다는 점에서 향후 그룹 운영 방향을 가늠할 수 있습니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "[해설] 동국제강 임원인사에 담긴 세 가지 키워드...승계·책임·효율 - 스틸데일리",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZelRHWlZ4YXlQTHVfaExzeDd3QlZCRTB3ZENkVFR2MFpzNGt0U3d3S2Zuak5MazVLRHlBVHZJSW5EUERQYTRLa0ZtTXEtYkhEa0hUYnhaTUNBejlielBfYUtubUIwWEZLcC1LajBXRWt6RGFW0gF0QVVfeXFMTVl6VEdaVnhheVBMdV9oTHN4N3dCVkJFMHdkQ2RUVHYwWnM0a3RTd3dLZm5qTkxrNUtEeUFUdklJbkRQRFBhNEtrRm1NcS1iSERrSFRieFpNQ0F6OWJ6UF9hS25tQjBYRktwLUtqMFdFa3pEYVY?oc=5",
+            "published": "2026-11-29T20:04:50.000Z",
+            "snippet": "[해설] 동국제강 임원인사에 담긴 세 가지 키워드...승계·책임·효율 스틸데일리",
+            "isNew": true
+          }
+        },
+        {
+          "index": 32,
+          "title_ko": "[동국제강] 사장 오른 장선익…지분율 2.56%, 승계 향방은",
+          "summary": "사장으로 승진한 장선익 사장의 지분율이 2.56%에 그친다는 점을 짚은 기사입니다. 이를 바탕으로 향후 지분 승계가 어떻게 이뤄질지 전망했습니다.",
+          "why": "경영 전면 배치와 별개로 지분 승계가 남은 과제여서 지배구조 변화를 지켜볼 필요가 있습니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "사장 오른 동국제강 오너 4세 장선익…지분율 2.56%, 승계 향방은 - 아시아투데이",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPUUl4ZWY3TUpOY2trX3laUW9PSjNOUVRwS3gxanJpaVZoTl84ekUtb1V3VVRJWllUa0VrNlVsLXFwbzhhQ3lDZmRMT0U5UWJqV3UtT0NnNUlDUklCMnF0M1J4OVEwMUVSakFQLWFR?oc=5",
+            "published": "2026-11-29T05:39:31.000Z",
+            "snippet": "사장 오른 동국제강 오너 4세 장선익…지분율 2.56%, 승계 향방은 아시아투데이",
+            "isNew": true
+          }
+        },
+        {
+          "index": 29,
+          "title_ko": "[동국제강] 4세 장선익 전면에…철근 구조조정 결단 '시험대'",
+          "summary": "장선익 사장이 경영 전면에 나선 가운데 철근 사업 구조조정에 대한 결단이 첫 시험대가 될 것이라는 분석 기사입니다. 아시아타임즈도 철강 위기 속에서 4세 경영이 시험대에 올랐다고 보도했습니다.",
+          "why": "철근 업황 부진 속에서 구조조정 여부가 동국제강의 실적과 사업 재편 방향을 좌우할 핵심 변수입니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "[이슈] 동국제강 4세 장선익 전면에…철근 구조조정 결단 '시험대' - 철강금속신문",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiSnhFUW1FRlk5NXhZeUF1anhwVEt2X21ua04wbGlKekdiTDM0UDFwMXAxakx4WkYzVTBtckxSbVVQSWNlaUdMR09vSXVNdV9DT1YwVjFUZXFReWZ2dGREcDZIOUtUUU80UlE?oc=5",
+            "published": "2026-11-29T21:30:00.000Z",
+            "snippet": "[이슈] 동국제강 4세 장선익 전면에…철근 구조조정 결단 '시험대' 철강금속신문",
+            "isNew": true
+          }
+        },
+        {
+          "index": 33,
+          "title_ko": "[동국씨엠] 아주스틸서 돌아온 이현식 사장, 본업 경쟁력 높일까",
+          "summary": "아주스틸 대표를 지낸 이현식 사장이 동국씨엠 사장으로 복귀했습니다. 블로터는 그가 동국씨엠의 본업 경쟁력을 높일 수 있을지 조명했습니다.",
+          "why": "아주스틸 통합을 이끈 영업통이 동국씨엠을 맡으면서 컬러강판 본업 강화와 계열사 간 시너지 전략에 변화가 예상됩니다.",
+          "article": {
+            "source": "Google News 동국씨엠",
+            "title": "[어바웃C]아주스틸서 돌아온 이현식, 동국씨엠 본업 경쟁력 높일까 - 블로터",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoLUhVT01PVTcwdmdUdTRMQ3FiU0ozXzF6ZjJnWF9WT0RrNW0zNk5TMll0c2pCY3gwVy11Y3J4YnpWd2prQUV0NVpoczVnc2tWR2E4SzlKUzdJZHgyaTQweUZ3Y09YREN5WlBIWtIBbEFVX3lxTFBoLUhVT01PVTcwdmdUdTRMQ3FiU0ozXzF6ZjJnWF9WT0RrNW0zNk5TMll0c2pCY3gwVy11Y3J4YnpWd2prQUV0NVpoczVnc2tWR2E4SzlKUzdJZHgyaTQweUZ3Y09YREN5WlBIWg?oc=5",
+            "published": "2026-11-29T01:46:06.000Z",
+            "snippet": "[어바웃C]아주스틸서 돌아온 이현식, 동국씨엠 본업 경쟁력 높일까 블로터",
+            "isNew": true
+          }
+        }
+      ]
+    }
+  ]
+}
