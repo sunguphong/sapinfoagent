@@ -1,0 +1,119 @@
+{
+  "overview": "CES 2027 개막(2027년 1월, 미국 라스베이거스)을 약 5주 앞둔 시점으로, 혁신상 수상 소식과 참가 기업의 사전 공개 계획이 본격적으로 나오고 있습니다. 오늘은 삼성전자가 자체 개발한 첫 휴머노이드 로봇을 CES 2027에서 공개한다는 소식이 국내외 언론을 사실상 도배했습니다. 핵심은 갤럭시 폴더블 기술을 적용한 정교한 '로봇 손'과 엔비디아 기반 두뇌이며, 이사회가 현장 점검을 마치면서 공개가 확정됐습니다. 해외 언론은 테슬라 옵티머스와 보스턴다이내믹스의 새 경쟁자로 주목하고 있습니다. 혁신상 부문에서는 삼성전자가 최고혁신상을 지난해의 두 배로 늘렸고, LG전자도 수상 소식을 전했습니다.",
+  "categories": [
+    {
+      "name": "국내 기업 동향",
+      "items": [
+        {
+          "index": 4,
+          "title_ko": "삼성 첫 휴머노이드 로봇, CES 2027서 데뷔…엔비디아 '두뇌'에 갤럭시 폴더블 기술로 만든 '손'",
+          "summary": "삼성전자가 자체 개발한 첫 휴머노이드 로봇을 2027년 1월 CES에서 공개합니다. 엔비디아 기술을 두뇌로 쓰고, 갤럭시 폴더블폰의 힌지·구동 기술을 응용해 사람처럼 정교하게 움직이는 로봇 손을 구현한 것이 특징입니다. 국내 언론은 춤 같은 퍼포먼스보다 손동작 정밀도로 승부를 거는 '일하는 로봇'이라는 점을 강조했습니다.",
+          "why": "스마트폰에서 쌓은 부품·기구 기술이 로봇 사업으로 이어지면서, 국내 부품·소재 업계에도 휴머노이드라는 새로운 수요처가 생길 수 있습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Samsung’s First Humanoid Robot Will Debut at CES 2027 With NVIDIA’s Brain and Galaxy Foldable Hands - Android Headlines",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcVYxbTI1alVVUWVzOURVY3AwTVBaMVJxSE9hVHNqbkZoNDlDV09mdGZsSVNJay1nSWV2WnlWUHZpS1BnbzdlWHNLOTMyb3htSEIzUl9jZmU3bEMwN0FwQnFQSGxSX2xNV1o3ajhJQnBpZHdKYXhDV0NUMndTTE5XempuTXRfMlVGLTE2OUNiSXIwd2RiRkJSdnZ2Rjdzb0pJS1FF?oc=5",
+            "published": "2026-11-29T16:16:48.000Z",
+            "snippet": "Samsung’s First Humanoid Robot Will Debut at CES 2027 With NVIDIA’s Brain and Galaxy Foldable Hands Android Headlines"
+          }
+        },
+        {
+          "index": 47,
+          "title_ko": "삼성전자 이사회, 휴머노이드 현장 점검…내년 1월 CES 공개 확정",
+          "summary": "삼성전자 이사회가 개발 중인 '일하는 휴머노이드'를 현장에서 직접 점검했고, 이를 거쳐 2027년 1월 CES 공개가 확정됐습니다. 이사회가 시연을 직접 확인했다는 점에서 경영진 차원에서 로봇 사업에 무게를 싣고 있다는 신호로 읽힙니다.",
+          "why": "이사회가 직접 나섰다는 것은 휴머노이드가 시제품 수준을 넘어 삼성의 중장기 사업 축으로 올라섰다는 의미입니다.",
+          "article": {
+            "source": "Google News CES 혁신상·전시 (KR)",
+            "title": "삼성전자 이사회, 휴머노이드 현장 점검… 내년 1월 CES 공개 확정 - 동아일보",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOY3M0TnAyQ1JocnFYZEVHSFU5OFJUMmdjWjlXNGlHRm5XclF5M0JyMmUtZGFiZTlVXzNMR0NHbjc1b0xiUll1akJlVE5NejRUeUZxNkZQYWNXVkJNbVVDM3RvS19Rd9IBZkFVX3lxTFBOY3M0TnAyQ1JocnFYZEVHSFU5OFJUMmdjWjlXNGlHRm5XclF5M0JyMmUtZGFiZTlVXzNMR0NHbjc1b0xiUll1akJlVE5NejRUeUZxNkZQYWNXVkJNbVVDM3RvS19Rdw?oc=5",
+            "published": "2026-11-29T06:07:26.000Z",
+            "snippet": "삼성전자 이사회, 휴머노이드 현장 점검… 내년 1월 CES 공개 확정 동아일보"
+          }
+        },
+        {
+          "index": 44,
+          "title_ko": "삼성, 1월 CES서 휴머노이드 첫 공개…이르면 내년 가전 공정에 투입",
+          "summary": "삼성전자는 CES에서 휴머노이드를 공개한 뒤, 이르면 2027년 중 자사 가전 생산 공정에 실제로 투입할 계획인 것으로 전해졌습니다. 전시용 시제품에 머물지 않고 제조 현장에서 활용하는 것을 목표로 하고 있습니다.",
+          "why": "국내 제조 현장에서 휴머노이드가 실제로 쓰이기 시작하면 공장 자동화 방식과 인력 운용 전략이 바뀌는 계기가 될 수 있습니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "삼성, 1월 CES에서 휴머노이드 첫 공개… 이르면 내년 가전 공정에 투입 - 한국일보",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05MVRheGdWc1FWb1Y4eTBfRmQ2bXNhZE5EdlpXUU85ODZsS0pMelBWUHJJa3I3aVRGTERIVEZIMmczTDJ3V2xrZEJSbVZBS3Nlb2w1bTJhLWNtaVZySkR3REs4YklhY01jMWxoSFR0dUpBYlHSAXNBVV95cUxNOTFUYXhnVnNRVm9WOHkwX0ZkNm1zYWRORHZaV1FPOTg2bEtKTHpQVlBySWtyN2lURkxESFRGSDJnM0wyd1dsa2RCUm1WQUtzZW9sNW0yYS1jbWlWckpEd0RLOGJJYWNNYzFsaEhUdHVKQWJR?oc=5",
+            "published": "2026-11-29T06:44:00.000Z",
+            "snippet": "삼성, 1월 CES에서 휴머노이드 첫 공개… 이르면 내년 가전 공정에 투입 한국일보"
+          }
+        },
+        {
+          "index": 41,
+          "title_ko": "레인보우로보틱스 품은 삼성전자 노태문 대표, CES에서 '일' 낸다",
+          "summary": "레인보우로보틱스를 인수해 로봇 역량을 키워 온 삼성전자가 노태문 대표 체제에서 CES 2027 휴머노이드 공개로 본격적인 성과를 노린다는 분석입니다. 그간의 로봇 투자가 실제 제품으로 드러나는 첫 무대가 될 전망입니다.",
+          "why": "삼성의 로봇 사업이 가시화되면 레인보우로보틱스를 비롯한 국내 로봇 생태계와 관련 종목에 대한 관심이 커질 것으로 보입니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "[재계핫이슈] 레인보우로보틱스 품은 삼성전자 노태문 대표, CES에서 ‘일’ 낸다 - 펜앤마이크",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85ei1QanhoVkhWTTZRbjRNeFFseHlZZWRPMkpiOTlwMUlyWVVyaFRlQ05wNEJPb2dUT20tOXh4MFB4OWtwMUlqdHZWREM1eFJZWDRZdDJZMVNYTWtCZFpsSGt5S0FZWnh0YkVr0gFvQVVfeXFMUFZCMi1HcWVXQ2RUQmprUl94NVFhVWFYMFYxRndfZGozb1BScXduNmhQVnE4aThSaHEwYmxMWTBPVTBHS2NzV0tOZjV4THh2VDdrenI0SFVSQURodFdoSlNINS0zWk1zc011MjlfQ2t3?oc=5",
+            "published": "2026-11-29T07:52:55.000Z",
+            "snippet": "[재계핫이슈] 레인보우로보틱스 품은 삼성전자 노태문 대표, CES에서 ‘일’ 낸다 펜앤마이크"
+          }
+        },
+        {
+          "index": 21,
+          "title_ko": "볼리 출시 보류 1년 만에…삼성, 이번엔 휴머노이드 들고 CES로",
+          "summary": "삼성전자는 지난 CES에서 선보였던 AI 동반자 로봇 '볼리(Ballie)'의 출시를 보류한 지 약 1년 만에 휴머노이드로 CES에 다시 도전합니다. 해외 언론은 소비자용 반려 로봇에서 산업 현장용 휴머노이드로 로봇 전략의 방향을 튼 것으로 해석했습니다.",
+          "why": "CES 공개작이 실제 출시로 이어지지 못했던 전례가 있는 만큼, 이번 휴머노이드는 상용화 일정과 실현 가능성을 더 꼼꼼히 따져볼 필요가 있습니다.",
+          "article": {
+            "source": "Google News CES Las Vegas tech (EN)",
+            "title": "Samsung is taking a humanoid robot to CES a year after shelving Ballie - Martin Cid Magazine",
+            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVjhWcGRrb2FoS2FheVVHTUNJaXN6Nmd1Q3RIVDZMUHkxbWZOQ3VqRExYMEZhbXN5QkRudVV0d05Ob3d6UG1fYzdWMXd5R0o4VndVUm11T1RTN01xVWZkOV9JQ3hXOFpGR3dJWGNvVUp3ZmZYblhKVjRxU3Z0MkVaWS03cmJ1VXRSRnVNaFFUWFk?oc=5",
+            "published": "2026-11-29T11:11:19.000Z",
+            "snippet": "Samsung is taking a humanoid robot to CES a year after shelving Ballie Martin Cid Magazine"
+          }
+        },
+        {
+          "index": 14,
+          "title_ko": "삼성, CES 2027 첫 휴머노이드로 테슬라 옵티머스 정조준",
+          "summary": "해외 금융·IT 매체들은 삼성의 휴머노이드 공개를 테슬라 옵티머스와 보스턴다이내믹스에 맞설 새로운 경쟁자의 등장으로 평가했습니다. 휴머노이드 시장이 미국·중국 기업 중심에서 한국 대형 제조사까지 가세한 다자 경쟁 구도로 바뀌고 있다는 분석입니다.",
+          "why": "현대차그룹(보스턴다이내믹스)에 이어 삼성까지 뛰어들면서, 한국 기업들이 글로벌 휴머노이드 경쟁의 주요 축으로 부상하고 있습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Samsung (SSNLF) Takes Aim at Tesla’s Optimus with First Humanoid Robot Debut at CES 2027 - TipRanks",
+            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWG10YlhoU1p5TkhBdmUtTmhIS29sVllJeFZnQVAwSmFyN0pKZ2ZlVExZRThOWFNEMFAyOEp1ZjhvWFBvcktJZXJzbk93VVNtYjllSDlKR1BUVThYVEN5RUh5elV6aHcxeXhYQnl6Ym5oUzNVcU9EMFFzUmdjX184WVB2WmhOaUVjT2xVTEgzOWg0T1hxYk9iSGI2cmEyaXptcFBkSktzVWpiZDZIbV96MFRqbXZQUQ?oc=5",
+            "published": "2026-11-29T12:02:51.000Z",
+            "snippet": "Samsung (SSNLF) Takes Aim at Tesla’s Optimus with First Humanoid Robot Debut at CES 2027 TipRanks"
+          }
+        }
+      ]
+    },
+    {
+      "name": "혁신상·스타트업",
+      "items": [
+        {
+          "index": 8,
+          "title_ko": "삼성, CES 2027 혁신상 대거 수상…최고혁신상은 2026년의 두 배",
+          "summary": "삼성전자가 CES 2027 혁신상에서 다수 제품이 수상했으며, 그중 최고혁신상(Best of Innovation) 수상 건수가 CES 2026의 두 배로 늘었습니다.",
+          "why": "최고혁신상이 늘어난 만큼 CES 2027 현장에서 삼성 제품군이 전시 흥행과 글로벌 마케팅 효과를 크게 누릴 것으로 보입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Samsung adds CES 2027 awards with twice as many Best of Innovation honors as in 2026 - Foro3D",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTmFhX1RoMlBPeUFmdV91dDh1dXlFRDhZMF9FUHlrSXhzU1E0bE1tSGd3VDRwZDV3MEZhOFhRM1laRjFTeXRhUTB5RmtLSTQyeE9WX056anJLR3g5bENpdkhuMlNHcEJ3a1dSSUJUajNuV2tPQkRDQmt5NWhmRjJtREwtclkwTU1vMjg5THI1OHFrQVRVWndralljSFRTd1NuR1FjTlFFNkcwRUdlVmFLeVdB?oc=5",
+            "published": "2026-11-29T14:43:51.000Z",
+            "snippet": "Samsung adds CES 2027 awards with twice as many Best of Innovation honors as in 2026 Foro3D"
+          }
+        },
+        {
+          "index": 30,
+          "title_ko": "LG전자, CES 2027 혁신상 수상",
+          "summary": "LG전자가 CES 2027 혁신상을 받으며 이번 행사에서도 기술력을 인정받았습니다. 구체적인 수상 제품과 부문은 추가 확인이 필요합니다.",
+          "why": "삼성과 함께 LG도 혁신상 명단에 오르면서, CES 2027에서 국내 가전 기업들의 존재감이 이어질 전망입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "LG electronics honored at CES 2027 innovation awards - شبكة تواصل الإخبارية",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BVWFyNkwtS0VtUE9nVW8yNUVTWlFtQlZyemNUN01UNEQzbWNGVmcwZ2ZhVTRESzl0WE5CWkJ4N2g4N2dlMndKTjhkOW5DX0thamk4?oc=5",
+            "published": "2026-11-29T09:11:50.000Z",
+            "snippet": "LG electronics honored at CES 2027 innovation awards شبكة تواصل الإخبارية"
+          }
+        }
+      ]
+    }
+  ]
+}
