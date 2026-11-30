@@ -1,0 +1,155 @@
+{
+  "overview": "CES 2027 개막(2027년 1월 초, 라스베이거스)까지 약 한 달여 남은 시점으로, 사전 공개 제품과 혁신상 수상 소식이 본격적으로 쏟아지고 있습니다. 오늘의 최대 화제는 삼성전자의 첫 휴머노이드 로봇 공개 전망으로, 국내외 수십 개 매체가 일제히 보도하며 가정용이 아닌 공장 자동화용 '정밀 손 조작' 로봇이라는 점에 주목했습니다. 삼성·LG·현대차가 CES 2027에서 휴머노이드 경쟁을 벌일 것으로 예상되면서 '피지컬 AI'가 이번 전시의 핵심 키워드로 떠오르고 있습니다. 모빌리티 분야에서는 BMW 전기 M3와 지리(Geely)의 배터리 교체형 로보택시가 공개될 전망이며, 국내 스타트업들의 혁신상 수상과 참가 소식도 이어지고 있습니다.",
+  "categories": [
+    {
+      "name": "국내 기업 동향",
+      "items": [
+        {
+          "index": 47,
+          "title_ko": "삼성, '초정밀 가공·조립' 휴머노이드 CES서 공개…2030년까지 AI 공장 전환",
+          "summary": "삼성전자가 2027년 1월 CES에서 첫 휴머노이드 로봇 시제품을 공개할 전망입니다. 춤이나 백플립 같은 시연 대신 초정밀 가공·조립 등 '손 조작' 능력에 초점을 맞춘 공장 자동화용 로봇으로, 2030년까지 AI 공장 전환을 목표로 합니다. 노태문 사장이 직접 지휘하고 있으며, 로봇 손에는 갤럭시 폴더블 힌지 가공 기술이 활용되고 'HE'·'HR'로 불리는 차세대 로봇이 함께 공개될 수 있다는 보도도 나왔습니다.",
+          "why": "볼리 이후 삼성의 로봇 전략이 가정용에서 제조 현장 중심으로 전환됨을 보여 주며, 국내 로봇 부품·정밀가공 공급망에 직접적인 영향을 줄 수 있습니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "삼성 '초정밀 가공·조립' 휴머노이드 CES서 공개...2030년까지 AI공장 전환 - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qUEFJMW1kVGp0YzRrOTg1ZmQyOHlFSXB0dVQtN1B1R2NwYllXYllMcjlKYXdTbVBGcnp0VUdULVlUR3ZXMTJUbV92cEtwZFJnekFHaTdLMWNfTVo5cEFQd0QyR3h6RmdSdld0V9IBckFVX3lxTFBPNlJweW9VaHNDNWsyaHJIYzltZURiaXpndjY3MWM3X1E3d3Z3bzNVRmRfVU1BN3p5X0N3ZU51RXVxM05vNDRJYVVKeE9XTGpsZGxBU1FkLXhvMVlWSU5mV1d5dWRZNXU5MXU2VFpEY2tpdw?oc=5",
+            "published": "2026-11-30T09:07:55.000Z",
+            "snippet": "삼성 '초정밀 가공·조립' 휴머노이드 CES서 공개...2030년까지 AI공장 전환 머니투데이"
+          }
+        },
+        {
+          "index": 34,
+          "title_ko": "삼성·현대차·LG, CES 2027서 휴머노이드 대결 본격화",
+          "summary": "삼성전자, 현대자동차, LG전자가 CES 2027에서 휴머노이드 로봇 경쟁을 본격적으로 펼칠 것으로 예상됩니다. 단순 시연형 로봇을 넘어 실제 작업 수행 능력과 정교함을 겨루는 '피지컬 AI' 경쟁 구도가 형성되고 있습니다.",
+          "why": "국내 대기업 3사가 같은 무대에서 휴머노이드 기술력을 비교받게 되어 한국 로봇 산업의 글로벌 위상을 가늠할 수 있는 계기가 될 전망입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Samsung, Hyundai Motor, LG Launch Humanoid Battle at CES 2027 - Businesskorea",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lcW5tRXJyZGI2MHpVUFJ6TkJtZGRjdVlzaXYzR0NwRmY5dERhS2kwZkZqVmhITHYySzhuTFF0SWV6TWZuV3JndjM2QlZpNkt6U0hPbkUzNVBNSkdtY01VV1VjcVdBZGZTa2hOZnE1U3FhRDZT?oc=5",
+            "published": "2026-11-30T11:26:36.000Z",
+            "snippet": "Samsung, Hyundai Motor, LG Launch Humanoid Battle at CES 2027 Businesskorea"
+          }
+        }
+      ]
+    },
+    {
+      "name": "혁신상·스타트업",
+      "items": [
+        {
+          "index": 46,
+          "title_ko": "경기도 지원 의료기기 성과…뉴브리즈 CES 최고혁신상 수상",
+          "summary": "경기도와 경기도경제과학진흥원의 의료기기 개발 지원 사업 성과로, 뉴브리즈가 CES 최고혁신상을 받았습니다. 같은 사업에 참여한 월드바이오텍은 대학병원 판로를 넓혔습니다.",
+          "why": "지자체 지원을 받은 국내 의료기기 스타트업이 CES 최고혁신상을 받으며 공공 지원 사업이 해외 진출 성과로 이어진 사례입니다.",
+          "article": {
+            "source": "Google News CES 혁신상·전시 (KR)",
+            "title": "경기도·경과원 의료기기 개발지원 성과…월드바이오텍 병원 판로 확대·뉴브리즈 CES 최고혁신상 - 월드장애인사랑뉴스",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LZ2ppTDcwY3U3LWN2X3ZENGp4SnJ1UHBtMHdSMXh5UGdTaDFFRGRCbGNaTjRYajlWbGJ1VmpIQlNJX1R1WkRMQzJWcVM1YVQ2Vnk1ajJLQU8xbmNhUTJIYzcwSXNYQmFxbDhobWhHNA?oc=5",
+            "published": "2026-11-30T09:13:07.000Z",
+            "snippet": "경기도·경과원 의료기기 개발지원 성과…월드바이오텍 병원 판로 확대·뉴브리즈 CES 최고혁신상 월드장애인사랑뉴스"
+          }
+        },
+        {
+          "index": 43,
+          "title_ko": "엠테크랩, CES 2027서 착용형 고유전율 MRI 패드·AI 뇌영상 분석 'BrainDS' 공개",
+          "summary": "국내 기업 엠테크랩이 CES 2027에서 착용형 고유전율 MRI 패드와 AI 기반 뇌영상 분석 솔루션 'BrainDS'를 선보입니다.",
+          "why": "의료영상과 AI를 결합한 국내 디지털 헬스케어 기술이 CES 무대에서 해외 판로를 모색합니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "엠테크랩, CES 2027서 착용형 고유전율 MRI 패드·AI 뇌영상 분석 'BrainDS' 선보인다 - 에이빙",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zbUFLa2p5aDhQOUVCYWlNQ2dEOUpNY1VQdjVyUjY1enBwZTEwTzJqdFNYakJUcUJxX0tjd053U1BSMGJTQkZqNUJnNlgwMEREb2RtQllhS3NreF9vclo2X1lLdkFRbG_SAWtBVV95cUxOSGRuU08wRFRKV1lWbG9ILUVEX2stMlR3SS1CQnBBOVY4azZtMFJmeko0dENkNUZmSl9IdEpHcjNEbnJfeHpsenduQVBfYmhZNVdOcnVmZlBRM2h2aDFiLWhzRDZHeUxGdVRWWQ?oc=5",
+            "published": "2026-11-30T09:30:00.000Z",
+            "snippet": "엠테크랩, CES 2027서 착용형 고유전율 MRI 패드·AI 뇌영상 분석 'BrainDS' 선보인다 에이빙"
+          }
+        },
+        {
+          "index": 22,
+          "title_ko": "나인와트, CES 2027서 AI 태양광 적지 분석 플랫폼 공개",
+          "summary": "나인와트가 CES 2027에서 태양광 발전소의 입지·계통·규제·수익성을 한 번에 분석하는 AI 플랫폼을 공개합니다.",
+          "why": "에너지 전환 분야에서 AI를 활용한 국내 스타트업의 기술력이 글로벌 시장에 소개되는 기회입니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "나인와트, CES 2027서 AI 태양광 적지분석 플랫폼 공개… 입지·계통·규제·수익성 한 번에 - 에이빙",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RZzNpcmpWZlZJeERPM0RtNnR0NG1QajRPbVFmUjdlSXVTaUstYTFyRWlCN250cmtTeUM3NDlJUjM0dW9ZQ1VaTDd3WlRSWjIxYXVyVFlNR3FrRVFhWnVXci1yQ1RZMFHSAWtBVV95cUxOWVNGS19Sa1lnX2NTbE5OYTh5SWl2dEsxd0MtSnhmUFlPcm8zRDhTMmxOLWZtZU9HWndiQmZPVWxGbkVvNU9pd0RqZlFfNUxqdW5ZaEFPQnF4QnhoQ0xIc0JITVRkNE5WNkZVQQ?oc=5",
+            "published": "2026-11-30T13:40:00.000Z",
+            "snippet": "나인와트, CES 2027서 AI 태양광 적지분석 플랫폼 공개… 입지·계통·규제·수익성 한 번에 에이빙"
+          }
+        },
+        {
+          "index": 42,
+          "title_ko": "홍콩, 역대 최대 66개 벤처 대표단 CES 파견…혁신상 4개 솔루션 선정",
+          "summary": "홍콩이 CES 2027에 역대 최대 규모인 66개 벤처기업 대표단을 파견하며, 이 가운데 4개 솔루션이 혁신상을 받았습니다.",
+          "why": "아시아 각국이 CES를 스타트업 해외 진출 창구로 적극 활용하면서 한국관과의 경쟁도 치열해지고 있습니다.",
+          "article": {
+            "source": "Google News CES 혁신상·전시 (KR)",
+            "title": "[D-BIZ CES 2027] 홍콩, 66개 벤처 역대 최대 대표단 라스베이거스 파견…혁신상 4개 솔루션 선정 - 데일리비즈온",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14cmRONFVVVzlwekx6clhyMnFfajhHVUcteGY4TXQ5YzZqNTRNYmJJd2pQYVFQTFRwcHBCN21pajFrREx5MVJHUXhMQ1FHVmxpZmpmdUpxSDJHWFVvckFlQjN4MWNtSHFzLU5Vcg?oc=5",
+            "published": "2026-11-30T10:07:42.000Z",
+            "snippet": "[D-BIZ CES 2027] 홍콩, 66개 벤처 역대 최대 대표단 라스베이거스 파견…혁신상 4개 솔루션 선정 데일리비즈온"
+          }
+        },
+        {
+          "index": 33,
+          "title_ko": "PexarBolt Ultra, 컴퓨터 독을 터치스크린 컨트롤 센터로…CES 2027 혁신상 수상",
+          "summary": "PexarBolt Ultra가 평범한 컴퓨터 도킹 스테이션에 터치스크린을 결합해 작업 제어 센터로 바꾼 제품으로 CES 2027 혁신상을 받았습니다.",
+          "why": "PC 주변기기에서도 사용자 인터페이스 차별화 경쟁이 이어지고 있음을 보여 줍니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "PexarBolt Ultra Turns The Humble Computer Dock Into A Touchscreen Command Centre With CES 2027 Award - That Eric Alper",
+            "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNkFlWmh4RUZLRkMzX3hjYmhONmh6a0NyZTE4WjVjcFpiNFM4NkJ2OWVNUkhTSmhORVBRa1FELUtGOExiNDJBUVc0Tl9YWDE4X2ZwUXhCU0JnRENLWU1SR1A5dms1OFYxc01rbl9kaGxQX1BmczhtVm5BTndMZVZDLTJLYVNCM3N2WUd2UUFBOFBPX0l0Z3FZZGtURDk1eDFucmphNDNiWVFDOU0xaUI4M3puSEZGM3FaeWRQZkU3WnlrZmlxTWtMRW5RV0ZObUp1RlpiT3pLbVZmdw?oc=5",
+            "published": "2026-11-30T12:11:07.000Z",
+            "snippet": "PexarBolt Ultra Turns The Humble Computer Dock Into A Touchscreen Command Centre With CES 2027 Award That Eric Alper"
+          }
+        }
+      ]
+    },
+    {
+      "name": "해외 주요 기업",
+      "items": [
+        {
+          "index": 5,
+          "title_ko": "BMW 전기 M3, 모터 4개로 약 850마력 목표…CES 2027 공개 전망",
+          "summary": "BMW가 모터 4개를 탑재해 약 850마력을 목표로 하는 전기 M3를 CES 2027에서 공개할 것으로 전망됩니다.",
+          "why": "CES가 완성차 업체의 고성능 전기차 공개 무대로 자리 잡으면서 국내 배터리·전장 업체의 협력 기회도 커지고 있습니다.",
+          "article": {
+            "source": "Google News CES 혁신상·전시 (KR)",
+            "title": "BMW 전기 M3, 모터 4개로 약 850마력 목표…CES 2027 공개 전망 - 유카포스트",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvU0Fua2tKTHZFZkptNWRPXzdFYno3LU5RR29GbS1MOU93VHl2QkZnWHY5WnZ0NzFpM3VBcGZ2MVBrZlZzWVBSYWhQa09GbU0tSEtvT2lGRTNad0V2dXE0RGRhUGtpQU1CVGN2R2NyVlDSAXRBVV95cUxOVVhqTTdoR1FTVWotcUdRUVdhb0VCV3RBOHVmVnNDcl9KUmx4dTZGSE82aElDYUtOUTd0Z0JZQmdRR0hlSVRHSkFuWktoOG4zcWZVSXpEMURPN1R0Q085b1dVNDB3SXlrY2dnMGl2R2tSVTRnaw?oc=5",
+            "published": "2026-11-30T18:13:26.000Z",
+            "snippet": "BMW 전기 M3, 모터 4개로 약 850마력 목표…CES 2027 공개 전망 유카포스트"
+          }
+        },
+        {
+          "index": 16,
+          "title_ko": "지리, 1월 CES서 배터리 교체형 로보택시 'EVA Cab' 공개",
+          "summary": "중국 지리(Geely)가 2027년 양산을 앞둔 배터리 교체형 로보택시 'EVA Cab'을 2027년 1월 CES에서 선보일 계획입니다.",
+          "why": "중국 업체들의 자율주행·로보택시 상용화 속도가 빨라지면서 국내 모빌리티 업계의 경쟁 부담도 커질 수 있습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Geely to Showcase Battery-Swappable Robotaxi at CES in January - Electric Vehicles",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNWdkTnM4eEE5VGFpS2RTMjJJWVVseWhOQ21DX2c5enhMZzlPYkFvTjZsd210R2c5Q3hJRjRWajhOT3RuVnBlaGV3ck1rV3lobk1mblhOMVpnV1NYeXBGc1F0dFIwczFTY2VZSEpQankydzNlWldWWkZzVEI2cUhqMGE3MnUweTBvWUJMTWhSMnBGb0dqOHVkTWRCQTVuN2lVb25FMDFscGM?oc=5",
+            "published": "2026-11-30T15:24:00.000Z",
+            "snippet": "Geely to Showcase Battery-Swappable Robotaxi at CES in January Electric Vehicles"
+          }
+        }
+      ]
+    },
+    {
+      "name": "신제품·기술 트렌드",
+      "items": [
+        {
+          "index": 4,
+          "title_ko": "CES 2027 미리보기: 주목할 로봇청소기·바닥 청소기",
+          "summary": "CES 2027에서 공개가 예상되는 로봇청소기와 바닥 청소기 신제품을 미리 짚어 본 기사입니다.",
+          "why": "중국 업체가 주도하는 로봇청소기 시장에서 삼성·LG 등 국내 업체가 어떤 차별화 전략을 내놓을지 가늠해 볼 수 있습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "CES 2027 Preview: The Robot Vacuums and Floor Cleaners We’re Watching - Vacuum Wars",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lclpKMjZPand4eVBWSmNZSGNYSG1XUnc5ZURwbkhfQXpfYS16a2hnSnVKeExXYVZxVnVvLXV5S2RQV2xkRTcxRDljbHA0ZjZPaUE?oc=5",
+            "published": "2026-11-30T18:56:54.000Z",
+            "snippet": "CES 2027 Preview: The Robot Vacuums and Floor Cleaners We’re Watching Vacuum Wars"
+          }
+        }
+      ]
+    }
+  ]
+}
