@@ -1,0 +1,268 @@
+{
+  "overview": "오늘 SAP MM 관련 신규 공고는 4건이며, 효성ITX가 SAP ERP 해외법인 확산과 시스템 고도화를 위한 MM 모듈 컨설턴트(경력 7년 이상)를 뽑는 것이 가장 눈에 띕니다. 서치펌 로이컨설팅이 전모듈 대상 SAP 모듈 컨설턴트 공고를 여러 건 올렸고, 글로벌 패션기업의 SD·MM·PP·FI·CO 운영 담당(주임·과장급) 공고도 새로 나왔습니다. 요구 경력은 대체로 3~12년 사이이며, 해외 확산·고도화 구축 1건과 운영(SM) 중심 공고가 함께 있습니다. S/4HANA 전환을 명시한 공고는 없습니다. 동국 계열사 소식으로는 동국제강 오너 4세 장선익 사장 체제 출범 후 철근 가격을 80만 원으로 조정하고 명예퇴직을 진행하는 등 구조조정 움직임이 이어지고 있습니다.",
+  "categories": [
+    {
+      "name": "구축·S/4HANA 프로젝트",
+      "items": [
+        {
+          "index": 28,
+          "title_ko": "효성ITX · SAP ERP 해외법인 확산·고도화 MM 모듈 컨설턴트",
+          "summary": "SAP ERP 해외법인 확산과 시스템 고도화를 추진할 MM 모듈 컨설턴트를 채용합니다. 근무지는 서울 영등포구이며, 경력 7년 이상이고 즉시 지원할 수 있습니다. 공고에 고용형태와 마감일은 나와 있지 않습니다.",
+          "why": "MM 단독 포지션이고 해외법인 확산 프로젝트라서 글로벌 롤아웃 경험이 있는 7년 이상 경력자에게 잘 맞습니다. 사원 7천여 명 규모의 대기업 계열 IT 회사입니다.",
+          "article": {
+            "source": "잡코리아",
+            "title": "[효성ITX] SAP ERP 해외법인 확산, 시스템 고도화 추진 모듈 컨설턴트(MM)",
+            "company": "효성ITX㈜",
+            "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50454981",
+            "published": "2026-11-30T05:11:20.510Z",
+            "jkCompanyNo": "105217",
+            "snippet": "회사: 효성ITX㈜ / 믿고보는 대기업 / 서울 영등포구 / 솔루션·SI·CRM·ERP, 컨설턴트 / 즉시 지원 / 경력7년↑ / • / 회사정보: 사원수 7,563명 / 매출액 5,181억 2백만원 (2025년) / 영업이익 189억 5천만원 (2025년)",
+            "companyInfo": {
+              "title": "효성ITX㈜",
+              "employees": "7,563명",
+              "revenue": "5,181억 2백만원 (2025년)",
+              "operatingProfit": "189억 5천만원 (2025년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/105217"
+            },
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%ED%9A%A8%EC%84%B1ITX%E3%88%9C"
+            },
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "운영(SM)·유지보수",
+      "items": [
+        {
+          "index": 34,
+          "title_ko": "닥터파인드(글로벌 패션기업) · SAP ERP 모듈별 운영 담당(SD·MM·PP·FI·CO) 주임·과장급",
+          "summary": "글로벌 패션기업의 SAP ERP 운영 담당자를 모듈별(SD·MM·PP·FI·CO)로 채용하는 헤드헌팅 공고입니다. 근무지는 서울 마포구, 경력 3~12년, 대졸 이상, 정규직이며 마감은 12/11(금)입니다.",
+          "why": "MM이 포함된 주임·과장급 현업 운영 포지션입니다. 정규직이고 마감은 12/11입니다.",
+          "article": {
+            "source": "사람인",
+            "title": "SAP ERP 운영 모듈별(SD MM PP FI CO) 주임 과장급 글로벌 패션",
+            "company": "닥터파인드",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55708111",
+            "published": "2026-11-30T00:00:00.000Z",
+            "snippet": "회사: 닥터파인드 / 조건: 서울 마포구 경력 3~12년 대졸↑ 정규직 / 마감: ~ 12/11(금) / 분야: 의류무역 , 해외영업 , 무역거래 , 수출입 , 해외영업관리 외",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EB%8B%A5%ED%84%B0%ED%8C%8C%EC%9D%B8%EB%93%9C"
+            },
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "신규 공고",
+      "items": [
+        {
+          "index": 31,
+          "title_ko": "로이컨설팅(글로벌 SAP 컨설팅펌) · SAP 모듈 컨설턴트(전모듈)",
+          "summary": "SAP 분야 글로벌 컨설팅펌의 모든 모듈 컨설턴트를 모집하는 서치펌 공고입니다. 근무지는 서울 강남구, 경력 4년 이상, 대졸 이상, 정규직이며 마감은 12/06(일)입니다.",
+          "why": "전모듈 대상이라 MM 컨설턴트도 지원할 수 있습니다. 마감이 12/06로 얼마 남지 않았습니다.",
+          "article": {
+            "source": "사람인",
+            "title": "[SAP분야 리딩 글로벌 컨설팅펌] SAP 모듈 컨설턴트 [전모듈]",
+            "company": "로이컨설팅(주)",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55709102",
+            "published": "2026-11-30T00:00:00.000Z",
+            "snippet": "회사: 로이컨설팅(주) / 조건: 서울 강남구 경력4년↑ 대졸↑ 정규직 / 마감: ~ 12/06(일) / 분야: SAP , 서치펌",
+            "jobHistory": {
+              "count": 5,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EB%A1%9C%EC%9D%B4%EC%BB%A8%EC%84%A4%ED%8C%85(%EC%A3%BC)"
+            },
+            "isNew": true
+          }
+        },
+        {
+          "index": 35,
+          "title_ko": "로이컨설팅 · SAP 모듈 컨설턴트(경력)",
+          "summary": "로이컨설팅이 SAP 모듈 컨설턴트 경력자를 채용합니다. 근무지는 서울 송파구, 경력 3~10년, 대졸 이상, 정규직이며 채용 시 마감됩니다.",
+          "why": "어떤 모듈을 뽑는지 공고에 나와 있지 않으므로 MM 포함 여부를 확인해야 합니다. 상시 마감이라 서두를 필요는 없습니다.",
+          "article": {
+            "source": "사람인",
+            "title": "로이컨설팅(주) SAP 모듈 컨설턴트 경력 채용 공고입니다",
+            "company": "로이컨설팅(주)",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55704067",
+            "published": "2026-11-30T00:00:00.000Z",
+            "snippet": "회사: 로이컨설팅(주) / 조건: 서울 송파구 경력 3~10년 대졸↑ 정규직 / 마감: 채용시 / 분야: SAP , IT컨설팅 , SAP",
+            "jobHistory": {
+              "count": 5,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EB%A1%9C%EC%9D%B4%EC%BB%A8%EC%84%A4%ED%8C%85(%EC%A3%BC)"
+            },
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "계속 모집 중",
+      "items": [
+        {
+          "index": 53,
+          "title_ko": "석세스코리아컨설팅 · SAP SM 모듈 운영 담당(FI·CO·SD·PP·MM)",
+          "summary": "MM을 포함한 SAP 모듈 운영(SM) 담당자를 채용합니다. 근무지는 서울 마포구, 경력 3년 이상, 대졸 이상, 정규직이며 마감은 12/04(금)입니다.",
+          "why": "MM이 포함된 운영 정규직이며 마감이 12/04로 임박했습니다.",
+          "article": {
+            "source": "사람인",
+            "title": "SAP SM 모듈 운영 (FI, CO, SD, PP, MM) 담당자",
+            "company": "주) 석세스코리아컨설팅",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55697233",
+            "published": "2026-11-28T00:00:00.000Z",
+            "snippet": "회사: 주) 석세스코리아컨설팅 / 조건: 서울 마포구 경력3년↑ 대졸↑ 정규직 / 마감: ~ 12/04(금) / 분야: SAP , SI·시스템통합 , ERP , CRM , SCM 외",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EC%A3%BC)%20%EC%84%9D%EC%84%B8%EC%8A%A4%EC%BD%94%EB%A6%AC%EC%95%84%EC%BB%A8%EC%84%A4%ED%8C%85"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 71,
+          "title_ko": "피앤티파트너스 · SAP 컨설턴트(FI·CO·MM·PP·SD·BC·ABAP)",
+          "summary": "MM을 포함한 여러 모듈의 SAP 컨설턴트를 모집합니다. 근무지는 서울 서초구, 경력 1년 이상이며 즉시 지원할 수 있습니다. 업종은 공기업·공공기관 IT컨설팅이고, 공고에 고용형태와 마감일은 나와 있지 않습니다.",
+          "why": "요구 경력이 1년 이상으로 낮아 문턱이 낮은 MM 포함 공고입니다. 공공 분야 프로젝트로 보입니다.",
+          "article": {
+            "source": "잡코리아",
+            "title": "SAP 컨설턴트 (FI/CO/MM/PP/SD/BC/ABAP)",
+            "company": "㈜피앤티파트너스",
+            "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50446344",
+            "published": "2026-11-27T08:13:44.733Z",
+            "jkCompanyNo": "18218446",
+            "snippet": "회사: ㈜피앤티파트너스 / 서울 서초구 / 공기업·공공기관, IT컨설팅 / 즉시 지원 / 경력1년↑",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%E3%88%9C%ED%94%BC%EC%95%A4%ED%8B%B0%ED%8C%8C%ED%8A%B8%EB%84%88%EC%8A%A4"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 13,
+          "title_ko": "CJ올리브네트웍스 · SAP 모듈 컨설턴트",
+          "summary": "CJ올리브네트웍스가 SAP 모듈 컨설턴트를 채용합니다. 경력 4~15년, 정규직입니다. 공고에 근무지와 마감일은 나와 있지 않습니다.",
+          "why": "모듈이 명시되지 않아 MM 포함 여부를 확인해야 합니다. 사원 1,500명 규모에 흑자를 내는 대기업 계열 SI 회사의 정규직입니다.",
+          "article": {
+            "source": "원티드",
+            "title": "SAP 모듈 컨설턴트",
+            "company": "씨제이올리브네트웍스(CJ올리브네트웍스)",
+            "link": "https://www.wanted.co.kr/wd/359972",
+            "published": "2026-11-30T21:51:52.198Z",
+            "snippet": "회사: 씨제이올리브네트웍스(CJ올리브네트웍스) / 경력: 4~15년 / 정규직 / 회사정보: 사원수 1,500명 / 매출액 7,947억 7천만원 (2025년) / 영업이익 821억 5천만원 (2025년)",
+            "companyInfo": {
+              "title": "씨제이올리브네트웍스㈜",
+              "employees": "1,500명",
+              "revenue": "7,947억 7천만원 (2025년)",
+              "operatingProfit": "821억 5천만원 (2025년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/36272060"
+            },
+            "jobHistory": {
+              "count": 8,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EC%94%A8%EC%A0%9C%EC%9D%B4%EC%98%AC%EB%A6%AC%EB%B8%8C%EB%84%A4%ED%8A%B8%EC%9B%8D%EC%8A%A4(CJ%EC%98%AC%EB%A6%AC%EB%B8%8C%EB%84%A4%ED%8A%B8%EC%9B%8D%EC%8A%A4)"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 20,
+          "title_ko": "딜로이트 · 26년 하반기 SAP 구축 컨설턴트",
+          "summary": "딜로이트가 2026년 하반기 SAP 구축 컨설턴트를 채용합니다. 경력 3년 이상, 정규직입니다. 공고에 근무지와 마감일은 나와 있지 않습니다.",
+          "why": "모듈 구분 없는 구축 컨설턴트 공고이므로 MM 구축 경험자는 지원을 검토해 볼 만합니다.",
+          "article": {
+            "source": "원티드",
+            "title": "26년 하반기 SAP 구축 컨설턴트",
+            "company": "딜로이트(Deloitte)",
+            "link": "https://www.wanted.co.kr/wd/386705",
+            "published": "2026-11-30T21:51:52.198Z",
+            "snippet": "회사: 딜로이트(Deloitte) / 경력: 3~100년 / 정규직",
+            "jobHistory": {
+              "count": 4,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EB%94%9C%EB%A1%9C%EC%9D%B4%ED%8A%B8(Deloitte)"
+            },
+            "isNew": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "동국제강·동국씨엠·동국시스템즈 소식",
+      "items": [
+        {
+          "index": 26,
+          "title_ko": "[동국제강] 철근 가격 80만 원으로 조정…저가 판매와 선 긋기",
+          "summary": "동국제강이 철근 가격을 톤당 80만 원으로 조정하며 저가 판매에 선을 그었다고 스틸데일리가 보도했습니다.",
+          "why": "철근 시황이 부진한 가운데 수익성을 지키려고 가격 방어에 나선 것으로 보입니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "동국제강, 철근價 80만 원으로 조정...저가 판매 ‘선 긋기’ - 스틸데일리",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IdXZ4TTlmYkhUOUpkMGlxZWdrWUYxcElNUHBMWENobDNRR1NsdG5lVkpqRTNuTzU5UzNGNm1EOTZaMXVLNGk2N09ubDNVR1dfUEhZdU9KS0pmS0N6VkhJaTg5V2V2ek1lX0JIbUllYmTSAXRBVV95cUxPT1NfN1UwZjhCdUlHSWE1WWlOLW9aaEdFSE1rTWhtOUFxendZRnAwdjdpdDFDX3VUb1hrMXp2YjR4Ti00Z1dvZ1JQOE02bnB6ZjRJVWJKb0JFZ05RRFZhalhvUzVXWGw4bS1JU0J2amxqTWJlMQ?oc=5",
+            "published": "2026-11-30T20:00:00.000Z",
+            "snippet": "동국제강, 철근價 80만 원으로 조정...저가 판매 ‘선 긋기’ 스틸데일리",
+            "isNew": true
+          }
+        },
+        {
+          "index": 30,
+          "title_ko": "[동국제강] 외환위기 때도 없던 감원…'명퇴 칼바람'",
+          "summary": "외환위기 때도 정리해고가 없었던 동국제강이 명예퇴직을 진행하고 있다고 비즈체크가 단독 보도했습니다.",
+          "why": "철강 불황이 길어지면서 인력 구조조정까지 이어지고 있다는 신호입니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "〈단독〉외환위기 때도 정리해고 없었던 동국제강, 어쩌다 ‘명퇴 칼바람’ - 비즈체크",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xX0hXYU9rSlVmX0JOY3lfNDB4bzV2NzdMVFFzb1RZZUt0MzFhaE5YUXdvRERUZXM4X0J0Y2pXbG9CQnlIc3BDX2JOVDVTaWM1YU9RcHB0U2diLTJ5Qmg3U3BENDNFeGJmMklGR2ptQQ?oc=5",
+            "published": "2026-11-30T02:39:49.000Z",
+            "snippet": "〈단독〉외환위기 때도 정리해고 없었던 동국제강, 어쩌다 ‘명퇴 칼바람’ 비즈체크",
+            "isNew": true
+          }
+        },
+        {
+          "index": 40,
+          "title_ko": "[동국제강] 오너 4세 장선익 사장 전면에…철근 구조조정 결단 '시험대'",
+          "summary": "오너 4세 장선익이 사장으로 승진해 경영부문을 총괄하게 됐으며, 철근 사업 구조조정이 첫 시험대가 될 것이라는 분석이 나왔습니다. 한국경제·뉴스토마토·시사저널·민주신문 등도 장선익 사장 승진을 포함한 17명 규모의 그룹 임원인사를 보도했습니다.",
+          "why": "경영 승계와 함께 철근 사업 재편이 본격화될 가능성이 커졌습니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "[이슈] 동국제강 4세 장선익 전면에…철근 구조조정 결단 '시험대' - 철강금속신문",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ocHY0ZC1qTFVqOUgzSzFXamxsSDRGV0JaQzhpc2pSU3JpQ1lTWlhMZUVPeG9wMTYtRm4zeS1waWczZGxwWXdHZU11MzF2emZ1bi1JeTZNZlQ0bklKTjVxOHM3MXN2QXlm?oc=5",
+            "published": "2026-11-29T21:30:00.000Z",
+            "snippet": "[이슈] 동국제강 4세 장선익 전면에…철근 구조조정 결단 '시험대' 철강금속신문",
+            "isNew": true
+          }
+        },
+        {
+          "index": 29,
+          "title_ko": "[동국씨엠] 이현식 사장 복귀…정수환 아주스틸行·남돈우 공장장 발탁",
+          "summary": "동국씨엠 인사에서 이현식 사장이 복귀하고, 정수환 씨가 아주스틸로 옮기며, 남돈우 씨가 공장장으로 발탁됐다고 뉴스클레임이 보도했습니다.",
+          "why": "동국씨엠과 아주스틸 사이에 경영진 교차 배치가 이어지고 있어 두 회사의 통합 운영 흐름을 보여줍니다.",
+          "article": {
+            "source": "Google News 동국씨엠",
+            "title": "[동국씨엠 인사추적] 이현식 사장 복귀… 정수환 아주스틸行·남돈우 공장장 발탁 - 뉴스클레임",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10eERMT2UzenBsZ2NRTGFiak1HajNaQ3E0RDNvNEZwN2Nja3JUZ056MnB3blNZVmF6T05LQmRmUEUwYXhlRjhaVVBfb0JYQXdxUHNfT2dWRDhqSlNvX0hDcG9MRFBMc0RnbEFNc0xIdGbSAXRBVV95cUxNSUl1RE1DWF9zbGE0eURJNFBUUk56ckMzekhqUEFjb0diQ1VkcjY3ZkQxX3kxdUN0LWpFTW16ZmF6VXl0cU95eUtXYnlUc2ZVYl9UdDEtYll2M0pKOFlVMXMwNjVxVml4VkNQNFpWMzlGaF9wdw?oc=5",
+            "published": "2026-11-30T04:40:47.000Z",
+            "snippet": "[동국씨엠 인사추적] 이현식 사장 복귀… 정수환 아주스틸行·남돈우 공장장 발탁 뉴스클레임",
+            "isNew": true
+          }
+        },
+        {
+          "index": 43,
+          "title_ko": "[동국제강·동국씨엠] 인터지스 3분기 계열거래…동국제강 운송 269억·동국씨엠 해운 235억",
+          "summary": "물류 계열사 인터지스의 3분기 계열사 간 거래 규모가 공개됐습니다. 동국제강과는 운송 269억 원, 동국씨엠과는 해운 235억 원을 거래했습니다.",
+          "why": "그룹 물류 내부거래 규모를 확인할 수 있는 자료입니다.",
+          "article": {
+            "source": "Google News 동국씨엠",
+            "title": "인터지스 3분기 계열거래…동국제강 운송 269억·동국씨엠 해운 235억 - 비건뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PS3dyTTJuZjR4MVRNaEt0VlZodzkwZlhFSFg3ZDVWaHU4TnJRVzNkTHpIVGRYZWlfd0VPeHBIV3lPLXh5U1RpbE1sbWtFN1lqbnRwM2dzMTBhdndDdlNVSFhXWUhkQQ?oc=5",
+            "published": "2026-11-29T19:32:53.000Z",
+            "snippet": "인터지스 3분기 계열거래…동국제강 운송 269억·동국씨엠 해운 235억 비건뉴스",
+            "isNew": true
+          }
+        }
+      ]
+    }
+  ]
+}

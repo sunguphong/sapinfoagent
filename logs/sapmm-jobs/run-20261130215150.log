@@ -1,0 +1,10 @@
+2026-11-30T21:51:50.184Z run 20261130215150 start (agent=sapmm-jobs "SAP MM 구인정보", source=github, mode=send)
+2026-11-30T21:51:50.185Z collecting from 9 feeds...
+2026-11-30T21:51:53.150Z fetched 344, selected 120 (last 336h), feed errors: 0
+2026-11-30T21:52:06.680Z company info: 5 / 19 companies
+2026-11-30T21:52:06.683Z job history: 339 postings, 30 cards with repeat company
+2026-11-30T21:52:06.686Z new: 21 / 120
+2026-11-30T21:52:06.686Z summarizing with claude (opus)...
+2026-11-30T21:52:47.156Z html saved: /home/runner/work/sapinfoagent/sapinfoagent/output/sapmm-jobs/2026-12-01_20261130215150.html
+2026-11-30T21:52:48.021Z mail sent: <11e7c4c4-8f49-70ab-1860-666fe82127aa@gmail.com> -> upsan77@gmail.com
+2026-11-30T21:52:48.024Z done
