@@ -1,0 +1,129 @@
+{
+  "overview": "■ 오늘 챙길 지원 혜택: [정부] 2026년 4차 소상공인 온라인 홍보 지원사업 참여기업 모집(마감일 기사에 없음 — 원문 확인), [정부] 소상공인 AI 도우미 무료 이용(12월 2일 오늘부터 시범운영, 신청 마감 없음). 오늘은 화성시·경기도에서 새로 나온 지원 공고가 없습니다.\n■ 정책 흐름: 중기부 내년 예산에서 소상공인 관련 예산이 1.1조원 줄었다는 보도가 나왔습니다. 국회와 소상공인 단체는 예산 복원·증액을 요구하고 있습니다. 금융위는 소상공인 대출 공급을 2조원으로 늘리는 방안을 검토 중이고, 경기도의회에서도 소상공인 보증지원 예산을 확보하라는 목소리가 나오고 있습니다.",
+  "categories": [
+    {
+      "name": "신청 가능한 지원사업",
+      "items": [
+        {
+          "index": 41,
+          "title_ko": "[정부] 중기부, 2026년 4차 소상공인 온라인 홍보 지원사업 참여기업 모집",
+          "summary": "중소벤처기업부가 소상공인의 온라인 홍보를 돕는 지원사업의 2026년 4차 참여기업을 모집합니다. 지원 대상, 지원 내용(홍보 방식·지원 금액), 신청 기간과 마감일은 기사 제목만으로는 확인되지 않습니다. 마감일 공고에 없음 — 소상공인24 또는 중기부·소진공 누리집 공고 원문을 확인하세요.",
+          "why": "온라인 판매가 아닌 '홍보' 지원이라 피부관리샵도 대상일 가능성이 높으나 대상 여부 확인 필요 — 업종 제한 여부와 마감일을 소상공인24 공고에서 확인한 뒤 바로 신청하세요.",
+          "article": {
+            "source": "Google News 소상공인 지원사업 신청·공고 (KR)",
+            "title": "중기부, 2026년 4차 소상공인 온라인 홍보 지원사업 참여기업 모집 - 위런치",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91WXQxZ2F0TS0wd1R2Njl5TVAtYW90MTZjMTk2dVZYVm84WTlqd0JnZzBpaGFPNW1jMEdZTExSUFpwUHBfLUFBSV9hU3ZZVUlMSTdpUkY5OTdDYktjN0VwWkhCUUY?oc=5",
+            "published": "2026-12-01T07:05:59.000Z",
+            "snippet": "중기부, 2026년 4차 소상공인 온라인 홍보 지원사업 참여기업 모집 위런치"
+          }
+        },
+        {
+          "index": 46,
+          "title_ko": "[정부] '사장님 전용 AI' 무료 이용 — 소상공인 AI 도우미 시범운영 개시",
+          "summary": "중기부가 소상공인 전용 'AI 도우미'를 12월 2일(오늘)부터 시범운영합니다. 대화형으로 정부 지원사업과 상권 정보를 안내하는 무료 서비스입니다. 별도 신청 마감은 없으며, 접속 경로(사이트·앱)는 중기부 보도자료 원문을 확인하세요.",
+          "why": "모든 소상공인이 무료로 쓸 수 있어 대상 — 오늘부터 '동탄 피부관리샵이 받을 수 있는 지원사업'을 물어보면 놓친 지원을 찾는 데 활용할 수 있습니다.",
+          "article": {
+            "source": "중소벤처기업부 보도자료 (공식)",
+            "title": "‘사장님 전용 AI’ 무료로 이용하세요! - 소상공인 AI 도우미 시범 운영 개시 -",
+            "link": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=86&bcIdx=1072963",
+            "published": "2026-12-01T15:41:24+09:00",
+            "snippet": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "정책자금·대출·보증",
+      "items": [
+        {
+          "index": 18,
+          "title_ko": "소상공인 대출 공급 2조원으로 확대…금융위 '전쟁 추경' 카드 검토",
+          "summary": "금융위원회가 추가경정예산을 통해 소상공인 대출 공급을 2조원 규모로 늘리는 방안을 검토하고 있다는 단독 보도입니다. 구체적인 상품·금리·신청 시기는 아직 정해지지 않았습니다.",
+          "why": "확정되면 개인사업자인 사장님도 대상이 될 수 있습니다 — 지금 신청할 것은 없으니, 운영자금이나 대환이 필요하면 후속 공고를 지켜보세요.",
+          "article": {
+            "source": "Google News 소상공인 정책자금·지원금 (KR)",
+            "title": "[단독] 소상공인 대출 공급 2조로 확대…금융위 '전쟁 추경' 카드 - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyTWhBZWVSODFldVhkZ3RieTF1aHJfOW1jVk5PUXdJQjRMdTljM1IwR0lqVGltWGk4RjEtM0dKV2hKRlgxcEg0YWZoUDFoYUs4eWZaZjFEMVE2S1U1dVRsU2hTY2FEZjZwNXRfVk5n?oc=5",
+            "published": "2026-12-01T09:11:44.000Z",
+            "snippet": "[단독] 소상공인 대출 공급 2조로 확대…금융위 '전쟁 추경' 카드 TradingView"
+          }
+        },
+        {
+          "index": 23,
+          "title_ko": "경기도의회 이철형 의원, 소상공인 보증지원 차질 막을 예산 확보 촉구",
+          "summary": "경기도의회에서 경기신용보증재단을 통한 소상공인 보증지원이 차질을 빚지 않도록 내년 예산을 확보해야 한다는 요구가 나왔습니다. 같은 내용을 여러 매체가 보도했습니다.",
+          "why": "경기신보 보증부 대출을 이용하는 동탄 사장님에게 직접 영향이 있습니다 — 내년 초 경기신보 특례보증 공고 규모를 확인하세요.",
+          "article": {
+            "source": "Google News 경기도·경기신보 소상공인 (KR)",
+            "title": "경기도의회 이철형 의원, 소상공인 보증지원·안산 산단 환경개선 예산 확보 촉구 - 웹이코노미",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QWG84QS01QTYwSU1WQlFYT0pLNVhuUWdxcHNKY1BqLVV4ZmhRS2doY2lLS2QyMXYzclk2ZzZfTTZaUm4zZjh5bDFTcVlDaFRfTkZ6Uk5kd29lS3pZYnh0S0lCOFJpV19mdmFIRDAzbDZOUQ?oc=5",
+            "published": "2026-12-01T08:11:19.000Z",
+            "snippet": "경기도의회 이철형 의원, 소상공인 보증지원·안산 산단 환경개선 예산 확보 촉구 웹이코노미"
+          }
+        }
+      ]
+    },
+    {
+      "name": "소상공인 정책 동향",
+      "items": [
+        {
+          "index": 43,
+          "title_ko": "소상공인 지원 강화한다더니…중기부, 관련 예산 1.1조원 감액",
+          "summary": "중기부의 소상공인 관련 예산이 1.1조원 줄었다는 단독 보도입니다. 오세희 의원과 소상공인 5개 단체는 내년 소상공인 예산의 복원과 증액을 요구하고 있습니다.",
+          "why": "내년 정부 지원사업 규모가 줄면 경쟁이 치열해질 수 있습니다 — 연초 공고가 나오면 서둘러 신청하는 것이 좋습니다.",
+          "article": {
+            "source": "Google News 소진공·중기부 (KR)",
+            "title": "[단독] 소상공인 지원 강화한다더니…중기부, 관련 예산 1.1조 감액 - 이데일리",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQekJ6eEVxdk9rZjNTQVBNMFhqalFmRVExZnVLNkRQdlBGUGM0dF9jLUZiSTRIbG1nTGJEY3c5T0prSG1Jc3NXNlBwRklTS1pKUVhMZlV6R0NDQ29pRTR6a19yZ0p1ZFpIa1E3ZHBXdTM3U3Y5ZFZrZlpFSXpuNlpRUw?oc=5",
+            "published": "2026-12-01T07:02:14.000Z",
+            "snippet": "[단독] 소상공인 지원 강화한다더니…중기부, 관련 예산 1.1조 감액 이데일리"
+          }
+        },
+        {
+          "index": 57,
+          "title_ko": "경기도 '경기 살리기 통큰세일' — 과천·평택 등 시·군별 12월 진행",
+          "summary": "경기도 시·군들이 연말 '경기 살리기 통큰세일'에 참여하고 있습니다. 과천시는 12월 4일부터, 평택시는 29개 상권에서 최대 20% 환급 방식으로 진행합니다.",
+          "why": "화성시(동탄) 상권의 참여 여부는 확인 필요 — 화성시청이나 상인회에 참여 여부와 매장 참여 방법을 문의해 보세요.",
+          "article": {
+            "source": "Google News 화성시·동탄 소상공인 (KR)",
+            "title": "과천시, 연말 장바구니 부담 덜어준다… 12월 4일부터 ‘경기 살리기 통큰세일’ 참여 - 경기시사투데이",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FRWFfdWs4WUZEWTA1bktPVG9nbjlGNDBOZTMyXzJpSDN3akVURWIxNzVmRmZ5elFfdEt3NFpqb3J0WGdsdU1oSHozRzgyZjl5S1RreEVHYTlPdHFwVHZvZk5uT2VZWU1uZUE?oc=5",
+            "published": "2026-12-01T02:15:08.000Z",
+            "snippet": "과천시, 연말 장바구니 부담 덜어준다… 12월 4일부터 ‘경기 살리기 통큰세일’ 참여 경기시사투데이"
+          }
+        },
+        {
+          "index": 10,
+          "title_ko": "KT·토스, 소상공인 홍보·상권 분석 AI 서비스 잇따라 출시",
+          "summary": "KT와 토스플레이스가 소상공인을 위한 홍보 문구 작성과 상권 분석 등 AI 서비스를 출시했습니다. 민간 서비스라 이용 조건과 비용은 각 사에 확인해야 합니다.",
+          "why": "참고용 — 토스포스를 쓰고 있다면 AI 기능을 무료로 쓸 수 있는지 확인해 보세요.",
+          "article": {
+            "source": "Google News 소상공인 정책자금·지원금 (KR)",
+            "title": "KT와 토스, 소상공인 홍보·상권 분석 AI 서비스를 잇따라 출시 - 위런치",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84YjE0S3dFUHlGNUV6NkJRSDlwXzYwamF5ZGFWUzdvaVdvMWxkSS1ZV3lHSTVrMmh0WW1NQTkyRUxJUlBuc2d0Tk1HNmpvMkVSSS00NC12N0pMQ3hvN0VlTVQ3NnQ?oc=5",
+            "published": "2026-12-01T10:30:09.000Z",
+            "snippet": "KT와 토스, 소상공인 홍보·상권 분석 AI 서비스를 잇따라 출시 위런치"
+          }
+        }
+      ]
+    },
+    {
+      "name": "미용업·피부관리 관련",
+      "items": [
+        {
+          "index": 31,
+          "title_ko": "\"코막힘 뚫어준다더니\"…화장품 허위·과대광고 127건 적발",
+          "summary": "화장품을 의약품처럼 효능이 있다고 광고한 허위·과대광고 127건이 적발되었습니다. 화장품 광고에서 치료·개선 효과를 내세우는 표현은 단속 대상입니다.",
+          "why": "샵에서 화장품을 판매하거나 SNS로 홍보한다면 해당됩니다 — 블로그·인스타 게시물에 '치료·완치' 같은 의약품 효능 표현이 없는지 점검하세요.",
+          "article": {
+            "source": "Google News 피부관리·미용업 정책 (KR)",
+            "title": "“코막힘 뚫어준다더니”…화장품 허위광고 127건 적발 - 식약일보",
+            "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5LYzJudnZvSWdoYXFseHZPWVNER3FZaUFKa2JYN0luazF4Ukgtd252Z0V6ZW4xRGtJOXJyWXhwQzE?oc=5",
+            "published": "2026-12-01T07:35:00.000Z",
+            "snippet": "“코막힘 뚫어준다더니”…화장품 허위광고 127건 적발 식약일보"
+          }
+        }
+      ]
+    }
+  ]
+}
