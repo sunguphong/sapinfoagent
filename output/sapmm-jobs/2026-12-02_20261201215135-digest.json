@@ -1,0 +1,278 @@
+{
+  "overview": "오늘 새로 올라온 채용공고는 9건입니다. 이 중 SAP MM 업무가 포함된 공고는 비즈테크아이의 SM 모듈 운영(FI·CO·SD·PP·MM)과 구매 시스템 운영(SAP BTP/Fiori) 2건뿐입니다. 나머지 신규 공고는 PP·SD·BW·ABAP·eWM/TM 등 다른 모듈 중심입니다. 비즈테크아이 공고는 운영(SM)과 S/4HANA Cloud(Public Edition) 신규 구축을 함께 하며, 요구 경력은 3~15년, 8~15년으로 중·고경력 위주입니다. 계속 모집 중인 공고 가운데에는 프로써치코리아(마감 12/8)와 세라젬 MM(마감 12/13)이 마감이 가깝고, 효성ITX·제이투이·SK하이닉스 차세대 ERP 등 MM 운영·고도화 수요도 이어지고 있습니다. 동국 계열사에서는 오너 4세 장선익 사장 승진을 포함한 17명 규모 임원인사에 대한 후속 분석이 이어졌고, 동국씨엠은 아주스틸 지원 부담 때문에 재무 우려 기사가 나왔습니다.",
+  "categories": [
+    {
+      "name": "운영(SM)·유지보수",
+      "items": [
+        {
+          "index": 40,
+          "title_ko": "비즈테크아이 · SAP SM 모듈 운영 담당자(경력)",
+          "summary": "근무지는 서울 마포구, 경력 3~15년, 마감은 2026-12-31입니다. 업무는 SAP 모듈(FI·CO·SD·PP·MM) 운영과 유지보수·개발, Standard configuration(IMG) 설정, 시스템 고도화입니다. SM 기반 SI 프로젝트와 S/4HANA Cloud(Public Edition) 신규 구축도 수행하며, 구축 범위는 모듈별로 다릅니다.",
+          "why": "MM이 대상 모듈에 들어가 있고 운영과 S/4HANA Cloud 구축 경험을 함께 쌓을 수 있으며, 경력 3년 이상이면 지원할 수 있습니다(마감 12/31, 서울 마포구).",
+          "article": {
+            "source": "리멤버",
+            "title": "SAP SM 모듈 운영 담당자 (경력)",
+            "company": "(주)비즈테크아이",
+            "link": "https://career.rememberapp.co.kr/job/posting/358392",
+            "published": "2026-11-30T15:00:00.000Z",
+            "snippet": "회사: (주)비즈테크아이 / 경력: 3~15년 / 지역: 서울특별시 마포구 / 마감: 2026-12-31 / ■ 이런 일을 하시게 될 거예요 ㆍSAP 모듈 운영(FI, CO, SD, PP, MM) 및 유지보수·개발 ㆍSAP Standard configuration(IMG) 설정 및 시스템 고도화 작업 ㆍSM based SI 프로젝트 수행 및 고객사 비즈니스 분석/설계 ㆍS/4HANA Cloud(Public Edition) 신규 구축 (모듈 별 상이)",
+            "jobHistory": {
+              "count": 7,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=(%EC%A3%BC)%EB%B9%84%EC%A6%88%ED%85%8C%ED%81%AC%EC%95%84%EC%9D%B4"
+            },
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "신규 공고",
+      "items": [
+        {
+          "index": 42,
+          "title_ko": "비즈테크아이 · 구매 시스템 운영 및 온보딩 담당자(SAP BTP/Fiori)",
+          "summary": "근무지는 서울 강서구, 경력 8~15년, 마감은 2026-12-31입니다. 업무는 구매 운영과 온보딩(SI) 분석·설계, back-end 개발입니다.",
+          "why": "구매 업무 시스템이라 MM 도메인과 맞닿아 있지만 MM 모듈이 명시되지는 않았고 SAP BTP/Fiori 개발 역량을 요구하므로, 경력 8년 이상인 구매 프로세스 경험자에게 맞는 공고입니다(마감 12/31).",
+          "article": {
+            "source": "리멤버",
+            "title": "구매 시스템 운영 및 온보딩 담당자(SAP BTP / Fiori) (경력)",
+            "company": "(주)비즈테크아이",
+            "link": "https://career.rememberapp.co.kr/job/posting/358386",
+            "published": "2026-11-30T15:00:00.000Z",
+            "snippet": "회사: (주)비즈테크아이 / 경력: 8~15년 / 지역: 서울특별시 강서구 / 마감: 2026-12-31 / ■ 이런 일을 하시게 될 거예요 • 구매 운영 및 온보딩(SI) 분석/설계 및 back-end 개발",
+            "jobHistory": {
+              "count": 7,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=(%EC%A3%BC)%EB%B9%84%EC%A6%88%ED%85%8C%ED%81%AC%EC%95%84%EC%9D%B4"
+            },
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "계속 모집 중",
+      "items": [
+        {
+          "index": 33,
+          "title_ko": "프로써치코리아(세계적 회계·경영컨설팅사) · SAP ERP 컨설턴트",
+          "summary": "근무지는 서울 용산구, 경력 3~10년(공고 제목은 5년 이상), 마감은 2026-12-08입니다. SAP ERP 전 모듈을 대상으로 ERP 기반 프로세스 혁신 컨설팅과 ERP 구축 컨설팅을 맡습니다.",
+          "why": "MM을 포함한 전 모듈 구축 컨설팅 포지션이고, 마감(12/8)이 6일 남아 서둘러야 합니다.",
+          "article": {
+            "source": "리멤버",
+            "title": "[세계적 회계·경영컨설팅] 컨설팅 SAP ERP 컨설턴트 (5년이상)",
+            "company": "(주)프로써치코리아",
+            "link": "https://career.rememberapp.co.kr/job/posting/252151",
+            "published": "2026-12-01T03:30:00.000Z",
+            "snippet": "회사: (주)프로써치코리아 / 경력: 3~10년 / 지역: 서울특별시 용산구 / 마감: 2026-12-08 / [모집 분야] - SAP ERP 전 모듈 [담당업무] - ERP 기반 프로세스 혁신 컨설팅 - ERP 구축 컨설팅",
+            "jobHistory": {
+              "count": 5,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=(%EC%A3%BC)%ED%94%84%EB%A1%9C%EC%8D%A8%EC%B9%98%EC%BD%94%EB%A6%AC%EC%95%84"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 113,
+          "title_ko": "세라젬 · SAP ERP MM 모듈 담당자",
+          "summary": "근무지는 경기 과천시·서울 강남구, 경력 5~10년, 마감은 2026-12-13입니다. 업무는 SAP MM과 BRIM 운영·유지보수, 현업 요구 분석과 프로세스 개선, ABAP 개발·디버깅, 인터페이스 운영입니다. S/4HANA 전환과 ERP 구축·고도화 프로젝트에도 참여합니다.",
+          "why": "MM 전담 인하우스 포지션이고 S/4HANA 전환 참여 기회가 있으며, ABAP 역량이 있으면 유리합니다(마감 12/13).",
+          "article": {
+            "source": "리멤버",
+            "title": "[세라젬] SAP ERP MM 모듈 담당자",
+            "company": "(주)세라젬",
+            "link": "https://career.rememberapp.co.kr/job/posting/356868",
+            "published": "2026-11-25T06:00:00.000Z",
+            "snippet": "회사: (주)세라젬 / 경력: 5~10년 / 지역: 경기도 과천시, 서울특별시 강남구 / 마감: 2026-12-13 / • SAP ERP MM 모듈 운영·유지보수 및 개선 • SAP BRIM 솔루션 운영·유지보수 및 개선 • 현업 요구사항 분석 및 SAP 업무 프로세스 개선·설계 • ABAP 프로그램 개발·디버깅 및 장애 원인 분석 • SAP 및 유관 시스템 인터페이스 운영·개선 • SAP S/4HANA 전환 및 ERP 구축·고도화 프로젝트 참여",
+            "jobHistory": {
+              "count": 2,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=(%EC%A3%BC)%EC%84%B8%EB%9D%BC%EC%A0%AC"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 44,
+          "title_ko": "효성ITX · SAP ERP 해외법인 확산·고도화 모듈 컨설턴트(MM)",
+          "summary": "근무지는 서울 영등포구이며 경력 7년 이상을 요구합니다. SAP ERP 해외법인 확산과 시스템 고도화를 추진하는 MM 모듈 컨설턴트 포지션이고, 즉시 지원할 수 있습니다.",
+          "why": "경력 7년 이상의 MM 컨설턴트를 뽑으며, 해외법인 롤아웃 경험이 있으면 강점이 되는 대기업 계열 포지션입니다.",
+          "article": {
+            "source": "잡코리아",
+            "title": "[효성ITX] SAP ERP 해외법인 확산, 시스템 고도화 추진 모듈 컨설턴트(MM)",
+            "company": "효성ITX㈜",
+            "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50454981",
+            "published": "2026-11-30T05:11:20.510Z",
+            "jkCompanyNo": "105217",
+            "snippet": "회사: 효성ITX㈜ / 믿고보는 대기업 / 서울 영등포구 / 솔루션·SI·CRM·ERP, 컨설턴트 / 즉시 지원 / 경력7년↑ / • / 회사정보: 사원수 7,563명 / 매출액 5,181억 2백만원 (2025년) / 영업이익 189억 5천만원 (2025년)",
+            "companyInfo": {
+              "title": "효성ITX㈜",
+              "employees": "7,563명",
+              "revenue": "5,181억 2백만원 (2025년)",
+              "operatingProfit": "189억 5천만원 (2025년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/105217"
+            },
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%ED%9A%A8%EC%84%B1ITX%E3%88%9C"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 119,
+          "title_ko": "제이투이 · SAP MM 모듈 운영(SM)",
+          "summary": "근무지는 서울 중구(동대문역사문화공원역 인근)이고 경력 6년 이상을 요구합니다. SAP SM 형태의 MM 모듈 운영 포지션이며, 즉시 지원할 수 있습니다.",
+          "why": "MM 운영 전담이고 경력 6년 이상이 지원 조건입니다(서울 중구).",
+          "article": {
+            "source": "잡코리아",
+            "title": "[SAP SM 동대문역사문화공원역] SAP MM모듈 운영 (2)",
+            "company": "㈜제이투이",
+            "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50413125",
+            "published": "2026-11-23T01:47:41.420Z",
+            "jkCompanyNo": "23226043",
+            "snippet": "회사: ㈜제이투이 / 서울 중구 / 솔루션·SI·CRM·ERP, 웹개발자 / 즉시 지원 / 경력6년↑ / 회사정보: 사원수 120명 / 매출액 97억 6천만원 (2025년) / 영업이익 1억 1,482만원 (2025년)",
+            "companyInfo": {
+              "title": "㈜제이투이",
+              "employees": "120명",
+              "revenue": "97억 6천만원 (2025년)",
+              "operatingProfit": "1억 1,482만원 (2025년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/23226043"
+            },
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%E3%88%9C%EC%A0%9C%EC%9D%B4%ED%88%AC%EC%9D%B4"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 106,
+          "title_ko": "에버원소프트 · SK하이닉스 차세대 ERP(i-ERP) SAP 구매(MM) ABAP 고급개발자",
+          "summary": "근무지는 경기 성남시 정자이고 경력 3년 이상을 요구합니다. SK하이닉스 차세대 ERP(i-ERP) 프로젝트에서 SAP 구매(MM) 영역의 ABAP 고급 개발을 맡으며, 즉시 지원할 수 있습니다.",
+          "why": "대형 차세대 구축 프로젝트의 MM 영역 포지션이지만 ABAP 개발 역량이 핵심이므로, 개발 겸업이 가능한 MM 경력자에게 맞습니다(경력 3년 이상, 성남 정자).",
+          "article": {
+            "source": "잡코리아",
+            "title": "[정자]SK하이닉스 - SKHy 차세대ERP(i-ERP) SAP 구매(MM) ABAP 고급개발자",
+            "company": "㈜에버원소프트",
+            "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50439466",
+            "published": "2026-11-26T08:00:04.263Z",
+            "jkCompanyNo": "97497",
+            "snippet": "회사: ㈜에버원소프트 / 경기 성남시 / 솔루션·SI·CRM·ERP, 시스템엔지니어, 네트워크엔지니어, 보안엔지니어 / 즉시 지원 / 경력3년↑",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%E3%88%9C%EC%97%90%EB%B2%84%EC%9B%90%EC%86%8C%ED%94%84%ED%8A%B8"
+            },
+            "isNew": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "동국제강·동국씨엠·동국시스템즈 소식",
+      "items": [
+        {
+          "index": 82,
+          "title_ko": "[동국제강그룹] 오너 4세 장선익 사장 승진 등 17명 정기 임원인사",
+          "summary": "동국제강그룹이 2027년 정기 임원인사에서 오너 4세 장선익 전무를 사장으로 승진시키는 등 경영진 17명의 인사를 발표했습니다. 여러 언론은 계열사 간 책임경영 강화를 이번 인사의 취지로 전했습니다.",
+          "why": "그룹 경영 체제가 바뀌는 시점이라, 계열 IT 조직(동국시스템즈)의 시스템 투자 방향에도 변화가 생길 수 있습니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "동국제강그룹, ‘오너 4세’ 장선익 사장 승진 등 17명 임원 인사 - 서울신문",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5KcEthaUpoV0o0VVlIN2haRVZRVEduSUJfWWpuSURlZzdSWDVUSHRTNTdYMGFjRkd2eGpSeWpXSWIxeFlpR25NQ1k4UlE3VGJ2NnV4ZkxPSGdrY1BlZlNpbmFR?oc=5",
+            "published": "2026-11-27T06:21:55.000Z",
+            "snippet": "동국제강그룹, ‘오너 4세’ 장선익 사장 승진 등 17명 임원 인사 서울신문",
+            "isNew": true
+          }
+        },
+        {
+          "index": 30,
+          "title_ko": "[동국제강] 장선익 사장, 20년 수업 끝 '오너 4세 경영 시험대'",
+          "summary": "입사 20년 만에 사장에 오른 장선익 사장의 과제를 짚은 분석 기사입니다. 지배력 확보와 수익성 개선이 핵심 과제로 꼽혔습니다. 세아와 비교해 동국은 오너가 전면에 나서며 전열을 가다듬는다는 평가도 나왔습니다.",
+          "why": "업황이 부진한 가운데 오너 경영 체제가 출범하면서 수익성 개선 압박이 커지고 있어, 구조조정이나 비용 효율화 기조가 이어질 가능성이 있습니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "동국제강 장선익, 20년 수업 마치고 사장 승진...\"오너 4세 경영 시험대\" - 한국금융신문",
+            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9KSDVoZC14LTlqbjJudTdzWnZNQmx2OEVQVFd0bFI3cHN6T1d5TUF6Tkprek5KX3lrUWtOUGdHMndrUk5YSGR1Smc0VmJjaHYyYjFQUzRVVWp0MFhvU0k4b3hRWUFHdDNRdUlfY0NpUVdQai1tOUJXSVYteXo?oc=5",
+            "published": "2026-12-01T06:16:10.000Z",
+            "snippet": "동국제강 장선익, 20년 수업 마치고 사장 승진...\"오너 4세 경영 시험대\" 한국금융신문",
+            "isNew": true
+          }
+        },
+        {
+          "index": 34,
+          "title_ko": "[동국제강] 페럼타워 1.7조 차입·담합·중대재해 '삼중고'",
+          "summary": "뉴스퀘스트의 '숫자로 보는 기업 실체' 시리즈 기사입니다. 동국제강이 페럼타워와 관련한 1.7조원 규모 차입, 담합, 중대재해라는 세 가지 부담을 안고 있다고 비판적으로 다뤘습니다.",
+          "why": "재무 부담과 리스크 이슈가 부각되고 있어 회사의 재무 건전성을 점검할 필요가 있다는 신호입니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "[숫자로 보는 기업 실체]③ 동국제강 빚더미 페럼타워와 모럴해저드: ‘1.7조 차입·담합·중대재해’ 삼중고 - 뉴스퀘스트",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02cmJJcHJ6RThQa0lWRzlDU0plY3J0SnkwcGVrajQtc3JvMnZlLS1JM0tNWktRdFhOdnRsTjVucjh5SE80M21zSHpvM0ZOUl80N2ZzOFNybTBtUW1iTHN4TXBCaEYxOThaVzQwQlJGSQ?oc=5",
+            "published": "2026-12-01T02:06:54.000Z",
+            "snippet": "[숫자로 보는 기업 실체]③ 동국제강 빚더미 페럼타워와 모럴해저드: ‘1.7조 차입·담합·중대재해’ 삼중고 뉴스퀘스트",
+            "isNew": true
+          }
+        },
+        {
+          "index": 32,
+          "title_ko": "[동국제강] 8일부터 철 스크랩 구매가격 인하",
+          "summary": "동국제강이 8일부터 철 스크랩 구매가격을 인하한다고 스틸데일리가 전했습니다.",
+          "why": "원료 구매가격을 조정했다는 것은 철근 수요 부진과 원가 관리 기조를 보여주는 업황 지표입니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "동국제강, 8일 철 스크랩 가격 인하 - 스틸데일리",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xTkdfVEZESHRlZlRueTZTbkhDOVR6QmFpV3ZQcERNUUhnM3hMa19pVmtHSkdVdTJQUDdYcXpZWkcyNHJ4Wmx0Z0drY05HMnBPeGhBNk4ySmY3NWY1Ul9BMENwLUEycFpuZGFYdWs0eDPSAXRBVV95cUxPTEgyR21Xb0kwc2lJUGdfLVhjdHNXdHZEYzFPbVBJWmxDbzFRbDBkaVJkZ2tZSGlKaFh0N0Z5a2xOSVI1bEY0c2wzM0NXQW1zbDZDREtGSzdjMWtQMkp4QTdmcTJlQi0yTnpMTWNEOHRfSktCTg?oc=5",
+            "published": "2026-12-01T04:05:00.000Z",
+            "snippet": "동국제강, 8일 철 스크랩 가격 인하 스틸데일리",
+            "isNew": true
+          }
+        },
+        {
+          "index": 57,
+          "title_ko": "[동국씨엠] 아주스틸서 돌아온 이현식 사장, 본업 경쟁력 높일까",
+          "summary": "아주스틸 통합을 이끈 이현식 사장이 동국씨엠 신임 사장으로 복귀했습니다. 기사는 그가 동국씨엠의 본업인 컬러강판 경쟁력을 끌어올릴 수 있을지 조명했습니다.",
+          "why": "동국씨엠 경영진 교체로 아주스틸과의 통합 시너지와 본업 강화 전략이 앞으로의 관전 포인트가 됐습니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "[어바웃C]아주스틸서 돌아온 이현식, 동국씨엠 본업 경쟁력 높일까 - Daum",
+            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KYW1VbEJVcHFyWWZSUUEyRG5LdHVIdWVZV1NnSEZnVmNQaU0xbzljNk1VVXl6M1BLYkMyemd1SFV1enNEa2xYckxqdw?oc=5",
+            "published": "2026-11-29T01:13:34.000Z",
+            "snippet": "[어바웃C]아주스틸서 돌아온 이현식, 동국씨엠 본업 경쟁력 높일까 Daum",
+            "isNew": true
+          }
+        },
+        {
+          "index": 55,
+          "title_ko": "[동국제강그룹] 아름다운가게와 스무 번째 '아름다운하루' 개최",
+          "summary": "동국제강그룹이 아름다운가게와 함께 스무 번째 '아름다운하루' 나눔 행사를 진행했습니다.",
+          "why": "업황이 어려운 가운데서도 장기 사회공헌 활동을 이어가고 있다는 점을 보여주는 기업문화 소식입니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "동국제강그룹, 아름다운가게와 스무번째 '아름다운하루' - 매일경제",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yN2lzc2ZIbVlxSkhHVWxCdU1NNEVqZEM5UHg3R1RMSGE5eW52SFdINlJpTmhMVHNFbFloTEhUTEc5c2p6TGplZUQxXzJIREtiSHpydEdSWjVON2NfMkZJ?oc=5",
+            "published": "2026-11-29T07:03:47.000Z",
+            "snippet": "동국제강그룹, 아름다운가게와 스무번째 '아름다운하루' 매일경제",
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "아주스틸 소식",
+      "items": [
+        {
+          "index": 103,
+          "title_ko": "[아주스틸] 동국씨엠, 아주스틸 지원 부담 가중…현금 곳간 '경고등'",
+          "summary": "딜사이트경제TV 핀포인트 기사입니다. 동국씨엠이 아주스틸을 지원하는 부담이 커지면서 차입금 증가와 적자라는 이중고를 겪고 있고, 현금 여력에도 경고등이 켜졌다고 분석했습니다.",
+          "why": "아주스틸의 실적 부진이 모회사 동국씨엠의 재무 부담으로 번지고 있어, 아주스틸의 수익성 개선 여부가 그룹 차원의 과제가 되고 있습니다.",
+          "article": {
+            "source": "Google News 동국씨엠",
+            "title": "[핀포인트] [동국씨엠] 아주스틸 지원 부담 가중…차입금·적자 '이중고' - DealSite경제TV",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wVkluellFTkVSZjVVVmEtckx2TW9Ha2dLV2d3ekF5T2FWMGNXdDBHZElHSm1BbFZkR2otYldFcmZUNjNCUEFWYjU1UGNUWDY1Z2p2RG1B?oc=5",
+            "published": "2026-11-26T23:00:25.000Z",
+            "snippet": "[핀포인트] [동국씨엠] 아주스틸 지원 부담 가중…차입금·적자 '이중고' DealSite경제TV",
+            "isNew": true
+          }
+        }
+      ]
+    }
+  ]
+}
