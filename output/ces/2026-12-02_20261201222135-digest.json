@@ -1,0 +1,168 @@
+{
+  "overview": "CES 2027 개막(2027년 1월 6일 예정)을 약 5주 앞둔 시점(D-35)으로, 혁신상 수상작이 공개되고 기조연설 일정이 확정되는 등 본격적인 사전 공개 국면에 들어섰습니다. 오늘 가장 큰 흐름은 휴머노이드 로봇으로, 삼성전자가 첫 휴머노이드를 CES 2027에서 공개할 계획이 알려졌고 LG전자는 두 발로 걷는 '클로이드(CLOiD)'를 앞세운 피지컬 AI 비전을 예고해 국내 양대 가전사의 로봇 경쟁이 본격화됐습니다. 해외에서는 인텔이 1월 5일 기조연설을 확정하며 차세대 CPU 'Nova Lake' 공개가 유력해졌고, WPP CEO도 기조연설자로 합류했습니다. CES 혁신상은 역대 최다 출품 기록을 세웠으며, 경기도 지원 의료기기 기업의 최고혁신상 수상 등 국내 기업의 성과도 이어지고 있습니다.",
+  "categories": [
+    {
+      "name": "국내 기업 동향",
+      "items": [
+        {
+          "index": 48,
+          "title_ko": "삼성전자, 이사회에서 휴머노이드 시연…CES 2027서 첫 공개",
+          "summary": "삼성전자가 자체 개발한 휴머노이드 로봇을 이사회에서 시연했으며, 내년 1월 CES 2027에서 처음으로 일반에 공개할 계획인 것으로 전해졌습니다. 해외 매체들도 삼성의 첫 휴머노이드 데뷔 준비 소식을 잇따라 보도하고 있습니다.",
+          "why": "삼성이 휴머노이드 시장에 공식 진입하면 국내 로봇 부품·센서·반도체 공급망 전반에 수요 확대 기대가 커질 수 있습니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "삼성전자, 이사회에 휴머노이드 시연…CES 2027서 첫 공개 - 조선일보",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWW9qSVp1M0pRX1RIVDRQLV9aMVBWZllZWV9VZVg0YkNfeFBGMXpOLXJlSHo2T0lQbTlwd1VmMFdRdE1tYXVXel9sYWplaUpaRUM3MTBKS0dCdFpqSlVUb1NaTE1FSzRGakEtZ2lIY0REb2JETl9mQ0NPd1JIVlpNRXlFOA?oc=5",
+            "published": "2026-12-01T10:11:02.000Z",
+            "snippet": "삼성전자, 이사회에 휴머노이드 시연…CES 2027서 첫 공개 조선일보"
+          }
+        },
+        {
+          "index": 31,
+          "title_ko": "LG전자, 두 발로 걷는 '클로이드' 내달 CES서 첫 공개",
+          "summary": "LG전자가 이족 보행 휴머노이드 로봇 '클로이드(CLOiD)'를 CES 2027에서 처음 공개합니다. 전시 주제는 'Life's Good. Where Physical AI Moves Life Forward'로, 고객의 더 나은 일상을 실현하는 피지컬 AI 비전을 제시할 예정입니다.",
+          "why": "LG가 가전 중심에서 생활 밀착형 로봇·피지컬 AI 기업으로 정체성을 확장하려는 신호로 읽힙니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "LG전자, 두발로 걷는 ‘클로이드’ 내달 CES서 첫공개 - 동아일보",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41bmJUVVBkd2piejFLT2l1ZDNtNTJndkRjb2hLRDV4QnBRUUxValVMX21sdExoTFBzR29ueUYyclNqWDR3ZnAtM0JZanpZRkxYa0tXNkNocXlLSER0N01WUzZYTEg2QdIBZkFVX3lxTE41bmJUVVBkd2piejFLT2l1ZDNtNTJndkRjb2hLRDV4QnBRUUxValVMX21sdExoTFBzR29ueUYyclNqWDR3ZnAtM0JZanpZRkxYa0tXNkNocXlLSER0N01WUzZYTEg2QQ?oc=5",
+            "published": "2026-12-01T15:30:00.000Z",
+            "snippet": "LG전자, 두발로 걷는 ‘클로이드’ 내달 CES서 첫공개 동아일보"
+          }
+        },
+        {
+          "index": 23,
+          "title_ko": "두 발로 걷는 LG봇, 두 손이 섬세한 삼성봇… CES 2027서 기술 경쟁",
+          "summary": "CES 2027에서 LG전자는 이족 보행 능력을, 삼성전자는 정교한 양손 조작 능력을 앞세워 휴머노이드 기술 경쟁을 벌일 전망입니다. 현대차까지 더해 가전과 자동차의 경계를 넘나드는 국내 기업 간 휴머노이드 경쟁 구도가 형성되고 있습니다.",
+          "why": "국내 대기업들의 휴머노이드 경쟁이 CES 무대에서 처음 정면으로 맞붙는다는 점에서 기술 수준 비교의 기준점이 될 것입니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "두발로 걷는 LG봇, 두손 섬세한 삼성봇… CES 2027서 기술 경쟁 - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rRjdIWXpHSU0zcEswQzFvX0REUnJmMXlrbHh2UndNdzBJTVZCbGZYeUdwcGlJel9LN0pXTDk2U193MFFReFkyU25qSXREV3p1eXAtMHljQVVFX2ZZVVhHVUJYaFlTdHMxZnVaVtIBckFVX3lxTFBIS3E2S3FLV3hXYjB6cDI4NjJPS1g3Xy1XakNjYy0yLU0xQUw3RUlvdS1QcTM0SW1fNVVoT1VROU5jcWdnc2o3Zkt1c29ydnZva21VYXZCUDBubWF6UVgtQ05iZTF6ODdBSm5QZTlwOFpNZw?oc=5",
+            "published": "2026-12-01T19:10:00.000Z",
+            "snippet": "두발로 걷는 LG봇, 두손 섬세한 삼성봇… CES 2027서 기술 경쟁 머니투데이"
+          }
+        }
+      ]
+    },
+    {
+      "name": "CES 주요 발표·일정",
+      "items": [
+        {
+          "index": 45,
+          "title_ko": "인텔, CES 2027 플래그십 행사 1월 5일 확정…Nova Lake 발표 유력",
+          "summary": "인텔이 CES 2027에서 1월 5일 '글로벌 플래그십 이벤트' 형식의 기조연설을 연다고 확인했으며, '실리콘의 미래'를 보여주겠다고 예고했습니다. 구체적인 칩 이름이나 사양은 밝히지 않았지만 차세대 데스크톱 CPU 'Nova Lake'(Core Ultra 시리즈 4) 공개가 유력하며, MSI도 Z990 메인보드를 예고했습니다.",
+          "why": "인텔 신규 CPU 출시는 국내 PC 제조사와 메모리·메인보드 등 부품 업계의 신제품 일정에 직접 영향을 줍니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Intel confirms CES 2027 flagship event for January 5, Nova Lake announcement expected - VideoCardz.com",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdVJ2bkxFUGM4azBORm9PYUVQX1BfWkg5M3A5WWtlZWZVOElkUVNZTjV4UXFDMnc2T2VWVFFxT0hRWVI3TDFBNGlMdmZ5a3d5Z1RiZWxCYVZKUVNZMHduS3oyeUd4TG1RRVE3Z0xaZkduZkQtaTdubkV6MTNhN2ZlUGZyQ0lxR01VdEFzTy1qNlJ3WElTeHl1RG56TnRyelRkUkFYRUNYMlk4YVZmNmFSb0xn?oc=5",
+            "published": "2026-12-01T11:27:23.000Z",
+            "snippet": "Intel confirms CES 2027 flagship event for January 5, Nova Lake announcement expected VideoCardz.com"
+          }
+        },
+        {
+          "index": 35,
+          "title_ko": "WPP CEO 신디 로즈, CES 2027 기조연설자 합류",
+          "summary": "세계 최대 광고 그룹 WPP의 CEO 신디 로즈가 CES 2027 기조연설자 명단에 이름을 올렸습니다. 기술 기업 외에 마케팅·미디어 업계 리더가 무대에 서면서 AI가 광고·콘텐츠 산업에 미치는 변화가 주요 화두가 될 전망입니다.",
+          "why": "AI 기반 마케팅과 콘텐츠 제작 흐름을 살피는 국내 광고·미디어 업계가 주목할 만한 연설입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "WPP CEO Cindy Rose Joins CES 2027 Keynote Roster - CES | Twice",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORWhBQlFkbnNYMDFkTDJTa1RyeEl5QVZUM0FaWlpObG11U0JlMnhQNGhUZGJVanlIWk1ublhsYzNYYzBrb05LcXVkdEY1dy10QmkxdlpNYjZPdGFEUXBXZjg2eDlOcVI4d09KdWhENEV1aU5QUktHVWRnZGhqbHNTZ1l6N0ZXYzlDSThV?oc=5",
+            "published": "2026-12-01T14:09:20.000Z",
+            "snippet": "WPP CEO Cindy Rose Joins CES 2027 Keynote Roster CES | Twice"
+          }
+        }
+      ]
+    },
+    {
+      "name": "혁신상·스타트업",
+      "items": [
+        {
+          "index": 36,
+          "title_ko": "CES 혁신상, 역대 최다 출품 기록 경신",
+          "summary": "CES 2027 혁신상이 역대 최다 출품 기록을 세웠으며, 수상작은 37개 부문에 걸쳐 선정됐습니다. 수상 제품들은 1월 행사 현장에서 전시될 예정입니다.",
+          "why": "출품 경쟁이 치열해진 만큼 국내 기업과 스타트업의 수상 성과가 갖는 홍보 가치도 더 커졌습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "CES Innovation Awards Set Submission Record - CES | Twice",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVnZtR3RRcXpFRF9qeTZVSzBZM1QyZU9vNy1NQVFDM20tcU4wdlFhbkhmMHJSWXNoUWJhOGZGUWpXX0lUTDk4UUNfTnNGZ0pLQWdaZmFEd2lsQncyY1BienNGOFJQb2toU3pkcDZQYzNDOGFxNHpxYkJHNlFKenRaeC10RGk?oc=5",
+            "published": "2026-12-01T14:09:20.000Z",
+            "snippet": "CES Innovation Awards Set Submission Record CES | Twice"
+          }
+        },
+        {
+          "index": 46,
+          "title_ko": "경기도 의료기기 지원사업, 대형병원 진출·CES 2027 최고혁신상 성과",
+          "summary": "경기도의 의료기기 기업 지원사업 참여 기업이 대형병원 진출에 이어 CES 2027 최고혁신상을 수상하는 성과를 거뒀습니다. 지자체 지원이 실제 사업화와 글로벌 인지도 확보로 이어진 사례입니다.",
+          "why": "지자체 지원사업이 국내 디지털 헬스케어 기업의 해외 진출 발판이 될 수 있음을 보여줍니다.",
+          "article": {
+            "source": "Google News CES 혁신상·전시 (KR)",
+            "title": "경기도 의료기기 지원사업, 대형병원 진출·CES 2027 최고혁신상 성과 - 경기인저널",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzcHVMVC1kUFJZVjlKd2paMWdWdXZqTEVEUGEyV3hoQkRqR0dKMzdRM0NmVFlBa0M0cG9fenlYM2tQdDg3MWNJd19NenZMYUdNd3QwaGdiV2NkNVhaaDd6RGpTb2I?oc=5",
+            "published": "2026-12-01T11:18:45.000Z",
+            "snippet": "경기도 의료기기 지원사업, 대형병원 진출·CES 2027 최고혁신상 성과 경기인저널"
+          }
+        },
+        {
+          "index": 39,
+          "title_ko": "Rumien의 MLG 인터포저, CES 2027 최고혁신상 선정",
+          "summary": "Rumien이 개발한 MLG 인터포저가 CES 2027 혁신상 중 최고 등급인 '최고혁신상(Best of Innovation)'에 선정됐습니다. 인터포저는 칩과 기판을 연결하는 반도체 패키징 핵심 부품입니다.",
+          "why": "AI 반도체 수요 확대로 첨단 패키징 기술이 CES에서도 주목받고 있어 국내 반도체 후공정 업계가 참고할 만합니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Rumien's MLG Interposer Named CES 2027 Best of Innovation Honoree - PR Newswire",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTkw0a1Q2SVJVS1pfdUlKamhqZURPUUM5QzI0UlRVY09kZ1Z2ejVLeVdwXzJ5cDBmVDh3bnc0ZklJYlRKakh5VXBmVmRsaXdEZnYySmlRdmlPdXNqTjh1djJhNlRzeHFzRVF1X0xoMldaUVhtaFJlZGhlaC1yTC1pUXRfR2NLWTRhUmJ3YTA1MFJtdHQ4cXdISnpyOXUzeFBfcDUySDVzZmNIQW0yUFhJUGtBXzF2QW1nZFJmSg?oc=5",
+            "published": "2026-12-01T13:30:00.000Z",
+            "snippet": "Rumien's MLG Interposer Named CES 2027 Best of Innovation Honoree PR Newswire"
+          }
+        },
+        {
+          "index": 28,
+          "title_ko": "더 접근성 높은 미래를 디자인하다: 독립적인 생활을 돕는 2027 CES 혁신상 수상작",
+          "summary": "CES 주최 측이 장애인과 고령자의 독립적인 생활을 지원하는 접근성 기술 분야의 2027 혁신상 수상작들을 소개했습니다. 접근성은 CES가 매년 강조하는 주요 테마 중 하나입니다.",
+          "why": "고령화가 빠른 한국에서 접근성·돌봄 기술은 국내 기업에게도 성장 가능성이 큰 시장입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Designing a More Accessible Future: 2027 CES Innovation Award® Honorees Empowering Independence - CES 2027",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaTB1NFF2QUo4Tm5PdS1BR1h6Vkg5UEtXZGRDbWd0bF9uSDl4VWtzejBJTU5vZExkRTVsbVdSQ2xaY0tUd2hEdnp3YXVyd0pfRWp5enJMWUgySzk4ekJxV0t5RFFibnl5Ui1WeGR3Qmo5WWFiVHBBdVUyelBIZmtUUDBLc2xVRjBqVVB5N2JLSWx2NnlpajBNR2EzMm51dnZIZnFLVWtLNGRyZDVBYjlJc3g1akt2U2poZmRMbkN1ekJ0UQ?oc=5",
+            "published": "2026-12-01T16:19:53.000Z",
+            "snippet": "Designing a More Accessible Future: 2027 CES Innovation Award® Honorees Empowering Independence CES 2027"
+          }
+        },
+        {
+          "index": 8,
+          "title_ko": "CES 2027 한국 스타트업, 혁신상 다음 과제는 현지 검증",
+          "summary": "CES 혁신상을 받은 한국 스타트업들이 수상 이후 미국 시장에서 실제 고객 검증과 사업화를 이뤄내는 것이 다음 과제로 지적됐습니다. 수상 실적만으로는 현지 고객 확보와 투자 유치가 보장되지 않는다는 분석입니다.",
+          "why": "매년 다수의 혁신상을 받는 국내 스타트업들에게 수상 이후의 현지화 전략이 중요하다는 점을 일깨웁니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "CES 2027 한국 스타트업, 혁신상 다음 과제는 현지 검증 - K-EnterTech Hub",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82QjhTY1pkNVdmVm5KR1dscldkV2tnNXJITFFUQjNaWlhTdVBUMGhVS2VXYnJQMnFFVlZoTUlTb25wS1g5NFlPc0x4eEE3cDJoRWlNanppRlE3cVcwcVpN?oc=5",
+            "published": "2026-12-01T20:51:35.000Z",
+            "snippet": "CES 2027 한국 스타트업, 혁신상 다음 과제는 현지 검증 K-EnterTech Hub"
+          }
+        }
+      ]
+    },
+    {
+      "name": "해외 주요 기업",
+      "items": [
+        {
+          "index": 38,
+          "title_ko": "Sonatus, CES 2027서 차량 전 생애주기에 AI 적용 기술 공개",
+          "summary": "차량 소프트웨어 기업 Sonatus가 CES 2027에서 개발·생산부터 운행·유지보수까지 차량 생애주기 전반에 AI를 적용하는 기술을 선보입니다. 소프트웨어 중심 차량(SDV) 전환 흐름에 맞춘 행보입니다.",
+          "why": "SDV 전환을 추진 중인 현대차그룹 등 국내 완성차·부품 업계가 주목할 만한 기술 방향입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Sonatus Brings AI to the Entire Vehicle Lifecycle at CES 2027 - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRHp4ZGdlMUdLMmg1VDZPQnRyZWV1R3kyM1ZRQWhXWHdaa3Q1MVNVNEtOdEcwSC1famxqZ3I3TzR6cERKd3pneE44Rkloajg3OXUwdXRLd0VYcVF1b3FVQlpRRlREMTc1M3NMX0JaeXA5aVFsVnhzZnVzNFBqRUQ5VlVLYnp1bkRrb3JJNFo3NW9LbXlYMzZVVHNtVFo?oc=5",
+            "published": "2026-12-01T14:00:00.000Z",
+            "snippet": "Sonatus Brings AI to the Entire Vehicle Lifecycle at CES 2027 Yahoo Finance"
+          }
+        }
+      ]
+    }
+  ]
+}
