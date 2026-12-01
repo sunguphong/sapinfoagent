@@ -1,0 +1,207 @@
+{
+  "overview": "■ 전날 미국 증시\n12월 첫 거래일 뉴욕증시는 AI주 반등에 힘입어 3대 지수가 모두 올랐습니다. 다우지수는 0.22%, 나스닥은 1.31%(321포인트) 상승했고, S&P500도 오르며 3거래일 연속 상승했습니다. 엔비디아가 이끈 AI·반도체주가 주도해 필라델피아 반도체지수가 4.71% 급등했고, AMD(약 8%)와 마벨(5.6%)도 강세를 보였습니다. 다만 연준의 금리 인상 베팅이 늘면서 미국 10년물 국채금리가 5%를 웃돈 채 마감해 부담으로 남았습니다. 금리 상승은 달러 강세 압력으로 이어질 수 있고, 미국의 관세 부과안이 공청회 단계로 넘어가며 교역국들이 반발하는 점도 변수입니다.\n\n■ 오늘 국내 증시 전망\n코스피는 미국 반도체지수 4.71% 급등의 영향으로 반도체 대형주 중심의 상승 출발 가능성이 우세합니다. 11월 약 12% 급락 이후 반등을 시도하는 국면이어서, 삼성전자·SK하이닉스 등에 외국인 매수세가 들어올 가능성이 있습니다. SK하이닉스 공매도가 크게 줄어든 점도 바닥 탐색 기대를 키우는 요인입니다. 다만 미국 10년물 금리가 5%를 넘으며 원·달러 환율 상승(원화 약세) 압력이 커질 수 있어, 외국인 수급과 성장주 밸류에이션에 부담이 될 수 있습니다. 코스닥은 AI·반도체 장비주와 테슬라 강세에 따른 2차전지 일부 반등이 기대되지만, 금리 부담 때문에 상승폭은 제한적일 수 있습니다.",
+  "categories": [
+    {
+      "name": "미국 증시 마감",
+      "items": [
+        {
+          "index": 6,
+          "title_ko": "[뉴욕마감] AI주 랠리에 상승…나스닥 1.31%↑·반도체지수 4.71% 급등",
+          "summary": "12월 첫 거래일 뉴욕증시는 AI주 랠리에 3대 지수가 모두 올랐습니다. 다우는 0.22%, 나스닥은 1.31% 상승했고, 필라델피아 반도체지수는 4.71% 급등했습니다.",
+          "why": "반도체지수 급등은 삼성전자·SK하이닉스 등 국내 반도체 대형주의 상승 출발을 뒷받침할 가능성이 큽니다.",
+          "article": {
+            "source": "Google News 뉴욕증시 마감 (KR)",
+            "title": "[뉴욕마감] AI주 랠리에 상승…나스닥 1.31%↑·반도체지수 4.71% 급등 - 뉴스1",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04ZGdwaGhPX19hdDh4RzlOd1FMODlIeWNBQ0V5M3V6T3NyM2hzbURGaWZnVGk5WDZpTmw4RWRMYi1HWjlPSjNoWnFMRVhGcUFzMFB3V0Y0VVg?oc=5",
+            "published": "2026-12-01T21:26:45.000Z",
+            "snippet": "[뉴욕마감] AI주 랠리에 상승…나스닥 1.31%↑·반도체지수 4.71% 급등 뉴스1"
+          }
+        },
+        {
+          "index": 9,
+          "title_ko": "엔비디아 등 AI주 낙폭 추가 회복…뉴욕증시 3거래일 연속 상승",
+          "summary": "엔비디아를 비롯한 AI 종목들이 최근 낙폭을 더 만회하며 뉴욕증시가 3거래일 연속 올랐습니다. 다만 엔비디아 주가는 150달러 부근으로, 10월 고점보다 약 34% 낮은 수준입니다.",
+          "why": "엔비디아 반등은 HBM을 공급하는 SK하이닉스와 AI 관련 국내 공급망에 투자심리 개선 신호입니다.",
+          "article": {
+            "source": "Google News chips·big tech (EN)",
+            "title": "Nvidia and other AI stocks recover more of their losses as Wall Street's winning streak hits 3 days - AP News",
+            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVkxoYnVCckxrU25XWW1GUnFTZC1ER1ZhY3M5OEVrX1FwRmJfRXN6Ql9fdktwdk1kZzcwZ011YXZfckFUaDk5eElPUGNFRmI3bC0tVjdNejdadl8xc1ZYeWpTTjgyUkx4RDF3aEs3N2RlcGxrMG1KUlBrOU5wZ042SnRQaXV0dUhyejFaY3ZGOFozUEU?oc=5",
+            "published": "2026-12-01T21:19:00.000Z",
+            "snippet": "Nvidia and other AI stocks recover more of their losses as Wall Street's winning streak hits 3 days AP News"
+          }
+        }
+      ]
+    },
+    {
+      "name": "매크로·금리·환율",
+      "items": [
+        {
+          "index": 28,
+          "title_ko": "연준 금리 인상 베팅 확대에 美 10년물 국채금리 5% 돌파",
+          "summary": "연준이 금리를 올릴 것이라는 시장 베팅이 늘면서 미국 10년물 국채금리가 5%를 넘어섰습니다. 금리는 5% 위에서 마감해 위험자산 밸류에이션에 부담 요인으로 남았습니다.",
+          "why": "미국 금리 급등은 원·달러 환율 상승과 외국인 자금 유출 압력을 키워 국내 성장주·바이오주에 부담이 될 수 있습니다.",
+          "article": {
+            "source": "Google News Fed·macro (EN)",
+            "title": "US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount - Bloomberg.com",
+            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZkZrd0FHcEs0MXNIUlVQckg0X0hneFU0cTBiamtxbDd3TmFDN3hFR0VjWFdDT3k3bDRGbUZTUDJhYWRGc1JZQmFQcmFnVnBLaFVPOWp6YnBUME1VYU9kVEhFY1Jia0ZNR0RjUENXWTUtU2ZoMDd1TXY2LVFmaFpOTkh5Ump3QlpZa3pmNVYyVlBza2RLYlJwTjNmRWxoN0tyQzJTY1hsWUszOTNxc3VLTHpNbw?oc=5",
+            "published": "2026-12-01T20:34:58.000Z",
+            "snippet": "US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount Bloomberg.com"
+          }
+        },
+        {
+          "index": 32,
+          "title_ko": "월가 낙관론에 미 국채금리 상승…유로존 금리는 물가 둔화에도 상승",
+          "summary": "주식시장 낙관론 속에 미국 국채금리가 올랐습니다. 유로존 국채금리도 예상보다 낮은 물가 지표에도 불구하고 상승해 글로벌 금리 상승 흐름이 이어졌습니다.",
+          "why": "글로벌 금리가 함께 오르면 국내 채권금리 상승과 밸류에이션 부담으로 이어져 지수 상단을 제한할 수 있습니다.",
+          "article": {
+            "source": "Google News Fed·macro (EN)",
+            "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data - WSJ",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOellLMjExWUcwZjg1VEVPWWpEVE92VmdaUGFGb2g1OGk3VTdKWWdReE5oV0VteHlyQ2pWSXpDYnljYW1TRXdHWUhBN1FMUjhxMk1nMGp4NTB2LVNLYVZfbi00QkRrcjdkOXM1VGdrX2VRQm03amhncXhyS3BnYmU0dHJ4OGNwdjY1NTJ0YTFHMmU5NHFicWdKS1B5amRsRUdFTmZhRzdHeUFrdTVCUTEyX0R3d08zQlI4dGgteUZWX19QUQ?oc=5",
+            "published": "2026-12-01T20:03:00.000Z",
+            "snippet": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data WSJ"
+          }
+        },
+        {
+          "index": 35,
+          "title_ko": "교역국들, 미국 주장 반박…관세 부과안 공청회 단계로",
+          "summary": "미국이 제안한 관세 부과안이 공청회 단계로 넘어갔습니다. 주요 교역국들은 미국 측 주장을 반박하며 맞서고 있습니다.",
+          "why": "관세 논의가 길어지면 자동차·철강 등 대미 수출 비중이 큰 국내 업종의 불확실성이 이어질 수 있습니다.",
+          "article": {
+            "source": "Google News Fed·macro (EN)",
+            "title": "Trading Partners Reject US Claims as Proposed Tariffs Head to Hearings - The Well News",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSWxpdElIeUdoVVJJRVk5M3EyYjA1TU5fZy05MlVScHowbWNIR1NBejVJNVFhLWw0a21kTVp2c0VlRmdwZGF4SVZqeEtDRTh2amgxRXhqU2JGM0FiUzJuQUlwQ1piTGk4ODVFUDZnZDd0TUpHOEJsVFk3OUFmeW1iY0Q5LU9uempBeklMS3h4bzY4OF9xcmlyaTVBRVNhaWlGSHRZMEVqNGQ?oc=5",
+            "published": "2026-12-01T19:30:00.000Z",
+            "snippet": "Trading Partners Reject US Claims as Proposed Tariffs Head to Hearings The Well News"
+          }
+        }
+      ]
+    },
+    {
+      "name": "국내 증시 전망",
+      "items": [
+        {
+          "index": 45,
+          "title_ko": "11월 코스피 12% 급락 뒤 반등…12월 산타 랠리 시험대",
+          "summary": "코스피는 11월 한 달간 약 12% 급락한 뒤 반등을 시도하고 있으며, 12월 연말 랠리 가능성이 시험대에 올랐습니다. 간밤 나스닥 1.31%, 반도체지수 4.71% 상승은 반등에 우호적이지만, 미 10년물 금리 5% 돌파는 제약 요인입니다.",
+          "why": "반도체 중심 반등 가능성이 우세하나, 금리·환율 부담으로 상승폭은 제한될 수 있습니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "11월 코스피 12% 급락 뒤 반등…12월 산타 랠리 시험대 - شبكة تواصل الإخبارية",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BY1pNZmkyb0p2UVAzVHlfdy1DTHRyWUxPUVBtS01GLURKVUkyZzBVZUhacXFmeHFxam9UWXlwNll2bVBWT0Q1XzRJLTY1Wi0wSFVN?oc=5",
+            "published": "2026-12-01T11:10:05.000Z",
+            "snippet": "11월 코스피 12% 급락 뒤 반등…12월 산타 랠리 시험대 شبكة تواصل الإخبارية"
+          }
+        },
+        {
+          "index": 23,
+          "title_ko": "공매도 확 줄어든 SK하이닉스… 주가 바닥 찍었나",
+          "summary": "SK하이닉스에 대한 공매도가 크게 줄면서 주가가 바닥을 찍은 것 아니냐는 분석이 나왔습니다. 간밤 미국 반도체지수 4.71% 급등과 맞물려 수급 개선 기대가 커지고 있습니다.",
+          "why": "공매도 감소와 미국 반도체 강세가 겹쳐 SK하이닉스 등 메모리주의 반등 탄력이 커질 가능성이 있습니다.",
+          "article": {
+            "source": "Google News 반도체·대형주 (KR)",
+            "title": "공매도 확 줄어든 SK하이닉스… 주가 바닥 찍었나 - 파이낸셜뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GRDNIM2xacTYzMFliQTZuZURmbjJSTTlqZEgzZkNOQzN3TWp1M1VvUXh4c2cwenBtYV90bDF3OVo0ejNmbVFHWjZGakc2ZThUbDZiSnFHalJtQQ?oc=5",
+            "published": "2026-12-01T21:00:00.000Z",
+            "snippet": "공매도 확 줄어든 SK하이닉스… 주가 바닥 찍었나 파이낸셜뉴스"
+          }
+        },
+        {
+          "index": 44,
+          "title_ko": "코스피 매도세 끝났나? 모건스탠리의 2027년 전망",
+          "summary": "모건스탠리가 2027년 코스피 전망을 내놓으며 최근 이어진 매도세가 마무리 국면인지에 관심이 쏠렸습니다. 11월 약 12% 급락 이후 외국인 수급 방향이 핵심 변수로 꼽힙니다.",
+          "why": "글로벌 투자은행의 전망은 외국인 수급 심리에 영향을 줘 대형주 중심 지수 흐름을 좌우할 수 있습니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "코스피 매도세 끝? 모간스탠리 2027 전망 - BeInCrypto",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9POWpacTVqbUNORlpvdFE0ZUpTSFI1aHNpMXFWSkJYc3VhWGlJSlBya2FTa3h6OHFKZU9YcEtHZzZNY25yclBCNzV3RUs2dC1nSVpVX2Z2UG42S29iNXFKMDJOcUw2U0xOMnZBVm5SX3NWZw?oc=5",
+            "published": "2026-12-01T13:56:04.000Z",
+            "snippet": "코스피 매도세 끝? 모간스탠리 2027 전망 BeInCrypto"
+          }
+        },
+        {
+          "index": 47,
+          "title_ko": "순이익 전망 20% 깎아도…\"내년 코스피 상단 8500선\"",
+          "summary": "기업 순이익 전망을 20% 낮춰 잡더라도 내년 코스피 상단을 8500선으로 제시하는 분석이 나왔습니다. 단기 급락에도 중장기 이익 체력은 유효하다는 시각입니다.",
+          "why": "중장기 낙관론은 단기 조정 시 저가 매수 심리를 지지해 지수 하방을 제한하는 요인이 될 수 있습니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "순이익 전망 20% 깎아도…“내년 코스피 상단 8500선” [투자360] - 헤럴드경제",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBkWGtrRkR0N18tbUlaWmc0TkZqaGFvbXlzMFBvc2tGVWVRRFZXMjRvZ1B3RWdGT2l2SE5lRUZDRTF0ajR6dkdMUWJLWG1TTVloY1E5LThnRQ?oc=5",
+            "published": "2026-12-01T07:40:00.000Z",
+            "snippet": "순이익 전망 20% 깎아도…“내년 코스피 상단 8500선” [투자360] 헤럴드경제"
+          }
+        },
+        {
+          "index": 48,
+          "title_ko": "코스닥 상장폐지 기준에 수익성 반영…100여 개 기업 퇴출 위기 벗어날 전망",
+          "summary": "코스닥 상장폐지 기준에 수익성 지표가 반영되면서, 퇴출 위기에 놓였던 기업 100여 곳이 이를 벗어날 것으로 보입니다.",
+          "why": "상장폐지 우려가 줄어 코스닥 중소형주의 불확실성이 일부 완화될 수 있습니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "코스닥 상장폐지 기준에 수익성 반영…100여개 기업 퇴출 위기 벗어날 전망 - https://www.ppss.kr/",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQSnN5SEZpQUJ4dWJwYVN4OXEtOVlQcGFWMkloRmw5NDA3U2Q0dUYxUkpuc1BudHZzOGt6SjJzT2FRQ0s3YmI0bm1tbDdWWTR0Sl9BMEFTeUdUck5BR2dLdDN1bE8?oc=5",
+            "published": "2026-12-01T07:22:55.000Z",
+            "snippet": "코스닥 상장폐지 기준에 수익성 반영…100여개 기업 퇴출 위기 벗어날 전망 https://www.ppss.kr/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "반도체·주요 업종",
+      "items": [
+        {
+          "index": 7,
+          "title_ko": "美 AI주 5000억 달러 랠리…필라델피아 반도체지수 4.71% 급등",
+          "summary": "AI 관련 종목의 시가총액이 하루 새 약 5000억 달러 불어나는 랠리가 펼쳐졌습니다. 필라델피아 반도체지수는 4.71% 급등했습니다.",
+          "why": "삼성전자·SK하이닉스와 한미반도체 등 국내 반도체 장비·소재주에 직접적인 호재로 작용할 가능성이 큽니다.",
+          "article": {
+            "source": "Google News 반도체·대형주 (KR)",
+            "title": "美 AI주 5000억달러 랠리…필라델피아 반도체지수 4.71% 급등 - 뉴스1",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlNzR4WWlHWDJtWHdnZ2pqVk5LYjdvcWliNmFxaEhqNWMxYUhDZTdNNWhzdFVEZUpsaFRMbm1iVGpPdXVrUVlhTlExMzRyc1JjRmhqOEdURENVd2F0WVJ0Z2N1NUh0dkE?oc=5",
+            "published": "2026-12-01T21:22:20.000Z",
+            "snippet": "美 AI주 5000억달러 랠리…필라델피아 반도체지수 4.71% 급등 뉴스1"
+          }
+        },
+        {
+          "index": 39,
+          "title_ko": "웨이모, 로보택시에 AMD 프로세서 채택…AMD 주가 약 8% 급등",
+          "summary": "구글 계열 자율주행 기업 웨이모가 로보택시용 프로세서로 AMD 제품을 택했습니다. 이 소식에 AMD 주가는 8% 가까이 올랐습니다.",
+          "why": "자율주행용 반도체 수요 확대 기대는 TSMC 공급망과 국내 반도체 후공정·전장 부품주에 긍정적입니다.",
+          "article": {
+            "source": "Google News chips·big tech (EN)",
+            "title": "Waymo picks AMD processors for its robotaxis; AMD shares jump nearly 8% - MLQ.ai",
+            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSWJuV1hmSnJCUjN2clQxaVVWY0JOazNEdmFnVHNLR2hJQzBqUjRMUUw5bXNRUXpjVjJONkVyQllVUlU1ZG5oYkc5T0NlYXRzYk9DN0tGaWhKY1FSWmVBS0lLNWZVYWNSRm96MjNKa3YtaXlLS3FTOGdiRzltOHMxbzRVQUFtSUk4N2twaHBzNVRVdDk4?oc=5",
+            "published": "2026-12-01T19:12:52.000Z",
+            "snippet": "Waymo picks AMD processors for its robotaxis; AMD shares jump nearly 8% MLQ.ai"
+          }
+        },
+        {
+          "index": 33,
+          "title_ko": "마벨, 3분기 실적 발표 앞두고 반도체주 랠리 속 5.6% 상승",
+          "summary": "마벨 테크놀로지 주가가 3분기 실적 발표를 앞두고 반도체주 동반 랠리 속에 5.6% 올랐습니다. 데이터센터용 맞춤형 AI 칩 수요가 관전 포인트입니다.",
+          "why": "마벨 실적이 AI 반도체 수요를 확인해 주면 SK하이닉스·삼성전자 HBM 수요 기대가 이어질 수 있습니다.",
+          "article": {
+            "source": "Google News chips·big tech (EN)",
+            "title": "Marvell Shares Jump 5.6% as Chip Stocks Rally Ahead of Q3 Earnings - BigGo Finance",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TX3Zxa0s3bVV2QW1MSmVGdXgtUkJtVkVEaEVRZ09kbWIxRmVwdzk5dzFzYlVPQWRKaHdVbmUzWmt5TVJESUg3Y21zdXdvS3lBLVBDYXBwakVBSEY3UDJEcGViSlF3UHl5RElUMS15Wk9JRUduOVE?oc=5",
+            "published": "2026-12-01T19:55:00.000Z",
+            "snippet": "Marvell Shares Jump 5.6% as Chip Stocks Rally Ahead of Q3 Earnings BigGo Finance"
+          }
+        },
+        {
+          "index": 16,
+          "title_ko": "테슬라, 스페이스X 합병설에 5개월 만의 최고가로 마감",
+          "summary": "테슬라 주가가 스페이스X와의 합병 가능성이 거론되면서 5개월 만의 최고 수준으로 마감했습니다. 프랑스에서는 모델Y가 판매 1위에 오르며 전기차 점유율이 47%에 달했습니다.",
+          "why": "테슬라 강세는 LG에너지솔루션 등 국내 2차전지·전기차 부품주의 투자심리 개선에 도움이 될 수 있습니다.",
+          "article": {
+            "source": "Google News chips·big tech (EN)",
+            "title": "Tesla stock closes at a 5-month high, fueled by SpaceX merger talk - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS25RVFdiQU00aTJKZ0V3azdKc05wWmZZZW5odnJTaHZIcm9TR2lWdmQzaVhpS1hIa3lzcjA3SERweXplMmNPSzlPaDJZUHdYaTJpdnpsQ1BzOVYzbUpvN2lVS2d0YWkxM3FRM0JYYmdzV2Y5XzQxeHppb3NtdFlvMWRpNjByOTNEbzRIeFFjSUc2azZtcWlEZ0s0WHBVbFBZalBmNzBOQkUyS2JXcjZuTFNzemQyMU5yVXJYcEpMdzd3SXdrMHdLRg?oc=5",
+            "published": "2026-12-01T21:10:48.000Z",
+            "snippet": "Tesla stock closes at a 5-month high, fueled by SpaceX merger talk Yahoo Finance"
+          }
+        }
+      ]
+    }
+  ]
+}
