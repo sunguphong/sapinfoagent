@@ -1,0 +1,326 @@
+{
+  "overview": "정부가 '집값 띄우기' 의심 미등기 아파트 거래 1,518건(경기 444건 최다)에 대한 전수조사에 나섰고, 이재명 대통령도 허위거래 제재를 거래액에 비례해 강화하는 방안을 언급하는 등 시장 교란 행위 단속이 강화되고 있습니다. 안덕수 신임 국세청장도 취임 일성으로 부동산 탈세 엄정 대응을 밝혔습니다. 시세 측면에서는 수도권 아파트 평균가격이 처음으로 9억원을 넘었고 경기도가 상승을 주도한 반면, 부산은 대출 규제와 고금리로 매매가 약세·전세가 강세 흐름을 보이고 있습니다. 동탄은 아파트값이 4.32% 올라 수도권 상승률 1위를 기록했고, 동탄호수공원~강남역 광역버스 신설이 확정됐습니다.",
+  "categories": [
+    {
+      "name": "정책·규제",
+      "items": [
+        {
+          "index": 6,
+          "title_ko": "국토부, '집값 띄우기' 의심 미등기 아파트 거래 1,518건 전수조사",
+          "summary": "국토교통부가 실거래 신고 후 소유권 이전 등기가 이뤄지지 않은 전국 아파트 거래 1,518건을 '집값 띄우기' 의심 사례로 보고 전수조사에 착수했습니다. 지역별로는 경기가 444건으로 가장 많았습니다. 허위 신고로 확인되면 과태료 부과 및 수사 의뢰 등 후속 조치가 뒤따를 것으로 보입니다.",
+          "why": "신고가만 보고 시세를 판단하면 조작된 가격에 휩쓸릴 수 있어, 매수 전 등기 완료 여부까지 확인하는 습관이 필요합니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "국토부, ‘집값 띄우기’ 의심 미등기 아파트 거래 1,518건 전수 조사 - SR타임스",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5OGhUS1NKMmNaVUd4VVpyWkJPem03X183eGxTMmlDaFlIODM2OHQxOXQ1bHVQZFlZZkRsLWp1LUswTUQ1bkJtVnZVeUtEQlVKZ3diVTZmdzZiV19VTHJWSEpCaFJDbEdKc3dV0gFrQVVfeXFMUDk4aFRLU0oyY1pVR3hVWnJaQk96bTdfXzd4bFMyaUNoWUg4MzY4dDE5dDVsdVBkWVlmRGwtanUtSzBNRDVuQm1WdlV5S0RCVUpnd2JVNmZ3NmJXX1VMclZISkJoUkNsR0pzd1U?oc=5",
+            "published": "2026-12-02T11:11:35.000Z",
+            "snippet": "국토부, ‘집값 띄우기’ 의심 미등기 아파트 거래 1,518건 전수 조사 SR타임스"
+          }
+        },
+        {
+          "index": 28,
+          "title_ko": "이 대통령, '집값 띄우기' 제재 강화 제안…거래액 비례 과징금 검토",
+          "summary": "이재명 대통령이 부동산 허위거래에 대한 현행 제재가 너무 약하다며 처벌 강화를 주문했습니다. 거래 금액에 비례해 제재 수준을 높이는 방안이 검토 대상으로 거론됐으며, 구체적인 시행 시기와 적용 대상은 아직 정해지지 않았습니다.",
+          "why": "시세 조작에 대한 처벌이 실효성을 갖추면 호가 왜곡이 줄어 실수요자의 가격 판단이 쉬워질 수 있습니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "이 대통령, ‘집값 띄우기’ 제재 강화 제안…거래액 비례 검토 - 애드뉴스인천",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pTEFsdXhrVVZsUUo1ZWxZYlFVNGtyZ3FBQzg2bGNETk5KdXVLM0YxNUR6QkJ4dWZEU0dBYW5DRzVpckJtUTlVSWNJY2NQOFJjdnQzT0NsUlRwTUZoczNBaWUzTFN5cms1eFdJ?oc=5",
+            "published": "2026-12-02T07:40:00.000Z",
+            "snippet": "이 대통령, ‘집값 띄우기’ 제재 강화 제안…거래액 비례 검토 애드뉴스인천"
+          }
+        },
+        {
+          "index": 31,
+          "title_ko": "안덕수 신임 국세청장 \"자본시장·부동산·민생침해 탈세 엄정 대응\"",
+          "summary": "안덕수 신임 국세청장이 취임사에서 자본시장과 부동산 분야 탈세, 민생침해 탈세에 엄정하게 대응하겠다고 밝혔습니다. 아울러 '민생체감 세정혁신단'을 출범시킨다고 했습니다.",
+          "why": "편법 증여나 자금 출처가 불분명한 주택 거래에 대한 세무 검증이 강화될 수 있어 자금조달계획을 꼼꼼히 준비해야 합니다.",
+          "article": {
+            "source": "Google News 부동산 시장",
+            "title": "안덕수 신임 국세청장 \"자본시장·부동산·민생침해 탈세 엄정 대응\" - 연합인포맥스",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95OHBORUVoeFhmMUtObVVaeGVlNkM5WkdpWmRPVVBRZnVUSEtfQk5LcHB0OTZCSU9qMUtzeDEwdWh3endJUnZOblBnakN4czR1LXIySTNDWnJoNkNlUjFfMXdOdm1ZRlRYbjRnNC1sa18?oc=5",
+            "published": "2026-12-02T07:30:00.000Z",
+            "snippet": "안덕수 신임 국세청장 \"자본시장·부동산·민생침해 탈세 엄정 대응\" 연합인포맥스"
+          }
+        },
+        {
+          "index": 9,
+          "title_ko": "중국인 국내 주택 보유 6만3천 가구 돌파…내·외국인 규제 형평성 논란",
+          "summary": "중국인이 보유한 국내 주택이 6만3천 가구를 넘어선 것으로 나타났습니다. 대출 규제 등을 받는 내국인과 달리 외국인은 상대적으로 규제가 느슨하다는 형평성 논란이 다시 커지고 있습니다.",
+          "why": "외국인 주택 취득 규제가 강화되면 일부 지역의 수요 구조와 가격 흐름에 영향을 줄 수 있습니다.",
+          "article": {
+            "source": "Google News 정책·규제",
+            "title": "중국인 한국 주택 보유 6만3000가구 돌파… 내국인과 외국인 부동산 규제 형평성 논란 - 트루스데일리",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRTU94ZDJGQmNFQUlvZDFmYzNqUTI4djZxVTRNZ2dGT0RUUXhfNEFFclloTlB6YTNxU28ydDB1OFNRX2tHVk9vaUhtU2RZaFJ2NHpWX0tzWDZ5RlhJMjVPV2pHc0NYZElLMEZrU1ZR?oc=5",
+            "published": "2026-12-02T09:52:01.000Z",
+            "snippet": "중국인 한국 주택 보유 6만3000가구 돌파… 내국인과 외국인 부동산 규제 형평성 논란 트루스데일리"
+          }
+        },
+        {
+          "index": 3,
+          "title_ko": "오세훈 서울시장, '수도권 주거 안정을 위한 정책 세미나' 참석",
+          "summary": "오세훈 서울시장이 1일 열린 수도권 주거 안정 정책 세미나에 참석했습니다. 수도권 주택 공급과 주거 안정 방안이 주요 논의 주제였습니다.",
+          "why": "서울시의 공급 정책 방향은 수도권 전체 집값과 이주 수요에 영향을 미칩니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "오세훈 시장, 1일(화) ‘수도권 주거 안정을 위한 정책 세미나’ 참석 - 국민기자뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OREtKWXotSDJTMG1MQW14RXk3Vy02R2h4ck9fbXQ2WGNENXV6TmQ3WE56ZDF3R0xfVDhFTGlzSkFhekxydzNHa0ZJbXJmOGtNeXFKcnRyWUhjdENBVHBLZWN3bUV1VWfSAWdBVV95cUxNTkRLSll6LUgyUzBtTEFteEV5N1ctNkdoeHJPX210NlhjRDV1ek5kN1hOemQxd0dMX1Q4RUxpc0pBYXpMcnczR2tGSW1yZjhrTXlxSnJ0cllIY3RDQVRwS2Vjd21FdVVn?oc=5",
+            "published": "2026-12-02T12:37:43.000Z",
+            "snippet": "오세훈 시장, 1일(화) ‘수도권 주거 안정을 위한 정책 세미나’ 참석 국민기자뉴스"
+          }
+        }
+      ]
+    },
+    {
+      "name": "시장·시세",
+      "items": [
+        {
+          "index": 29,
+          "title_ko": "수도권 아파트 평균 가격 처음으로 9억원 돌파…경기도가 상승 주도",
+          "summary": "수도권 아파트 평균 매매가격이 처음으로 9억원을 넘어섰습니다. 서울보다 경기도, 특히 경기 남부 지역이 상승을 주도한 것으로 나타났습니다.",
+          "why": "서울 규제의 풍선효과로 경기권 가격이 빠르게 오르고 있어 경기도 내 집 마련 시점 판단에 참고가 됩니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "수도권 평균 아파트값 9억 첫 돌파..경기도가 상승 주도 - 메디컬투데이",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NUk1sRUdBbV96Nm9helF0TmNSWmI0LU52XzlJT2ZoWklrS0R5VDBXODhjNENxT3BxTnVIaVZIVU1iXzdNMHFqUzBPeDQwb2xaMjE5SDhFZGZHeEwtMnRCTkwxUW9ZNTZTcklhOA?oc=5",
+            "published": "2026-12-02T07:38:22.000Z",
+            "snippet": "수도권 평균 아파트값 9억 첫 돌파..경기도가 상승 주도 메디컬투데이"
+          }
+        },
+        {
+          "index": 16,
+          "title_ko": "고가주택 대출 막았더니…서울 외곽까지 '15억 키 맞추기'",
+          "summary": "15억원 초과 고가주택에 대한 대출 규제 이후, 대출 가능 한도 안쪽인 15억원 선으로 서울 외곽 아파트값이 따라 오르는 '키 맞추기' 현상이 나타나고 있습니다.",
+          "why": "대출 규제 기준선이 오히려 외곽 지역 가격의 목표치처럼 작용할 수 있어 중저가 지역 매수자도 주의가 필요합니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "고가주택 대출 막았더니…서울 외곽까지 ‘15억 키 맞추기’ - 더퍼블릭",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96LUszVm1Zc1EzcXI2MGRmMS1URGdIb24tdFhRWHc2X3ZKUkpnWmJqZS1ENndxcUp0UU5xY01oandYMjdkTnFKQW94SXdfR1VjaEswam40d01ucGZIdlVaR1NRN0hPV0xEaVlodU1SSdIBb0FVX3lxTE96LUszVm1Zc1EzcXI2MGRmMS1URGdIb24tdFhRWHc2X3ZKUkpnWmJqZS1ENndxcUp0UU5xY01oandYMjdkTnFKQW94SXdfR1VjaEswam40d01ucGZIdlVaR1NRN0hPV0xEaVlodU1SSQ?oc=5",
+            "published": "2026-12-02T09:02:43.000Z",
+            "snippet": "고가주택 대출 막았더니…서울 외곽까지 ‘15억 키 맞추기’ 더퍼블릭"
+          }
+        },
+        {
+          "index": 36,
+          "title_ko": "[칼럼] 서울 아파트 경매 낙찰률 15.6%의 경고…강남 하락세와 강북·수도권 실수요 재편",
+          "summary": "서울 아파트 경매 낙찰률이 15.6%에 그친 점을 들어 시장 경고 신호로 해석한 칼럼입니다. 강남은 하락세를 보이는 반면 강북과 수도권은 실수요 중심으로 재편되고 있다고 분석했습니다.",
+          "why": "경매 시장 지표는 매매 시장의 선행 신호로 활용될 수 있어 매수 타이밍을 가늠하는 데 참고가 됩니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "[천살의 부동산 칼럼] 서울 아파트 경매 낙찰률 15.6%의 경고… 강남 하락세와 강북·수도권 실수요 재편의 속사정 - 시사매거진",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hM0hiNTVKVVpHNDBsaEpXS1dCX01BYS1hZnFuSDJiM2RJMkZPWkVvMUpGY3FjRDhHTmc0NXVuRmN5aEJ2dDlzdHdsczVScVNvZDZXRnFoS2xRWURtbXFDS2pn?oc=5",
+            "published": "2026-12-02T07:21:43.000Z",
+            "snippet": "[천살의 부동산 칼럼] 서울 아파트 경매 낙찰률 15.6%의 경고… 강남 하락세와 강북·수도권 실수요 재편의 속사정 시사매거진"
+          }
+        },
+        {
+          "index": 12,
+          "title_ko": "대출 규제·고금리에…부산 아파트값 약세, 전셋값은 강세",
+          "summary": "부산 아파트 시장에서 대출 규제와 고금리 영향으로 매매가는 약세를, 전셋값은 강세를 보이고 있습니다. 매수·매도 모두 위축돼 거래가 얼어붙은 '한파' 상황이라는 분석도 나왔습니다.",
+          "why": "매매 수요가 전세로 이동하는 지방 시장의 전형적 흐름으로, 세입자는 전세가 상승에, 매수자는 가격 조정 기회에 주목할 만합니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "대출 규제·고금리에…부산 아파트값 약세, 전세가 강세 - 국제신문",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVldsbVpkLUxyWTgwemR2QTNWLXNsTGlwN3hwSWVCOFZGajZqLXFyZ21yR0hkNXQwbVFHemRHSVlpbDVxNXpMTlI5QXlJbDNXcGgxS1NZSmpJMDM3dmgwUWpNOUZ1aUVyUUgxVjVLc2tnLXplb184RlFKelRoZ1ZkM3FKOVpZSjV2Q0JfUg?oc=5",
+            "published": "2026-12-02T09:27:00.000Z",
+            "snippet": "대출 규제·고금리에…부산 아파트값 약세, 전세가 강세 국제신문"
+          }
+        },
+        {
+          "index": 13,
+          "title_ko": "부산 아파트 60%는 준공 20년 넘어…신축 희소성 더 커진다",
+          "summary": "부산 아파트의 약 60%가 준공 20년을 넘긴 노후 단지인 것으로 나타났습니다. 이에 따라 신축 아파트의 희소가치가 더 커질 것이라는 전망입니다.",
+          "why": "노후 주택 비중이 높은 지역에서는 신축과 구축 간 가격 격차가 벌어질 가능성이 큽니다.",
+          "article": {
+            "source": "Google News 분양·청약",
+            "title": "부산 아파트 60%는 20년 넘어… 신축 희소성 더 커진다 - 부산일보",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12cnNoVW4tSlFyMkt5TlN1WDVISmdyTTBZSFlncE4zelRRaTdQZ2k0YVh6NEtHTmJMZzUtWEFBUEtJX0E2dUNvLXR6bV82WmFvOWRrM01iMlVfMjBsQlQ0OE5RV2hvdDE2Zk45NFNQTUpEeXcw?oc=5",
+            "published": "2026-12-02T09:22:05.000Z",
+            "snippet": "부산 아파트 60%는 20년 넘어… 신축 희소성 더 커진다 부산일보"
+          }
+        },
+        {
+          "index": 0,
+          "title_ko": "[부동산 불패신화 흔들 ②] 40년 오른 호주 집값…금리·세제·투자자 이탈로 주택시장 급랭",
+          "summary": "40년간 집값이 꾸준히 올랐던 호주 주택시장이 금리 부담, 세제 변화, 투자자 이탈로 빠르게 식고 있다는 해외 사례 기사입니다.",
+          "why": "'집값은 결국 오른다'는 믿음이 금리·세제 환경에 따라 깨질 수 있음을 보여주는 참고 사례입니다.",
+          "article": {
+            "source": "Google News 부동산 시장",
+            "title": "[부동산 불패신화 흔들 ②] 40년 집값 상승 호주…금리·세제·투자자 이탈에 주택시장 급랭 - 뉴스투데이",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mNXhJR0FlRGdHMlg3LW1kWHdaeWc0aF91SXdBa2NGTEZrRkVBbjREWjctZ0dPOGhTNVdMSXEyRElzXy1vUTVVRjFMb25aWmJhbk54ZFFpU3hXQ0stSXc?oc=5",
+            "published": "2026-12-02T15:10:00.000Z",
+            "snippet": "[부동산 불패신화 흔들 ②] 40년 집값 상승 호주…금리·세제·투자자 이탈에 주택시장 급랭 뉴스투데이"
+          }
+        }
+      ]
+    },
+    {
+      "name": "금융·대출",
+      "items": [
+        {
+          "index": 24,
+          "title_ko": "\"주거시장 안정 위해 대출 규제 풀어야\"",
+          "summary": "주거시장 안정을 위해서는 현재의 강한 대출 규제를 완화해야 한다는 주장이 제기됐습니다. 대출 규제가 실수요자의 내 집 마련을 막고 시장을 왜곡한다는 문제의식입니다.",
+          "why": "대출 규제 완화 논의가 정책에 반영되면 실수요자의 자금 조달 여건이 달라질 수 있습니다.",
+          "article": {
+            "source": "Google News 대출·금리",
+            "title": "\"주거시장 안정 위해 대출 규제 풀어야\" - 한국경제",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDZkRDc0lGLS1IVkRvQkpNWkRQd2YxTHVMck1KZldKV0IwSXVLeDY2VGRCXzBzdlNsbVVZcmpFTzI3ZzRuOExadzVPX25Ed2ZYYV9DbFZ0NU03dw?oc=5",
+            "published": "2026-12-02T08:16:43.000Z",
+            "snippet": "\"주거시장 안정 위해 대출 규제 풀어야\" 한국경제"
+          }
+        }
+      ]
+    },
+    {
+      "name": "분양·청약·교통",
+      "items": [
+        {
+          "index": 25,
+          "title_ko": "수도권 철도에 35.9조 투입…GTX D·E·F 노선에 21.6조",
+          "summary": "수도권 철도망 확충에 총 35.9조원이 투입되며, 이 가운데 21.6조원이 GTX D·E·F 노선에 배정됩니다.",
+          "why": "신규 GTX 노선 예정지 주변은 중장기적으로 교통 호재에 따른 가격 변화가 예상됩니다.",
+          "article": {
+            "source": "Google News GTX-C",
+            "title": "수도권 철도 35.9조 투입…GTX D·E·F에 21.6조 - 경기일보",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45Zl9EOEpjT081dHE4ckEtbFF5WmthQVJGTjVJLTFOMGZWVXBydmdWV0VVanV2WlJyZ0UtSUdmUWV3OUh4aVctUGFpWDk5VW1za2hHTXBZcVRENVU?oc=5",
+            "published": "2026-12-02T08:09:34.000Z",
+            "snippet": "수도권 철도 35.9조 투입…GTX D·E·F에 21.6조 경기일보"
+          }
+        },
+        {
+          "index": 20,
+          "title_ko": "대전 분양 아파트 11곳 살펴보니…같은 '역세권'이라도 출근길은 달랐다",
+          "summary": "대전에서 분양 중인 아파트 11곳을 분석한 결과, 똑같이 '역세권'을 내세워도 실제 출퇴근 소요 시간과 편의성은 단지별로 크게 차이가 났습니다.",
+          "why": "분양 광고의 '역세권' 문구만 믿지 말고 실제 통근 동선을 확인해야 한다는 점을 일깨워 줍니다.",
+          "article": {
+            "source": "Google News 분양·청약",
+            "title": "대전 분양 아파트 11곳 살펴보니…같은 ‘역세권’에도 출근길은 달랐다 - 내외일보",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NWndBY2kxdTV0dFFUVkNKN1lndFpSdTJNdGVlVDdjT3FlSTNjMmExTVNXNzFoZmdCOEMtdkZqYlBIU3hoZ290eTFac0pnX2VDRjBheTVNRVNEOWxPN0hLRTROTWNoVE9aT1VHOTNKOA?oc=5",
+            "published": "2026-12-02T08:32:14.000Z",
+            "snippet": "대전 분양 아파트 11곳 살펴보니…같은 ‘역세권’에도 출근길은 달랐다 내외일보"
+          }
+        }
+      ]
+    },
+    {
+      "name": "동탄 소식",
+      "items": [
+        {
+          "index": 38,
+          "title_ko": "수도권 아파트값 평균 9억 첫 돌파…동탄 4.32% 올라 상승률 1위",
+          "summary": "수도권 아파트 평균 가격이 9억원을 처음 넘어선 가운데, 동탄 아파트값이 4.32% 올라 수도권 상승률 1위를 기록했습니다. 경기 남부 지역 아파트값 급등세를 동탄이 이끌고 있다는 분석입니다.",
+          "why": "동탄 매수를 고려한다면 단기 급등에 따른 추격 매수 부담과 향후 상승 여력을 함께 따져봐야 합니다.",
+          "article": {
+            "source": "Google News 동탄",
+            "title": "[그래픽] 수도권 아파트값 평균 9억 첫 돌파…동탄 4.32% 올라 상승률 1위 - 뉴시스",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qaTNwYTJONVJwaEtaZmdSSTE5MldLWnR4WnBzRVp1RzJZVlQzZF9fUmxNWHpYWXREcG5zeHlvYm4tYmN3TzdWekVIWUNscWxjbVAtWmlZbzFZUkh6YUlWbg?oc=5",
+            "published": "2026-12-02T05:11:47.000Z",
+            "snippet": "[그래픽] 수도권 아파트값 평균 9억 첫 돌파…동탄 4.32% 올라 상승률 1위 뉴시스"
+          }
+        },
+        {
+          "index": 42,
+          "title_ko": "화성시, 동탄호수공원~강남역 광역버스 노선 신설",
+          "summary": "화성시가 동탄호수공원에서 강남역을 잇는 광역버스 노선을 신설합니다. 전용기 의원에 따르면 동탄·영천동발 강남행 광역버스 노선이 신청 6개월 만에 확정됐습니다.",
+          "why": "동탄2신도시 남부 주민의 서울 출퇴근 여건이 개선돼 해당 지역 주거 선호도에 긍정적입니다.",
+          "article": {
+            "source": "Google News 동탄 트램",
+            "title": "화성시, 동탄호수공원~강남역 광역버스 노선 신설 - 기호일보",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2bWN5M0NmRFBiay14QmR4Tkp0ZlNZOHl0TFlWaU55RVozRmFjU1lqSmctOUVVMGpwQ09wektFLUNmZy1aQTRkYnVKdWZLRS1MU1RKYWZma1h2dndySHRTWFJNYUt1clBzTGxTcExkbw?oc=5",
+            "published": "2026-12-01T03:00:41.000Z",
+            "snippet": "화성시, 동탄호수공원~강남역 광역버스 노선 신설 기호일보"
+          }
+        },
+        {
+          "index": 39,
+          "title_ko": "아크메르 동탄 전용 95·99㎡ 무순위 청약(줍줍) 12월 7일 진행",
+          "summary": "아크메르 동탄 전용 95㎡·99㎡ 잔여 세대를 대상으로 한 무순위 청약(일명 '줍줍')이 12월 7일 진행됩니다.",
+          "why": "청약통장 없이 동탄 신축에 진입할 수 있는 기회지만, 자금 계획과 분양가 대비 시세를 꼼꼼히 확인해야 합니다.",
+          "article": {
+            "source": "Google News 동탄",
+            "title": "아크메르 동탄 95, 99 줍줍 (26. 12/7) - 홈두부",
+            "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE0yOElrOHphbUQtY0xuTWkwNlFWSlhXTDdLZUNiaXk0NHkydzlvbEQyRVdpZ3QyNlRraG1kcEc0LTY?oc=5",
+            "published": "2026-12-02T00:19:01.000Z",
+            "snippet": "아크메르 동탄 95, 99 줍줍 (26. 12/7) 홈두부"
+          }
+        },
+        {
+          "index": 41,
+          "title_ko": "병점복합타운 주복1블록 공공분양주택 청약(12월 7~10일)",
+          "summary": "동탄과 인접한 화성 병점복합타운 주상복합 1블록 공공분양주택 청약이 12월 7일부터 10일까지 진행됩니다.",
+          "why": "동탄 생활권과 가까운 공공분양 물량으로, 동탄 대비 부담을 낮춰 내 집 마련을 노리는 수요자에게 대안이 될 수 있습니다.",
+          "article": {
+            "source": "Google News 동탄 트램",
+            "title": "병점복합타운 주복1블록 공공분양주택 청약 (’26. 12/7~10) - 홈두부",
+            "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBCUmdFdlBzZHZqdUlVNHAzelk2TDJiMDJjVUFxY19OTEJCOU9qZVdiS0NmWUp0N2tSYlBYdVIyaFU?oc=5",
+            "published": "2026-12-01T07:09:31.000Z",
+            "snippet": "병점복합타운 주복1블록 공공분양주택 청약 (’26. 12/7~10) 홈두부"
+          }
+        }
+      ]
+    },
+    {
+      "name": "동탄 트램",
+      "items": [
+        {
+          "index": 40,
+          "title_ko": "화성시, 동탄 트램 감리 예산의 93%로 신화엔지니어링과 수의계약",
+          "summary": "화성시가 동탄 트램(동탄도시철도) 감리 용역을 예산의 93% 수준 금액으로 신화엔지니어링과 수의계약했습니다. 경쟁입찰이 아닌 수의계약 방식이라는 점에서 적정성 논란이 제기됐습니다.",
+          "why": "감리 계약 과정의 논란이 사업 일정이나 예산 집행에 영향을 줄 수 있어 개통 시기를 지켜봐야 합니다.",
+          "article": {
+            "source": "Google News 동탄 트램",
+            "title": "화성시, 동탄 트램 감리 예산 93%에 신화엔지니어링과 수의계약 - 한국신용신문",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00eDRzTEZfOFN5MDhFQnBaNXJpTGJ6QlZPVkxpS3F1NDZsdk9sYXFxbHYtMTNYc1NkMmp6UFBFTDZIajBkOThqZHBYSlQxZndEUmFlWW1MMzlHMjBpUW4yNVZxc2NpVEVqck5v?oc=5",
+            "published": "2026-12-01T07:21:00.000Z",
+            "snippet": "화성시, 동탄 트램 감리 예산 93%에 신화엔지니어링과 수의계약 한국신용신문"
+          }
+        },
+        {
+          "index": 43,
+          "title_ko": "[신도시 광역철도, 어긋난 궤도 ①] 10년 넘게 표류한 동탄트램…불어난 비용은 지자체 몫",
+          "summary": "동탄 트램 사업이 10년 넘게 지연되면서 사업비가 크게 불어났고, 그 부담이 화성시 등 지자체로 넘어가고 있다는 기획 기사입니다.",
+          "why": "트램 개통 지연은 동탄 내부 교통 편의와 역세권 기대감에 직결되는 만큼 사업 진행 상황을 주시할 필요가 있습니다.",
+          "article": {
+            "source": "Google News 동탄 트램",
+            "title": "[신도시 광역철도, 어긋난 궤도] ① 10년 넘게 표류한 동탄트램…불어난 청구서는 지자체 몫 - 경기신문",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SWGNuR2Q1SjNaRjJZaEo0OFYzWWdPQ3UtMFFtNkhYeTJjSnVTM3Y3QmF2X0p6NWpNLXB4aVFqTDUzRTEtb1ZsSUpMelZQNjd2SmNfXzNZb2JUQURHNHlHcnh3?oc=5",
+            "published": "2026-11-30T08:27:30.000Z",
+            "snippet": "[신도시 광역철도, 어긋난 궤도] ① 10년 넘게 표류한 동탄트램…불어난 청구서는 지자체 몫 경기신문"
+          }
+        }
+      ]
+    },
+    {
+      "name": "GTX-C",
+      "items": [
+        {
+          "index": 23,
+          "title_ko": "권칠승 의원, 당정협의서 경기남부광역철도 5차 철도망계획 반영·GTX-C 연장 본선 동시 개통 촉구",
+          "summary": "권칠승 의원이 당정협의에서 경제성을 확보한 경기남부광역철도를 제5차 국가철도망 구축계획에 반영하고, GTX-C 연장 구간을 본선과 동시에 개통하도록 추진해 달라고 촉구했습니다.",
+          "why": "GTX-C 연장 구간 개통 시기는 화성 등 경기 남부의 서울 접근성과 집값 기대감에 직접 영향을 줍니다.",
+          "article": {
+            "source": "Google News GTX-C",
+            "title": "권칠승 의원, 당정협의서 경기남부광역철도의 제5차 국가철도망계획 반영과 GTX-C 연장 본선 동시개통 추진 촉구 - 저널25방송",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfeUZuZW9Cd1p6UjZKSHV2QThGc2dCaGlqX0RfSzdUcmpnS1l5Z1VQMlFFTUxjYldheWQ3XzRHQzYxeTQwVEZTcUxfdG1kLWlMWFZHbV8xRzRqMkpBT0dpWnBqS0g4STExWUlwSw?oc=5",
+            "published": "2026-12-02T08:23:51.000Z",
+            "snippet": "권칠승 의원, 당정협의서 경기남부광역철도의 제5차 국가철도망계획 반영과 GTX-C 연장 본선 동시개통 추진 촉구 저널25방송"
+          }
+        },
+        {
+          "index": 8,
+          "title_ko": "홍성군의회, GTX-C 홍성 연장·서해선 연결 촉구",
+          "summary": "충남 홍성군의회가 GTX-C 노선의 홍성 연장과 서해선 연결 등 서해안 철도망 확충을 정부에 촉구했습니다.",
+          "why": "GTX-C 남부 연장 요구가 잇따르고 있어 노선 확정 과정과 사업 일정 변동 여부를 살펴볼 필요가 있습니다.",
+          "article": {
+            "source": "Google News GTX-C",
+            "title": "홍성군의회, 서해선·GTX-C 홍성 연장 촉구 - 충청탑뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wN21oWEw0Z2k2QU9zNVA5NWxmbUtpOFF0ay1BRnNNcjNVYVhSVVRwSDJHbVVyaWZmV3ZFbEg5dkpPQVRhdmhPUS1lc2xzc19Db0V6ZGl0bWVON1ltYnB0ZzVSRzQ?oc=5",
+            "published": "2026-12-02T10:24:12.000Z",
+            "snippet": "홍성군의회, 서해선·GTX-C 홍성 연장 촉구 충청탑뉴스"
+          }
+        }
+      ]
+    }
+  ]
+}
