@@ -1,0 +1,357 @@
+{
+  "overview": "한국부동산원 12월 첫째 주 통계에서 서울 아파트값이 0.01% 내리며 95주 만에 하락으로 돌아섰고, 송파(-0.57%)·강남(-0.35%) 등 강남권과 마용성이 함께 약세를 보였습니다. 반면 강북 14개구는 오름세를 이어갔고, 경기 상승에 힘입어 수도권은 0.08%, 전국은 0.03% 올랐습니다. 전셋값은 전국 0.07% 오르며 매매와 달리 강세를 이어가 내년 전세 만기를 앞둔 세입자들의 불안이 커지고 있습니다. 동탄에서는 '동탄 아크메르' 553가구 무순위 접수(7일)와 동탄역 헤리움 센트럴 잔여 세대 공급 소식이 있었고, 동탄트램은 경기도비 지원 근거가 사라진 문제가 불거졌습니다.",
+  "categories": [
+    {
+      "name": "시장·시세",
+      "items": [
+        {
+          "index": 29,
+          "title_ko": "서울 아파트값 95주 만에 하락 전환…강남 11개구 0.12% 하락, 강북 14개구 0.12% 상승",
+          "summary": "한국부동산원 주간 통계에서 서울 아파트값이 0.01% 내려 95주 만에 하락했습니다. 송파(-0.57%)·강남(-0.35%) 등 강남 11개구는 평균 0.12% 떨어진 반면 강북 14개구는 0.12% 올라 지역별 온도차가 뚜렷합니다.",
+          "why": "서울 상승장을 이끌던 강남권부터 꺾이기 시작해 매수 시점을 고민하는 실수요자에게 중요한 신호입니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "서울 아파트값 95주만에 꺾였다…강남 11개구 0.12% 내릴 때 강북은 0.12% 올라 - 뉴스웍스",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByY0pEck93WHBYZGNUN1lEa2FzMmdJdXRoeHNFVi1fRjlXbTNMSEhpTDg1OS1XY1QtUWhBV3owM0VyN0xBU3dWRDFVMmJQcEFMMm9YUkYxdk5yR2docWEwOFJ6MGItZnE3UC1sQUpYTdIBc0FVX3lxTFBTb05tS3JTNTNhV2RYTk5GUXdBX19SekQzWFRWeWxvTGhsajBzeVFDc0YyVWlSSFhUaEQzZ1NwZnRIamY5RjQ1dnhZUTc4MzRzVVJJZTBweDJsbjZiWDRCZEhlbTdjUDdYUjBvQW5oWlJJbVk?oc=5",
+            "published": "2026-12-03T09:17:24.000Z",
+            "snippet": "서울 아파트값 95주만에 꺾였다…강남 11개구 0.12% 내릴 때 강북은 0.12% 올라 뉴스웍스"
+          }
+        },
+        {
+          "index": 17,
+          "title_ko": "전국 아파트 매매 0.03%·전세 0.07% 상승…서울 매매만 하락",
+          "summary": "전국 아파트 매매가격은 0.03%, 전셋값은 0.07% 올랐습니다. 서울은 하락했지만 경기 지역 상승에 힘입어 수도권은 0.08% 올랐습니다.",
+          "why": "서울과 경기의 흐름이 엇갈리고 있어 수도권 외곽 실수요자는 지역별 흐름을 따로 봐야 합니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "한국부동산원, 전국 아파트 매매 0.03%·전세 0.07% 상승…서울 매매는 하락 - 국제뉴스",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBek1Cd1hvY0Z0NUViNFdYR0hUVmlTejhiQlRtcFlmeVB3SjNXcnRKbFlsQWNOVGoxNjk2cVY3SklIMEV3TW1yTWRINk81RU1rZ3ZyZ3RtaGh1UTVHckNrb2pRLTRqSEN5QUMyZkxB?oc=5",
+            "published": "2026-12-03T11:16:14.000Z",
+            "snippet": "한국부동산원, 전국 아파트 매매 0.03%·전세 0.07% 상승…서울 매매는 하락 국제뉴스"
+          }
+        },
+        {
+          "index": 5,
+          "title_ko": "서울 아파트 매수심리 1년 9개월 만에 50선 아래로",
+          "summary": "서울 아파트 상승세가 꺾이면서 매수심리 지수가 1년 9개월 만에 50 아래로 떨어졌습니다. 사려는 사람보다 팔려는 사람이 훨씬 많은 상황이라는 뜻입니다.",
+          "why": "매수심리 위축은 앞으로 거래량과 가격 흐름을 가늠하는 선행 지표입니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "서울 아파트값 상승세 둔화 … 매수심리 1년 9개월 만에 50선 밑으로 - 워크투데이",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xdHJOZWRsdE16S1EwV2hja200Z1RrOHZQYXE2UmV6WmtjTUZxcngwMXcwZGt3OE5Lb3BHNmtjM0FuZlQ0clg0X2tQOXE3MjRXczlFSXJpaFZySk9WZVJNVTZWSzBrWUc4Ukc5aA?oc=5",
+            "published": "2026-12-03T15:49:44.000Z",
+            "snippet": "서울 아파트값 상승세 둔화 … 매수심리 1년 9개월 만에 50선 밑으로 워크투데이"
+          }
+        },
+        {
+          "index": 6,
+          "title_ko": "서울 아파트값 상승세 멈췄지만 본격 하락장 여부는 미지수",
+          "summary": "강남·마용성의 동반 하락으로 서울 집값 상승 공식이 흔들리고 있지만, 강북 상승세가 남아 있어 본격적인 하락장으로 이어질지는 지켜봐야 한다는 분석입니다. 성동구는 4주째 하락했습니다.",
+          "why": "단기 하락만 보고 성급하게 판단하기보다 추세 전환 여부를 확인할 필요가 있습니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "서울 아파트값 1년9개월 만에 상승세 멈춰…본격 하락장은 미지수 - 한겨레",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rWmZhS3lhRlFjLWkwWGhVN3FVMDlJRzdBYXFTeDN2c2FNU2hsZHN3alJWWnAtQVZLMWR0Q2RiZmdJb0lEY1lkZFpIQmZjbFNNVk9GemI5djZKN0dxZHljdlRrenVOTjlf?oc=5",
+            "published": "2026-12-03T14:44:00.000Z",
+            "snippet": "서울 아파트값 1년9개월 만에 상승세 멈춰…본격 하락장은 미지수 한겨레"
+          }
+        },
+        {
+          "index": 32,
+          "title_ko": "국토연구원 \"부동산원 주간 집값 통계, 시장 왜곡 키운다\"",
+          "summary": "국토연구원이 한국부동산원의 주간 집값 통계가 시장 심리를 자극해 왜곡을 키울 수 있다고 지적했습니다. 통계 발표 주기 개편 논의로 이어질 수 있는 사안입니다.",
+          "why": "매주 나오는 등락률에 휘둘리지 말고 중장기 흐름을 봐야 한다는 점을 시사합니다.",
+          "article": {
+            "source": "Google News 부동산 시장",
+            "title": "국토연구원 “매주 발표하는 부동산원 집값 통계, 시장 왜곡 키운다” - Chosunbiz",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNakhialg5MmNnb0EycVY1dUdpX0VudGtOeVF6Z1BSdkRXdzR3RG5fVHFmbnJyanNCTER1MGJXOXAxWlhLMThPTU0yOThLeEhVbEIxUkVWTXNaSjRhcmxkUmVneFBFbGRhRHUyTUxBd3J2RVlkS3ZNYi1IV3hRYm5HVjhUdW5DNW5WMjNPUldOcFhONEJOa0hTUtIBrAFBVV95cUxPOFVfaVZoNUFnYmRrUU1OTVF3bnFyd0o5OHFhWUpFLTJrMjlYMXNlbjN2SWRadWdhZE5lekRBT1ZGQUJGZzJIWlZkR21YVGZrSmFoQTRsQkFhMVQwZU9IMURqRlUwX0c2bjBnUWRTSDBiRzBqcEhPTlpmaE9Ld2NYTVcyUm9kRDJzY2xyOUFEdWpkTy1lR3R0c29fZnlJVDNWYlB3aE5lcF9FX0NG?oc=5",
+            "published": "2026-12-03T09:07:00.000Z",
+            "snippet": "국토연구원 “매주 발표하는 부동산원 집값 통계, 시장 왜곡 키운다” Chosunbiz"
+          }
+        }
+      ]
+    },
+    {
+      "name": "전세·임대차",
+      "items": [
+        {
+          "index": 25,
+          "title_ko": "\"내년 전세 만기인데 갈 곳 없다\"…다가오는 전세대란, 대책은 없나",
+          "summary": "매매 시장이 주춤한 사이 전셋값은 계속 오르고 매물이 부족해 내년 전세 만기를 앞둔 세입자들의 불안이 커지고 있습니다. 강남권에서도 매매는 멈칫하는 반면 전세는 가파르게 오르는 양상입니다.",
+          "why": "내년 이사 계획이 있는 세입자라면 미리 재계약이나 대체 주거지를 준비해야 합니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "\"내년 전세 만기인데 갈 곳 없다\"…임박한 전세대란에 대책 없나 - 이데일리",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT3BxV0pPNHRRNGxvalZMUU1iSFUyZ3NoVjNMODE2VjF6dmZjak5SaVlIbEppTzN2cklKSGppcENsaXhTb2pjRlFjRWtNMVp2SXZRS0d1TWN4WGRNWWNvcFpna2hEYnhfaFJOX2NMb21VUnlHM3U1empmMDhxYXAxQw?oc=5",
+            "published": "2026-12-03T09:43:42.000Z",
+            "snippet": "\"내년 전세 만기인데 갈 곳 없다\"…임박한 전세대란에 대책 없나 이데일리"
+          }
+        },
+        {
+          "index": 30,
+          "title_ko": "서울 아파트 전세 절반이 재계약…만료 앞둔 세입자가 챙겨야 할 '5% 상한'",
+          "summary": "서울 아파트 전세 계약의 절반가량이 재계약으로 이뤄지고 있습니다. 계약갱신청구권을 쓰면 보증금 인상률을 5% 이내로 제한할 수 있어 만료를 앞둔 세입자가 꼭 확인해야 합니다.",
+          "why": "전셋값 급등기에 갱신청구권은 세입자의 주거비 부담을 크게 줄여주는 수단입니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "서울 아파트 전세 절반이 ‘재계약’…만료 앞둔 세입자가 꼭 챙겨야 할 5% 방패 - 시크릿 서울",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15OW01RHM2UU1qSUY5NU4tcnhLMk5xV2l5NkI1N2lXLWdvTF9BWkktTzZTaTRWUm1kcWF6LWIzWnRCVDNqQzI4SDdJWFk5RXk3cmVteVVsRW03MndFamVrUUZmMUEyS0k?oc=5",
+            "published": "2026-12-03T09:09:29.000Z",
+            "snippet": "서울 아파트 전세 절반이 ‘재계약’…만료 앞둔 세입자가 꼭 챙겨야 할 5% 방패 시크릿 서울"
+          }
+        }
+      ]
+    },
+    {
+      "name": "분양·청약",
+      "items": [
+        {
+          "index": 2,
+          "title_ko": "3기 신도시 분양 성적 엇갈려…부천대장 129대 1, 인천계양은 미달",
+          "summary": "3기 신도시 청약에서 부천대장은 129대 1의 높은 경쟁률을 기록한 반면 인천계양은 미달이 났습니다. 입지·교통·분양가에 따라 수요가 크게 갈리고 있습니다.",
+          "why": "같은 3기 신도시라도 입지에 따라 성적이 달라 청약 전략을 세울 때 단지별 분석이 필요합니다.",
+          "article": {
+            "source": "Google News 분양·청약",
+            "title": "3기 신도시 분양 성적 왜 갈렸나? 부천대장 129대 1·인천계양 청약 미달 이유 확인하세요 > 뉴스 - 진해신문",
+            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NZHQ4a0dtZWtFYlFldVFRMUhQY09sWi1HSUsyWDNCNlY3UmVBTGFPaktibGFQM1BYMHp0clYtM1B0U3VpeG44UmlLOFNLWjZCd2haaGxuRGNWX0NJN3luSElEc1FtWE1lS2ZyUmVROWVqTWtCbUdYT2lSZUI?oc=5",
+            "published": "2026-12-03T17:50:00.000Z",
+            "snippet": "3기 신도시 분양 성적 왜 갈렸나? 부천대장 129대 1·인천계양 청약 미달 이유 확인하세요 > 뉴스 진해신문"
+          }
+        },
+        {
+          "index": 24,
+          "title_ko": "세종 스마트시티 국가시범도시 첫 분양…2,316가구 공급",
+          "summary": "세종 스마트시티 국가시범도시에서 첫 분양으로 2,316가구 규모가 공급됩니다. 국가 시범사업으로 조성되는 도시의 첫 주거 공급입니다.",
+          "why": "세종 지역 청약을 노리는 수요자에게 대규모 공급 기회입니다.",
+          "article": {
+            "source": "Google News 분양·청약",
+            "title": "세종 스마트시티 국가시범도시 첫 분양…‘엘 수자인’ 2,316가구 규모 공급 - 행정수도뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fSjZWWGdWN0RHc1ZpYVgxdnBlYUJTY3pBRERyRlNIVjBfYU9KTlZQZWQ5N0hobF9oNU9GbkxJSzBwVTFHYjZhOGI4UF90TEF6YkNsYU83WElwOW80TFA4TEgxT0xWQQ?oc=5",
+            "published": "2026-12-03T09:55:09.000Z",
+            "snippet": "세종 스마트시티 국가시범도시 첫 분양…‘엘 수자인’ 2,316가구 규모 공급 행정수도뉴스"
+          }
+        },
+        {
+          "index": 44,
+          "title_ko": "화성 병점복합타운 주복1블록 공공분양 청약(12월 7~10일)",
+          "summary": "화성시 병점복합타운 주상복합 1블록 공공분양주택 청약이 12월 7일부터 10일까지 진행됩니다. 동탄과 인접한 병점 생활권의 공공분양 물량입니다.",
+          "why": "동탄 인근에서 공공분양으로 내 집 마련을 노리는 무주택자에게 참고할 만한 일정입니다.",
+          "article": {
+            "source": "Google News 동탄 트램",
+            "title": "병점복합타운 주복1블록 공공분양주택 청약 (’26. 12/7~10) - 홈두부",
+            "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBCUmdFdlBzZHZqdUlVNHAzelk2TDJiMDJjVUFxY19OTEJCOU9qZVdiS0NmWUp0N2tSYlBYdVIyaFU?oc=5",
+            "published": "2026-12-01T07:09:31.000Z",
+            "snippet": "병점복합타운 주복1블록 공공분양주택 청약 (’26. 12/7~10) 홈두부"
+          }
+        },
+        {
+          "index": 10,
+          "title_ko": "경북 북부권 아파트 분양 잇따라…1,930가구 공급",
+          "summary": "경북 북부권에서 아파트 분양이 잇따르며 모두 1,930가구가 공급됩니다.",
+          "why": "지방 공급 확대가 해당 지역 시세와 미분양 흐름에 영향을 줄 수 있습니다.",
+          "article": {
+            "source": "Google News 분양·청약",
+            "title": "경북 북부권 아파트 분양 잇따라.. 1,930가구 공급 - 안동MBC",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00SmFnQ1pRTlMtUjc2em8tVWJ1WWV5bHNDeHlJMFJPVkJUNDZoVVVVWmpkZUV0UXlMWmhoYjg2cVZFVW5Ca0tuc2E3OEFxNzhHZ1NQSE5rSERHamhSdlc4djJpMFRSV0hI?oc=5",
+            "published": "2026-12-03T12:49:28.000Z",
+            "snippet": "경북 북부권 아파트 분양 잇따라.. 1,930가구 공급 안동MBC"
+          }
+        }
+      ]
+    },
+    {
+      "name": "금융·대출",
+      "items": [
+        {
+          "index": 1,
+          "title_ko": "3기 신도시 분양가 5억원, 주담대 2억·3억·3억5천만원별 필요 자기자금은?",
+          "summary": "3기 신도시 분양가 5억원을 기준으로 주택담보대출 규모(2억·3억·3억5천만원)에 따라 필요한 자기자금을 계산한 내용입니다. 대출 한도에 따라 준비해야 할 현금 규모가 크게 달라집니다.",
+          "why": "청약 당첨 전에 자금 조달 계획을 세워야 계약 포기 같은 위험을 피할 수 있습니다.",
+          "article": {
+            "source": "Google News 분양·청약",
+            "title": "3기 신도시 분양가 5억원, 주택담보대출 2억·3억·3억5000만원과 필요 자기자금 계산하세요 > 뉴스 - 진해신문",
+            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBKd3BTb2Q1VDhYRFExcU8xTXlOUkZKLTNlTzhTUlRLNTdlSVhMTENteXdYMXdiVWliRUNLUGNNbXhqWEZhbFN6cHc0OG41ak5VdUNNeHN6N3VNNHh4LUU3X3NFZ2wtQkNpX2RoYVlRUDdwVW52eUdWd0dLVk8?oc=5",
+            "published": "2026-12-03T17:59:00.000Z",
+            "snippet": "3기 신도시 분양가 5억원, 주택담보대출 2억·3억·3억5000만원과 필요 자기자금 계산하세요 > 뉴스 진해신문"
+          }
+        },
+        {
+          "index": 0,
+          "title_ko": "\"집 사자니 돈 부족, 전세 살자니 이자 부담\"…전문가들이 본 내 집 마련 조건",
+          "summary": "매매 자금은 부족하고 전세는 대출 이자 부담이 큰 상황에서 전문가들이 내 집 마련을 위한 조건과 판단 기준을 제시했습니다.",
+          "why": "매매와 전세 사이에서 고민하는 실수요자가 판단 기준을 세우는 데 도움이 됩니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "\"집 사자니 돈 부족, 전세 살자니 이자가...\" 전문가들이 본 '내집마련' 조건 - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rVVk5Q1JjZ3Z5RkpRZUdURmpWSHpVN01YajJsQXU4OG51Yy16dXU2WXVUVjNMU0FyYndBVURqa2d6OTRENGVHT2xxcDVpUjBPbk45aHh6N2szSEJxdWVtbmEyODk5ZWNtdXfSAW9BVV95cUxOOFgwX052MHk3WTBnOWY0SE1zVjFFcGlHMTFZVHR3MjZMZDh2ekZUdkJudjlfb1luUU51MDN5MFdvSGFTWFBCUUR0UFU2cmVLRERkUkl0S0NCQm1ZUkkwUmFWWEFiSnZHc3FHTVU0c1E?oc=5",
+            "published": "2026-12-03T17:59:54.000Z",
+            "snippet": "\"집 사자니 돈 부족, 전세 살자니 이자가...\" 전문가들이 본 '내집마련' 조건 머니투데이"
+          }
+        }
+      ]
+    },
+    {
+      "name": "지역 동향",
+      "items": [
+        {
+          "index": 28,
+          "title_ko": "대구 아파트 매매가 다시 하락…전세 상승폭은 0.06%로 확대",
+          "summary": "대구 아파트 매매가격이 다시 하락세로 돌아선 반면 전셋값 상승폭은 0.06%로 커졌습니다.",
+          "why": "지방 대표 공급 과잉 지역의 회복세가 아직 불안정하다는 신호입니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "대구 아파트 매매 다시 하락…전세 상승폭 0.06%로 확대 - SK브로드밴드 회사소개",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRT2NJQ2gza2kyZWFmZFBRRUZxYmFQNWFXTXBCU2lHcFFhMWlhcXcwci01MDdfUVQ2S0tsc0doVUFuUDNKMnloeTByQmFWWlFYdjFlbmx4M0c0c3MzZlFHTFlFTHlqb05kV25qZlNlWW0?oc=5",
+            "published": "2026-12-03T09:19:18.000Z",
+            "snippet": "대구 아파트 매매 다시 하락…전세 상승폭 0.06%로 확대 SK브로드밴드 회사소개"
+          }
+        },
+        {
+          "index": 31,
+          "title_ko": "20년 기다린 중학교 부지에 아파트 추진…부산 주민 반발",
+          "summary": "부산에서 20년간 중학교 설립을 기다려온 부지에 아파트 건립이 추진되면서 인근 주민들이 반발하고 있습니다.",
+          "why": "학교 부지 변경은 주변 단지의 학군과 거주 가치에 직접 영향을 줍니다.",
+          "article": {
+            "source": "Google News 분양·청약",
+            "title": "20년 기다린 중학교 부지에 아파트 추진… 일대 주민 반발 - 부산일보",
+            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE04M2xuVHpHVVVtNzhrVklXVGhVMzhqX3F1LXV1SThFbkpfUmNDZERac3hwM2NEZkxUazNKa3laYU9wVjZfbVg1MGZTSW5tNkdVT1V5U3hlS1JibnRENEswcEJZdFZmeTZRVzFyV0RjTUFBOFdZY2ZZ?oc=5",
+            "published": "2026-12-03T09:08:59.000Z",
+            "snippet": "20년 기다린 중학교 부지에 아파트 추진… 일대 주민 반발 부산일보"
+          }
+        }
+      ]
+    },
+    {
+      "name": "동탄 소식",
+      "items": [
+        {
+          "index": 19,
+          "title_ko": "동탄 아크메르 95·99블록 553가구, 7일 무순위 접수",
+          "summary": "동탄 아크메르 95·99블록 553가구에 대한 무순위 청약 접수가 12월 7일 진행됩니다.",
+          "why": "청약통장 조건 없이 동탄 신축에 도전할 수 있는 기회입니다.",
+          "article": {
+            "source": "Google News 동탄",
+            "title": "동탄 아크메르 95·99, 553가구 7일 무순위 접수 - 비건뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1SVd4eE5uWkJhMndUZlF0cXhiaW1odWhDQ3M5ZElyYVBkbE5idFg0aEFPWlZQNVdrX0J3OHNIWEtaRWFubURjdjdfUlRKenlnRzF5RE9RSVk0cnpXc2lrOThCNWt5Zw?oc=5",
+            "published": "2026-12-03T10:41:14.000Z",
+            "snippet": "동탄 아크메르 95·99, 553가구 7일 무순위 접수 비건뉴스"
+          }
+        },
+        {
+          "index": 41,
+          "title_ko": "'동탄역 헤리움 센트럴' 준공 후 잔여 세대 공급…청약통장 없이 계약·즉시 입주",
+          "summary": "준공을 마친 동탄역 헤리움 센트럴이 잔여 세대를 공급합니다. 청약통장 없이 계약할 수 있고 바로 입주가 가능합니다.",
+          "why": "동탄역 인근 즉시 입주 물량이라 전세 만기 등으로 빠른 이사가 필요한 수요자에게 선택지가 됩니다.",
+          "article": {
+            "source": "Google News 동탄 트램",
+            "title": "‘동탄역 헤리움 센트럴’ 준공 후 잔여 세대 공급, 청약통장 없이 계약하고 즉시 입주 - 경상일보",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42MFBScjhvN3lKUTZ3dkZIOEJOLUtIRTFvQ3NLU0JWODhwdlRzV0o5RnVVTGFubVE3VEdXSDFMdEZaaTd4Y1lnUW1xb1VTcmEzLUNrN3NKQzcwWk85MTcyQW1RZDZodHh0cVFWWA?oc=5",
+            "published": "2026-12-03T00:00:00.000Z",
+            "snippet": "‘동탄역 헤리움 센트럴’ 준공 후 잔여 세대 공급, 청약통장 없이 계약하고 즉시 입주 경상일보"
+          }
+        },
+        {
+          "index": 39,
+          "title_ko": "동탄 밤길 함께 걸은 민·관·경…주민 목소리로 치안 사각지대 점검",
+          "summary": "주민과 지자체, 경찰이 함께 동탄 밤길을 순찰하며 주민 의견을 바탕으로 치안 사각지대를 찾아냈습니다.",
+          "why": "생활 치안은 신도시 거주 만족도와 주거 선호도에 영향을 주는 요소입니다.",
+          "article": {
+            "source": "Google News 동탄",
+            "title": "'동탄 밤길' 누빈 민·관·경…주민 목소리로 '치안 사각지대' 밝혔다 - 뉴스1",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qTTZ5X2hTUTNrVFpMcVhtdTU5UHBQNVhhRHlodE9sMWdnNGMwU01SZ0ZncThiRFRGbDZBTTVTUnhrZ2ZOQlo2NmpXOVQ2VWZDSXpUWjNR?oc=5",
+            "published": "2026-12-03T06:17:00.000Z",
+            "snippet": "'동탄 밤길' 누빈 민·관·경…주민 목소리로 '치안 사각지대' 밝혔다 뉴스1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "동탄 트램",
+      "items": [
+        {
+          "index": 34,
+          "title_ko": "[신도시 광역철도, 어긋난 궤도] 동탄트램, 사업 이관 후 사라진 도비 근거…도시철도 '제도 구멍'",
+          "summary": "동탄트램 사업이 이관되면서 경기도비 지원 근거가 사라진 문제가 드러났습니다. 도시철도 관련 제도의 허점이 원인으로 지적됩니다.",
+          "why": "재원 확보 문제는 트램 개통 일정과 직결돼 동탄 주민의 교통 여건에 영향을 줍니다.",
+          "article": {
+            "source": "Google News 동탄 트램",
+            "title": "[신도시 광역철도, 어긋난 궤도] 동탄트램, 사업 이관되자 사라진 도비 근거…도시철도 ‘제도 구멍’ - 경기신문",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rbUZCdjl1UWR0bVM0dWxHZWNfSkI3dXFtTGhRU0YydV9VbEJ1M01Rd1ZZYmpiLUNQREtqWmtLY3hFYkdBamt6bDZTdUpYMG1NUVE2RUM3VGpsVHBFRmk4UFB3?oc=5",
+            "published": "2026-12-03T08:18:03.000Z",
+            "snippet": "[신도시 광역철도, 어긋난 궤도] 동탄트램, 사업 이관되자 사라진 도비 근거…도시철도 ‘제도 구멍’ 경기신문"
+          }
+        },
+        {
+          "index": 36,
+          "title_ko": "[신도시 광역철도, 어긋난 궤도] ② 위례는 개발사 100% 부담, 다른 시군은 도비 매칭…동탄만 '도비 0원'",
+          "summary": "위례 트램은 개발사가 비용을 전액 부담하고 다른 시군은 도비를 매칭받는 반면, 동탄만 도비 지원이 전혀 없는 상황입니다.",
+          "why": "다른 지역과의 형평성 문제가 해소되지 않으면 화성시 재정 부담과 사업 지연이 우려됩니다.",
+          "article": {
+            "source": "Google News 동탄 트램",
+            "title": "[신도시 광역철도, 어긋난 궤도] ② 위례는 개발사가 100%, 타 시군은 도비 매칭…동탄만 ‘도비 0원’ - 경기신문",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GcjkxcU9mOFVzLWpUaFZJbkp6Sjk0RHdudlFFckNUSlVULXREdF8zTjVXckItWTZwQzhZQ1JJYXpkTmNiZjB2YmxSNk1CU2lLeGRkY0lqU2FWa3E3RnY4ZnhR?oc=5",
+            "published": "2026-12-03T07:15:24.000Z",
+            "snippet": "[신도시 광역철도, 어긋난 궤도] ② 위례는 개발사가 100%, 타 시군은 도비 매칭…동탄만 ‘도비 0원’ 경기신문"
+          }
+        },
+        {
+          "index": 43,
+          "title_ko": "화성시, 동탄 트램 감리 예산 93% 수준으로 신화엔지니어링과 수의계약",
+          "summary": "화성시가 동탄 트램 감리 용역을 예산의 93% 수준 금액으로 신화엔지니어링과 수의계약했습니다.",
+          "why": "감리 계약 체결은 사업 진행의 한 단계이지만 계약 방식의 투명성도 함께 지켜볼 필요가 있습니다.",
+          "article": {
+            "source": "Google News 동탄 트램",
+            "title": "화성시, 동탄 트램 감리 예산 93%에 신화엔지니어링과 수의계약 - 한국신용신문",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00eDRzTEZfOFN5MDhFQnBaNXJpTGJ6QlZPVkxpS3F1NDZsdk9sYXFxbHYtMTNYc1NkMmp6UFBFTDZIajBkOThqZHBYSlQxZndEUmFlWW1MMzlHMjBpUW4yNVZxc2NpVEVqck5v?oc=5",
+            "published": "2026-12-01T07:21:00.000Z",
+            "snippet": "화성시, 동탄 트램 감리 예산 93%에 신화엔지니어링과 수의계약 한국신용신문"
+          }
+        }
+      ]
+    },
+    {
+      "name": "GTX-C",
+      "items": [
+        {
+          "index": 38,
+          "title_ko": "의정부 핵심사업 국비 확보…GTX-C 716억원 반영",
+          "summary": "박지혜 의원이 의정부 지역 핵심사업 국비를 확보했으며, 이 가운데 GTX-C 관련 예산 716억원이 반영됐습니다.",
+          "why": "국비 반영은 GTX-C 사업 추진 속도와 개통 일정에 직결되는 사안입니다.",
+          "article": {
+            "source": "Google News GTX-C",
+            "title": "박지혜 의원, 의정부 핵심사업 국비 확보…GTX-C 716억원 반영 - 뉴스티앤티",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MRG5NbV9vSjBWcUQwcEZfTk8tbC1meWJCY0tYVjZRTUFkZC1uZ3hpWkZiVnh3ZENWam44allpeDMwRlhKNHJmbEN6c3lNeUFEMmFKQmVycTd6bDc0d19DNGRidERHM2lGM0E?oc=5",
+            "published": "2026-12-03T07:03:26.000Z",
+            "snippet": "박지혜 의원, 의정부 핵심사업 국비 확보…GTX-C 716억원 반영 뉴스티앤티"
+          }
+        },
+        {
+          "index": 33,
+          "title_ko": "시흥시민 숙원 GTX-C 오이도역 연장은 언제쯤?",
+          "summary": "시흥시민의 숙원인 GTX-C 오이도역 연장이 지자체 간 합의 문제로 지연되고 있으며, 경기도의회에서도 연장 실현을 위한 경기도의 역할을 강조했습니다. GTX-D·E·F가 경제성 문제라면 C노선 연장은 지자체 합의가 관건으로 꼽힙니다.",
+          "why": "연장 여부는 시흥·안산 일대 교통 여건과 주택 가치에 큰 영향을 줍니다.",
+          "article": {
+            "source": "Google News GTX-C",
+            "title": "시흥시민 숙원사업인 `GTX-C 노선` 오이도역 연장은 언제쯤? - 일간경인",
+            "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1UVXk0cmhjb0ZacHVzMHVoaFp3NjJvcFJjcHd1WWtIWDlISDBOQkVBU1pCZjE2aTBtaEExXzZ5ZkhZcm1D?oc=5",
+            "published": "2026-12-03T08:31:00.000Z",
+            "snippet": "시흥시민 숙원사업인 `GTX-C 노선` 오이도역 연장은 언제쯤? 일간경인"
+          }
+        },
+        {
+          "index": 37,
+          "title_ko": "양주시, 'GTX-C 양주역 정차 사전타당성 조사' 최종보고회 개최",
+          "summary": "양주시가 GTX-C 노선의 양주역 정차를 위한 사전타당성 조사 용역 최종보고회를 열었습니다.",
+          "why": "추가 정차역 확정 여부가 양주 지역 교통 개선과 집값 기대감에 영향을 줍니다.",
+          "article": {
+            "source": "Google News GTX-C",
+            "title": "양주시, ‘GTX-C노선 양주역 정차 사전타당성 조사 용역’ 최종보고회 개최 - 뉴스21 통신",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MdElzcWRTb1dTUlZtYVlQQjFmNUw4VGxLOFhLSnJGNF9BRlRhY3hjZkh3SjVFVzNpY2JhTFhvTy1rT3FuU2d1aGxQM2VIME5QMlFxb0dn?oc=5",
+            "published": "2026-12-03T07:05:54.000Z",
+            "snippet": "양주시, ‘GTX-C노선 양주역 정차 사전타당성 조사 용역’ 최종보고회 개최 뉴스21 통신"
+          }
+        }
+      ]
+    }
+  ]
+}
