@@ -1021,5 +1021,28 @@
     "mailTo": "upsan77@gmail.com",
     "mailSentAt": "2026-12-02T15:36:18.960Z",
     "finishedAt": "2026-12-02T15:36:18.960Z"
+  },
+  {
+    "id": "20261203200926",
+    "agent": "sapmm-jobs",
+    "startedAt": "2026-12-03T20:09:26.614Z",
+    "date": "2026-12-04",
+    "source": "github",
+    "mode": "send",
+    "status": "success",
+    "log": "run-20261203200926.log",
+    "base": "2026-12-04_20261203200926",
+    "fetched": 339,
+    "selected": 120,
+    "usedHours": 336,
+    "feedErrors": [
+      "LinkedIn: HTTP 429"
+    ],
+    "picked": 10,
+    "html": "2026-12-04_20261203200926.html",
+    "mailId": "<2038bd09-e4ac-d75c-0c91-9c1f40cde1c6@gmail.com>",
+    "mailTo": "upsan77@gmail.com",
+    "mailSentAt": "2026-12-03T20:10:21.535Z",
+    "finishedAt": "2026-12-03T20:10:21.535Z"
   }
 ]

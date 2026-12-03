@@ -1,0 +1,226 @@
+{
+  "overview": "오늘 새로 올라온 SAP MM 관련 공고는 1건입니다. 조인아이티의 SAP ERP 통합 운영·유지보수(SD/MM) 포지션으로, 역삼역 근무에 경력 3년 이상을 요구합니다. 계속 모집 중인 공고는 현대오토에버(SD·MM·PM 운영), 효성ITX(해외법인 확산 MM), 제이투이(MM 운영) 등 운영(SM) 중심이며, 요구 경력은 3~7년 이상 중급 이상이 주류입니다. 동국 계열사 쪽에서는 동국씨엠이 자회사 아주스틸에 279억원 채무보증을 결정했고, 동국제강은 데이터센터용 H형강 호조와 2027년 조직개편 소식이 있었습니다.",
+  "categories": [
+    {
+      "name": "운영(SM)·유지보수",
+      "items": [
+        {
+          "index": 1,
+          "title_ko": "조인아이티 · SAP ERP 통합 운영·유지보수(SD/MM)",
+          "summary": "SAP ERP 통합 운영·유지보수 포지션으로 SD 또는 MM 모듈 담당자를 모집합니다. 근무지는 서울 강남구 역삼역 인근이고, 경력 3년 이상(초급~중초급)을 대상으로 합니다. 공고 제목상 투입은 즉시이며 기간은 2027년 12월까지입니다.",
+          "why": "경력 3년↑ 초·중급 MM 운영 인력이 지원 가능하고 즉시 투입 조건이지만, 사원 18명 규모의 소형 SI 업체라 고용형태와 세부 조건은 상세 공고 확인이 필요합니다.",
+          "article": {
+            "source": "잡코리아",
+            "title": "saperp.통합운영유지보수/즉시-27.12/초-중초/역삼역/모듈(sd/mm)/상세참조",
+            "company": "㈜조인아이티",
+            "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50481110",
+            "published": "2026-12-03T08:03:44.700Z",
+            "jkCompanyNo": "40917961",
+            "snippet": "회사: ㈜조인아이티 / 서울 강남구 / 솔루션·SI·CRM·ERP, 소프트웨어개발자 / 즉시 지원 / 경력3년↑ / 회사정보: 사원수 18명 / 매출액 18억 8천만원 (2023년) / 영업이익 190만원 (2023년)",
+            "companyInfo": {
+              "title": "㈜조인아이티",
+              "employees": "18명",
+              "revenue": "18억 8천만원 (2023년)",
+              "operatingProfit": "190만원 (2023년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/40917961"
+            },
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%E3%88%9C%EC%A1%B0%EC%9D%B8%EC%95%84%EC%9D%B4%ED%8B%B0"
+            },
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "계속 모집 중",
+      "items": [
+        {
+          "index": 54,
+          "title_ko": "현대오토에버 · SAP ERP 운영(SD, MM, PM)",
+          "summary": "현대차·기아 본사와 해외법인의 생산자재 영역 개발·개선 요청에 대응하는 MM 운영 포지션입니다. 프로세스 설계, 글로벌 개발조직(GDC) 전달, 개발 결과 검수를 맡습니다. 근무지는 서울 강남구, 경력 3년 이상, 마감은 2026-12-28이며 잡코리아에도 같은 공고가 있습니다.",
+          "why": "경력 3년↑이면 지원할 수 있는 대기업 정규직 MM 운영 포지션이며 마감까지 여유가 있습니다.",
+          "article": {
+            "source": "리멤버",
+            "title": "SAP ERP 운영 (SD, MM, PM)",
+            "company": "현대오토에버(주)",
+            "link": "https://career.rememberapp.co.kr/job/posting/310292",
+            "published": "2026-12-01T15:00:00.000Z",
+            "snippet": "회사: 현대오토에버(주) / 경력: 3~년 / 지역: 서울특별시 강남구 / 마감: 2026-12-28 / [SD] - 그룹사 글로벌 법인 SAP 운영 (SD) : 법인 프로세스 개선사항 대응 및 설계 : SAP 개발 Spec 작성 : SAP 개발 사항 테스트 및 배포 [MM] - 현대차/기아 본사 및 해외법인의 생산자재 영역 개발/개선 사항 대응 - 프로세스 설계 및 개발조직(GDC; Global Development Center) 전달 - 개발내용 검수 및  / 회사정보: 사원수 6,444명 / 매출액 3조 2,500억원 (2025년) / 영업이익 2,155억 9천만원 (2025년)",
+            "companyInfo": {
+              "title": "현대오토에버㈜",
+              "employees": "6,444명",
+              "revenue": "3조 2,500억원 (2025년)",
+              "operatingProfit": "2,155억 9천만원 (2025년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/19481"
+            },
+            "jobHistory": {
+              "count": 8,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%ED%98%84%EB%8C%80%EC%98%A4%ED%86%A0%EC%97%90%EB%B2%84(%EC%A3%BC)"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 72,
+          "title_ko": "효성ITX · SAP ERP 해외법인 확산·고도화 모듈 컨설턴트(MM)",
+          "summary": "SAP ERP 해외법인 확산과 시스템 고도화를 추진할 MM 모듈 컨설턴트를 모집합니다. 근무지는 서울 영등포구, 경력 7년 이상이며 즉시 지원 가능합니다.",
+          "why": "경력 7년↑ 시니어 MM 컨설턴트 대상이고, 해외법인 확산(롤아웃) 경험이 있으면 유리한 대기업 포지션입니다.",
+          "article": {
+            "source": "잡코리아",
+            "title": "[효성ITX] SAP ERP 해외법인 확산, 시스템 고도화 추진 모듈 컨설턴트(MM)",
+            "company": "효성ITX㈜",
+            "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50454981",
+            "published": "2026-11-30T05:11:20.510Z",
+            "jkCompanyNo": "105217",
+            "snippet": "회사: 효성ITX㈜ / 믿고보는 대기업 / 서울 영등포구 / 솔루션·SI·CRM·ERP, 컨설턴트 / 즉시 지원 / 경력7년↑ / • / 회사정보: 사원수 7,563명 / 매출액 5,181억 2백만원 (2025년) / 영업이익 189억 5천만원 (2025년)",
+            "companyInfo": {
+              "title": "효성ITX㈜",
+              "employees": "7,563명",
+              "revenue": "5,181억 2백만원 (2025년)",
+              "operatingProfit": "189억 5천만원 (2025년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/105217"
+            },
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%ED%9A%A8%EC%84%B1ITX%E3%88%9C"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 43,
+          "title_ko": "제이투이 · SAP MM 모듈 운영(SM)",
+          "summary": "동대문역사문화공원역 인근에서 근무하는 SAP MM 모듈 운영(SM) 포지션입니다. 근무지는 서울 중구, 경력 6년 이상이며 즉시 지원 가능합니다.",
+          "why": "MM 단독 운영 포지션으로 경력 6년↑이 필요합니다.",
+          "article": {
+            "source": "잡코리아",
+            "title": "[SAP SM 동대문역사문화공원역] SAP MM모듈 운영 (2)",
+            "company": "㈜제이투이",
+            "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50469249",
+            "published": "2026-12-02T01:23:44.823Z",
+            "jkCompanyNo": "23226043",
+            "snippet": "회사: ㈜제이투이 / 서울 중구 / 솔루션·SI·CRM·ERP, 웹개발자 / 즉시 지원 / 경력6년↑ / 회사정보: 사원수 120명 / 매출액 97억 6천만원 (2025년) / 영업이익 1억 1,482만원 (2025년)",
+            "companyInfo": {
+              "title": "㈜제이투이",
+              "employees": "120명",
+              "revenue": "97억 6천만원 (2025년)",
+              "operatingProfit": "1억 1,482만원 (2025년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/23226043"
+            },
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%E3%88%9C%EC%A0%9C%EC%9D%B4%ED%88%AC%EC%9D%B4"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 76,
+          "title_ko": "로이컨설팅 · SAP 모듈 컨설턴트(전 모듈)",
+          "summary": "글로벌 컨설팅펌 대상으로 SAP 전 모듈 컨설턴트를 모집하는 서치펌 공고입니다. 근무지는 서울 강남구, 경력 4년 이상, 대졸 이상, 정규직이며 마감은 12/06(일)입니다.",
+          "why": "마감이 이틀 남아 MM 컨설턴트로 지원하려면 서둘러야 합니다.",
+          "article": {
+            "source": "사람인",
+            "title": "[SAP분야 리딩 글로벌 컨설팅펌] SAP 모듈 컨설턴트 [전모듈]",
+            "company": "로이컨설팅(주)",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55709102",
+            "published": "2026-11-30T00:00:00.000Z",
+            "snippet": "회사: 로이컨설팅(주) / 조건: 서울 강남구 경력4년↑ 대졸↑ 정규직 / 마감: ~ 12/06(일) / 분야: SAP , 서치펌",
+            "jobHistory": {
+              "count": 5,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EB%A1%9C%EC%9D%B4%EC%BB%A8%EC%84%A4%ED%8C%85(%EC%A3%BC)"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 79,
+          "title_ko": "닥터파인드 · 글로벌 패션사 SAP ERP 운영(SD·MM·PP·FI·CO) 주임·과장급",
+          "summary": "글로벌 패션기업의 SAP ERP 모듈별 운영 담당자(주임~과장급)를 모집하며 MM이 포함됩니다. 근무지는 서울 마포구, 경력 3~12년, 대졸 이상, 정규직이며 마감은 12/11(금)입니다.",
+          "why": "경력 3~12년 폭넓게 지원할 수 있는 정규직 인하우스 운영 포지션이며 마감이 다음 주입니다.",
+          "article": {
+            "source": "사람인",
+            "title": "SAP ERP 운영 모듈별(SD MM PP FI CO) 주임 과장급 글로벌 패션",
+            "company": "닥터파인드",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55708111",
+            "published": "2026-11-30T00:00:00.000Z",
+            "snippet": "회사: 닥터파인드 / 조건: 서울 마포구 경력 3~12년 대졸↑ 정규직 / 마감: ~ 12/11(금) / 분야: 의류무역 , 해외영업 , 무역거래 , 수출입 , 해외영업관리 외",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EB%8B%A5%ED%84%B0%ED%8C%8C%EC%9D%B8%EB%93%9C"
+            },
+            "isNew": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "동국제강·동국씨엠·동국시스템즈 소식",
+      "items": [
+        {
+          "index": 6,
+          "title_ko": "[동국제강] 데이터센터용 H형강 판매 호조로 수익성 개선 속도",
+          "summary": "동국제강의 데이터센터용 H형강 판매가 호조를 보이면서 수익성 개선이 빨라지고 있다는 보도입니다. 건설 경기 부진 속에서 데이터센터라는 새 수요처가 실적을 받치는 모습입니다.",
+          "why": "철근 부진 속 형강 부문의 실적 개선은 새로 취임한 장선익 사장 체제의 초기 성과 지표로 주목됩니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "동국제강, 데이터센터용 H형강 호조…수익성 개선 속도 - 서울경제TV",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pTWxKQ0o4ZjNKZjBHLTlha0tmSElIRmMzckxpeTk5d21QamJoUWZGdWxJbVdaR0xiLTdMNFQ4UnM0S3pYWW44aURtMnc5Q0JPOGxKeVRWZWg2NUxPVVR0ZHA1SFc?oc=5",
+            "published": "2026-12-03T05:11:53.000Z",
+            "snippet": "동국제강, 데이터센터용 H형강 호조…수익성 개선 속도 서울경제TV",
+            "isNew": true
+          }
+        },
+        {
+          "index": 38,
+          "title_ko": "[동국제강] 2027년 조직개편 내용 정리",
+          "summary": "동국제강이 2027년 조직개편을 단행했으며, 스틸데일리가 개편으로 달라진 점을 짚었습니다. 앞서 발표된 경영·생산부문 이원화 인사의 후속 조치입니다.",
+          "why": "경영진 교체에 이은 조직 재편으로, 구매·IT 등 지원 조직의 변화 여부를 지켜볼 만합니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "동국제강, 2027년 조직개편...무엇이 달라졌나 - 스틸데일리",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BWVJPTGotZnQ0Njh6bTNjcmt4ek42VDRva2pyNmVDb1RpTlIwSFZLcUMwRnpYb05KRUVnb3ZGNVA2eFJnOGVfLWdhUXpzeTBFNWNEVTdaN1hyVTJPd3F1TDRwQkdZcnlVYXBBc3JqeWpiOXhW0gF0QVVfeXFMT0FZUk9Mai1mdDQ2OHptM2Nya3h6TjZUNG9ranI2ZUNvVGlOUjBIVktxQzBGelhvTkpFRWdvdkY1UDZ4Umc4ZV8tZ2FRenN5MEU1Y0RVN1o3WHJVMk93cXVMNHBCR1lyeVVhcEFzcmp5amI5eFY?oc=5",
+            "published": "2026-12-02T20:06:22.000Z",
+            "snippet": "동국제강, 2027년 조직개편...무엇이 달라졌나 스틸데일리",
+            "isNew": true
+          }
+        },
+        {
+          "index": 71,
+          "title_ko": "[동국제강] 철강·정유·석화 오너 4세 경영 전면 등장, 새 성장 공식 찾을까",
+          "summary": "동국제강 장선익 사장 등 철강·정유·석화 업계 오너 4세들이 경영 전면에 나서고 있다는 업계 기획 기사입니다. 업황 침체 속에서 이들이 새 성장 전략을 내놓을 수 있을지 조명합니다.",
+          "why": "업계 전반의 세대교체 흐름 속에서 동국제강 4세 경영의 위상과 과제를 가늠할 수 있습니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "철강·정유·석화 오너 4세 경영 전면에···새 성장 공식 찾을까 - 시사저널e",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXOElMSl9Wa0tqOWlLb2Zab3pUWGNjejlHZGMzNGd3Z0xkc0ctMnl4SldySmxKX0hrXzd6SE91UEhrcDhWRUl3bzZoMFZBcVlHbkRUdWtDdllhcFJYQi1Vd21KancwQUp5MU4tNGpPUXQ2QdIBdkFVX3lxTE1JbExHWFlGOXFjZnV3ME1DMDB6NG1ZVlFhcGthMmUzQktCOG51Y0NZV3QwdzdhUUpQeTlWenFtS1lOX3ViZW9pUi1KbThGQ0l0TmRFbVRYQnRhWlNETzZBRjBxZHhuTWpzM3JmVVJkcXBNYjNRSUE?oc=5",
+            "published": "2026-11-30T07:02:06.000Z",
+            "snippet": "철강·정유·석화 오너 4세 경영 전면에···새 성장 공식 찾을까 시사저널e",
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "아주스틸 소식",
+      "items": [
+        {
+          "index": 2,
+          "title_ko": "[아주스틸] 동국씨엠, 자회사 아주스틸에 279억원 채무보증 결정",
+          "summary": "동국씨엠이 자회사 아주스틸에 279억1,320만원 규모의 채무보증을 결정했습니다. 보증 규모는 자기자본 대비 2.67% 수준이며, 여러 언론사가 같은 공시를 보도했습니다.",
+          "why": "모회사의 재무 지원이 이어지고 있다는 점에서 아주스틸의 자금 조달 상황과 그룹 내 통합 작업에 관심을 둘 만합니다.",
+          "article": {
+            "source": "Google News 동국씨엠",
+            "title": "동국씨엠, 자회사 아주스틸에 279억1320만원 채무보증 결정 - 디지털투데이",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GTUVZcXNXaUNlM29mQVBEcHJIYVJPLTFPZWVwS3hMeWNYdTNYa1YyQmViMC0yd3NxUUhMdXZMM2ZSc2d2Y0w1SGExU3BWRFllMUl1ekJ6NGFMQk9manBLb1pyU2xTclE5bHpaTXBWZU9PaUptRG11U2tzOA?oc=5",
+            "published": "2026-12-03T07:11:06.000Z",
+            "snippet": "동국씨엠, 자회사 아주스틸에 279억1320만원 채무보증 결정 디지털투데이",
+            "isNew": true
+          }
+        }
+      ]
+    }
+  ]
+}
