@@ -1,0 +1,181 @@
+{
+  "overview": "CES 2027 개막(2027년 1월 6일 예정)까지 약 한 달(D-33) 남았고, 올해로 60주년을 맞는 CES를 앞두고 기업들의 사전 공개 발표가 이어지고 있습니다. 오늘 소식의 핵심은 '피지컬 AI'로, LG전자의 두 발 휴머노이드 로봇 CLOiD, 현대모비스의 로봇 핵심 부품, SiMa.ai의 온디바이스 피지컬 AI 시연이 함께 주목받고 있습니다. 삼성전자는 개막 이틀 전인 1월 4일 '더 퍼스트 룩' 행사를 열어 AI TV와 가전·모바일 신제품을 미리 공개하며, 'TVi' 상표 출원으로 새 TV 라인업 이름도 드러났습니다. PC 분야에서는 인텔 코어 울트라 시리즈 4와 ASUS Z990 메인보드 등 차세대 플랫폼 출시가 CES에 맞춰 예고됐고, 국내 스타트업의 혁신상 수상 소식도 이어지고 있습니다.",
+  "categories": [
+    {
+      "name": "국내 기업 동향",
+      "items": [
+        {
+          "index": 38,
+          "title_ko": "삼성전자, CES 2027 앞두고 1월 4일 '더 퍼스트 룩' 개최…새 AI TV 기능 예고",
+          "summary": "삼성전자가 CES 2027 개막 이틀 전인 2027년 1월 4일 단독 행사 '더 퍼스트 룩'을 열고 AI 기반 TV·가전·모바일 신제품과 연결형 라이프스타일 비전을 공개합니다. 해외 매체들은 이번 행사에서 새 AI TV 기능이 소개되고, 갤럭시 신제품에 대한 단서도 나올 수 있다고 전망했습니다.",
+          "why": "삼성의 2027년 TV·가전 전략과 AI 기능 방향이 이 행사에서 처음 드러나는 만큼, 국내 가전 업계와 소비자의 새해 제품 선택에 기준이 될 전망입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Samsung sets January 4 showcase ahead of CES 2027, hints at new AI TV features - The Economic Times",
+            "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUWRaUDJqU24xMm9ld2lLOFhZLVotZjM1LXhwX0pzS3M5QUJoRG9pTzU0X2FWM3BIV0dVUG9rODN5cDdWMkNSVEowaTJuZ2xFZmlhN0pEVzh4ZkxOcEdHcGRFck9QYzZuc3pwX2VoSmVOVGVkdWZCbDNfbW5XYW5rZ2JjOVFnTGNHYUVoWXJPSmZpUFRaTnA1YTBNYmpNM2Faem9hS3pyaEtIei1EaklKR1MyWUR0dkZIbGE0d2pXN2R2bDZXV2Y4SU9PUzg0bzgzQnJFbHAtOEpOeWFyMUU2R2Zob9IB6AFBVV95cUxQZFo5eDduXzJtR3JLSjNKd0E1bmdkQnhFRzFKYXM4SUttUXZ2M3hVTjJMUlRBZG5LVHhnSjhEY0tsMjZtd1dPeWdsaDNGcld3bXpQVzdQOFctZkl0WjJWNGJWcXA3NGdmODVEejNLRkczZ3FEX3k0MnZncTRiN25BYnhyOUx6NVJpQzdHSmY1NXhlR2RMdDNRelBCN1M2MjVLSHozSGJvbVVNbmtZUS1qWFVOYVVYdWc0RXZ0RGtCRkt5M0plLUJJMndLRGlORVBzWWZ4cFZwOVRwd1RLLVFJZjN4aU5GNFhH?oc=5",
+            "published": "2026-12-03T10:48:23.000Z",
+            "snippet": "Samsung sets January 4 showcase ahead of CES 2027, hints at new AI TV features The Economic Times"
+          }
+        },
+        {
+          "index": 11,
+          "title_ko": "삼성, CES 2027 앞두고 'TVi Core·Pro·Ultra' 상표 출원",
+          "summary": "삼성전자가 'TVi Core', 'TVi Pro', 'TVi Ultra' 상표를 출원한 사실이 확인됐습니다. CES 2027에서 공개할 AI TV 라인업의 새 이름일 가능성이 거론됩니다.",
+          "why": "삼성 TV 제품군의 이름 체계가 AI 중심으로 바뀔 수 있다는 신호여서, 내년 TV 시장 마케팅 경쟁 구도에 영향을 줄 수 있습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Samsung trademarks TVi Core, Pro & Ultra ahead of CES 2027 - FlatpanelsHD",
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RelJieUR5ZWxLUGs3eENOLWpjUnFVQmdzMkp1WkZLaUZCbGZtbWMtSGQ5QzRwZmhGalVTcGpfMW1QclVtUE43ejNMZDU4NEgxcDdFTUdjRDRfbFVub2dNb19WVEg0eWExai1MUEpvczdWRzlBTWFTMDh3?oc=5",
+            "published": "2026-12-03T15:17:32.000Z",
+            "snippet": "Samsung trademarks TVi Core, Pro & Ultra ahead of CES 2027 FlatpanelsHD"
+          }
+        },
+        {
+          "index": 5,
+          "title_ko": "LG전자, CES 2027서 두 발 휴머노이드 로봇 'CLOiD' 공개",
+          "summary": "LG전자가 CES 2027에서 두 발로 걷는 휴머노이드 로봇 CLOiD를 선보입니다. 일상 생활을 위해 설계한 더 사람 같은 AI 로봇으로 소개되며, 전시 주제는 'Life's Good. Where Physical AI Moves Life Forward'입니다.",
+          "why": "국내 가전 대기업이 가정용 휴머노이드 로봇 경쟁에 본격적으로 나섰다는 의미로, 스마트홈과 로봇 부품 생태계에 파급 효과가 예상됩니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "LG to unveil bipedal humanoid robot CLOiD at CES 2027 - Robotics & Automation News",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLURQYVBJcEt0LXJ1SFRGblR0RFFQR1FEVHZxUkxBclFoTlBibUhRTVBvQURVWnBtNV8tR3oycDQ1TE42Sml3bUt0VTMtanNTbXRjNktURUhzT2JDbGFZeUxjYVR3Nnd6YUp2d2g3SmQzd1hZQV9rTXhZS3lEc0hhTnN6TjdfaG9VdkJWVkp0VnJ5RF84dDNlU1QwV00xMGQ5YTBrV2pmbmRhWEJyYzlJ?oc=5",
+            "published": "2026-12-03T17:29:09.000Z",
+            "snippet": "LG to unveil bipedal humanoid robot CLOiD at CES 2027 Robotics & Automation News"
+          }
+        },
+        {
+          "index": 43,
+          "title_ko": "현대모비스, CES 2027서 모빌리티 신기술 27종과 로보틱스 핵심 부품 공개",
+          "summary": "현대모비스가 CES 2027에서 모빌리티 신기술 27종과 함께 액추에이터, 핸드그리퍼 등 로봇 핵심 부품 시제품을 공개합니다. 자동차 부품에서 쌓은 기술을 피지컬 AI·로보틱스 분야로 넓히려는 전략입니다.",
+          "why": "국내 완성차 부품사가 로봇 부품 공급사로 변신을 꾀하는 사례로, 국내 로봇 부품 공급망 성장에 의미가 있습니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "현대모비스, CES 2027서 모빌리티 신기술 27종과 로보틱스 핵심부품 공개 - 코리아리포트",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fNk0wQV9DcVVvVGpyckZVYmVoOWI0OGZ1elZ4dVp2Y2M4ck01dDdGNTBEVy1QU3RHZzZVS2lMcW1MYkd4N083ZVZNNXlKSHVkdHhzYkhqd3VIazJ0Q2VkNXNBR3ZONTJrWUpqajF4V1U?oc=5",
+            "published": "2026-12-03T10:14:06.000Z",
+            "snippet": "현대모비스, CES 2027서 모빌리티 신기술 27종과 로보틱스 핵심부품 공개 코리아리포트"
+          }
+        }
+      ]
+    },
+    {
+      "name": "혁신상·스타트업",
+      "items": [
+        {
+          "index": 39,
+          "title_ko": "강남구 스타트업 4개사 CES 2027 참가…최고혁신상 포함 혁신상 3개 수상",
+          "summary": "서울 강남구가 지원하는 스타트업 4개사가 CES 2027에 참가하며, 최고혁신상을 포함해 혁신상 3개를 받았습니다.",
+          "why": "지자체 지원을 받은 국내 스타트업이 최고혁신상까지 받으면서 CES가 국내 스타트업의 해외 진출 통로로 자리잡았음을 보여줍니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "강남구 스타트업 4개사, CES 2027 참가… 최고혁신상 등 혁신상 3개 수상 - 포인트데일리",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QY3JqdFVsc2E1TTZaaFNmcEJhWldDa2FUMGNXaDEyeWUzMVNoN2kyQUp0LTZIdUxCc0xUT1lDYkJxOVAzWV9yRGpKOV9ueXhCRXhSTGdRSnFWdEMyZmRYUkpCVS05a2RPbHM2dEJzeGXSAXRBVV95cUxQLWo2a2NlQnh2b24tOWYwSUx0NHFsQkFjS0VNaENvQVQyaWZZRU5HUGoxdGVQX3JvSnAwREdidDExS0pLYnc0RXRoQWlsZEdTS05FSjNvRDlibFY4SXdpclF3YXpZX011Wk90SUttVFBpZzBJdQ?oc=5",
+            "published": "2026-12-03T10:40:00.000Z",
+            "snippet": "강남구 스타트업 4개사, CES 2027 참가… 최고혁신상 등 혁신상 3개 수상 포인트데일리"
+          }
+        },
+        {
+          "index": 35,
+          "title_ko": "한남대 육성기업 바이케일, 피지컬 AI 의료교육 기술로 CES 2027 혁신상 수상",
+          "summary": "한남대학교가 육성한 스타트업 바이케일이 피지컬 AI를 활용한 의료교육 기술로 CES 2027 혁신상을 받았습니다.",
+          "why": "수도권 밖 대학 창업 기업도 피지컬 AI·헬스케어 분야에서 글로벌 경쟁력을 인정받고 있다는 사례입니다.",
+          "article": {
+            "source": "Google News CES 혁신상·전시 (KR)",
+            "title": "한남대 육성기업 바이케일, CES 2027 혁신상…피지컬 AI 의료교육 기술 주목 - 뉴스티앤티",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Ka3M1ZEVrUTY5WlU2R3Y0VzBYVWs5TUt5LW13OW5odVJFTVdIWFliTVREbW4zZl9jNFZlOWRlSmVQUVNVSzhuRVpMZmN6LVlaZjR1ZEZfNWwyc0RSWUlGZllERTZGMW55OFE?oc=5",
+            "published": "2026-12-03T10:57:23.000Z",
+            "snippet": "한남대 육성기업 바이케일, CES 2027 혁신상…피지컬 AI 의료교육 기술 주목 뉴스티앤티"
+          }
+        }
+      ]
+    },
+    {
+      "name": "CES 주요 발표·일정",
+      "items": [
+        {
+          "index": 13,
+          "title_ko": "CES 2027 C 스페이스 기조연설에 테이크투 젤닉 CEO와 제프 키글리 출연",
+          "summary": "CES 2027의 미디어·엔터테인먼트 프로그램인 C 스페이스 기조연설에 테이크투 인터랙티브의 스트라우스 젤닉 회장 겸 CEO와 게임 업계 기업가 제프 키글리가 연사로 나섭니다.",
+          "why": "게임 업계 거물들이 CES 무대에 서면서 게임·콘텐츠 산업과 하드웨어의 융합이 주요 화두가 될 것임을 보여주며, 국내 게임사도 주목할 만합니다.",
+          "article": {
+            "source": "Google News CES 혁신상·전시 (KR)",
+            "title": "C 스페이스® 기조연설에 테이크투 인터랙티브 스트라우스 젤닉 회장 겸 CEO와 게임 업계 기업가 제프 키글리 출연 - 뉴시스",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95MmtVQ0R4UzFyemNkeUlYT0xCLU9GU1VmZExfemhfU3Z5Nm9kQUo2eXhfdkctNC0yaVRIM25XV2dCcUZYSzVBbnNxeC1wWEU4U2tJYTFkemVmYXJCSGRHdA?oc=5",
+            "published": "2026-12-03T15:11:08.000Z",
+            "snippet": "C 스페이스® 기조연설에 테이크투 인터랙티브 스트라우스 젤닉 회장 겸 CEO와 게임 업계 기업가 제프 키글리 출연 뉴시스"
+          }
+        }
+      ]
+    },
+    {
+      "name": "신제품·기술 트렌드",
+      "items": [
+        {
+          "index": 1,
+          "title_ko": "인텔, 코어 울트라 시리즈 4 마케팅 공식 시작…CES 2027 출시 유력",
+          "summary": "인텔이 차세대 프로세서 코어 울트라 시리즈 4의 마케팅 캠페인을 공식 시작했습니다. 업계에서는 CES 2027에서 정식 출시될 가능성이 높다고 봅니다.",
+          "why": "차세대 노트북·PC 신제품 출시 시기를 결정하는 요소라 국내 PC 제조사와 구매를 고민하는 소비자에게 중요합니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Intel Officially Kicks Off Core Ultra Series 4 Marketing Campaign, Launch In CES 2027 Likely - Pokde.Net",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zcW85Q2Q0MUc2WmNYM0k4MC1DRy1keHFhSnA2VGx0VlZjUUYwb1Ytd3ppNFJVcXhHTVNaajNiTXZldExVN1R5dkphS2VxQlFHT19Lc0FodWJNbzhGdDEyMnVQNUJhc056cTZsblpYOHUzdw?oc=5",
+            "published": "2026-12-03T19:12:15.000Z",
+            "snippet": "Intel Officially Kicks Off Core Ultra Series 4 Marketing Campaign, Launch In CES 2027 Likely Pokde.Net"
+          }
+        },
+        {
+          "index": 34,
+          "title_ko": "ASUS, CES 2027 앞두고 Z990 메인보드 예고…고급형에 듀얼 레버 LGA-1954 소켓 확인",
+          "summary": "ASUS가 인텔 차세대 칩셋 Z990 기반 메인보드 라인업을 CES 2027에 앞서 미리 공개했습니다. 고급 모델에는 레버가 두 개인 새 LGA-1954 소켓이 적용되는 것으로 확인됐습니다.",
+          "why": "새 소켓 도입으로 기존 메인보드와 호환되지 않는 만큼, PC 업그레이드를 계획하는 국내 소비자는 교체 시기를 따져볼 필요가 있습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "ASUS teases Z990 motherboards for CES 2027, confirms dual-lever LGA-1954 socket on premium models - VideoCardz.com",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTVVHSzlnTktSeTRzTXZYY1FKazF6ZklxN2JfNE9vLS00cGM3ZjctSE9UOWRicnc5alp0djhTaXpMRmNyVDVqQ0dqVlFGY25DNWFVS0lPanhZcWpveUpUUjN0YzZCZHZ1RklZUzQ1N3pSb2p5d3A3bGt1eV9jT1R6U05qN0YtNWNZYWFZZDlqR0NHelMtbXdOaHM5ZHRsMWlodDZTRGhEdmVmOW5ka1hqeUhPR2s1VHRqV2hQTERRZENrdw?oc=5",
+            "published": "2026-12-03T11:09:45.000Z",
+            "snippet": "ASUS teases Z990 motherboards for CES 2027, confirms dual-lever LGA-1954 socket on premium models VideoCardz.com"
+          }
+        },
+        {
+          "index": 40,
+          "title_ko": "SiMa.ai, CES 2027서 실생활 피지컬 AI 시연",
+          "summary": "AI 반도체 기업 SiMa.ai가 CES 2027에서 온디바이스 방식의 피지컬 AI를 실제 활용 사례와 함께 현장에서 시연합니다.",
+          "why": "클라우드 없이 기기 안에서 돌아가는 엣지 AI 칩 경쟁이 치열해지는 흐름으로, 국내 AI 반도체 스타트업에도 참고가 됩니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "SiMa.ai Showcases Real-World Physical AI at CES 2027 - CXOToday.com",
+            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZVlxekRpSm9sZXp4aS13ZlhQSEc0QXJ3YnNLNDFpb1VnaG9CekRCSE9qYkVXemJLNm1FOW1FcnRqS0FPSWlTRTJHOUhSRVFNQl8tWC1TMmF3Y3h6SXJ1RkZXR2o0Z2NIZ05zYUtOd0JTQnliQndSc2QxLURWZF80ajB1Rnd2TVBhQzVGc25VazQyeFU?oc=5",
+            "published": "2026-12-03T10:29:40.000Z",
+            "snippet": "SiMa.ai Showcases Real-World Physical AI at CES 2027 CXOToday.com"
+          }
+        },
+        {
+          "index": 44,
+          "title_ko": "모토로라 '레이저 플렉스 27' 유출…CES 2027 공개 및 자석 없는 15W Qi2 충전 지원",
+          "summary": "모토로라의 새 폴더블폰 레이저 플렉스 27이 CES 2027에서 공개될 것이라는 유출 정보가 나왔습니다. 자석을 내장하지 않은 채 15W Qi2 무선충전을 지원하는 것으로 알려졌습니다.",
+          "why": "삼성 갤럭시 Z 플립 시리즈와 맞붙는 폴더블폰 경쟁 구도에 영향을 줄 수 있는 소식입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Motorola Razr Flex 27 Leak Points to CES 2027 Debut and 15W Qi2 Charging Without Built-In Magnets - finance.biggo.com",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04VHZKVmxSem9aRERJSGtyZGpkYlJqX0FLMUJ5cERGWjVsemRqazdMTzE4S1dPdURydGxrSmxMbl8zT2tpV1ZIMENIMGxRWlgzazgtc0pEaFJzcl90R05wY0RVNEtoT2U1Z2FXaFdudGZMWk53VHc?oc=5",
+            "published": "2026-12-03T10:05:00.000Z",
+            "snippet": "Motorola Razr Flex 27 Leak Points to CES 2027 Debut and 15W Qi2 Charging Without Built-In Magnets finance.biggo.com"
+          }
+        },
+        {
+          "index": 3,
+          "title_ko": "가민, CES 2027 참가 확정…인스팅트 4 공개 가능성",
+          "summary": "가민이 CES 2027 참가를 확정했습니다. 전작 인스팅트 3를 CES에서 공개했던 만큼 후속작 인스팅트 4도 이번 CES에서 나올지 관심이 쏠립니다.",
+          "why": "스마트워치·웨어러블 시장 경쟁을 가늠할 수 있어 국내 웨어러블 소비자와 업계가 지켜볼 만합니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Garmin Will Be at CES 2027. Could the Instinct 4 Launch There Like the Instinct 3 Did? - Garmin Rumors",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xNV9GVFdCZXhtX1N5LVpSNE5DMy10bnpXZFp0OTRYTGJrNTVVY1dNbl91NjZXQXdCeEpTZUxndnVEUS1SZ28xSVpjclNBUkRGakhDN3loVGJDOUpRTERMcnVR?oc=5",
+            "published": "2026-12-03T18:33:00.000Z",
+            "snippet": "Garmin Will Be at CES 2027. Could the Instinct 4 Launch There Like the Instinct 3 Did? Garmin Rumors"
+          }
+        }
+      ]
+    }
+  ]
+}
