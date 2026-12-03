@@ -1,0 +1,106 @@
+{
+  "overview": "■ 오늘 챙길 지원 혜택: [정부] 소진공·KB국민카드 소상공인 신용관리 이용권 1만5천매 지원(마감일 미공개 — 원문 확인), [정부] 새출발기금 채무조정(2027년 말까지 신청 기간 연장). 화성시·경기도에서 새로 신청할 수 있는 지원은 없습니다.\n■ 정책 흐름: 2027년 중기부 예산이 18.3조원으로 국회를 통과했습니다. 소상공인 예산은 약 8.5조원대로 늘었고, 정책자금 융자 1.2조원 증액과 건강검진비·청년보험 같은 맞춤형 지원 신설이 포함됐습니다. 반면 경기도는 내년 소상공인 예산을 삭감했다는 지적이 나왔고, 소상공인이 아플 때 쉴 수 있게 하는 사회안전망 입법도 추진되고 있습니다.",
+  "categories": [
+    {
+      "name": "신청 가능한 지원사업",
+      "items": [
+        {
+          "index": 13,
+          "title_ko": "[정부] 소진공·KB국민카드, 소상공인 신용관리 이용권 1만5천매 지원",
+          "summary": "소상공인시장진흥공단과 KB국민카드가 소상공인 신용관리 지원 협약을 맺었습니다. 신용관리 서비스 이용권 1만5천매를 제공하며, 관련 기사에 따르면 지원 대상도 확대됩니다. 신청 기간, 마감일, 신청 방법은 기사에 없으니 원문이나 소진공 누리집에서 확인해야 합니다.",
+          "why": "소상공인이면 누구나 대상이 될 가능성이 높습니다. 수량이 1만5천매로 한정돼 있으니 소진공 누리집이나 콜센터(1533-0100)에서 신청 시작일을 확인해 일찍 신청하세요.",
+          "article": {
+            "source": "Google News 소진공·중기부 (KR)",
+            "title": "소진공·KB국민카드, 소상공인 신용관리 이용권 1만5000매 지원 - 국제뉴스",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92RUpycmY1TmpWbjU0WnNCTVlkbGkyUjhRYU1CMXZWbklWd0xramJlM0FIRF9sN1J1TWNmcUpKT0hMMUdEcW9wOGxtNldvQnRKZVRMbmpDa1pTRGZUbC13dU9pOW4xRGU0U1JoRFRB?oc=5",
+            "published": "2026-12-03T11:40:27.000Z",
+            "snippet": "소진공·KB국민카드, 소상공인 신용관리 이용권 1만5000매 지원 국제뉴스"
+          }
+        },
+        {
+          "index": 45,
+          "title_ko": "[정부] 새출발기금 신청 기간 2027년 말까지 연장…채무조정 대상 확대",
+          "summary": "소상공인·자영업자의 빚을 조정해 주는 새출발기금의 신청 기간이 2027년 말까지 연장됐습니다. 지원 대상도 확대됐고, 재원은 5,000억원 증액됐습니다. 구체적인 대상 요건과 감면 폭은 기사에 없으니 원문을 확인하세요.",
+          "why": "대상 여부 확인 필요 — 대출 상환이 어렵거나 연체 우려가 있는 개인사업자만 해당됩니다. 해당되면 새출발기금 누리집에서 2027년 12월 말까지 대상 여부를 조회하고 신청하세요.",
+          "article": {
+            "source": "Google News 소상공인 지원사업 신청·공고 (KR)",
+            "title": "새출발기금 신청 기간 2027년 말까지 연장…소상공인 채무조정 대상 확대 - 잡포스트",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5obFNZVS1MOVZyeGp4WnhNTldVX0w3OERaMFlWVDdFZEtqNmZiNkVVV1d1cDV4SmxwNXhOZ2syWkNRRy13ajNnTWRyQXBhMDdqV1ViX1pISzVpQlM0OXlmdVEwQ3diT3Rtb2RNeFJB0gFyQVVfeXFMUGNxU0p4dDY5OFNXbEFydnJpUXhXVGlWYnFCcnZpaURDeUFaOWt1Qkg3QWRtc0tCeV9jdlA2RktCM3gyNFNiQWRaSkpmQXkyb2gxaXkxTlk1bGpFSW5QWWtOaEY1Z2psdVZMODhZRV9mNmRn?oc=5",
+            "published": "2026-12-03T07:27:14.000Z",
+            "snippet": "새출발기금 신청 기간 2027년 말까지 연장…소상공인 채무조정 대상 확대 잡포스트"
+          }
+        }
+      ]
+    },
+    {
+      "name": "소상공인 정책 동향",
+      "items": [
+        {
+          "index": 30,
+          "title_ko": "2027년 중기부 예산 18.3조원 규모로 국회 통과",
+          "summary": "2027년 중소벤처기업부 예산이 18.3조원으로 확정됐습니다. 소상공인 예산은 약 8.5조원으로 올해보다 1.8조원 늘었고, 소상공인 정책자금 융자는 1.2조원 증액됩니다. 소상공인 건강검진비와 청년보험 같은 맞춤형 지원도 새로 생깁니다.",
+          "why": "내년 초 정책자금과 신설 지원사업 공고가 나오니, 1~2월 소진공 공고를 챙겨 보세요.",
+          "article": {
+            "source": "중소벤처기업부 보도자료 (공식)",
+            "title": "‘27년 중기부 예산 18.3조원 규모로 국회 통과",
+            "link": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=86&bcIdx=1073040",
+            "published": "2026-12-03T17:35:50+09:00",
+            "snippet": ""
+          }
+        },
+        {
+          "index": 25,
+          "title_ko": "2027년 달라지는 소상공인 지원 관련 조세제도",
+          "summary": "2027년부터 바뀌는 소상공인 관련 세제 내용을 정리한 기사입니다. 구체적인 항목은 기사 원문에서 확인해야 합니다.",
+          "why": "개인사업자 세금에 영향을 줄 수 있으니, 원문을 보거나 세무사에게 해당 여부를 확인하세요.",
+          "article": {
+            "source": "Google News 소상공인 정책자금·지원금 (KR)",
+            "title": "2027년 달라지는 소상공인 지원 관련 조세제도 - 조세플러스",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hT2tyUGI0b3RDS3N4WVkwak1xcUpWekFveWFld2U2SXRrSWI3UmR3dmNjWDJSWk0yS2V2ai1nemFYT0NqZlltTzg2NVc1d1dpR255aDdycjXSAVNBVV95cUxNbkVxVUpHTER4WGN2WTM1SGFiQjJFVEt0YncyaFoySzlVRnl2eEo4OVp4NVRBWTdidlFzMExXT3ZDMGh2a3gzY1ZjcFIyT3lmZUF0dw?oc=5",
+            "published": "2026-12-03T09:20:27.000Z",
+            "snippet": "2027년 달라지는 소상공인 지원 관련 조세제도 조세플러스"
+          }
+        },
+        {
+          "index": 3,
+          "title_ko": "오세희 의원, 소상공인도 아프면 쉴 수 있는 사회안전망 추진",
+          "summary": "1인 자영업자가 질병으로 영업을 쉬어도 소득을 보전받을 수 있도록 하는 제도 도입이 국회에서 추진되고 있습니다.",
+          "why": "1인 피부관리샵 사장님에게 직접 해당될 수 있는 내용이니, 입법 진행 상황을 지켜보세요.",
+          "article": {
+            "source": "Google News 소상공인 정책자금·지원금 (KR)",
+            "title": "오세희 의원, 소상공인도 아프면 쉴 수 있는 사회안전망 추진 - 신문고뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBELU9taEwwMmExdWNKeUhINzU1U0NwU2ZNOS1lMWVXaEtOUlppQ203b1ZUOERiS0dMbnpRdUk4cFBrQQ?oc=5",
+            "published": "2026-12-03T15:06:00.000Z",
+            "snippet": "오세희 의원, 소상공인도 아프면 쉴 수 있는 사회안전망 추진 신문고뉴스"
+          }
+        },
+        {
+          "index": 48,
+          "title_ko": "음식점 1,851곳 줄었는데…경기도는 소상공인 예산 삭감",
+          "summary": "물가 상승으로 경기도 내 음식점이 크게 줄었는데도 경기도가 내년 소상공인 지원 예산을 삭감했다는 비판 기사입니다.",
+          "why": "내년 경기도 자체 지원사업의 규모가 줄 수 있으니, 공고가 나오면 빨리 신청하는 것이 좋습니다.",
+          "article": {
+            "source": "Google News 경기도·경기신보 소상공인 (KR)",
+            "title": "'치솟는 물가' 음식점 1851곳 줄었는데…경기도는 소상공인 예산 삭감 - 더팩트",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xdXFTMGhKcUJYM0J5RlhPTWRQTzJNdU5EbVIyV0wxUWxQS2o2ZGwzTTlDakxRUVZkQUhHTFRXRHpnTW0wOGh1NDNrTFFSOEZ6Ry1UTk9n0gFWQVVfeXFMTzF1cVMwaEpxQlgzQnlGWE9NZFBPMk11TkRtUjJXTDFRbFBLajZkbDNNOUNqTFFRVmRBSEdMVFdEemdNbTA4aHU0M2tMUVI4RnpHLVROT2c?oc=5",
+            "published": "2026-12-03T06:13:00.000Z",
+            "snippet": "'치솟는 물가' 음식점 1851곳 줄었는데…경기도는 소상공인 예산 삭감 더팩트"
+          }
+        },
+        {
+          "index": 24,
+          "title_ko": "소상공인 18.9% 폐업 고려…절반 이상이 내년 경기 악화 전망",
+          "summary": "설문 결과 소상공인 5명 중 1명꼴로 폐업을 고려하고 있으며, 절반 이상이 내년 경기가 더 나빠질 것으로 내다봤습니다.",
+          "why": "직접 신청할 지원은 아닙니다. 경영이 어렵다면 위의 새출발기금과 내년 정책자금을 미리 검토해 두세요.",
+          "article": {
+            "source": "Google News 자영업자 대책 (KR)",
+            "title": "소상공인 18.9% 폐업 고려…절반 이상 내년 경기 악화 전망 - 경북일보",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90TUdqWXZoMHpOQ0llZGhiMno5STh4TVRzZTNUeTFHbUVvd3pqMHFHT19WQUd3WUVIMTVuOWdsTERXQVJVdWtkWXJWRDAxYVplZUwwOEdmWENpLWNWNUFoWWt2RzV4N0J1NTNOSWxESQ?oc=5",
+            "published": "2026-12-03T09:25:13.000Z",
+            "snippet": "소상공인 18.9% 폐업 고려…절반 이상 내년 경기 악화 전망 경북일보"
+          }
+        }
+      ]
+    }
+  ]
+}
