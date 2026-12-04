@@ -1,0 +1,199 @@
+{
+  "overview": "12월 초 본격적인 겨울 건조기에 접어들면서 장벽 강화와 보습 중심의 관리가 중요해지고, 눈가처럼 얇고 민감한 부위를 개인 피부에 맞춰 관리하는 흐름이 주목받고 있습니다. 스트레스와 피부의 연관성을 겨냥한 '뉴로코스메틱'과 SNS에서 퍼진 스킨케어 속설에 대해 과학적 근거를 따져보자는 전문가 의견이 잇따르고 있습니다. 아토피·지루성 피부염 치료 연구와 아젤라산 크림 올바른 사용법 등 실용적인 의학 정보도 나왔으며, 겨울에도 자외선 차단을 거르지 말아야 한다는 점이 다시 강조됩니다. 업계에서는 스킨부스터와 필러를 결합한 시술 제품, K-뷰티 제조 역량에 대한 투자 확대 등 산업 변화도 이어지고 있습니다.",
+  "categories": [
+    {
+      "name": "피부 트렌드",
+      "items": [
+        {
+          "index": 27,
+          "title_ko": "스트레스 받은 피부를 진정시킨다는 뉴로코스메틱, 과학이 실제로 보여주는 것은?",
+          "summary": "피부와 신경계의 상호작용을 겨냥해 스트레스성 피부 반응을 완화한다는 '뉴로코스메틱' 제품이 늘고 있습니다. 기사는 이러한 효능 주장에 대해 현재까지의 과학적 근거가 어느 수준인지 점검합니다.",
+          "why": "새로운 콘셉트의 화장품을 고를 때 마케팅 문구보다 근거를 확인하는 습관이 피부와 지갑을 함께 지켜줍니다.",
+          "article": {
+            "source": "Google News EN (Beauty Trends)",
+            "title": "Neurocosmetics Promise Calmer Skin Under Stress. Here's What the Science Actually Shows - Trend Hunter",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVjNMV0NOVFRTY0F5Y3k2NUg2MWxGR0pRT1A1WHhteUJmOUJ3V0R2V2pVdjZudUh0dlR0WHNWeU1ad0hJVFZ6Q29JcGU1bFU3aWZULUV4TEdINjBmUnV0NmdUQmJUWGEwb2paY2M4Ui02cG5iTTJxU1lOdUJmUjRvOXhveEFkeUp2ZEh2S0FremZMSC1LNG1nS3NPVGhUVTds?oc=5",
+            "published": "2026-12-04T09:49:49.000Z",
+            "snippet": "Neurocosmetics Promise Calmer Skin Under Stress. Here's What the Science Actually Shows Trend Hunter"
+          }
+        },
+        {
+          "index": 31,
+          "title_ko": "전문가가 바로잡은 SNS 스킨케어 속설, 그리고 잔주름·여드름에 실제로 효과 있는 방법",
+          "summary": "피부 전문가가 온라인에서 유행하는 스킨케어 속설의 문제점을 짚고, 잔주름과 여드름 개선에 실제로 효과가 확인된 관리법을 소개했습니다. 유행보다 검증된 성분과 꾸준한 기본 관리가 중요하다는 점을 강조합니다.",
+          "why": "유행하는 꿀팁을 무작정 따라 하기보다 검증된 관리법에 집중하면 피부 트러블과 시행착오를 줄일 수 있습니다.",
+          "article": {
+            "source": "Google News EN (Beauty Trends)",
+            "title": "Expert debunks viral skincare myths – and what actually works for fine lines and acne - The Irish News",
+            "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLU0tQmM5MXh5MmlTN0JOMWhER3BMMy1HQXhGZ2J0RTlqcXpPQjlvNFRqN1NBMmduYU1oTTdUWlJ6V0dlM1hWUUo1TG10VS10NlV3Vjl0NV9aYnhnRll3aTNQX1hvVS1JeHRqbkh4U3VXVXBlYWxLWjZJMDc3VGwzXzF0Mzc3VjdmQkd2UXV0ajBSUUFiZXBTbWYtYnkyY3d0dW5RR016U0pNdl9fYlVOSVpyQXFtYjJuMGszVElOay1xNGgxTXo3NjhKMHd3M1lrV0lXOFVTVTE5Zw?oc=5",
+            "published": "2026-12-04T08:19:05.000Z",
+            "snippet": "Expert debunks viral skincare myths – and what actually works for fine lines and acne The Irish News"
+          }
+        }
+      ]
+    },
+    {
+      "name": "계절 피부 관리",
+      "items": [
+        {
+          "index": 2,
+          "title_ko": "눈가 회춘 관리의 개인 맞춤화: 홈케어 스킨케어의 역할",
+          "summary": "피부과 전문 매체가 눈가 노화 개선에서 시술뿐 아니라 바르는 스킨케어가 어떤 역할을 하는지 다뤘습니다. 개인의 피부 상태와 고민에 따라 제품과 관리 방식을 달리해야 한다는 전문가 관점을 담고 있습니다.",
+          "why": "피부가 얇은 눈가는 겨울철 건조로 잔주름이 도드라지기 쉬우므로 보습과 맞춤형 아이케어를 꾸준히 병행하는 것이 좋습니다.",
+          "article": {
+            "source": "Google News EN (Dermatology)",
+            "title": "Individualizing Periorbital Rejuvenation: The Role of Topical Skin Care - Dermatology Times",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWG5RX2RJZVFiVXEtT0s0NjRlZ2FGYy12VXZOckxEdU9iR0pFbWNlYjFUODJ6bWNySEJnSTdWclRQSXJ0NHRZcWFxODJiX0Z0MEtwdzBPYjk0Zk9SdTh1MnNSdEV1TDFHaE5qanhVTGU4UEJxZXVqY3VZREdpM05pS2hNRzdPUWVTT09hblJ2TlIxVmF2eWNmQVpYR1V2SmI1RXlQY3ZxQlJtYi14?oc=5",
+            "published": "2026-12-04T21:11:15.000Z",
+            "snippet": "Individualizing Periorbital Rejuvenation: The Role of Topical Skin Care Dermatology Times"
+          }
+        },
+        {
+          "index": 39,
+          "title_ko": "더마벨, 자외선 차단과 스킨케어를 한 번에… 'UV 쉴드 글로우 선 세럼' 출시",
+          "summary": "더마벨이 자외선 차단 기능과 스킨케어 기능을 결합한 세럼 제형의 선케어 제품을 새로 선보였습니다. 바르기 가벼운 세럼 타입으로 데일리 사용을 겨냥했습니다.",
+          "why": "겨울에도 자외선 A는 꾸준히 피부에 닿으므로, 보습감 있는 선 제품으로 매일 자외선 차단을 이어가는 것이 광노화 예방에 도움이 됩니다.",
+          "article": {
+            "source": "Google News (피부·스킨케어)",
+            "title": "더마벨, 자외선 차단과 스킨케어를 한 번에… ‘UV 쉴드 글로우 선 세럼’ 신규 출시 - 피앤피뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91QWlON2FYWm1ibjcyTVd2aEdVeWRPX3FqWk5KYWJnNnJVM1BRRzRSOXE0eHQ3b2ctcFotSUg5X3UxcmtrM2pxZi1OWllQZjFaM3V3YWd3?oc=5",
+            "published": "2026-12-04T06:38:00.000Z",
+            "snippet": "더마벨, 자외선 차단과 스킨케어를 한 번에… ‘UV 쉴드 글로우 선 세럼’ 신규 출시 피앤피뉴스"
+          }
+        }
+      ]
+    },
+    {
+      "name": "스킨케어 성분·제품",
+      "items": [
+        {
+          "index": 21,
+          "title_ko": "요즘 인기인 약국템 '아젤리아 크림', 이렇게 바르면 안 됩니다",
+          "summary": "약국에서 구매할 수 있는 아젤라산 성분 크림이 여드름·홍조·색소 관리용으로 인기를 끌고 있습니다. 기사는 잘못된 사용법으로 자극이나 부작용이 생길 수 있다며 올바른 사용 방법을 안내합니다.",
+          "why": "아젤라산은 효과적인 성분이지만 건조한 겨울에는 자극이 커질 수 있어, 소량부터 시작하고 보습제를 함께 쓰는 것이 안전합니다.",
+          "article": {
+            "source": "Google News (뷰티 제품·성분)",
+            "title": "요즘 난리 난 약국템 '아젤리아 크림', 이렇게 바르면 안 됩니다 - 하퍼스 바자 코리아",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WQWhJdFNER0dOMURGbS1pN3g5RnR5bUc1UUtQSnN5aktWR0I0dFphLVhnZTNjbUUxbkNhenlvSEUzMDk2a3R5bldWWk1aV3VtczFYSGVOMlg0SUE?oc=5",
+            "published": "2026-12-04T12:23:52.000Z",
+            "snippet": "요즘 난리 난 약국템 '아젤리아 크림', 이렇게 바르면 안 됩니다 하퍼스 바자 코리아"
+          }
+        },
+        {
+          "index": 30,
+          "title_ko": "올리브영 2026 뷰티 어워드 발표, 스킨케어·메이크업 14개 부문 수상 제품 총정리",
+          "summary": "올리브영이 2026년 한 해 동안 소비자 반응이 좋았던 제품을 스킨케어·메이크업 14개 부문으로 나눠 발표했습니다. 올해 국내 소비자들이 선호한 제품 흐름을 한눈에 확인할 수 있습니다.",
+          "why": "인기 제품 흐름을 참고하되, 내 피부 타입과 성분 궁합을 함께 따져 선택하는 것이 만족도를 높입니다.",
+          "article": {
+            "source": "Google News (피부·스킨케어)",
+            "title": "올리브영 2026 뷰티 어워드 발표! 스킨케어·메이크업 14개 부문 수상 작품 총정리 - VOCO News",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1DZkdId2xDZTdVeHBIdGlPYnRYTG9XQ3FjOXlTX1FtMXJlS0pKTFdjMUFLa1dIaUVTOXEtZjBfNl9McTdDTXhQYko2bzViMmR4c3M1bVFWQ1NCWjh0dWlMdHBXN1FLMUtqWEQ0eHJBREQ0TTZmMURpQTFUMA?oc=5",
+            "published": "2026-12-04T08:28:28.000Z",
+            "snippet": "올리브영 2026 뷰티 어워드 발표! 스킨케어·메이크업 14개 부문 수상 작품 총정리 VOCO News"
+          }
+        }
+      ]
+    },
+    {
+      "name": "전문가 팁",
+      "items": [
+        {
+          "index": 34,
+          "title_ko": "생리불순이 반복되면서 여드름·털이 많다면 '다낭성난소증후군' 의심",
+          "summary": "생리불순과 함께 성인 여드름, 체모 증가가 나타난다면 호르몬 불균형 질환인 다낭성난소증후군일 가능성이 있다는 내용입니다. 이 경우 피부 관리만으로는 한계가 있어 원인 진단과 치료가 필요합니다.",
+          "why": "관리를 꾸준히 해도 반복되는 턱·입가 여드름은 호르몬 문제일 수 있으니 전문의 상담을 고려해 보세요.",
+          "article": {
+            "source": "Google News (뷰티 제품·성분)",
+            "title": "생리불순 반복하면서 여드름·털 많으면 ‘다낭성난소증후군’ 의심 - 코리아헬스로그",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ORDVuREpacEg4MDh3a0JyR2tzQlpNSjNBX0s1dVhxZVNzeEg2ZUdtSDd6N05rYm5VcUdNdjJEQThnRlJFT2JuSEpEQ2tWLW5PYkxKTkwxckJ3SFhOVWtBT2YyTlF4VXlia2ZKRENqRkd0UWRVYmfSAXZBVV95cUxNTkQ1bkRKWnBIODA4d2tCckdrc0JaTUozQV9LNXVYcWVTc3hINmVHbUg3ejdOa2JuVXFHTXYyREE4Z0ZSRU9ibkhKRENrVi1uT2JMSk5MMXJCd0hYTlVrQU9mMk5ReFV5YmtmSkRDakZHdFFkVWJn?oc=5",
+            "published": "2026-12-04T07:36:21.000Z",
+            "snippet": "생리불순 반복하면서 여드름·털 많으면 ‘다낭성난소증후군’ 의심 코리아헬스로그"
+          }
+        },
+        {
+          "index": 13,
+          "title_ko": "듀필루맙, 소아 아토피피부염에 효과적이고 안전: JAMA 연구",
+          "summary": "국제 의학 학술지 JAMA에 실린 연구에서 생물학적 제제 듀필루맙이 소아 아토피피부염 치료에 효과와 안전성을 보인 것으로 보고됐습니다. 중증 아토피로 고생하는 아이들에게 치료 선택지가 넓어지고 있습니다.",
+          "why": "겨울철 악화되기 쉬운 아토피는 보습 관리와 함께 필요 시 전문의 치료를 병행하는 것이 중요합니다.",
+          "article": {
+            "source": "Google News EN (Dermatology)",
+            "title": "Dupilumab Effective and Safe for Pediatric Atopic Dermatitis: JAMA - Medical Dialogues",
+            "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQlA1d0M1S0c4YkdzQ2F4WUpEUnBiVjV6bWdNVEpMWWdGaFhBQnc3UUs3cERDSW9ZODFRNmNZTkkyU1RRVU8xUDUzZEUzXzVHT0c1cUZRN0k1b2x4QUZIR3daUk5HcnNMeUpSN3BUU2RjYmxVc2ZvOUs2U0VSVGpNTGlUZEZGTnl4QkpFU1hlWjgyTDRsMW51WTJJOUFPcHRmTERUck5uOWFCbnNRN2NndHFwbVM3TkZmZjBhLWQ4YTM2aUZhWUstWmVfOUvSAcwBQVVfeXFMUEJQNXdDNUtHOGJHc0NheFlKRFJwYlY1em1nTVRKTFlnRmhYQUJ3N1FLN3BEQ0lvWTgxUTZjWU5JMlNUUVVPMVA1M2RFM181R09HNXFGUTdJNW9seEFGSEd3WlJOR3JzTHlKUjdwVFNkY2JsVXNmbzlLNlNFUlRqTUxpVGRGRk55eEJKRVNYZVo4Mkw0bDFudVkySTlBT3B0ZkxEVHJObjlhQm5zUTdjZ3RxcG1TN05GZmYwYS1kOGEzNmlGYVlLLVplXzlL?oc=5",
+            "published": "2026-12-04T14:45:51.000Z",
+            "snippet": "Dupilumab Effective and Safe for Pediatric Atopic Dermatitis: JAMA Medical Dialogues"
+          }
+        },
+        {
+          "index": 15,
+          "title_ko": "지루성 피부염 바르는 약, 제형 설계가 중요한 이유",
+          "summary": "지루성 피부염 치료에서 유효 성분뿐 아니라 크림·폼·로션 등 제형(기제)이 치료 효과와 사용감에 큰 영향을 준다는 전문가 논의입니다. 두피·얼굴 등 부위와 피부 상태에 맞는 제형 선택이 꾸준한 치료에 도움이 된다고 설명합니다.",
+          "why": "건조한 겨울에 심해지기 쉬운 코 옆·눈썹 주변 각질과 붉음증은 지루성 피부염일 수 있어 맞는 제형의 치료를 받는 것이 좋습니다.",
+          "article": {
+            "source": "Google News EN (Dermatology)",
+            "title": "Why Vehicle Design Matters for Seborrheic Dermatitis Topicals - Dermatology Times",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd3pobWhaUWJtVWZIbWZDTTlqWmtRRlJVS2pHZlZUQWZwSEdocGpucVY4NUhGME44YkJrQk5tS1hWNVUzRFlRZ1N3RnJRMzRJTkdfV0dxcUlvYVFaOC1GczUxVnFDT2tDVzFmbGcwN2llZ085eHBlN3lWOEhVODVjLWtkWmEzLVYtLUdMa29KTS1ienU1Y2tvOHJ3?oc=5",
+            "published": "2026-12-04T13:13:04.000Z",
+            "snippet": "Why Vehicle Design Matters for Seborrheic Dermatitis Topicals Dermatology Times"
+          }
+        },
+        {
+          "index": 14,
+          "title_ko": "\"보톡스는 되는데 아토피는 안 돼요\"…'간판만 피부과'인 곳 수두룩",
+          "summary": "피부과처럼 보이는 간판을 달았지만 실제로는 미용 시술 위주로 운영되며 피부 질환 진료는 하지 않는 의원이 많다는 실태 보도입니다. 피부과 전문의 여부를 확인하기 어려워 환자들이 혼란을 겪고 있다는 지적입니다.",
+          "why": "아토피·습진 등 피부 질환 치료가 목적이라면 '피부과 전문의' 표기 여부를 꼭 확인하고 방문하세요.",
+          "article": {
+            "source": "Google News (뷰티 제품·성분)",
+            "title": "\"보톡스 되고 아토피 안 돼요\"…‘간판만 피부과’ 수두룩 - JTBC",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xODBjRTd5YUJ4dVh2eXRmdEFTcVlSNV9RXzlVNHM2Zi1fYnFlWWIxRGltNWhGeUpualA3N2VNWXR4b2dtUTBLU3NBUmNrbjN6MkE?oc=5",
+            "published": "2026-12-04T13:31:13.000Z",
+            "snippet": "\"보톡스 되고 아토피 안 돼요\"…‘간판만 피부과’ 수두룩 JTBC"
+          }
+        }
+      ]
+    },
+    {
+      "name": "뷰티 뉴스",
+      "items": [
+        {
+          "index": 28,
+          "title_ko": "지에프씨생명과학, '스킨부스터+필러' 하이브리드 제품으로 승부수",
+          "summary": "지에프씨생명과학이 피부 재생을 돕는 스킨부스터와 볼륨을 채우는 필러의 특성을 결합한 하이브리드 제품으로 시장 공략에 나섰습니다. 피부결 개선과 볼륨 보완을 동시에 원하는 수요를 겨냥한 전략입니다.",
+          "why": "새로운 복합 시술은 효과와 부작용 정보를 충분히 듣고, 검증된 의료기관에서 상담받는 것이 바람직합니다.",
+          "article": {
+            "source": "Google News (동탄 피부관리실·뷰티)",
+            "title": "지에프씨생명과학, ‘스킨부스터+필러’ 하이브리드 승부수 - 식약일보",
+            "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBwR3dqcHBTcXNsaTQ1Z1ZST3Nad0VtNUJtQWtYTkxna2tUdzhqZFBnR0JwMnh4d3RMQXY4?oc=5",
+            "published": "2026-12-04T09:10:00.000Z",
+            "snippet": "지에프씨생명과학, ‘스킨부스터+필러’ 하이브리드 승부수 식약일보"
+          }
+        },
+        {
+          "index": 3,
+          "title_ko": "레스틸렌 30년: 개인 맞춤형 얼굴 회춘 시술의 발전",
+          "summary": "히알루론산 필러 브랜드 레스틸렌의 30년 역사를 돌아보며, 획일적인 볼륨 시술에서 개인 얼굴 구조에 맞춘 자연스러운 시술로 발전해 온 흐름을 소개합니다. 전문가들은 개인화가 앞으로도 핵심 방향이 될 것으로 봅니다.",
+          "why": "필러 시술은 '많이'보다 '내 얼굴에 맞게'가 중요하다는 점을 기억하면 자연스러운 결과를 얻는 데 도움이 됩니다.",
+          "article": {
+            "source": "Google News EN (Dermatology)",
+            "title": "30 Years of Restylane: Advancing Individualized Facial Rejuvenation - Dermatology Times",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOazJoUmFlNFNJTFBPVDdPNVRERFB0bF84c254WGlIZmxKcHJlN05hNUhmYV84NHVpSlcyREJ2b0xndF9zTFZ1Q2J2NHo5VXI4RVRLOHAxaHBQWEIzbjZLVDgyelkwZUJ4OGI5dTRKSmtNaHUzeTlKOU5wWXpDbFJFT0FoTnhLY2hBTlZSNnhURF9DcEtRN0phcGc3WWxlNnhP?oc=5",
+            "published": "2026-12-04T19:08:17.000Z",
+            "snippet": "30 Years of Restylane: Advancing Individualized Facial Rejuvenation Dermatology Times"
+          }
+        },
+        {
+          "index": 11,
+          "title_ko": "걸프 자본, 생산 능력 부족 속 K-뷰티 브랜드 대신 제조 공장에 투자",
+          "summary": "K-뷰티 수요 급증으로 생산 능력이 부족해지자 중동 걸프 지역 자본이 브랜드보다 화장품 제조 공장에 투자하는 흐름을 보이고 있습니다. K-뷰티의 글로벌 위상이 제조 경쟁력으로까지 확대되고 있음을 보여줍니다.",
+          "why": "K-뷰티의 높은 제조 기술력은 국내 소비자가 품질 좋은 제품을 합리적으로 접할 수 있는 기반이 됩니다.",
+          "article": {
+            "source": "Google News EN (Beauty Trends)",
+            "title": "Gulf capital bets on K-beauty factories, not brands, amid capacity crunch - Personal Care Insights",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbUVLeWttaW1fTy1NNVB5c3M3SHJPMkkwcElMdjl4cmlIYXBKNDlNbXBtRHhRbmIzMlF0YUw3NjhlcnlJa2taV0FhNkhiMy1LRURrZ3FpVl9BOV94aHk5WGFhT2FSMFpOV3pvVmVWU0lfX3BhWmtmZjlzR3Fady1mRmJoSVQ?oc=5",
+            "published": "2026-12-04T15:34:01.000Z",
+            "snippet": "Gulf capital bets on K-beauty factories, not brands, amid capacity crunch Personal Care Insights"
+          }
+        }
+      ]
+    }
+  ]
+}
