@@ -1,0 +1,173 @@
+{
+  "overview": "이번 주 SAP 관련 소식은 보안 사고와 인력 구조조정이 중심이었습니다. SAP가 GitHub 환경 침해와 소스 코드 유출 의혹에 대해 보안 사고를 공식 확인했지만, 구체적인 내용은 공개하지 않았습니다. 사상 최대 분기 매출을 낸 가운데 AI 전환을 이유로 최소 1만 명 규모의 감원을 검토 중이라는 보도도 나왔습니다. 제품 쪽에서는 재무 결산과 구매 영역의 에이전틱 AI 기반 '자율화' 비전, 그리고 SAP 생태계의 AI 준비도가 주요 화두였습니다.",
+  "categories": [
+    {
+      "name": "비즈니스·시장",
+      "items": [
+        {
+          "index": 15,
+          "title_ko": "SAP, 소스 코드 유출 우려 속 보안 사고 확인",
+          "summary": "SAP가 자사 GitHub 환경이 침해된 보안 사고를 확인했습니다. 소스 코드가 유출됐다는 주장이 나오면서 우려가 커졌지만, SAP는 피해 범위와 세부 내용을 거의 공개하지 않았습니다. 여러 매체가 이번 사고와 소스 코드 탈취 주장의 쟁점을 잇달아 정리해 보도했습니다.",
+          "why": "고객사 보안 문의에 대비해 SAP 공식 보안 공지와 패치 동향을 꾸준히 확인할 필요가 있습니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP confirms security incident amid source code concerns - TechInformed",
+            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObHd0T0l2NmdyejZseHVfRGY4Zmtrazg1aHJiVzlkNjhFQW13OFRTcE9pVmQyeWdOSm8tV3U3Yk5mQ1llMFJyWEk4UU9LRGtweFkwZFlEZFhnSFY2YmQ1UFE5QVZicVlGMjVnZXViZ1p0TmhHQWVyT0tpNnpueGt2S3dQd1ZNZTZaVEE?oc=5",
+            "published": "2026-11-30T16:10:30.000Z",
+            "snippet": "SAP confirms security incident amid source code concerns TechInformed"
+          }
+        },
+        {
+          "index": 20,
+          "title_ko": "\"사상 최대 분기 매출에도…\" SAP, AI 전환 속 최소 1만 명 감원 검토",
+          "summary": "SAP가 사상 최대 분기 매출을 기록했는데도 AI 중심 조직 전환을 위해 최소 1만 명 규모의 감원을 검토하고 있다는 보도입니다. 실적 호조와 별개로 AI로 사업 구조를 바꾸는 작업을 빠르게 진행하고 있는 것으로 보입니다.",
+          "why": "SAP의 조직 개편 방향은 지원 체계, 제품 로드맵, 파트너 생태계에 영향을 줄 수 있어 눈여겨봐야 합니다.",
+          "article": {
+            "source": "Google News 행사 (KR)",
+            "title": "\"사상 최대 분기 매출 찍고도…\" 독일 SAP, AI 전환 칼바람에 최소 1만 명 감원 검토 - AI포스트",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0U3JLd0VjYjF6OENTbmhKVzN0c0VlYXExd3ZkUkg3cUtuVVV0RjU3YnQ1d3dISzNjU0ItYVFyM0hfcV9CbkU3TEJxWmltdi1BVV9DMmxORlZJNk1IT2ZkR252SEUyX05QZG12Vjl30gFyQVVfeXFMT0xoNlVSeGpmM2MzOGJ2WWZFRENFU3JWZHg0OGM3VHpYUHEyMVh4QzNScXpuaVh3RF9fOTA5Vy14dDJRaXMtSG9LSzYtQ0FOUk9idHhrMm1HTHAzeXRMcnEyaTduZG1MN0VnckhhMlVPUXVB?oc=5",
+            "published": "2026-11-29T04:17:34.000Z",
+            "snippet": "\"사상 최대 분기 매출 찍고도…\" 독일 SAP, AI 전환 칼바람에 최소 1만 명 감원 검토 AI포스트"
+          }
+        },
+        {
+          "index": 1,
+          "title_ko": "2027년 인도 최고의 ERP 기업 톱 10",
+          "summary": "Inventiva가 2027년 기준 인도 ERP 시장의 주요 기업 10곳을 소개했습니다. 인도 ERP 시장의 경쟁 구도를 엿볼 수 있는 자료입니다.",
+          "why": "글로벌 딜리버리 거점인 인도의 ERP 시장 경쟁 상황을 참고할 수 있습니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "Top 10 Best ERP Companies In India In 2027 - Inventiva",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQTJzOFdyRjRRaThiN1g0SDNCR21hZ3FDN042Zk9IMTIweHhLRGJmRnYtX1dNVXFUNkRoeUZpSnAtRXYxTFZaUTVOREdZX0lYVDJXLU50SldPT3Fla2JSRF9DcTdkWDdHcTBHMlNlME8wYXo5a1FqZDhtSlJoLXMzcnhZM2Y?oc=5",
+            "published": "2026-12-05T10:30:55.000Z",
+            "snippet": "Top 10 Best ERP Companies In India In 2027 Inventiva"
+          }
+        }
+      ]
+    },
+    {
+      "name": "AI·BTP",
+      "items": [
+        {
+          "index": 6,
+          "title_ko": "SAP 자율 재무(Autonomous Finance): 에이전틱 AI가 바꿀 결산의 미래",
+          "summary": "SAP가 에이전틱 AI로 재무 결산을 자동화·자율화하는 'Autonomous Finance' 비전을 다룬 기사입니다. 결산 업무에서 AI 에이전트가 맡을 역할과 앞으로의 방향이 핵심 주제입니다.",
+          "why": "FI/CO 컨설턴트라면 결산 프로세스 설계에 AI 에이전트가 어떻게 들어갈지 미리 파악해 둘 필요가 있습니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP Autonomous Finance: The Future of the Financial Close with Agentic AI - SSON",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNG9FaEU4Y1BIdTNTOEhDa2xwcWpSLXlNSWFfeU1ydHJDYlVRV2c5Uy1RUHIwclppbkhXbVhoZE1teXpyX0Qtak1xZ19scWRJSkJtRW1BdmZaV1FpVVdDeHY0VUl2aGVqanFuV3U1NTd6Y1ZtbmZKMVduRmNEZURzT3Y1NDktYW1mR1VhZ2tuWmcwVThmYUYwQ1h5eDh0M1lDX3pCemNmOA?oc=5",
+            "published": "2026-12-03T09:52:46.000Z",
+            "snippet": "SAP Autonomous Finance: The Future of the Financial Close with Agentic AI SSON"
+          }
+        },
+        {
+          "index": 7,
+          "title_ko": "SAP가 그리는 자율 구매(Autonomous Procurement)의 미래",
+          "summary": "Procurement Magazine이 구매 영역에서 SAP가 추진하는 자율 구매 비전을 소개했습니다. 재무와 마찬가지로 구매 프로세스에도 AI 기반 자동화를 넓히려는 방향입니다.",
+          "why": "MM·Ariba 실무자는 구매 프로세스 혁신 제안에 활용할 SAP의 중장기 방향을 확인할 수 있습니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP's Vision for the Future of Autonomous Procurement - Procurement Magazine",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRERfUlJpU1RzaWdDLVZSWDcxU0ZVdnc5WXYyNEV4NTdCQjN0d1pzZTR5cFcxWldGaHJpdVl5UWxiakl3UnRaN1hiaHdRVWhDWGdGWGJVZkttZWcxMF96SWEwUmhQVlpRLUtfTFF3dFVtem5PdHpmM1BPekVrTU1ScUpINnlGbEVScGV6X3VxWkNIbDB0T08zdFdMT3VRUQ?oc=5",
+            "published": "2026-12-02T17:58:34.000Z",
+            "snippet": "SAP's Vision for the Future of Autonomous Procurement Procurement Magazine"
+          }
+        },
+        {
+          "index": 17,
+          "title_ko": "SAP 생태계는 AI를 얼마나 준비했나?",
+          "summary": "E3-Magazin이 SAP 고객과 파트너 생태계가 AI 도입을 얼마나 준비했는지 짚었습니다. SAP의 AI 전략과 현장의 준비 수준 사이에 어떤 차이가 있는지가 관심사입니다.",
+          "why": "고객사의 AI 도입 준비도를 진단하고 컨설팅 기회를 찾는 데 참고할 수 있습니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "How AI-Ready Is the SAP Ecosystem? - E3-Magazin",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xY1drdm8tTW12dmVhbm9HVmhRcTFBenN0MnNPUUIzTG8wcXRjWmk2bTJsLTZpaHhReDNwc29HaVlpQ3F4bHo4M1NvbUtuVnUzR2l3OUFOMjYybXJpMTdtT1J6MA?oc=5",
+            "published": "2026-11-30T08:25:25.000Z",
+            "snippet": "How AI-Ready Is the SAP Ecosystem? E3-Magazin"
+          }
+        },
+        {
+          "index": 8,
+          "title_ko": "DataXstream, OMS+에 AI 어시스턴트 'Soey' 탑재",
+          "summary": "DataXstream이 자사 주문 관리 솔루션 OMS+ 안에서 동작하는 AI 어시스턴트 'Soey'를 공개했습니다. 주문 관리 업무에 생성형 AI를 붙이는 파트너 솔루션 사례입니다.",
+          "why": "SD·주문 관리 영역에서 SAP 파트너들이 AI 기능을 어떻게 붙이고 있는지 보여주는 사례입니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "DataXstream Introduces Soey ™ , an AI Assistant Inside OMS+ - STT Info",
+            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ1RGd0ZqNU5LTjdqQy1SbjU4SEFIYjE3bXB0RkpWZDgyZ0dMVTF3MUZhV1owNkUwQXppOEx5Nk4yMm42WC1zS0FKV2JudjAtQTB0Z2gwakVZcUg1SVljeXVUa1Y4RDRoTk5IaUkydXpTWkNxUkxPbW5oS01mVUh1NC1JSGd6SlltbDBocTBVSlFaRUJBYWFIUkhRWEItSC1TWjRJQVctUXdxaGNWWUNWNGpFOWpzQTZFZDgxcVlXc0FaUjZL?oc=5",
+            "published": "2026-12-02T14:22:00.000Z",
+            "snippet": "DataXstream Introduces Soey ™ , an AI Assistant Inside OMS+ STT Info"
+          }
+        },
+        {
+          "index": 12,
+          "title_ko": "Precisely, AWS와 협력 확대해 기업의 'AI 활용 가능 데이터' 지원",
+          "summary": "데이터 무결성 기업 Precisely가 AWS와의 협력을 넓혀, 기업이 AI에 쓸 수 있는 형태로 데이터를 준비하고 활용하도록 돕겠다고 발표했습니다.",
+          "why": "SAP 데이터를 AWS 기반 AI에 활용하려는 고객사에는 데이터 품질 관리 솔루션 선택지가 될 수 있습니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "Precisely Expands Collaboration with AWS to Help Enterprises Put AI-Ready Data to Work - PR Newswire UK",
+            "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQlEwWkJ5NFBkVWtUcjg1R0RSVkxhUnRpVGNNZUxqa3FzWVNHblhUTFFUZzU0QzYxd29rbWxaUUlfODJuWGZwRDNzRnRuWEFEWUpUaGtYeE9pSm9RY1BuMHVpT3A3UU9PemptaHBETklFWWpxaXpLNk91ZmRjWjMtTVFzM0VVWG5SSFpHMDJoaUt5QlM4NTZJdEJoVGxUaFZway0tRXZSQ1FUT3NmVUhRbXU4TnJmZF9aeU5EQlVNTE1DNFNLdUN2M1pkWmZtNTZVNnhFT25VanBEMEdj?oc=5",
+            "published": "2026-12-01T14:06:00.000Z",
+            "snippet": "Precisely Expands Collaboration with AWS to Help Enterprises Put AI-Ready Data to Work PR Newswire UK"
+          }
+        }
+      ]
+    },
+    {
+      "name": "제품/기술",
+      "items": [
+        {
+          "index": 4,
+          "title_ko": "RK Rose+Krieger, SAP Cloud ERP로 제품 수명주기 관리의 틀을 깨다",
+          "summary": "SAP News Center가 독일 기업 RK Rose+Krieger의 SAP Cloud ERP 도입 사례를 소개했습니다. 클라우드 ERP를 바탕으로 기존 제품 수명주기 관리 방식을 바꾼 것이 핵심입니다.",
+          "why": "제조업 고객에게 SAP Cloud ERP 전환을 제안할 때 참고할 만한 레퍼런스입니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "RK Rose+Krieger Breaks the Product Lifecycle Mold with SAP Cloud ERP - SAP News Center",
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeWJlN0tteDRpZkVJTFZQTVFXVVl1QW4yTlB3LVc2QS1ZRWQzV0FCdXlPOU9qTUpSNlJKdWNPMkdCTmNHb29nVEtjRXRxZmlSczVIaENVM2ZweWdJM1k1bGU4MTUwMWlvUmxEeWJGNDlSN3Vtb0pYbEllMU13MVh1MGJ3?oc=5",
+            "published": "2026-12-04T12:20:02.000Z",
+            "snippet": "RK Rose+Krieger Breaks the Product Lifecycle Mold with SAP Cloud ERP SAP News Center"
+          }
+        }
+      ]
+    },
+    {
+      "name": "커뮤니티·기술팁",
+      "items": [
+        {
+          "index": 10,
+          "title_ko": "네 발 달린 동료들: SAP의 보조견 이야기",
+          "summary": "SAP News Center가 사내에서 직원과 함께 일하는 보조견 사례를 소개하며 SAP의 포용적 근무 환경을 조명했습니다.",
+          "why": "SAP의 다양성·포용 문화를 엿볼 수 있는 기업 문화 소식입니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "Colleagues on Four Paws: Assistance Dogs at SAP - SAP News Center",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa1pvX080WFZkM1dDLVhkcWhVQ3V2UWplVldmQTFPa1dBdVM0QWlMd1dIdGZfSlhMNGtWSTdBSlhfbGswUTlEQ2FaNVgwc1lycTRKaVhnYWM5OGpGR00tbVliYTJXTGJxWmVFU3VaNEFnX25XNllzZTZBNHF0RndlYlV2elZZNmNoNWhv?oc=5",
+            "published": "2026-12-02T11:21:17.000Z",
+            "snippet": "Colleagues on Four Paws: Assistance Dogs at SAP SAP News Center"
+          }
+        }
+      ]
+    },
+    {
+      "name": "세미나·박람회·웨비나",
+      "items": [
+        {
+          "index": 0,
+          "title_ko": "[12.10] 2027년 대비 SAP ABAP 학습 및 자격증 준비 세미나",
+          "summary": "2026년 12월 10일(목) 14:00~15:00에 온라인으로 열리는 무료 라이브 세미나입니다. 오늘 기준 99명을 더 신청받을 수 있으며 마감까지 4일 남았습니다. 주최는 확인되지 않습니다.",
+          "why": "2027년에 대비해 ABAP 역량을 키우고 자격증을 준비하려는 실무자가 무료로 들을 수 있는 기회입니다.",
+          "article": {
+            "source": "온오프믹스 SAP 행사",
+            "title": "[12월 10일  LIVE] 2027년 대비 SAP ABAP 학습 및 자격증 준비 세미나",
+            "link": "https://onoffmix.com/event/354431",
+            "published": "2026-12-05T21:46:48.227Z",
+            "snippet": "일시: 2026.12.10 (목) 14:00 ~ 15:00 / 장소: 온라인 / 무료 교육/워크숍 / 접수 상태(오늘 기준): 99 명 신청가능 마감 4일전 / 태그: #sap #무료 #무료세미나 #세미나"
+          }
+        }
+      ]
+    }
+  ]
+}
