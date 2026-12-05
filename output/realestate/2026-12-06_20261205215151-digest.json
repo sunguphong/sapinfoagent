@@ -1,0 +1,305 @@
+{
+  "overview": "서울 아파트값이 95주 만에 하락 전환하고 거래량도 2년 9개월 만에 최저로 떨어지는 등, 서울·경기 매매시장의 상승세가 확연히 둔화되고 있습니다. 강남에서 시작된 하락세는 한강벨트까지 번졌습니다. 다만 주담대 금리가 7%를 넘을 수 있다는 전망과 보유세 확정 여부가 앞으로의 매물·가격 흐름을 좌우할 변수로 꼽힙니다. 반면 전세시장은 경기도 전세 매물이 1년 새 33% 줄고 서울에서 내년 만기 갱신 물량이 3만4천 건에 달해 '내년 전세대란' 경고가 커지고 있습니다. 동탄 관련해서는 동탄~청주공항 광역철도가 제5차 국가철도망 구축계획에 반영됐고, 국토부가 GTX-C 병점 연장을 본선과 동시에 개통하는 것을 목표로 추진한다는 소식이 나왔습니다.",
+  "categories": [
+    {
+      "name": "시장·시세",
+      "items": [
+        {
+          "index": 40,
+          "title_ko": "서울 아파트값 95주 만에 하락 전환…그래도 15개 구는 상승",
+          "summary": "서울 아파트값이 95주 만에 하락으로 돌아섰습니다. 그러나 자치구별로 보면 15개 구는 여전히 올라, 지역별로 흐름이 엇갈리고 있습니다.",
+          "why": "서울 전체가 하락세로 접어든 것이 아니라 지역별로 차별화되고 있어, 매수를 고민한다면 관심 지역의 개별 흐름을 따로 확인해야 합니다.",
+          "article": {
+            "source": "Google News 동탄",
+            "title": "서울 아파트값 95주만에 내렸지만…15개구 상승 - 비즈워치",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iU283cTZ2UTVXd29obWk1U0t3TmpRbk0yb3o2LU1MeXNKSUxvOGNDUWdGQnVZTlJMdWlJTkxKN1VFaFhqN2hTSFoyMUd5UDlGVUx2aTJTWXAyMGhFYWVXTHBsZlk2RldCMERFZG1xTjI?oc=5",
+            "published": "2026-12-04T23:00:02.000Z",
+            "snippet": "서울 아파트값 95주만에 내렸지만…15개구 상승 비즈워치"
+          }
+        },
+        {
+          "index": 2,
+          "title_ko": "서울·경기 아파트값 상승세 둔화…서울 매수심리 1년 9개월 만에 최저",
+          "summary": "서울과 경기 아파트값 상승 폭이 함께 줄고 있습니다. 서울의 매수심리 지표는 1년 9개월 만에 가장 낮은 수준으로 떨어졌습니다.",
+          "why": "매수심리가 위축되면 매수자의 협상력이 커지므로, 내 집 마련 수요자에게는 가격 협상 여지가 생길 수 있습니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "서울·경기 아파트값 상승세 둔화…서울 매수심리 1년9개월 만에 최저 - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12aGhHMWpQOFJnSlBhZkpmdldDM1NVQTY5Y2lDdDZvOG82ekZtVFc1d3RzbDhSNHBXTWxuS2RUa3NuRTJrTlBubEQ2NFhmZzF4cFl2X3lsZk92bUkxcTB5WE1sbXUzNy05Q0HSAW9BVV95cUxOaGZpNTYtS3VOWEVUaFdCMzJLV253SlE0anRlblZ4RlVNT1YyZEVkUEtPcXloUE1uTkhxcEFpR05UVlBrQUJwRDhtWGtyeDhKUFVyNG52b19uX2xVQnJnMVVqa2g4dXE2dl9fWlBCaU0?oc=5",
+            "published": "2026-12-05T21:05:00.000Z",
+            "snippet": "서울·경기 아파트값 상승세 둔화…서울 매수심리 1년9개월 만에 최저 머니투데이"
+          }
+        },
+        {
+          "index": 14,
+          "title_ko": "서울 아파트 거래량 2천 건대로 급감…2년 9개월 만에 최저",
+          "summary": "서울 아파트 월간 거래량이 2천 건 수준으로 떨어져 2년 9개월 만에 최저를 기록했습니다. 관망세가 짙어지면서 거래 절벽이 나타나고 있습니다.",
+          "why": "거래가 줄어든 시기에는 일부 급매가 시세를 끌어내릴 수 있어, 실거래가를 꼼꼼히 확인하는 것이 중요합니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "서울 아파트 거래량 2천건으로 뚝 떨어져…2년 9개월 만에 최저 - 더구루",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WVEtfZnZrN3pJdElKYnRfbVVnalBMMXV1M1BibmJyOGRqR2d0UmtvZ1ZQMjM1XzhPWHpjSThOb0otOUpMM3FZU0lQeVdxR1I4OWs1OXVEaUlSb0t4SzgzMWV4OA?oc=5",
+            "published": "2026-12-05T15:00:14.000Z",
+            "snippet": "서울 아파트 거래량 2천건으로 뚝 떨어져…2년 9개월 만에 최저 더구루"
+          }
+        },
+        {
+          "index": 6,
+          "title_ko": "한강벨트까지 번진 하락세…노도강 집값도 떨어질까",
+          "summary": "강남권에서 시작된 하락세가 마포·성동 등 한강벨트 지역으로 번지고 있습니다. 기사는 상대적으로 덜 올랐던 노원·도봉·강북(노도강)까지 하락이 이어질지를 점검했습니다.",
+          "why": "하락세가 외곽 중저가 지역으로까지 번지는지에 따라 실수요자의 매수 시점 판단이 달라질 수 있습니다.",
+          "article": {
+            "source": "Google News 부동산 시장",
+            "title": "한강벨트까지 번진 하락세…노도강 집값도 떨어질까[집값 기로②] - 뉴시스",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBncjNxWl90UnZrZURrR2dZenQyZzYzbDVuSUtlbTI3Y0ZGZU5faUJMNWFkMktSY1FkVkhyMU9QSm1GQkJxUHZTbGNIc2VRV0lsSW0yWFJVU1puSHhlcnM0U9IBeEFVX3lxTE1LR0pJMXVHb1l6Y2lhSEZudkdhNFJsZU9MZE90dmhCMGZkRHpFNWFmbUpfTlJZNnBmSFgwamJRNFNZMjFCblNKTzR6OU1RYVloSjJHTXFBTmR5ZXpzc3pGTkFWZThKSkktbDdyTy1YSnNnRXFOQ19KNQ?oc=5",
+            "published": "2026-12-05T20:30:00.000Z",
+            "snippet": "한강벨트까지 번진 하락세…노도강 집값도 떨어질까[집값 기로②] 뉴시스"
+          }
+        },
+        {
+          "index": 15,
+          "title_ko": "\"이번 하락은 2022년과 다르다\"…강남 집값 빠져도 대세 하락은 아니라는 이유",
+          "summary": "강남 집값이 내리고 있지만 2022년 같은 전면적 하락장과는 성격이 다르다는 분석입니다. 공급 부족과 전세 강세 등이 하방을 받치고 있다는 시각이 담겼습니다.",
+          "why": "단기 조정과 추세적 하락을 구분하는 것은 매수·매도 시점을 정하는 데 핵심 판단 근거가 됩니다.",
+          "article": {
+            "source": "Google News 부동산 시장",
+            "title": "\"이번 하락은 2022년과 다르다\"…강남 집값 빠져도 대세 하락 아닌 이유 - 뉴시스",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3Uy1JOVpTZlluRHBxRXFobk5YOXRYYnNBU1ZneUFyTUVHOTNtUHFrZGE4LXRZdkQ2VUlNakFyM2ZsQUh4dlBNZGd1SnpnNS1ubVlHQWtTUU14RHhvaWZDVQ?oc=5",
+            "published": "2026-12-05T15:00:00.000Z",
+            "snippet": "\"이번 하락은 2022년과 다르다\"…강남 집값 빠져도 대세 하락 아닌 이유 뉴시스"
+          }
+        },
+        {
+          "index": 17,
+          "title_ko": "강남은 확 꺾이고, \"전세 없다\" 외곽은 '생존 매수'…서울 집값 전망은",
+          "summary": "강남권은 가격이 뚜렷하게 꺾였습니다. 반면 외곽 지역에서는 전세 매물을 구하지 못한 세입자들이 어쩔 수 없이 집을 사는 '생존 매수'가 나타나고 있습니다.",
+          "why": "전세난이 외곽 중저가 아파트의 매수 수요로 이어지고 있어, 무주택 세입자는 매매와 전세를 함께 비교해 볼 필요가 있습니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "강남은 확 꺾이고, \"전세 없다\" 외곽은 '생존 매수'...서울 집값 전망은 - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XbHNVSG1EZGJaVkRhdF9JVUNXVXpTOVpsQUNtRGMybWRWd25jOWdPNDFZaUhHRmV4WVhtbDl4UTlkR3F1cUE4T09PREs4OGZOMUdfazYyenJhYk94bVJseEFNNTk4dHlJTlHSAW9BVV95cUxQaEFPaDhvLWFteWFoeVoyOGk3ZlBKVzNwQmo2SlltTkRnN3NoZGdscDhtX2pGY21RTGQwaHgzd3NQblVTeFZBVU9LSzU3NHZIalU4c200bU9WTmhxR2p4ZEtvWFhJblFQZ2JSM21ZUXM?oc=5",
+            "published": "2026-12-05T14:46:38.000Z",
+            "snippet": "강남은 확 꺾이고, \"전세 없다\" 외곽은 '생존 매수'...서울 집값 전망은 머니투데이"
+          }
+        },
+        {
+          "index": 31,
+          "title_ko": "대구 아파트값 5년 새 27% 하락…준공 후 미분양 3,055가구",
+          "summary": "대구 아파트값이 최근 5년 동안 27% 떨어졌습니다. 다 지어진 뒤에도 팔리지 않은 '준공 후 미분양'은 3,055가구에 이릅니다.",
+          "why": "지방은 수도권과 달리 공급 과잉의 여파가 이어지고 있어, 지역별로 시장 상황을 분리해서 판단해야 합니다.",
+          "article": {
+            "source": "Google News 정책·규제",
+            "title": "대구 아파트값 5년새 27% 하락…준공 후 미분양 3055가구 : 부동산 - 재경일보",
+            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mZlR3bzk0ajlTLWxLU1R6YXBZelp0SzlraHF0cW91SG1IX2V3V0pHcU1Xd0l1b0M1WG5hblA4TnBtcjVLU3dVOVlvSQ?oc=5",
+            "published": "2026-12-05T08:01:07.000Z",
+            "snippet": "대구 아파트값 5년새 27% 하락…준공 후 미분양 3055가구 : 부동산 재경일보"
+          }
+        }
+      ]
+    },
+    {
+      "name": "전세·임대",
+      "items": [
+        {
+          "index": 29,
+          "title_ko": "경기도 아파트 전세 매물 1년 새 33% 급감…전셋값 7.6% 상승",
+          "summary": "경기도 아파트 전세 매물이 1년 만에 33% 줄었고, 같은 기간 전셋값은 7.6% 올랐습니다. 아파트 준공 물량까지 급감하면서 2021년 전세난 이후 수급 불균형이 가장 심한 상황입니다(자본시장뉴스·시흥타임즈 보도 종합).",
+          "why": "경기도에서 전세 재계약이나 이사를 앞둔 세입자라면 매물 부족과 보증금 상승에 미리 대비해야 합니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "경기도 아파트 전세 매물 1년 새 33% 급감… 전셋값 7.6% 상승 - 미디어와이",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56bkxLSlY4d09JWGY3MXJ3cDZfMzQ2SmJuR3BlTFlob1pyWC1taWtjcTdmQUdGMVNxcjRMbUdfUkROM0loRVZPRUpwYzFsZGRMOEV5UGprU012dW9WUmlfRGk4RzZlYkstNXfSAW5BVV95cUxOWXZ1bVFBTXlSMUN1N0xhRWNfRjhUMHg5MHZzZkt4U3hNbU52ZDBzQmgwNlgxM1Y3UDAtYkJVYzhOVkJGdFg4UGhTUnpKZlRISHJxVVAyZTZFYzRsMXgxS0ZSVWg3eXc5ZFZ2RHJRQQ?oc=5",
+            "published": "2026-12-05T08:35:54.000Z",
+            "snippet": "경기도 아파트 전세 매물 1년 새 33% 급감… 전셋값 7.6% 상승 미디어와이"
+          }
+        },
+        {
+          "index": 4,
+          "title_ko": "서울 아파트 전세 갱신분 3만4천 건 내년 만기…보증금 1.7억 원↑",
+          "summary": "계약갱신청구권을 써서 연장된 서울 아파트 전세 약 3만4천 건이 내년에 만기를 맞습니다. 이들이 새로 계약하면 보증금이 평균 1억7천만 원가량 오를 수 있다는 분석입니다.",
+          "why": "갱신권을 이미 쓴 세입자는 내년 재계약 때 큰 폭의 보증금 인상에 부딪힐 수 있어 자금 계획을 미리 세워야 합니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "서울 아파트 전세 갱신분 3만4천건 내년 만기…보증금 1.7억↑ - 연합뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45QmNwbkNxdDVaZ1UzMGRhMkRxSTM4d2VGVUQxdUxBLTRPV1B4LXhuZ0h2Z21sZUVlc2g2VFZYT1ZzcVEzMkdpekM2T09JZ2pEVWdfa2xHS0RZcnfSAWBBVV95cUxPd1J6bllmZHRxUS1QZk9nLVJ2UUN5RnF2ckFGWmJYSFZ5b3JkZ0EwM2NHWTdNVEkweVFsX2dRODhQTjNYLWJRbHl3NlpvaHp6RXc3QXh0Qkk5UE5zT3ZpOXA?oc=5",
+            "published": "2026-12-05T20:55:10.000Z",
+            "snippet": "서울 아파트 전세 갱신분 3만4천건 내년 만기…보증금 1.7억↑ 연합뉴스"
+          }
+        },
+        {
+          "index": 16,
+          "title_ko": "\"서울 집값은 주춤하는데 전셋값은 급등\"…내년 전세대란 경고",
+          "summary": "서울 매매가격은 주춤하지만 전셋값은 가파르게 오르고 있습니다. 입주 물량 감소와 전세 매물 부족이 겹쳐 내년 전세대란이 올 수 있다는 경고가 나옵니다.",
+          "why": "전셋값 급등은 무주택 세입자의 주거비 부담을 키우고, 매매 수요를 다시 자극하는 요인이 될 수 있습니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "\"서울 집값은 주춤하는데 전셋값은 급등\"…내년 전세대란 경고 - 뉴시스",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Rbi1ab1lDb1QwNnpPeWs0R0UyWlBWYkhBV0U5QzNiMS1YcWVoTjRKcFhYYTAweFhCbDdiQzQzeWY3SE1RcGtPRk9CV1dSMThZRFBFQk42alpTU1d0Y2EtdtIBeEFVX3lxTFA1am0yN1JXUWp4UU9LMTVkODZhUDNvR3k0a2o2aWNlWllBaTJUbl9pUkxHUGY5cUJHUEYtLTl5ZC1yVUJ3V05sdkdTaGd6WDRDVm9NVTRPQ3RRRDBkeTBDSk5ZY2VoN1NzclJDRVpUalBEeTEwemRpUA?oc=5",
+            "published": "2026-12-05T15:00:00.000Z",
+            "snippet": "\"서울 집값은 주춤하는데 전셋값은 급등\"…내년 전세대란 경고 뉴시스"
+          }
+        },
+        {
+          "index": 8,
+          "title_ko": "전세난 속 월세 비중 상승…공공매입임대, 효과 낼까?",
+          "summary": "전세 매물 부족으로 임대차 시장에서 월세 비중이 높아지고 있습니다. 정부의 공공매입임대 공급이 전세난을 실제로 완화할 수 있을지를 점검했습니다.",
+          "why": "월세 전환이 빨라지면 세입자의 매달 주거비가 늘어나므로, 공공임대 공급 일정을 눈여겨볼 만합니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "전세난 속 월세 비중 ↑...공공매입임대 효과 낼까? - YTN",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEVnhsTi1LUGN4RjhkTnBibUF6UGd6bWtKU2hEaW56NHd0VHFwYnZqdVEwY2hqdkZlUUFTemRiejBBVWd0SFVxTEZkczg2eWVOWWV3SXlqYVJGQXE1S2c?oc=5",
+            "published": "2026-12-05T20:15:00.000Z",
+            "snippet": "전세난 속 월세 비중 ↑...공공매입임대 효과 낼까? YTN"
+          }
+        }
+      ]
+    },
+    {
+      "name": "정책·규제",
+      "items": [
+        {
+          "index": 12,
+          "title_ko": "8만3천 건 쌓인 아파트 매물…보유세 확정되면 사라질까?",
+          "summary": "서울 아파트 매물이 8만3천 건가량 쌓여 있습니다. 보유세 개편안이 확정되면 다주택자 매물이 줄어들 수 있다는 분석이 나옵니다. 다만 개편의 구체적 시행 시기와 대상(주택 수·공시가격 기준 등)은 아직 확정되지 않았습니다.",
+          "why": "보유세 방향에 따라 매물이 늘지 줄지가 달라지므로, 매수 시점을 정할 때 세제 확정 일정을 확인할 필요가 있습니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "8만3000건 쌓인 아파트 매물…보유세 확정되면 싹 사라진다? - 뉴시스",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CSVg0SF9YOXJ1ZWFxZnVTUUh5dzFnVEJuNjVMUjdzRzVmS1VQeUlqblBxVTVnazI3OGNzbll2YS02MUp1bzlUU0lfZUYtaV9GY0ZyN0h0a0xtZWV3RWoxTdIBeEFVX3lxTFBzY0xBU05jMGJHOEkyTlFHMFlSMW1UQV85TGlyY3VibWpsSVljWTJMajdUZy1aVTBHTWJZUnhsb2tpSURnZFRmNkplTHpkVEZBd2dTWkUtTjVBVUFiN1dEOGFMVl9qSzktQ0xwb1Y4dGlNc1RtaGN4dA?oc=5",
+            "published": "2026-12-05T16:22:00.000Z",
+            "snippet": "8만3000건 쌓인 아파트 매물…보유세 확정되면 싹 사라진다? 뉴시스"
+          }
+        },
+        {
+          "index": 5,
+          "title_ko": "GTX-D·E·F 띄웠지만…3기 신도시 교통대책 87% '지각'",
+          "summary": "정부가 GTX-D·E·F 노선 계획을 내놓았지만, 3기 신도시 광역교통개선대책 사업의 87%는 당초 일정보다 늦어지고 있는 것으로 나타났습니다. 입주가 교통망보다 먼저 이뤄지는 '선입주 후교통' 우려가 커지고 있습니다.",
+          "why": "신도시 청약이나 입주를 고려한다면 교통 개통 시기가 실제 계획보다 늦어질 수 있다는 점을 감안해야 합니다.",
+          "article": {
+            "source": "Google News GTX-C",
+            "title": "GTX-D·E·F 띄웠지만…3기 신도시 교통대책 87% '지각' - 뉴스1",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43dTlsNXZpcGkyekFNbk1SVW1UV0hqVmd0VEFMNWRBM3MwTC1tSHpfTldUNHRVN3l0cFZhYjE3OURrWHdJSm9UcjZBbEt4aDJhMjBmT2tZV1pGbWs?oc=5",
+            "published": "2026-12-05T20:40:00.000Z",
+            "snippet": "GTX-D·E·F 띄웠지만…3기 신도시 교통대책 87% '지각' 뉴스1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "금융·대출",
+      "items": [
+        {
+          "index": 33,
+          "title_ko": "\"주담대 금리 7% 넘을 수도\"…서울 집값 하락세 이어지나",
+          "summary": "시장금리 상승으로 주택담보대출 금리가 연 7%를 넘을 수 있다는 전망이 나왔습니다. 대출 부담이 커지면서 서울 집값 하락세가 이어질 수 있다는 분석입니다.",
+          "why": "대출을 끼고 집을 사려는 사람은 금리가 오를 경우의 월 상환액을 미리 따져 보고 고정금리 전환 여부를 검토해야 합니다.",
+          "article": {
+            "source": "Google News 부동산 시장",
+            "title": "\"주담대 금리 7% 넘을 수도\"…서울 집값 하락세 이어지나 - 한스경제",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlWkstX3k1Y0w1OXBJNWhpbzQ4ZXpoVTk2Qy1vQ3NfTHVQS241V1NTNnhXa3FYY1ROcnVBd2hQU241c1lrQzJRaFM1TlQ2U192b2EyMy1CWE9PejFOQWhJbzM1T3NZTFVlb1lJ?oc=5",
+            "published": "2026-12-05T07:23:49.000Z",
+            "snippet": "\"주담대 금리 7% 넘을 수도\"…서울 집값 하락세 이어지나 한스경제"
+          }
+        }
+      ]
+    },
+    {
+      "name": "분양·청약",
+      "items": [
+        {
+          "index": 7,
+          "title_ko": "청약 자격 사들여 분양권 장사…돈벌이 된 특별공급",
+          "summary": "특별공급 청약 자격을 사고팔아 분양권으로 이익을 챙기는 불법 행위가 적발되고 있습니다. 실수요자를 위한 특별공급 제도가 투기 수단으로 악용되고 있다는 지적입니다.",
+          "why": "청약통장이나 자격을 매매하면 당첨 취소와 형사처벌 대상이 되므로, 관련 제안에 휘말리지 않도록 주의해야 합니다.",
+          "article": {
+            "source": "Google News 분양·청약",
+            "title": "청약 자격 사들여 분양권 장사...돈벌이 된 특별공급 - YTN",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tS3VoMjdtTWRxUkFXbVBVaXVGTUd1RlNZeXUtdXlFNlJBYUVhZlA4d21Dai1Fejc2VUZxbFByNkhOQVU4aFNMNm10WHVmNExXRWFBSmJsZEd3dmpVeWc?oc=5",
+            "published": "2026-12-05T20:21:00.000Z",
+            "snippet": "청약 자격 사들여 분양권 장사...돈벌이 된 특별공급 YTN"
+          }
+        }
+      ]
+    },
+    {
+      "name": "동탄 소식",
+      "items": [
+        {
+          "index": 43,
+          "title_ko": "동탄~청주공항 광역철도, 제5차 국가철도망 구축계획 반영",
+          "summary": "동탄에서 청주공항까지 이어지는 광역철도가 제5차 국가철도망 구축계획에 반영됐습니다. 경기도의회 신미숙 의원은 이를 환영하며 경기도가 광역교통망 구축에 앞장서야 한다고 촉구했습니다(웹이코노미·더코리아 보도 종합).",
+          "why": "계획이 실현되면 동탄의 광역 교통 접근성이 크게 좋아져 장기적으로 거주 가치에 긍정적 요인이 될 수 있습니다.",
+          "article": {
+            "source": "Google News 동탄 트램",
+            "title": "경기도의회 신미숙 의원, 동탄~청주공항 광역철도 제5차 국가철도망 구축계획 반영... 경기도 광역교통망 구축 앞장서야 - 경인통신",
+            "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9iQjF6NW14OW1HYXkzM2k4SG5NNGVqSDNWdEhqbVQxSl9sN0dEc245NzBodEZ2bXN3V2NYOUE1VQ?oc=5",
+            "published": "2026-12-04T10:41:00.000Z",
+            "snippet": "경기도의회 신미숙 의원, 동탄~청주공항 광역철도 제5차 국가철도망 구축계획 반영... 경기도 광역교통망 구축 앞장서야 경인통신"
+          }
+        }
+      ]
+    },
+    {
+      "name": "동탄 트램",
+      "items": [
+        {
+          "index": 44,
+          "title_ko": "동탄트램, 사업 이관 후 사라진 도비 지원 근거…도시철도 '제도 구멍'",
+          "summary": "동탄트램(동탄도시철도) 사업 주체가 이관되는 과정에서 경기도비를 지원할 법적·제도적 근거가 사라졌다는 지적입니다. 신도시 광역철도 재원 분담 체계에 제도적 허점이 드러났습니다.",
+          "why": "재원 분담 문제는 동탄트램 착공과 개통 일정이 늦어지는 원인이 될 수 있어 진행 상황을 지켜볼 필요가 있습니다.",
+          "article": {
+            "source": "Google News 동탄 트램",
+            "title": "[신도시 광역철도, 어긋난 궤도] 동탄트램, 사업 이관되자 사라진 도비 근거…도시철도 ‘제도 구멍’ - 경기신문",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rbUZCdjl1UWR0bVM0dWxHZWNfSkI3dXFtTGhRU0YydV9VbEJ1M01Rd1ZZYmpiLUNQREtqWmtLY3hFYkdBamt6bDZTdUpYMG1NUVE2RUM3VGpsVHBFRmk4UFB3?oc=5",
+            "published": "2026-12-03T08:18:03.000Z",
+            "snippet": "[신도시 광역철도, 어긋난 궤도] 동탄트램, 사업 이관되자 사라진 도비 근거…도시철도 ‘제도 구멍’ 경기신문"
+          }
+        },
+        {
+          "index": 3,
+          "title_ko": "전국 트램 개통 아직 '0'…위례선 인근 아파트, 3.3㎡당 15% 높게 거래",
+          "summary": "전국에서 실제로 개통한 트램 노선은 아직 하나도 없습니다. 그러나 개통을 앞둔 위례선 인근 아파트는 주변보다 3.3㎡당 약 15% 높은 가격에 거래되고 있습니다.",
+          "why": "트램 개통 기대가 집값에 미리 반영되는 사례로, 동탄트램 노선 주변 단지의 가치를 가늠하는 참고가 됩니다.",
+          "article": {
+            "source": "Google News 동탄 트램",
+            "title": "전국 트램 개통 아직 ‘0’… 위례선 인근 아파트, 3.3㎡당 15% 높게 거래 - Chosunbiz",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU09KdUNrOTlGRnFLQ2JNalRuLTZEemk1RnZoOEZsY3JKWTJwOFNYZ2tFbGd0OHhna3ZTblRsRDIxLUlmSDJfQ3g4NEczTFhfRDRpRTBMZkpSSkNQRWxIRHZXNkpNSWRoa3h2WW5ZZ21YdGE3bVV5V3NsaHkzelRuYl9HdXdQUzJpc2RqSFJOVlNiTlNIMDAzQtIBrAFBVV95cUxNbFBMSVl0SkdaQTNWdTQwZmNrWjRmUlltR1pRampQcDhHN3dOMldBazVXUTJYclhkNXhmbDBqZjZRS2xzOVVOTGtOV2Itb3VMV3FNakhSSTk1WktMOGgwUWVydDhhaHpRNGwxM3J0UE1XaHRXcVZqZy1acENFVnVsbm9Tbkp2aE0ydWR5STZMcnZGemdraFA3VjIwdVlkVTRCRmtLa2hNZnZwUG9M?oc=5",
+            "published": "2026-12-05T21:00:00.000Z",
+            "snippet": "전국 트램 개통 아직 ‘0’… 위례선 인근 아파트, 3.3㎡당 15% 높게 거래 Chosunbiz"
+          }
+        }
+      ]
+    },
+    {
+      "name": "GTX-C",
+      "items": [
+        {
+          "index": 18,
+          "title_ko": "GTX-C 병점 연장…국토부, 본선과 동시 개통 목표로 추진",
+          "summary": "권칠승 의원이 당정협의에서 GTX-C 노선의 병점 연장을 촉구했습니다. 국토교통부는 병점 연장 구간을 본선과 동시에 개통하는 것을 목표로 추진하겠다는 입장입니다.",
+          "why": "병점 연장이 성사되면 동탄과 인접한 화성 남부권의 서울 접근성이 높아져 해당 지역 주거 수요에 영향을 줄 수 있습니다.",
+          "article": {
+            "source": "Google News GTX-C",
+            "title": "권칠승이 당정협의서 촉구한 GTX-C 병점 연장… 국토부, 본선 동시 개통 목표로 추진 - 미담플러스",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HQWFxVV9XNUVNT3l6UjhGQ0VVZTh3ejNVbkYxVnVzU1JqbHVfTE1YRXZJY3lYVUwzQXVvSDZtLVhoMFRSZ0V5ZHp5ZXRqZmNIRFBxQnpqdHRPcjVxdmdxclVR?oc=5",
+            "published": "2026-12-05T13:12:15.000Z",
+            "snippet": "권칠승이 당정협의서 촉구한 GTX-C 병점 연장… 국토부, 본선 동시 개통 목표로 추진 미담플러스"
+          }
+        },
+        {
+          "index": 23,
+          "title_ko": "GTX-A 평택·B 춘천·C 동두천·아산 연장…국토부 \"지자체 부담으로 추진\"",
+          "summary": "국토부가 GTX-A 평택, GTX-B 춘천, GTX-C 동두천·아산 연장을 사업 원인을 제공한 지자체가 비용을 부담하는 '원인자 부담' 방식으로 추진한다고 밝혔습니다. 지자체의 재원 확보 여부가 사업 속도를 좌우할 전망입니다(천안신문 보도 포함).",
+          "why": "연장 구간은 지자체 재정 여건에 따라 개통 시기가 달라질 수 있어, 연장 수혜 지역의 기대감은 신중하게 따져 봐야 합니다.",
+          "article": {
+            "source": "Google News GTX-C",
+            "title": "GTX-A 평택·B 춘천·C 동두천·아산 연장…국토부 “지자체 부담으로 추진” - 제민일보",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LUVA4SGRIcll1SDN5VnFxYk9ZazM4aWVnR0o5RUdvWUx0Vkd5bFNmSktnRlZOaS1YalRNVzY5QktJcHRKZ29HVHNaS2REaGtLWThadGlyZ0JHeXpjeVBsaGY3VlJPdw?oc=5",
+            "published": "2026-12-05T08:55:49.000Z",
+            "snippet": "GTX-A 평택·B 춘천·C 동두천·아산 연장…국토부 “지자체 부담으로 추진” 제민일보"
+          }
+        }
+      ]
+    }
+  ]
+}
