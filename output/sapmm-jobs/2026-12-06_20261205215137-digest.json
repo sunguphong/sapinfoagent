@@ -1,0 +1,315 @@
+{
+  "overview": "이번 주 새로 올라온 SAP MM 관련 공고는 6건이며, 대부분 서울 강남·마포권의 운영(SM)·유지보수 포지션입니다. 석세스코리아컨설팅의 FI·CO·SD·PP·MM 통합 운영(마감 12/11), 중견 화장품사의 SCM 운영·기획(SD/MM, 마감 12/20), 대기업 계열 SAP 플래티넘 파트너사의 MM·PP 컨설턴트(마감 12/30)가 눈에 띕니다. 요구 경력은 3~10년 중견급이 중심이고, 2027년 통합 운영유지보수처럼 연간 단위 SM 수요가 이어집니다. S/4HANA 신규 구축은 계속 모집 중인 비즈테크아이 공고 정도로 비중이 낮습니다. 동국 계열에서는 동국씨엠의 8억불 수출의 탑 수상, 동국제강의 2027년 조직개편이 있었고, 동국씨엠이 아주스틸에 279억원 채무보증을 결정했습니다.",
+  "categories": [
+    {
+      "name": "운영(SM)·유지보수",
+      "items": [
+        {
+          "index": 32,
+          "title_ko": "석세스코리아컨설팅 · SAP SM 모듈 운영 담당자(FI·CO·SD·PP·MM)",
+          "summary": "FI·CO·SD·PP·MM 모듈 운영 담당자 공고입니다. 근무지는 서울 마포구이고 경력 3년 이상, 대졸 이상, 정규직입니다. 마감일은 12월 11일(금)입니다.",
+          "why": "경력 3년 이상이면 지원할 수 있지만 마감이 12/11로 가장 빠르니 서둘러야 합니다.",
+          "article": {
+            "source": "사람인",
+            "title": "SAP SM 모듈 운영 (FI, CO, SD, PP, MM) 담당자",
+            "company": "주) 석세스코리아컨설팅",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55763547",
+            "published": "2026-12-05T00:00:00.000Z",
+            "snippet": "회사: 주) 석세스코리아컨설팅 / 조건: 서울 마포구 경력3년↑ 대졸↑ 정규직 / 마감: ~ 12/11(금) / 분야: SAP , SI·시스템통합 , ERP , CRM , SCM 외",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EC%A3%BC)%20%EC%84%9D%EC%84%B8%EC%8A%A4%EC%BD%94%EB%A6%AC%EC%95%84%EC%BB%A8%EC%84%A4%ED%8C%85"
+            },
+            "isNew": true
+          }
+        },
+        {
+          "index": 31,
+          "title_ko": "에이치알코어스(중견 화장품 업체) · SCM 운영 및 기획(SAP SD/MM)",
+          "summary": "중견 화장품 업체의 SCM 운영·기획 포지션으로, SAP SD/MM 역량을 요구합니다. 근무지는 서울 강남구이고 경력 5~10년, 대졸 이상, 정규직입니다. 마감일은 12월 20일(일)입니다.",
+          "why": "MM과 SD를 함께 다룬 5~10년차 정규직 대상이며, 고객사 내부(인하우스) SCM 기획 성격이 강합니다. 마감은 12/20입니다.",
+          "article": {
+            "source": "사람인",
+            "title": "[중견 화장품 업체] SCM 운영 및 기획(SAP SD/MM)",
+            "company": "에이치알코어스",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55764032",
+            "published": "2026-12-05T00:00:00.000Z",
+            "snippet": "회사: 에이치알코어스 / 조건: 서울 강남구 경력 5~10년 대졸↑ 정규직 / 마감: ~ 12/20(일) / 분야: SAP , 화장품",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EC%97%90%EC%9D%B4%EC%B9%98%EC%95%8C%EC%BD%94%EC%96%B4%EC%8A%A4"
+            },
+            "isNew": true
+          }
+        },
+        {
+          "index": 42,
+          "title_ko": "엠케이시스템 · 2027년도 SAP 통합 운영유지보수",
+          "summary": "2027년도 SAP 통합 운영유지보수 인력 공고입니다. 근무지는 서울 강남구이고 경력 3년 이상이며 즉시 지원할 수 있습니다. 모듈은 snippet에 나와 있지 않습니다.",
+          "why": "연간 단위 운영 프로젝트로 보이며, MM 포함 여부는 공고 원문에서 확인해야 합니다.",
+          "article": {
+            "source": "잡코리아",
+            "title": "2027년도 통합 운영유지보수 sap",
+            "company": "엠케이시스템",
+            "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50482540",
+            "published": "2026-12-04T02:23:44.140Z",
+            "jkCompanyNo": "49598324",
+            "snippet": "회사: 엠케이시스템 / 서울 강남구 / 솔루션·SI·CRM·ERP, 소프트웨어개발자 / 즉시 지원 / 경력3년↑ / 회사정보: 사원수 - / 매출액 - / 영업이익 -",
+            "companyInfo": {
+              "title": "엠케이시스템",
+              "employees": "-",
+              "revenue": "-",
+              "operatingProfit": "",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/49598324"
+            },
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EC%97%A0%EC%BC%80%EC%9D%B4%EC%8B%9C%EC%8A%A4%ED%85%9C"
+            },
+            "isNew": true
+          }
+        },
+        {
+          "index": 47,
+          "title_ko": "민컴퍼니 · 2027년도 SAP 통합 운영유지보수",
+          "summary": "2027년도 SAP 통합 운영유지보수 인력 공고로, 엠케이시스템 공고와 제목이 같습니다. 근무지는 서울 강남구이고 경력 3년 이상이며 즉시 지원할 수 있습니다. 모듈은 snippet에 나와 있지 않습니다.",
+          "why": "같은 프로젝트를 다른 공급사가 모집하는 것으로 보이니, 모듈(MM 포함 여부)과 계약 조건을 비교해 보세요.",
+          "article": {
+            "source": "잡코리아",
+            "title": "2027년도 통합 운영유지보수sap",
+            "company": "민컴퍼니",
+            "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50482543",
+            "published": "2026-12-03T22:03:44.110Z",
+            "jkCompanyNo": "48524791",
+            "snippet": "회사: 민컴퍼니 / 서울 강남구 / 솔루션·SI·CRM·ERP, 소프트웨어개발자 / 즉시 지원 / 경력3년↑ / 회사정보: 사원수 15명 / 매출액 38억 / 영업이익 -",
+            "companyInfo": {
+              "title": "민컴퍼니",
+              "employees": "15명",
+              "revenue": "38억",
+              "operatingProfit": "",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/48524791"
+            },
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EB%AF%BC%EC%BB%B4%ED%8D%BC%EB%8B%88"
+            },
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "신규 공고",
+      "items": [
+        {
+          "index": 109,
+          "title_ko": "에이치알포유(대기업 계열 SAP 플래티넘 파트너사) · SAP MM·PP 외 컨설턴트",
+          "summary": "대기업 계열 SAP 플래티넘 파트너사의 MM·PP 등 모듈 인력 공고로, 헤드헌팅을 통해 진행됩니다. 근무지는 서울 금천구이고 경력 2~20년, 초대졸 이상, 정규직입니다. 마감일은 12월 30일(수)입니다.",
+          "why": "경력 범위가 2~20년으로 넓고 MM이 명시된 대기업 계열 정규직입니다. 마감까지 여유가 있습니다(12/30).",
+          "article": {
+            "source": "사람인",
+            "title": "[[SAP플래티넘 파트너사(대기업계열)]] SAP MM .PP 外",
+            "company": "에이치알포유(주)",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701930",
+            "published": "2026-11-30T00:00:00.000Z",
+            "snippet": "회사: 에이치알포유(주) / 조건: 서울 금천구 경력 2~20년 초대졸↑ 정규직 / 마감: ~ 12/30(수) / 분야: ABAP , SAP , IT컨설팅 , SE(시스템엔지니어) , 헤드헌팅",
+            "jobHistory": {
+              "count": 6,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EC%97%90%EC%9D%B4%EC%B9%98%EC%95%8C%ED%8F%AC%EC%9C%A0(%EC%A3%BC)"
+            },
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "계속 모집 중",
+      "items": [
+        {
+          "index": 82,
+          "title_ko": "현대오토에버 · SAP ERP 컨설팅/운영(SD·MM·PM)",
+          "summary": "현대차·기아 본사와 해외법인의 생산자재 영역 MM 개발·개선 요청에 대응하는 포지션입니다. 프로세스를 설계해 개발조직(GDC)에 전달하고 개발 결과를 검수합니다. 근무지는 서울 강남구이고 경력 3년 이상이며, 마감일은 2026년 12월 28일입니다(원티드·잡코리아에도 동일 공고 게재).",
+          "why": "대기업 정규직이고 글로벌 생산자재 MM 경험을 쌓을 수 있습니다. 경력 3년 이상, 마감 12/28입니다.",
+          "article": {
+            "source": "리멤버",
+            "title": "SAP ERP 운영 (SD, MM, PM)",
+            "company": "현대오토에버(주)",
+            "link": "https://career.rememberapp.co.kr/job/posting/310292",
+            "published": "2026-12-01T15:00:00.000Z",
+            "snippet": "회사: 현대오토에버(주) / 경력: 3~년 / 지역: 서울특별시 강남구 / 마감: 2026-12-28 / [SD] - 그룹사 글로벌 법인 SAP 운영 (SD) : 법인 프로세스 개선사항 대응 및 설계 : SAP 개발 Spec 작성 : SAP 개발 사항 테스트 및 배포 [MM] - 현대차/기아 본사 및 해외법인의 생산자재 영역 개발/개선 사항 대응 - 프로세스 설계 및 개발조직(GDC; Global Development Center) 전달 - 개발내용 검수 및  / 회사정보: 사원수 6,444명 / 매출액 3조 2,500억원 (2025년) / 영업이익 2,155억 9천만원 (2025년)",
+            "companyInfo": {
+              "title": "현대오토에버㈜",
+              "employees": "6,444명",
+              "revenue": "3조 2,500억원 (2025년)",
+              "operatingProfit": "2,155억 9천만원 (2025년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/19481"
+            },
+            "jobHistory": {
+              "count": 8,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%ED%98%84%EB%8C%80%EC%98%A4%ED%86%A0%EC%97%90%EB%B2%84(%EC%A3%BC)"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 99,
+          "title_ko": "효성ITX · SAP ERP 해외법인 확산·고도화 모듈 컨설턴트(MM)",
+          "summary": "SAP ERP를 해외법인으로 확산하고 시스템을 고도화하는 MM 모듈 컨설턴트 공고입니다. 근무지는 서울 영등포구이고 경력 7년 이상이며 즉시 지원할 수 있습니다.",
+          "why": "MM 단일 모듈 시니어(7년 이상) 포지션으로, 해외 확산 프로젝트 경험을 쌓을 수 있습니다.",
+          "article": {
+            "source": "잡코리아",
+            "title": "[효성ITX] SAP ERP 해외법인 확산, 시스템 고도화 추진 모듈 컨설턴트(MM)",
+            "company": "효성ITX㈜",
+            "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50454981",
+            "published": "2026-11-30T05:11:20.510Z",
+            "jkCompanyNo": "105217",
+            "snippet": "회사: 효성ITX㈜ / 믿고보는 대기업 / 서울 영등포구 / 솔루션·SI·CRM·ERP, 컨설턴트 / 즉시 지원 / 경력7년↑ / • / 회사정보: 사원수 7,532명 / 매출액 5,181억 2백만원 (2025년) / 영업이익 189억 5천만원 (2025년)",
+            "companyInfo": {
+              "title": "효성ITX㈜",
+              "employees": "7,532명",
+              "revenue": "5,181억 2백만원 (2025년)",
+              "operatingProfit": "189억 5천만원 (2025년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/105217"
+            },
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%ED%9A%A8%EC%84%B1ITX%E3%88%9C"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 71,
+          "title_ko": "제이투이 · SAP MM 모듈 운영(SM)",
+          "summary": "동대문역사문화공원역 인근에서 근무하는 SAP MM 모듈 운영 포지션입니다. 근무지는 서울 중구이고 경력 6년 이상이며 즉시 지원할 수 있습니다.",
+          "why": "MM 전담 운영 포지션이고 경력 6년 이상이 필요합니다.",
+          "article": {
+            "source": "잡코리아",
+            "title": "[SAP SM 동대문역사문화공원역] SAP MM모듈 운영 (2)",
+            "company": "㈜제이투이",
+            "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50469249",
+            "published": "2026-12-02T01:23:44.823Z",
+            "jkCompanyNo": "23226043",
+            "snippet": "회사: ㈜제이투이 / 서울 중구 / 솔루션·SI·CRM·ERP, 웹개발자 / 즉시 지원 / 경력6년↑ / 회사정보: 사원수 120명 / 매출액 97억 6천만원 (2025년) / 영업이익 1억 1,482만원 (2025년)",
+            "companyInfo": {
+              "title": "㈜제이투이",
+              "employees": "120명",
+              "revenue": "97억 6천만원 (2025년)",
+              "operatingProfit": "1억 1,482만원 (2025년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/23226043"
+            },
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%E3%88%9C%EC%A0%9C%EC%9D%B4%ED%88%AC%EC%9D%B4"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 89,
+          "title_ko": "HR컨설팅(중견기업) · SAP ERP 운영 및 개발 경력직(SD/MM)",
+          "summary": "중견기업의 SAP ERP SD/MM 운영·개발 경력직 공고입니다. 근무지는 서울 강남구이고 경력 5년 이상, 학력무관, 정규직입니다. 마감일은 12월 16일(수)입니다.",
+          "why": "ABAP·ECC 역량이 함께 언급된 인하우스 정규직입니다. 마감 12/16이 임박했습니다.",
+          "article": {
+            "source": "사람인",
+            "title": "[중견기업] SAP ERP 운영 및 개발 경력직 (SD/MM)",
+            "company": "HR컨설팅(주)",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55720493",
+            "published": "2026-12-01T00:00:00.000Z",
+            "snippet": "회사: HR컨설팅(주) / 조건: 서울 강남구 경력5년↑ 학력무관 정규직 / 마감: ~ 12/16(수) / 분야: ABAP , SAP , ERP , ERP , ECC 외",
+            "jobHistory": {
+              "count": 3,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=HR%EC%BB%A8%EC%84%A4%ED%8C%85(%EC%A3%BC)"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 95,
+          "title_ko": "비즈테크아이(LG CNS 자회사) · SAP SM 모듈 운영 담당자",
+          "summary": "FI·CO·SD·PP·MM 모듈 운영·유지보수와 개발, IMG 설정 및 고도화를 맡습니다. SM 기반 SI 프로젝트와 S/4HANA Cloud(Public Edition) 신규 구축도 수행합니다. 근무지는 서울 마포구이고 경력 3~15년, 정규직·계약직 모집이며 마감일은 2026년 12월 31일입니다.",
+          "why": "운영과 S/4HANA Cloud 구축 경험을 함께 쌓을 수 있습니다. 경력 3년 이상, 마감 12/31입니다.",
+          "article": {
+            "source": "리멤버",
+            "title": "SAP SM 모듈 운영 담당자 (경력)",
+            "company": "(주)비즈테크아이",
+            "link": "https://career.rememberapp.co.kr/job/posting/358392",
+            "published": "2026-11-30T15:00:00.000Z",
+            "snippet": "회사: (주)비즈테크아이 / 경력: 3~15년 / 지역: 서울특별시 마포구 / 마감: 2026-12-31 / ■ 이런 일을 하시게 될 거예요 ㆍSAP 모듈 운영(FI, CO, SD, PP, MM) 및 유지보수·개발 ㆍSAP Standard configuration(IMG) 설정 및 시스템 고도화 작업 ㆍSM based SI 프로젝트 수행 및 고객사 비즈니스 분석/설계 ㆍS/4HANA Cloud(Public Edition) 신규 구축 (모듈 별 상이)",
+            "jobHistory": {
+              "count": 7,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=(%EC%A3%BC)%EB%B9%84%EC%A6%88%ED%85%8C%ED%81%AC%EC%95%84%EC%9D%B4"
+            },
+            "isNew": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "동국제강·동국씨엠·동국시스템즈 소식",
+      "items": [
+        {
+          "index": 30,
+          "title_ko": "[동국씨엠] 제63회 무역의 날 8억불 수출의 탑 수상",
+          "summary": "동국씨엠이 제63회 무역의 날에 8억불 수출의 탑을 받았습니다. 포스코 등 다른 철강사들도 함께 수상했습니다.",
+          "why": "내수 철강 업황이 부진한 가운데 컬러강판 수출 경쟁력을 입증한 성과입니다.",
+          "article": {
+            "source": "Google News 동국씨엠",
+            "title": "[무역의날] 동국씨엠, 8억불 수출의 탑 수상 - 철강금속신문",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Ed19LcnBYYXpoLVRGRmtwWGxvcEVVdmVLRXhMNEJCWFhlUFZIbHd4cTlBNW81QmZMcjQ4SXAzQk9ZbTl6OTNFTXBUaXU2bGZmdGwwbzlvanBpSXhaSThrbk03N1FFYXVTV0E?oc=5",
+            "published": "2026-12-05T02:05:07.000Z",
+            "snippet": "[무역의날] 동국씨엠, 8억불 수출의 탑 수상 철강금속신문",
+            "isNew": true
+          }
+        },
+        {
+          "index": 62,
+          "title_ko": "[동국제강] 장선익 체제 2027년 조직개편 및 팀장급 인사",
+          "summary": "동국제강이 오너 4세 장선익 사장 체제에 맞춰 2027년 조직개편을 단행하고 팀장급 인사를 함께 발표했습니다.",
+          "why": "새 경영진 출범에 따른 조직 재정비로, 향후 IT·ERP 조직과 업무 변화 가능성을 지켜볼 만합니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "동국제강, 2027년 조직개편...무엇이 달라졌나 - 스틸데일리",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hbmRRSEtaOEgtSVpacUV4dmRHMWtUX1lVZ0NNaVVzUmM3Y3doRmpURmNtZGdxb0R3TVVEUDc2aExoLVBaQU1LanRibVhQZXRheXlZakVTM3kzMmthenh5eDVwWXVpUlFzMFFERmp1TDTSAXRBVV95cUxPQVlST0xqLWZ0NDY4em0zY3JreHpONlQ0b2tqcjZlQ29UaU5SMEhWS3FDMEZ6WG9OSkVFZ292RjVQNnhSZzhlXy1nYVF6c3kwRTVjRFU3WjdYclUyT3dxdUw0cEJHWXJ5VWFwQXNyanlqYjl4Vg?oc=5",
+            "published": "2026-12-02T20:00:00.000Z",
+            "snippet": "동국제강, 2027년 조직개편...무엇이 달라졌나 스틸데일리",
+            "isNew": true
+          }
+        },
+        {
+          "index": 41,
+          "title_ko": "[동국제강] 와이즈넛, 철강 공정 AI 에이전트 현장 실증…질의 분류 정확도 97.1%",
+          "summary": "와이즈넛이 동국제강 철강 공정 현장에서 AI 에이전트를 실증해 질의 분류 정확도 97.1%를 기록했습니다. 숙련공의 노하우를 AI로 이어 가는 것이 목표입니다.",
+          "why": "동국제강이 생산 현장 디지털 전환과 AI 도입을 확대하고 있다는 신호입니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "와이즈넛, 철강공장 AI 에이전트 현장 실증…질의 분류 정확도 97.1% - 팝콘뉴스",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlT0NfOGE0TDlZYkJ4OVdDc0NVWjBVYnA2ekFQVlJOMkpDREpPVEFaOTFHX0ZpWm9fMndGWDZvbmh1b2hqci1iaUJpUlhESTlXeHE4c1M5N0RnWFdiRjFMcE9CX0RYcGs2dFpqM29pdF9Jd9IBckFVX3lxTFBlT0NfOGE0TDlZYkJ4OVdDc0NVWjBVYnA2ekFQVlJOMkpDREpPVEFaOTFHX0ZpWm9fMndGWDZvbmh1b2hqci1iaUJpUlhESTlXeHE4c1M5N0RnWFdiRjFMcE9CX0RYcGs2dFpqM29pdF9Jdw?oc=5",
+            "published": "2026-12-04T02:44:17.000Z",
+            "snippet": "와이즈넛, 철강공장 AI 에이전트 현장 실증…질의 분류 정확도 97.1% 팝콘뉴스",
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "아주스틸 소식",
+      "items": [
+        {
+          "index": 57,
+          "title_ko": "[아주스틸] 모회사 동국씨엠, 279억원 채무보증 결정",
+          "summary": "동국씨엠이 자회사 아주스틸의 한도약정에 대해 279억원 규모(자기자본 대비 2.67%)의 채무보증을 결정했습니다.",
+          "why": "모회사가 아주스틸의 자금 조달을 지원하는 것으로, 계열 통합과 재무 안정화 흐름을 보여줍니다.",
+          "article": {
+            "source": "Google News 동국씨엠",
+            "title": "동국씨엠, 자회사 아주스틸에 279억 원 채무보증…자기자본의 2.67% - 파이낸스투데이",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLSUxaTFZHWi1QNXRvd2Y1eGlmV2JxZ2pMLURFanJOdmc3RnJPcS11YWhaY3A0VldxWEg5d0wwVWNHRkhZVWRnVHUwaVJxTWVmZEhrLTFKaURIcW52cjlFWno3N2xDRmdPb09j?oc=5",
+            "published": "2026-12-03T06:51:08.000Z",
+            "snippet": "동국씨엠, 자회사 아주스틸에 279억 원 채무보증…자기자본의 2.67% 파이낸스투데이",
+            "isNew": true
+          }
+        }
+      ]
+    }
+  ]
+}
