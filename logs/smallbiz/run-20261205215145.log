@@ -1,0 +1,7 @@
+2026-12-05T21:51:45.791Z run 20261205215145 start (agent=smallbiz "소상공인 지원 브리핑", source=github, mode=send)
+2026-12-05T21:51:45.791Z collecting from 14 feeds...
+2026-12-05T21:51:51.710Z fetched 392, selected 60 (last 24h), feed errors: 0
+2026-12-05T21:51:51.711Z summarizing with claude (opus)...
+2026-12-05T21:52:35.084Z html saved: /home/runner/work/sapinfoagent/sapinfoagent/output/smallbiz/2026-12-06_20261205215145.html
+2026-12-05T21:52:36.939Z mail sent: <08f0f18b-91ef-009e-3f54-2716187ea5d9@gmail.com>, <1c0dbe64-8449-6d70-da3e-d39fca87c22e@gmail.com> -> upsan77@gmail.com,zheng0107@daum.net
+2026-12-05T21:52:36.939Z done
