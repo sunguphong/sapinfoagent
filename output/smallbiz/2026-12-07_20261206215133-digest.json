@@ -1,0 +1,111 @@
+{
+  "overview": "■ 오늘 챙길 지원 혜택: [정부] KB국민카드·소상공인시장진흥공단 소상공인 신용관리 이용권 1만5천매 제공(마감일 공고에 없음 — 원문 확인). 화성시·경기도 신규 공고는 오늘 없습니다.\n■ 정책 흐름: NH농협금융이 올해 소상공인 보증부대출을 2조3725억원 공급해 연간 목표를 넘겼고, 화재보험·재기 지원까지 묶은 '전주기 금융'을 앞세우고 있습니다. 중기부는 예산 18조원 시대를 열면서 소상공인 휴·폐업 안전망 강화에 나서고 있습니다. 연말에는 지자체별로 노란우산 장려금 같은 지원의 신청 마감이 몰리니, 화성시 공고도 확인해 보세요.",
+  "categories": [
+    {
+      "name": "신청 가능한 지원사업",
+      "items": [
+        {
+          "index": 48,
+          "title_ko": "[정부] KB국민카드·소상공인시장진흥공단, 소상공인 신용관리 이용권 1만5천매 제공",
+          "summary": "KB국민카드와 소상공인시장진흥공단이 소상공인 신용관리 업무협약을 맺고 신용관리 서비스 이용권 1만5천매를 제공합니다. 정확한 지원 대상, 신청 기간(마감일), 신청 방법은 기사 요약에 없습니다 — 원문이나 소진공 공지를 확인하세요.",
+          "why": "대상 여부 확인 필요 — 전국 소상공인 대상으로 보이지만 세부 자격이 공개되지 않았습니다. 소진공 누리집(semas.or.kr)이나 콜센터(1357)에 문의하세요.",
+          "article": {
+            "source": "Google News 소진공·중기부 (KR)",
+            "title": "KB국민카드-소상공인시장진흥공단, 소상공인 신용관리 업무협약…이용권 1만5천매 제공 - 금융계",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uOG9sU3FkMXl3YlY5amYzb044Y1lObEMxZXpfYnFPOUc0eDlBZmVQUl9PSnNOR2lsTG1SbWZKbnhCR3pPbHlDLWgySHJHd01MM3ZBeHRBODF5Z2Y2N1ZfYVpHWmhrclnSAWtBVV95cUxNemttSXdXTmFhWGp1MGhiR3hOZ19GbDRBb18tX3AxLXpVN2ZnVGJHVDFMRko2eXF3ZksxV3JJb3NLbi1lLUt2dnFqVkdlRHdnUzl3eEJuQ204UG9Sbm9Eb2g2VEdrUUtBcERFaw?oc=5",
+            "published": "2026-12-06T03:57:13.000Z",
+            "snippet": "KB국민카드-소상공인시장진흥공단, 소상공인 신용관리 업무협약…이용권 1만5천매 제공 금융계"
+          }
+        }
+      ]
+    },
+    {
+      "name": "정책자금·대출·보증",
+      "items": [
+        {
+          "index": 15,
+          "title_ko": "농협금융, 소상공인 보증대출 2조3725억원 공급…화재보험·재기 지원도",
+          "summary": "NH농협금융이 올해 소상공인 보증부 대출을 2조3725억원 공급해 연간 계획을 넘겼습니다. 앞으로 5년간 15조원을 투입할 계획이며, 창업부터 폐업·재기까지 이어지는 지원과 화재보험 지원도 함께 운영합니다. 이번 기사는 실적 발표여서 별도 신청 공고나 마감일은 없습니다.",
+          "why": "운전자금이 필요하면 경기신용보증재단 보증을 끼고 가까운 농협은행 영업점에서 보증부대출을 상담받을 수 있습니다(신규 공고는 아님).",
+          "article": {
+            "source": "Google News 소상공인 지원사업 신청·공고 (KR)",
+            "title": "농협금융, 소상공인 보증대출 2조3725억…화재보험·재기지원도 - 중앙이코노미뉴스",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxenFfTFp3Y29ZcU1XRjhJOXFhbXI2UWNzX2ZLdnJ2XzNielUtVnVkNG5kcVRwamNVS1BNem8zMWdNRDZrSDJJUzNrd2JmcWZTM2hLVGRUdkdUZXhfUkRxUEhWVHlycEkxcWY0Rk4wcGRIdw?oc=5",
+            "published": "2026-12-06T09:18:14.000Z",
+            "snippet": "농협금융, 소상공인 보증대출 2조3725억…화재보험·재기지원도 중앙이코노미뉴스"
+          }
+        }
+      ]
+    },
+    {
+      "name": "소상공인 정책 동향",
+      "items": [
+        {
+          "index": 39,
+          "title_ko": "중기부, 소상공인 휴·폐업 안전망 강화",
+          "summary": "중소벤처기업부가 소상공인의 휴업·폐업에 대비한 안전망 강화에 나섰습니다. 구체적인 제도 내용은 기사 원문 확인이 필요합니다.",
+          "why": "1인 샵은 휴·폐업 위험에 취약하니, 세부 지원이 공고되면 노란우산공제와 함께 가입·신청을 검토하세요.",
+          "article": {
+            "source": "Google News 소진공·중기부 (KR)",
+            "title": "중기부, 소상공인 휴·폐업 안전망 간 - 이투데이",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TSlo3azNXV3U5M1oybXY2cEdORlJhQTZJanFTX1JLSFR3YWdmZmdzN0NxaVlHX3Mta2txRXR1ZXVTZm1pN1pra1Q4Mmd6djVBM1JuTkhabm1Ednd1WUp1NlFGZHBHWnJD?oc=5",
+            "published": "2026-12-06T05:43:56.000Z",
+            "snippet": "중기부, 소상공인 휴·폐업 안전망 간 이투데이"
+          }
+        },
+        {
+          "index": 28,
+          "title_ko": "18조 시대 연 중기부…중소기업 성장사다리 놓는다",
+          "summary": "중기부 예산이 18조원 규모로 커지면서 중소기업·소상공인 성장 지원을 넓힐 방침입니다. 내년 초 소상공인 정책자금과 지원사업 공고가 잇따를 것으로 보입니다.",
+          "why": "지금 바로 신청할 것은 없지만, 1월 소진공 정책자금·지원사업 공고를 미리 챙겨 두세요.",
+          "article": {
+            "source": "Google News 소진공·중기부 (KR)",
+            "title": "18조 시대 연 중기부…중소기업 성장사다리 놓는다 - 아시아타임즈",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41UTVUc1NscS1TZHVFRTBuQWtHUGFDc1o2bUM4cTE5eU1mWjdnVXdnN05RTGpGX2N2T1ozVEo0Z3VHbzgxRWdpSHdlb0dEV0hzMnBMbUJUVXdXOVlpeHc?oc=5",
+            "published": "2026-12-06T07:23:00.000Z",
+            "snippet": "18조 시대 연 중기부…중소기업 성장사다리 놓는다 아시아타임즈"
+          }
+        },
+        {
+          "index": 22,
+          "title_ko": "\"천안 소상공인, 노란우산 장려금 신청 서두르세요\"",
+          "summary": "천안시가 노란우산공제에 가입한 소상공인에게 장려금을 주는 사업의 신청을 독려하고 있습니다. 천안시 전용 사업입니다.",
+          "why": "천안 사업이라 대상은 아니지만, 경기도·화성시도 노란우산 희망장려금을 운영한 적이 있으니 화성시청이나 경기도시장상권진흥원에 운영 여부를 확인해 보세요.",
+          "article": {
+            "source": "Google News 소상공인 지원사업 신청·공고 (KR)",
+            "title": "“천안 소상공인, 노란우산 장려금 신청 서두르세요” - 충청신문",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1VWFBSHNIbm5PRUl1ZUd1bkxwWnZ5N3pEWG52cDhlcEJBSG8tQm1KX0RYSDBLZnlUSkxoZVM3d0lRUWFpNXpaSW1PNnpQNjFxMXF6WnhlbDVHTUhXalM2ZG1tU3lRY2tiQkxlTDlB0gFuQVVfeXFMUHVVYUFIc0hubk9FSXVlR3VuTHBadnk3ekRYbnZwOGVwQkFIby1CbUpfRFhIMEtmeVRKTGhlUzd3SVFRYWk1elpJbU82elA2MXExcXpaeGVsNUdNSFdqUzZkbW1TeVFja2JCTGVMOUE?oc=5",
+            "published": "2026-12-06T08:11:27.000Z",
+            "snippet": "“천안 소상공인, 노란우산 장려금 신청 서두르세요” 충청신문"
+          }
+        },
+        {
+          "index": 50,
+          "title_ko": "제3회 화성특례시 소상공인의 날 기념식 개최",
+          "summary": "수노을중앙공원에서 '제3회 화성특례시 소상공인의 날 기념식'이 열렸고, 이계철 화성시의회 의장이 참석해 인사말을 했습니다. 기사에 새 지원사업 발표 내용은 없습니다.",
+          "why": "직접 신청할 혜택은 없지만, 화성시의 소상공인 지원 확대 흐름을 보여 주는 소식이니 화성시 공고를 계속 지켜보세요.",
+          "article": {
+            "source": "Google News 화성시·동탄 소상공인 (KR)",
+            "title": "이계철 화성시의회 의장이 7일 수노을중앙공원에서 열린 '제3회 화성특례시 소상공인의 날 기념식'에 참석해 인사말을 하고 있다. 화성시의회 제공. - 전자신문",
+            "link": "https://news.google.com/rss/articles/CBMinApBVV95cUxNeTloMFdaSVl2QVZwT2xHOWRKMU5uRHEwN3EtV2dhV0lZU0Y5aTROSGFTRnA4SGtfSHIwQk93UWd5UFc5Yy1rRjNWd1dlQWJpd05Wc2FLNEczVkdZSVpBeGZlS3RuMHN3anB1ZnN4RW9hYWtNN2VaRkRBYk9tMTlIa2NNZjN3aFQxNWlRN21fZVN4ekY4dXN2SDNWZncwd21VdjZ3Y1htVXNjYWV2Nk9Dd2JDaXFMRnJVTVpMalBJbWdXQUlRZS1ON1V2aEQ0T1E2bk9zR25xNVB0MHlGNE1BOERRTzZ6T0JBOXhJRm5ZbGhVTzJHbmpsX0t2OVhHZWpoa3hfVGpTMmRpQXljRVVOaGNjaFI3TGc3NEgyZTVSNkpuTUJDbFN0Y0MxNE5tdWNFV0RoWjZJbERBMlk1U2Jqd0JMaDc3N1E4OHl5cUJneko0aV9heVZNTVh0NzNHOG93UW84eng4dk11TXhwMDZvTGZRc1FTQ3hidHN6YTd2cnpRWGlnOVNuM2dNMVhQT3FyUHJ3VXlwM2RkLWpNdDJpV1d3WkxOdHpsNzZYM3Z6Smd2VXRuVkxGSEFvd0tGeU9Ocy1kQmJSbk4zVGZ1VWxqRWdYbWlZVHAyQXFwTjVPdU5DOE9uTW91M2o1alN2OEY5djc0a1Z3ODhJaFdzakdyOW43X1NzNXdPRUlRci1QUHdhWFJoZ0ZqLUpmZnJoTVdxeDU5dmd6d2VGM290SDhRU3BnN2JSUWZNam1zUzZqZTU2cFUxNy1qcFBIZ001MVhIUzFZcGwzaDJrcGJKTHgxWnFSUER6T0hJNlhFNTM1M2VncjRMMXJjWnBPdnlIWXdseUMwckxhdG1zT21oYmwxZXdfLWpfS2p4S3RkNnFfcEMxN2Q5YnhDa25CamhYNDdPUVJGdFZsN2g3dGJFeXRSam5VNWJ1MGM0clV0UmJkalhoOEExdjZWb2NvRDRTTmtnS2NvbTBBZjFWTS1pZXphUlQ4ZUNrbGp1YlFwT2hOR3NIb1I0cmduMjhxWVNzTVdDcHhfbzdvYkROQktsZmhmVTczTG9POTFfQTc3MENmZkJmY0I3SDhjUjRmUWh5LVpUTjZNSTA0RF9PZVI0SnBNUDZxUnM2MGVEV1gwN3lDcUVCX0hlbUhwQ2YxdS1LRC1YOTZJQTVZOUk2eEdKQVk0T0lYb2hVanFuQWJHMTY3NXFFM0R6R2RxUE1CazRMc3NBTDZUYnUzQlZPZ3RCWFFBTTUzZGpVNGhDMk1wVklYOG15UURBRFF3c3ZXblNiQ1lod2dTbUlnRWplT3VSYWtoWkJmQVg3dE91N3dieEVyTjBLcEFTVkdDVHRHcllSYlhRb2ZDS1Q1Qlc1b0NLY0Ntbi0tT0h5a3lGX1JKNWRVa043SjNTamVQVzNVZFp1SjI1aEEwVmhGV1Zsbi1WX0U0UnVScnM5cUhPbmU4TFc5VkVWYnhqNU5OTUhsMUJ2OVBhcGZNeXJtYWlOREpTRkJNRTVzbVVRd2NHMjQtTE9hc09IRWRnSzRZeXVBaURZVGhJNnFyR3NxVzJrSTY2TjhHWnZ1b1pzSWhnMGJYR1dZNkhJblRJRDZibzV4ZFRiN09Sdkw1TFpLQm1SdVpwQTI5SXl4LTJmNEFMcE1abVp3QWRGRngxbHB5THBmWHZLUTlyeW5BQ2JScXpvb0J1WmVsejFld1Jyb2otOTVzQTBfbXI2X2lvWUkxZXZVS3Q?oc=5",
+            "published": "2026-12-05T17:01:08.000Z",
+            "snippet": "이계철 화성시의회 의장이 7일 수노을중앙공원에서 열린 '제3회 화성특례시 소상공인의 날 기념식'에 참석해 인사말을 하고 있다. 화성시의회 제공. 전자신문"
+          }
+        },
+        {
+          "index": 10,
+          "title_ko": "어제 매출 165만원 바로 받았네…핀테크 선정산, 자영업자 구한다",
+          "summary": "카드 매출 대금을 다음 날 바로 받을 수 있게 해 주는 핀테크 선정산 서비스가 자영업자의 자금 흐름 개선에 쓰이고 있습니다. 민간 서비스여서 수수료 조건을 따져 봐야 합니다.",
+          "why": "카드결제 비중이 높은 샵이라면 현금 흐름이 빠듯할 때 참고할 만합니다. 이용 전에 수수료와 정책자금 금리를 비교하세요.",
+          "article": {
+            "source": "Google News 소상공인 정책자금·지원금 (KR)",
+            "title": "어제 매출 165만원 바로 받았네… 핀테크 선정산, 자영업자 구한다 - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WT3Q1S0V6UVF2TDJsS0F5MnotMldneFlrNmVBdnFEMkJBdG5VVE5fVVZ6bDdSdnVwS1ZyRnRDd3lKeFhWQTV6MDNPdEVrVXE4YjVTc256dXl1VDY2UmdiSmJZejVBZXdQN3cw0gFwQVVfeXFMUFdoYTRlOFcyZUFCZTZOeUUyZ1JVUDdNdWg5S29HRkxqRXh0WmdUWkdrR2pidFJESlBQUVhGT3cwaXozWGk2YWhISzhscldjNmdZWkhqaHdzYmFrenJxRmVoSTRfYkUySDk5R1FhdkxPUQ?oc=5",
+            "published": "2026-12-06T10:37:52.000Z",
+            "snippet": "어제 매출 165만원 바로 받았네… 핀테크 선정산, 자영업자 구한다 머니투데이"
+          }
+        }
+      ]
+    }
+  ]
+}
