@@ -1,0 +1,168 @@
+{
+  "overview": "SAP의 GitHub 환경 침해 및 소스코드 유출 주장과 관련해 SAP가 보안 사고를 공식 확인했으나 구체적인 설명은 아끼고 있어, 고객사와 파트너의 관심이 쏠리고 있습니다. 한편 SAP는 재무 결산과 구매 영역에서 에이전틱 AI 기반의 '자율 재무'와 '자율 구매' 비전을 잇달아 제시하며 AI 전환을 강조하고 있습니다. UBS 기술 컨퍼런스에서는 AI 투자 확대 의지와 함께 신중한 전망이 동시에 나왔습니다. 커뮤니티에서는 SAP AI 스택 구조를 정리한 가이드와 생태계의 AI 준비도를 점검하는 논의가 이어지고 있습니다.",
+  "categories": [
+    {
+      "name": "보안·이슈",
+      "items": [
+        {
+          "index": 12,
+          "title_ko": "SAP, 소스코드 유출 우려 속 보안 사고 공식 확인",
+          "summary": "SAP가 소스코드 유출 우려가 제기된 가운데 보안 사고가 발생했다고 공식 확인했습니다. 사이버 공격으로 소스코드가 탈취됐다는 주장이 함께 제기되며 업계의 관심이 집중되고 있습니다.",
+          "why": "소스코드 유출이 사실이면 취약점 악용 위험이 커지므로 고객사 보안 점검과 보안 노트 모니터링을 강화할 필요가 있습니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP confirms security incident amid source code concerns - TechInformed",
+            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObHd0T0l2NmdyejZseHVfRGY4Zmtrazg1aHJiVzlkNjhFQW13OFRTcE9pVmQyeWdOSm8tV3U3Yk5mQ1llMFJyWEk4UU9LRGtweFkwZFlEZFhnSFY2YmQ1UFE5QVZicVlGMjVnZXViZ1p0TmhHQWVyT0tpNnpueGt2S3dQd1ZNZTZaVEE?oc=5",
+            "published": "2026-11-30T16:10:30.000Z",
+            "snippet": "SAP confirms security incident amid source code concerns TechInformed"
+          }
+        },
+        {
+          "index": 13,
+          "title_ko": "SAP, GitHub 환경 침해에 대해 말 아껴",
+          "summary": "SAP의 GitHub 환경이 침해된 사건과 관련해 SAP가 구체적인 피해 범위나 경위에 대해 상세한 설명을 내놓지 않고 있다고 보도됐습니다. 정보 공개가 제한적이어서 고객과 파트너 사이에 불확실성이 이어지고 있습니다.",
+          "why": "공식 발표가 나올 때까지 고객 문의에 대비하고 자사 시스템의 패치 적용 상태를 점검해 두는 것이 좋습니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP stays tight-lipped on breach of its GitHub environment - Help Net Security",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mNEQ3cVlVeUJvRTZkaHpJdDhNVWdDcU44VzNxRnBqTWx0Y3VXaXk4M09tYVRrVjhkMkRtNmNqWEN6Zy16SXFIc05PTU1tNEJzcmUwQTJBWDhuYk1lZlpXU2VYVDl6cDQ3WUhQNVpn?oc=5",
+            "published": "2026-11-30T12:51:36.000Z",
+            "snippet": "SAP stays tight-lipped on breach of its GitHub environment Help Net Security"
+          }
+        }
+      ]
+    },
+    {
+      "name": "AI·BTP",
+      "items": [
+        {
+          "index": 6,
+          "title_ko": "SAP 자율 재무: 에이전틱 AI가 이끄는 재무 결산의 미래",
+          "summary": "SAP가 에이전틱 AI를 활용해 재무 결산 프로세스를 자동화하는 '자율 재무(Autonomous Finance)' 비전을 소개했습니다. AI 에이전트가 결산 업무를 지원하는 방향이 핵심입니다.",
+          "why": "FI/CO 컨설턴트는 결산 프로세스 설계 시 AI 에이전트 활용 시나리오를 고려해야 할 시점입니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP Autonomous Finance: The Future of the Financial Close with Agentic AI - SSON",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNG9FaEU4Y1BIdTNTOEhDa2xwcWpSLXlNSWFfeU1ydHJDYlVRV2c5Uy1RUHIwclppbkhXbVhoZE1teXpyX0Qtak1xZ19scWRJSkJtRW1BdmZaV1FpVVdDeHY0VUl2aGVqanFuV3U1NTd6Y1ZtbmZKMVduRmNEZURzT3Y1NDktYW1mR1VhZ2tuWmcwVThmYUYwQ1h5eDh0M1lDX3pCemNmOA?oc=5",
+            "published": "2026-12-03T09:52:46.000Z",
+            "snippet": "SAP Autonomous Finance: The Future of the Financial Close with Agentic AI SSON"
+          }
+        },
+        {
+          "index": 7,
+          "title_ko": "SAP가 그리는 자율 구매의 미래",
+          "summary": "SAP가 AI 기반으로 구매 업무를 자동화하는 '자율 구매(Autonomous Procurement)' 비전을 제시했습니다. 구매·조달 영역 전반에 AI를 접목하려는 전략의 일환입니다.",
+          "why": "MM·Ariba 실무자는 향후 구매 프로세스 자동화 로드맵을 고객 제안에 반영할 수 있습니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP's Vision for the Future of Autonomous Procurement - Procurement Magazine",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRERfUlJpU1RzaWdDLVZSWDcxU0ZVdnc5WXYyNEV4NTdCQjN0d1pzZTR5cFcxWldGaHJpdVl5UWxiakl3UnRaN1hiaHdRVWhDWGdGWGJVZkttZWcxMF96SWEwUmhQVlpRLUtfTFF3dFVtem5PdHpmM1BPekVrTU1ScUpINnlGbEVScGV6X3VxWkNIbDB0T08zdFdMT3VRUQ?oc=5",
+            "published": "2026-12-02T17:58:34.000Z",
+            "snippet": "SAP's Vision for the Future of Autonomous Procurement Procurement Magazine"
+          }
+        },
+        {
+          "index": 2,
+          "title_ko": "한눈에 정리한 SAP AI 스택",
+          "summary": "SAP 커뮤니티 블로그에서 여러 계층으로 구성된 SAP AI 생태계를 쉽게 정리한 가이드가 공개됐습니다. 각 계층이 어떻게 맞물리고 개발자가 어디에서 구축해야 하는지 안내합니다.",
+          "why": "SAP AI 개발을 시작하려는 실무자에게 제품 간 위치와 역할을 빠르게 파악하는 데 유용합니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "The SAP AI Stack Simplified",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/the-sap-ai-stack-simplified/ba-p/14536615",
+            "published": "2026-12-06T08:44:09.000Z",
+            "snippet": "Wondering how the SAP stack is and where are you supposed to be building? Don’t worry, I have got you covered. Consider me your friendly guide to the world of SAP AI. SAP has built an incredibly powerful AI ecosystem, but navigating all its layers and figuring out where everything fits can take some reading. So, I am here to do the heavy lifting, simplify the complexity, and save you with time to "
+          }
+        },
+        {
+          "index": 15,
+          "title_ko": "SAP 생태계는 AI를 얼마나 준비했나?",
+          "summary": "E3-Magazin이 SAP 생태계 전반의 AI 도입 준비 수준을 점검하는 기사를 실었습니다. 고객과 파트너가 AI를 활용할 준비가 어느 정도 되어 있는지를 다룹니다.",
+          "why": "고객사의 AI 도입 준비도를 진단하고 제안 전략을 세우는 데 참고할 수 있습니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "How AI-Ready Is the SAP Ecosystem? - E3-Magazin",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xY1drdm8tTW12dmVhbm9HVmhRcTFBenN0MnNPUUIzTG8wcXRjWmk2bTJsLTZpaHhReDNwc29HaVlpQ3F4bHo4M1NvbUtuVnUzR2l3OUFOMjYybXJpMTdtT1J6MA?oc=5",
+            "published": "2026-11-30T08:25:25.000Z",
+            "snippet": "How AI-Ready Is the SAP Ecosystem? E3-Magazin"
+          }
+        },
+        {
+          "index": 8,
+          "title_ko": "DataXstream, OMS+에 AI 어시스턴트 'Soey' 탑재",
+          "summary": "SAP 파트너 DataXstream이 주문 관리 솔루션 OMS+에 AI 어시스턴트 'Soey'를 출시했습니다. 파트너 솔루션에도 생성형 AI 기능 도입이 확산되는 흐름을 보여줍니다.",
+          "why": "SD·주문 관리 영역에서 파트너 애드온의 AI 기능을 비교·검토할 때 참고가 됩니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "DataXstream Launches Soey AI Assistant in OMS+ - Wisevoter",
+            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYmVueld0YXNqQnJXT1F3SVgxQ2c0SG5ucWFFeVlXRkY2UEhiTUdhX1d5b2VMXzJCdHBUUHFzZ09xQ1JydXp1cHRmWTFjek1sczZ2LVJNcE8wM3ZWWTBDeFQ4THd4OGtSODZPRTk4ZUdLdldnZWxSWlRWLXhsWHNKU3NqVDN0WUZHVHlCXzlNOHVlRlluQ0V3?oc=5",
+            "published": "2026-12-02T17:08:00.000Z",
+            "snippet": "DataXstream Launches Soey AI Assistant in OMS+ Wisevoter"
+          }
+        }
+      ]
+    },
+    {
+      "name": "비즈니스·시장",
+      "items": [
+        {
+          "index": 10,
+          "title_ko": "UBS 기술 컨퍼런스의 SAP: AI 드라이브와 신중한 전망",
+          "summary": "SAP가 UBS 기술 컨퍼런스에서 AI 강화 전략을 강조하면서도 향후 실적에 대해서는 신중한 전망을 내놓았습니다. AI 투자 확대와 보수적 가이던스가 공존하는 모습입니다.",
+          "why": "SAP의 사업 방향과 시장 기대를 이해하면 고객사의 투자 의사결정 흐름을 읽는 데 도움이 됩니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP at UBS tech conference: ai push meets cautious outlook - Investing.com",
+            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSC1HaGVySFF3R0lOTmpDYVFoY1huOG4xdE5jNTlQNF8zTXk0RmNqeE9VcThUaGdaVnN2bWFiRjFEOG13Q1VORXEzMTlXMk05U0ViRUlFTnNiN251TmloSFptQmc4a29DTUVHRWtURzlHNktIblpMeGlOb3dmclVaUXJwUWRscy1ITnBZOVNpX2cycUVTYkg1TlluaXJIVFpjRU1DZDFYNTctY21zdlJyR3pmWQ?oc=5",
+            "published": "2026-12-01T21:19:56.000Z",
+            "snippet": "SAP at UBS tech conference: ai push meets cautious outlook Investing.com"
+          }
+        },
+        {
+          "index": 3,
+          "title_ko": "PwC 전문가들이 말하는 재무·공급망 혁신",
+          "summary": "PwC 전문가들이 재무와 공급망 영역의 디지털 전환 방향에 대한 견해를 공유했습니다. 대형 컨설팅사가 바라보는 혁신 과제를 다룹니다.",
+          "why": "재무·SCM 프로젝트 제안 시 글로벌 컨설팅사의 관점을 참고할 수 있습니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "PwC's Experts on Transforming Finance and Supply Chain - Technology Magazine",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVQ5WXpENU9TX3NkYUhuQk9HU1JNLURxN1c3amxDd1QzYTNZSGdoa2tLSkEzUTQzTnBSMzZLeWpaYm9NS1EwczlsN3dkN3UxYmdOellMWWowandvUml6YkcwZEpET1pseGc5X0xaMlVDMkE5SUpXYzZVWHNQV0RKMjF6ZDFKQ2dJNDk5R0xUZ3dIWGdQcm4yVEh1bW9jb3JhR0E?oc=5",
+            "published": "2026-12-06T05:26:36.000Z",
+            "snippet": "PwC's Experts on Transforming Finance and Supply Chain Technology Magazine"
+          }
+        },
+        {
+          "index": 11,
+          "title_ko": "비용 효율성과 선택의 자유",
+          "summary": "E3-Magazin이 SAP 고객 관점에서 비용 효율성과 운영·도입 방식 선택의 자유를 주제로 다룬 기사를 게재했습니다. 고객이 SAP 환경을 운영하며 고려해야 할 비용과 유연성 문제를 짚습니다.",
+          "why": "S/4HANA 전환 및 운영 모델 선택을 고민하는 고객과의 논의에 참고할 수 있습니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "Cost-Effectiveness and Freedom of Choice - E3-Magazin",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWLU4tSmFjUXJxenFVelptcWZSLW5rWkJNeUxmMTNMckllcUQ4Tm1LdXlWcGlGSW5mMElHaVZwWGljNTZndDNpb3c3ekpmZ0FDNnRTVEtoTlF0Ymw0MEU2MjdmY1ZPSWR6M054cTgwSQ?oc=5",
+            "published": "2026-12-01T09:00:00.000Z",
+            "snippet": "Cost-Effectiveness and Freedom of Choice E3-Magazin"
+          }
+        }
+      ]
+    },
+    {
+      "name": "세미나·박람회·웨비나",
+      "items": [
+        {
+          "index": 0,
+          "title_ko": "[12.10] 2027년 대비 SAP ABAP 학습 및 자격증 준비 세미나",
+          "summary": "2026년 12월 10일(목) 14:00~15:00에 온라인 라이브로 진행되는 무료 세미나입니다. 2027년을 대비한 SAP ABAP 학습 방법과 자격증 준비를 다루며, 온오프믹스 기준 99명 신청 가능 상태입니다.",
+          "why": "ABAP 역량 강화나 자격증 취득을 계획하는 실무자가 무료로 학습 방향을 잡을 수 있는 기회입니다.",
+          "article": {
+            "source": "온오프믹스 SAP 행사",
+            "title": "[12월 10일  LIVE] 2027년 대비 SAP ABAP 학습 및 자격증 준비 세미나",
+            "link": "https://onoffmix.com/event/354431",
+            "published": "2026-12-06T21:46:35.452Z",
+            "snippet": "일시: 2026.12.10 (목) 14:00 ~ 15:00 / 장소: 온라인 / 무료 교육/워크숍 / 접수 상태(오늘 기준): 99 명 신청가능 마감 3일전 / 태그: #sap #무료 #무료세미나 #세미나"
+          }
+        }
+      ]
+    }
+  ]
+}
