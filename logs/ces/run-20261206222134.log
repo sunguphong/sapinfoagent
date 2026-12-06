@@ -1,0 +1,8 @@
+2026-12-06T22:21:34.994Z run 20261206222134 start (agent=ces "CES 브리핑", source=github, mode=send)
+2026-12-06T22:21:34.995Z collecting from 5 feeds...
+2026-12-06T22:21:36.411Z fetched 130, selected 50 (last 48h), feed errors: 1
+2026-12-06T22:21:36.411Z feed error: Google News CES 2027 (EN): Status code 429
+2026-12-06T22:21:36.412Z summarizing with claude (opus)...
+2026-12-06T22:22:10.787Z html saved: /home/runner/work/sapinfoagent/sapinfoagent/output/ces/2026-12-07_20261206222134.html
+2026-12-06T22:22:12.154Z mail sent: <06cd1364-b79a-3041-073f-c5bd3010c38a@gmail.com> -> upsan77@gmail.com
+2026-12-06T22:22:12.155Z done

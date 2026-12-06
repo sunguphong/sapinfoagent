@@ -1,0 +1,142 @@
+{
+  "overview": "CES 2027 개막을 약 한 달 앞둔 시점으로, 참가 기업들의 사전 공개와 혁신상 수상 소식이 이어지고 있습니다. 오늘 가장 큰 흐름은 휴머노이드 로봇으로, 삼성전자가 정교한 손동작이 가능한 첫 휴머노이드를 CES 2027에서 공개할 것으로 알려졌고 LG전자도 이족보행 가정용 로봇 'CLOiD'를 선보일 예정입니다. 삼성·LG·현대차와 중국 기업이 맞붙는 '피지컬 AI' 경쟁 구도에 더해 Agility Robotics CEO의 기조연설까지 확정되면서, 로봇이 이번 CES의 중심 주제로 떠오르고 있습니다. 반면 인텔은 차세대 데스크톱 CPU를 CES가 아닌 2월에 출시할 수 있다는 관측이 나왔습니다.",
+  "categories": [
+    {
+      "name": "국내 기업 동향",
+      "items": [
+        {
+          "index": 2,
+          "title_ko": "[단독] 전구 갈아 끼우고 손가락 춤도… 삼성 휴머노이드의 '손기술'",
+          "summary": "삼성전자가 CES 2027에서 첫 휴머노이드 로봇을 공개할 예정이며, 전구 교체처럼 섬세한 작업과 손가락을 개별로 움직이는 동작이 가능한 로봇 손 기술이 핵심으로 꼽힙니다. 해외 매체들도 삼성 휴머노이드 로봇 손을 이번 CES의 주요 공개작으로 잇따라 보도하고 있습니다.",
+          "why": "로봇 손은 휴머노이드 상용화의 최대 난제로 꼽히는 만큼, 삼성이 이 분야 기술력을 입증하면 국내 로봇 부품·센서 생태계에도 파급 효과가 클 수 있습니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "[단독] 전구 갈아 끼우고, 손가락 춤도…삼성 휴머노이드의 ‘손기술’ - 중앙일보",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4dkFfUm9kWklJSGxDVVhFOVBwX2dlQ19xcDNpV1YwR01WY3Z4S0ZFTldjNS1tTlRUWW04NUpETVdqU2hOX200VDFhdmYxMzF0VDJPVTF3?oc=5",
+            "published": "2026-12-06T20:00:02.000Z",
+            "snippet": "[단독] 전구 갈아 끼우고, 손가락 춤도…삼성 휴머노이드의 ‘손기술’ 중앙일보"
+          }
+        },
+        {
+          "index": 7,
+          "title_ko": "삼성전자, CES 2027 앞두고 'The First Look' 행사 개최 발표… 관전 포인트는",
+          "summary": "삼성전자가 CES 2027 개막에 앞서 신제품과 비전을 소개하는 연례 사전 행사 'The First Look' 개최를 발표했습니다. 매년 TV·디스플레이 등 홈 엔터테인먼트 신제품과 AI 전략을 처음 공개해 온 자리입니다.",
+          "why": "삼성의 올해 TV·가전·AI 전략 방향을 가장 먼저 확인할 수 있는 행사여서 국내 가전·디스플레이 업계의 관심이 집중됩니다.",
+          "article": {
+            "source": "Google News CES Las Vegas tech (EN)",
+            "title": "Samsung announces 'The First Look' event ahead of CES 2027: What to expect - Indiablooms",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXYxbGpJb242d1pwR1EySHlwenBxUHoxY0VHQWRFM0REbjBXa0o4aWhYcXcwVmk5SjR6Mm5Ea1RZWFM2ZmxmR3E5TW9HanozY19PTFVGbE9GWVY5Wnp5ZVk3dGYzNm5qX1VGbXZyYUFhbms5MGRDaDJEMWs3QlFFX1RvMnFyYzZsX2pOZWxHbUR3b1VOaUlVRkJZbVRlamhzejRUYWpXRDZUczZzVkgtcXp3?oc=5",
+            "published": "2026-12-06T15:33:22.000Z",
+            "snippet": "Samsung announces 'The First Look' event ahead of CES 2027: What to expect Indiablooms"
+          }
+        },
+        {
+          "index": 44,
+          "title_ko": "LG 이족보행 가정용 로봇 'CLOiD', CES 2027서 데뷔… 기능·AI 기술·출시 시기는",
+          "summary": "LG전자가 두 다리로 걷는 가정용 로봇 'CLOiD'를 CES 2027에서 공개할 예정입니다. 해외 매체는 이 로봇의 주요 기능과 탑재 AI 기술, 출시 일정 등에 주목하고 있습니다.",
+          "why": "가전 중심의 LG가 가정용 휴머노이드로 스마트홈 전략을 확장하면서, 국내 소비자가 체감할 '집 안 로봇' 시대가 앞당겨질 수 있습니다.",
+          "article": {
+            "source": "Google News CES Las Vegas tech (EN)",
+            "title": "LG CLOiD bipedal home robot to debut at CES 2027: Features, AI technology and launch date - Business Today",
+            "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZUxmM1ljR2g3enBMOU9YX1ZVaTVKSEp2WGJiRHh4ODh2aVFUZTRSbHMwdFlXTUJRS1FTRWRmbXh4RHdXSU0tVHpLTlFRNTFkWTFUTDJfRHBvUlNSdHNPWFhfMVJub2pnV0pGdGYydGRwdXNFWlV2MXg3eWpTSW4wb2V4allLYWpkejZrV1o3bzdWQWdJUXRXQ3d5MjRaWkt6eFhYNXU2ZnpabzRjUHFza21CWktGN0t5MVd5a2xyY3BWTVU2V0FsR290enBDcHJ2OUlNQnZBRjdzR19EUjRNVW4tX3VwQdIB5gFBVV95cUxQZUxmM1ljR2g3enBMOU9YX1ZVaTVKSEp2WGJiRHh4ODh2aVFUZTRSbHMwdFlXTUJRS1FTRWRmbXh4RHdXSU0tVHpLTlFRNTFkWTFUTDJfRHBvUlNSdHNPWFhfMVJub2pnV0pGdGYydGRwdXNFWlV2MXg3eWpTSW4wb2V4allLYWpkejZrV1o3bzdWQWdJUXRXQ3d5MjRaWkt6eFhYNXU2ZnpabzRjUHFza21CWktGN0t5MVd5a2xyY3BWTVU2V0FsR290enBDcHJ2OUlNQnZBRjdzR19EUjRNVW4tX3VwQQ?oc=5",
+            "published": "2026-12-06T01:00:03.000Z",
+            "snippet": "LG CLOiD bipedal home robot to debut at CES 2027: Features, AI technology and launch date Business Today"
+          }
+        },
+        {
+          "index": 35,
+          "title_ko": "삼성·LG, 다음 달 휴머노이드 공개… 현대차와 다시 맞붙는다",
+          "summary": "삼성전자와 LG전자가 다음 달 CES 2027에서 휴머노이드를 공개하며, 보스턴다이내믹스를 앞세운 현대차그룹과 다시 로봇 경쟁을 펼칠 전망입니다. 해외에서도 한국 기업들이 중국 업체들과 '피지컬 AI' 주도권을 다툴 것이라는 분석이 나옵니다.",
+          "why": "국내 대기업 3곳이 같은 무대에서 휴머노이드 기술을 겨루는 만큼, CES 현장 반응이 관련 투자와 주가 흐름에 직접 영향을 줄 수 있습니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "삼성·LG 휴머노이드 다음 달 공개…현대차와 다시 맞붙는다 - 자본시장뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DYjVVdUk3OEo2OEowT1NjcW0yamtUVlF2c1luQjdqcVM4T2NuZnpBSUxHc1llYTJYZ0R6RUl4MjlIUzFYaDV2cDZ2NVFkel9kc1Z3Z0lSMTg3V1VqR1VuNElvR3Vobmc?oc=5",
+            "published": "2026-12-06T03:00:00.000Z",
+            "snippet": "삼성·LG 휴머노이드 다음 달 공개…현대차와 다시 맞붙는다 자본시장뉴스"
+          }
+        }
+      ]
+    },
+    {
+      "name": "CES 주요 발표·일정",
+      "items": [
+        {
+          "index": 38,
+          "title_ko": "Agility Robotics CEO 페기 존슨, CES 2027 기조연설… 로보틱스가 무대 중심에",
+          "summary": "물류용 휴머노이드 'Digit'로 알려진 Agility Robotics의 페기 존슨 CEO가 CES 2027 기조연설자로 나섭니다. 로봇 기업 수장이 기조연설 무대에 서는 것은 로보틱스가 이번 CES의 핵심 주제임을 보여 줍니다.",
+          "why": "휴머노이드의 산업 현장 상용화 사례가 집중 조명될 것으로 보여, 국내 제조·물류 업계가 도입 방향을 가늠할 기회가 됩니다.",
+          "article": {
+            "source": "Google News CES Las Vegas tech (EN)",
+            "title": "Agility Robotics CEO Peggy Johnson to keynote CES 2027 as robotics takes center stage - Robotics & Automation News",
+            "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQWVYSjBpWHFvdk96bEdlLUtIVjVVZkxwYVdaUGZhSnpsZWxXdUg5OGZ3WXRjTlh2VFF0NDJTT1hiTnVYNGFJSkVCdV9UZWJaS1UtQThIanlvZVRjRFJpV0ZLTzVOSW5Idl9IRjI4a04xTzZMc0RXbWwtdkhvS0czcW5MQzhzMVpxelI4cXNhVlZkRDUzSlBpRjRPeWZCcDZBdDFYYU40OEFzZ0JwbnpmOG96TTRqNUNGSWpfYWo1TzlZb3pKTnVmOW1SWHVuaXRWWS1nRUxJdTJFUQ?oc=5",
+            "published": "2026-12-06T02:13:28.000Z",
+            "snippet": "Agility Robotics CEO Peggy Johnson to keynote CES 2027 as robotics takes center stage Robotics & Automation News"
+          }
+        },
+        {
+          "index": 42,
+          "title_ko": "CES 2027 정책 무대, 화두는 AI 규칙을 둘러싼 국가 간 경쟁",
+          "summary": "CES 2027의 정책 세션에서는 AI 규제와 표준을 둘러싼 국가 간 경쟁이 핵심 의제로 다뤄질 전망입니다. 기술 전시를 넘어 각국 정부와 기업이 AI 규범 주도권을 놓고 논의하는 자리가 될 것으로 보입니다.",
+          "why": "미국·유럽·중국의 AI 규칙 경쟁 방향은 해외 진출을 노리는 국내 AI 기업의 규제 대응 전략에 직접적인 변수입니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "CES 2027 정책 무대, 화두는 AI 규칙을 둘러싼 국가 간 경쟁 - K-EnterTech Hub",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JcjI2MVFvZXhPOWsxWUVmejNLbi1JWlYwcm9fVTJWR1BNS1MxTjdhT2R1ZjRSbXdJS2xSd0RpdzJhOTlvTHNCbWRQWTRIaHJaQ3k5bmJKOXc5VG4yd1BCS1Y4RFA1QQ?oc=5",
+            "published": "2026-12-06T01:18:49.000Z",
+            "snippet": "CES 2027 정책 무대, 화두는 AI 규칙을 둘러싼 국가 간 경쟁 K-EnterTech Hub"
+          }
+        }
+      ]
+    },
+    {
+      "name": "해외 주요 기업",
+      "items": [
+        {
+          "index": 3,
+          "title_ko": "인텔, Nova Lake-S·Raptor Lake Next 2월 출시 가능성… CES 2027 건너뛸 듯",
+          "summary": "인텔이 차세대 데스크톱 CPU인 Nova Lake-S와 Raptor Lake Next를 CES 2027이 아닌 2월에 출시할 수 있다는 보도가 나왔습니다. 한편 CES를 앞두고 Core Ultra 시리즈 4 프로세서에 대한 티저가 공개됐다는 소식도 전해졌습니다.",
+          "why": "신형 CPU 출시 시점이 늦춰지면 국내 PC 제조사와 부품 유통 시장의 신제품 출시 일정도 함께 조정될 수 있습니다.",
+          "article": {
+            "source": "Google News CES Las Vegas tech (EN)",
+            "title": "Intel may launch Nova Lake-S and Raptor Lake Next in February, skipping CES 2027 - TechSpot",
+            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRGxOaGt0MnNHZ2dnQjgyaFZpdVl5UkstS0w1VVJXdEMtMTcyV2dZT1Jyb3VvNk5pMndKclpkTDBDZGdXMDZfNnhHOGpNNXdXYk5QWEpxSjRxX2hZQVJvTmJpNjdvUEstSVRHYTVYRWh0M0NWWklJZFRURXN6QWo3RVI4QWRUQzBfNlE?oc=5",
+            "published": "2026-12-06T18:20:00.000Z",
+            "snippet": "Intel may launch Nova Lake-S and Raptor Lake Next in February, skipping CES 2027 TechSpot"
+          }
+        },
+        {
+          "index": 6,
+          "title_ko": "XGIMI, 'MakeZen' 브랜드로 레이저 각인기 시장 진출… CES에서 공개",
+          "summary": "프로젝터 업체 XGIMI가 새 브랜드 MakeZen을 통해 레이저 각인기 시장에 진출하며 CES에서 제품을 선보입니다. 첫 제품은 듀얼 레이저 방식의 각인기 'MakeZen Lumina'입니다.",
+          "why": "중국 가전 기업들이 개인 제작(메이커) 기기로 영역을 넓히는 흐름을 보여 주는 사례로, 국내 소형 가전 시장에도 새로운 경쟁 품목이 될 수 있습니다.",
+          "article": {
+            "source": "Google News CES Las Vegas tech (EN)",
+            "title": "XGIMI enters laser engraving with MakeZen and presents it at CES - Foro3D",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNnkwY1Y0emhuNFhNVkV2QjNGeFZsdlNwWkwzNUpYTnBEYmxEQ0RQUFpfOFloakhSeVB4emYwcWFHWEE5dXJSSkJ4VFhFMDhaOVNMbmRhLVBYeFA3X3BxZXAwNzVtdUFrOXdOM2I4S1lYQXlEMDE3LWk3ODVHOG9UcFBpR3laUUZ1aHF0Y3hXbU8xakxqTnFMLV9ZMU8zQS1MV3V5VU9jdTdwalZFclE?oc=5",
+            "published": "2026-12-06T15:37:24.000Z",
+            "snippet": "XGIMI enters laser engraving with MakeZen and presents it at CES Foro3D"
+          }
+        }
+      ]
+    },
+    {
+      "name": "혁신상·스타트업",
+      "items": [
+        {
+          "index": 29,
+          "title_ko": "TCL P80 Ultra, CES 2027 혁신상 수상작 선정",
+          "summary": "TCL의 P80 Ultra가 CES 2027 혁신상(Innovation Awards) 수상작(Honoree)으로 선정됐습니다. TCL은 매년 CES에서 TV·디스플레이 분야 신제품으로 혁신상을 받아 왔습니다.",
+          "why": "중국 TV 업체의 기술 경쟁력이 꾸준히 인정받고 있어, 프리미엄 TV 시장에서 삼성·LG와의 경쟁이 더 치열해질 전망입니다.",
+          "article": {
+            "source": "Google News CES Las Vegas tech (EN)",
+            "title": "TCL P80 Ultra named CES 2027 Innovation Awards Honoree - Digital Reviews Network",
+            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT0NER1MzSDdSeWRTUmVFTzdLdThJRzJKcWF5MGNaTVd5cm5jQnlFUTAxRDFvNjNabkpRNnhPeTlxTlFBQkxEaFhjTmEtUUlzZzlpYVEyYm8yZ1FTT2ljMGh6YUduaGpQRGRYYkhmaUFaZ3FDcFJWS0h6blJ2TlNtZjBiZnF5eWRIWnpjUmdaQk1ZTngy?oc=5",
+            "published": "2026-12-06T04:34:53.000Z",
+            "snippet": "TCL P80 Ultra named CES 2027 Innovation Awards Honoree Digital Reviews Network"
+          }
+        }
+      ]
+    }
+  ]
+}
