@@ -1,0 +1,195 @@
+{
+  "overview": "오늘은 이전 메일에 없던 신규 SAP MM 공고가 한 건도 없었고, 수집된 공고는 모두 기존에 안내한 공고입니다. 계속 모집 중인 공고 가운데는 현대오토에버(SD·MM·PM 운영, 현대차·기아 생산자재 영역), 효성ITX(해외법인 확산 MM 컨설턴트), 글로벌 컨설팅펌 PI·SAP ERP 구축 컨설턴트처럼 조건이 좋은 포지션이 눈에 띕니다. 요구 경력은 3~7년 이상이 주류이고, 여러 모듈을 함께 뽑는 운영(SM) 공고가 대부분이며 구축 프로젝트 공고는 일부에 그칩니다. 프로써치코리아 컨설팅펌 공고(12/9), 석세스코리아컨설팅·닥터파인드 운영 공고(12/11)는 마감이 임박했습니다. 동국 계열사 쪽에서는 현대제철·동국제강의 포항 고철 매입가 추가 인하, 일본제철의 한국 철강사 열연 가격약속 반대 보도가 새로 나왔습니다.",
+  "categories": [
+    {
+      "name": "계속 모집 중",
+      "items": [
+        {
+          "index": 67,
+          "title_ko": "프로써치코리아(세계적 글로벌 컨설팅펌) · PI 및 SAP ERP 컨설턴트",
+          "summary": "헤드헌팅사 프로써치코리아를 통해 글로벌 컨설팅펌이 SAP 전 모듈 컨설턴트를 모집합니다. 업무는 SAP ERP 기반 프로세스 혁신(PI) 컨설팅과 ERP 구축 컨설팅입니다. 근무지는 서울 용산구, 경력 5~12년, 마감은 2026-12-09입니다.",
+          "why": "MM을 포함한 전 모듈 대상 구축·PI 컨설팅 포지션이고, 마감이 12/9로 임박해 지원하려면 서둘러야 합니다.",
+          "article": {
+            "source": "리멤버",
+            "title": "[세계적 글로벌 컨설팅펌] PI 및 SAP ERP 컨설턴트(5년이상)",
+            "company": "(주)프로써치코리아",
+            "link": "https://career.rememberapp.co.kr/job/posting/275025",
+            "published": "2026-12-02T03:30:00.000Z",
+            "snippet": "회사: (주)프로써치코리아 / 경력: 5~12년 / 지역: 서울특별시 용산구 / 마감: 2026-12-09 / [모집 분야] - SAP 전 모듈 [담당업무] - SAP ERP 기반 프로세스 혁신(PI) 컨설팅 - SAP ERP 구축 컨설팅",
+            "jobHistory": {
+              "count": 5,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=(%EC%A3%BC)%ED%94%84%EB%A1%9C%EC%8D%A8%EC%B9%98%EC%BD%94%EB%A6%AC%EC%95%84"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 33,
+          "title_ko": "석세스코리아컨설팅 · SAP SM 모듈 운영(FI·CO·SD·PP·MM) 담당자",
+          "summary": "FI·CO·SD·PP·MM 모듈 운영(SM) 담당자를 모집합니다. 근무지는 서울 마포구, 경력 3년 이상, 대졸 이상, 정규직이며 마감은 12/11(금)입니다.",
+          "why": "경력 3년 이상이면 지원할 수 있는 MM 포함 운영 정규직 포지션이며, 마감은 12/11입니다.",
+          "article": {
+            "source": "사람인",
+            "title": "SAP SM 모듈 운영 (FI, CO, SD, PP, MM) 담당자",
+            "company": "주) 석세스코리아컨설팅",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55763547",
+            "published": "2026-12-05T00:00:00.000Z",
+            "snippet": "회사: 주) 석세스코리아컨설팅 / 조건: 서울 마포구 경력3년↑ 대졸↑ 정규직 / 마감: ~ 12/11(금) / 분야: SAP , SI·시스템통합 , ERP , CRM , SCM 외",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EC%A3%BC)%20%EC%84%9D%EC%84%B8%EC%8A%A4%EC%BD%94%EB%A6%AC%EC%95%84%EC%BB%A8%EC%84%A4%ED%8C%85"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 104,
+          "title_ko": "닥터파인드(글로벌 패션기업) · SAP ERP 모듈별 운영(SD·MM·PP·FI·CO) 주임·과장급",
+          "summary": "글로벌 패션기업의 SAP ERP 모듈별 운영 담당자(주임~과장급)를 모집하며, MM이 모집 모듈에 포함됩니다. 근무지는 서울 마포구, 경력 3~12년, 대졸 이상, 정규직이고 마감은 12/11(금)입니다.",
+          "why": "패션 업종 사업회사 쪽 MM 운영 정규직이며, 경력 3~12년으로 폭이 넓고 마감은 12/11입니다.",
+          "article": {
+            "source": "사람인",
+            "title": "SAP ERP 운영 모듈별(SD MM PP FI CO) 주임 과장급 글로벌 패션",
+            "company": "닥터파인드",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55708111",
+            "published": "2026-11-30T00:00:00.000Z",
+            "snippet": "회사: 닥터파인드 / 조건: 서울 마포구 경력 3~12년 대졸↑ 정규직 / 마감: ~ 12/11(금) / 분야: 의류무역 , 해외영업 , 무역거래 , 수출입 , 해외영업관리 외",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EB%8B%A5%ED%84%B0%ED%8C%8C%EC%9D%B8%EB%93%9C"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 81,
+          "title_ko": "현대오토에버 · SAP ERP 컨설팅/운영(SD·MM·PM)",
+          "summary": "MM 영역은 현대차·기아 본사와 해외법인의 생산자재 관련 개발·개선 요청에 대응하고, 프로세스를 설계해 개발조직(GDC)에 전달한 뒤 개발 결과를 검수하는 업무입니다. 근무지는 서울 강남구, 경력 3년 이상이며 마감은 2026-12-28입니다. 원티드·잡코리아에 올라온 같은 포지션 공고(경력 3~8년, 정규직)도 함께 확인됩니다.",
+          "why": "6천 명 규모 현대차그룹 계열사의 정규직이고 MM 업무 범위가 구체적으로 확인되는 포지션이며, 마감은 12/28로 여유가 있습니다.",
+          "article": {
+            "source": "리멤버",
+            "title": "SAP ERP 운영 (SD, MM, PM)",
+            "company": "현대오토에버(주)",
+            "link": "https://career.rememberapp.co.kr/job/posting/310292",
+            "published": "2026-12-01T15:00:00.000Z",
+            "snippet": "회사: 현대오토에버(주) / 경력: 3~년 / 지역: 서울특별시 강남구 / 마감: 2026-12-28 / [SD] - 그룹사 글로벌 법인 SAP 운영 (SD) : 법인 프로세스 개선사항 대응 및 설계 : SAP 개발 Spec 작성 : SAP 개발 사항 테스트 및 배포 [MM] - 현대차/기아 본사 및 해외법인의 생산자재 영역 개발/개선 사항 대응 - 프로세스 설계 및 개발조직(GDC; Global Development Center) 전달 - 개발내용 검수 및  / 회사정보: 사원수 6,444명 / 매출액 3조 2,500억원 (2025년) / 영업이익 2,155억 9천만원 (2025년)",
+            "companyInfo": {
+              "title": "현대오토에버㈜",
+              "employees": "6,444명",
+              "revenue": "3조 2,500억원 (2025년)",
+              "operatingProfit": "2,155억 9천만원 (2025년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/19481"
+            },
+            "jobHistory": {
+              "count": 8,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%ED%98%84%EB%8C%80%EC%98%A4%ED%86%A0%EC%97%90%EB%B2%84(%EC%A3%BC)"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 101,
+          "title_ko": "효성ITX · SAP ERP 해외법인 확산·시스템 고도화 MM 모듈 컨설턴트",
+          "summary": "SAP ERP 해외법인 확산과 시스템 고도화를 추진할 MM 모듈 컨설턴트를 모집합니다. 근무지는 서울 영등포구, 경력 7년 이상이며 즉시 지원할 수 있습니다.",
+          "why": "MM 단독 포지션으로 해외법인 롤아웃 경험자에게 맞고, 7년 이상 경력이 필요하며 마감일은 공고에서 확인되지 않습니다.",
+          "article": {
+            "source": "잡코리아",
+            "title": "[효성ITX] SAP ERP 해외법인 확산, 시스템 고도화 추진 모듈 컨설턴트(MM)",
+            "company": "효성ITX㈜",
+            "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50454981",
+            "published": "2026-11-30T05:11:20.510Z",
+            "jkCompanyNo": "105217",
+            "snippet": "회사: 효성ITX㈜ / 믿고보는 대기업 / 서울 영등포구 / 솔루션·SI·CRM·ERP, 컨설턴트 / 즉시 지원 / 경력7년↑ / • / 회사정보: 사원수 7,532명 / 매출액 5,181억 2백만원 (2025년) / 영업이익 189억 5천만원 (2025년)",
+            "companyInfo": {
+              "title": "효성ITX㈜",
+              "employees": "7,532명",
+              "revenue": "5,181억 2백만원 (2025년)",
+              "operatingProfit": "189억 5천만원 (2025년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/105217"
+            },
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%ED%9A%A8%EC%84%B1ITX%E3%88%9C"
+            },
+            "isNew": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "동국제강·동국씨엠·동국시스템즈 소식",
+      "items": [
+        {
+          "index": 30,
+          "title_ko": "[동국제강] 현대제철·동국제강, 포항 고철 매입가 추가 인하",
+          "summary": "현대제철과 동국제강이 포항 지역 철스크랩(고철) 매입가를 또다시 내립니다. 이달 초 이어진 스크랩 가격 인하 흐름의 연장입니다.",
+          "why": "동절기 감산과 철근 수요 부진 속에서 제강사들이 원료비를 낮춰 수익성을 방어하려는 흐름으로 읽힙니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "현대제철·동국제강, 포항 고철 매입가 또 내린다 - 경북매일",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CaEluSGY2aTRBUGg0VXVLbzBmeW5FSmFDdkgxeU4yb1U1TEU4bEVHNlFmVTlmbEc4U1dhWl9JVVN4Y0UyV3lpTDZzRi1pSGVYdFNGd1pzU0lydw?oc=5",
+            "published": "2026-12-06T14:00:00.000Z",
+            "snippet": "현대제철·동국제강, 포항 고철 매입가 또 내린다 경북매일",
+            "isNew": true
+          }
+        },
+        {
+          "index": 94,
+          "title_ko": "[동국씨엠] 일본제철, 한국에선 열연 가격약속 받아내고 자국에선 한국 철강 4사 가격약속 '전면 반대'",
+          "summary": "일본제철이 한국 반덤핑 조사에서는 열연 가격약속을 받아낸 반면, 일본 내 조사에서는 한국 철강 4사의 가격약속에 전면 반대하고 있다는 단독 보도입니다.",
+          "why": "한일 간 무역구제 공방이 국내 냉연·도금재 수출 여건에 영향을 줄 수 있는 사안입니다.",
+          "article": {
+            "source": "Google News 동국씨엠",
+            "title": "[단독] 韓서 열연 가격약속 받아낸 일본제철…자국선 韓 철강 4社 가격약속 '전면 반대' - 철강금속신문",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UTDZYRXhJRWlvRXBfNy1TOThnS1lCQTdPajhTYjBybi05TWpWT0lGTGR4a0ZnQ1FqZzltSUJRb3pYWHYtOWUwandNVTJSSVp1X0ViSFg1dlcyRUVIdFczclk5U1pBOVhkQVE?oc=5",
+            "published": "2026-11-30T20:00:00.000Z",
+            "snippet": "[단독] 韓서 열연 가격약속 받아낸 일본제철…자국선 韓 철강 4社 가격약속 '전면 반대' 철강금속신문",
+            "isNew": true
+          }
+        },
+        {
+          "index": 92,
+          "title_ko": "[동국씨엠] 철강협회, 국산 컬러강판 '품질신뢰 캠페인' 카드뉴스 공개",
+          "summary": "한국철강협회가 국산 컬러강판의 품질 신뢰도를 알리는 캠페인 카드뉴스를 공개했습니다. 저가 수입재에 맞서 국산 제품 사용을 독려하려는 취지입니다.",
+          "why": "컬러강판 주력 업체인 동국씨엠에게는 수입재 대응과 내수 판매 방어에 우호적인 업계 움직임입니다.",
+          "article": {
+            "source": "Google News 동국씨엠",
+            "title": "믿고 쓰는 국산 컬러강판…철강협회, ‘품질신뢰 캠페인’ 카드뉴스 공개 - 철강금속신문",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3cHcwTEY2ZTBYenVNUE1maFRjWGZuTG5qcURNdnpPQjJMRm13TG5GQzNEVUxfVEZWRVRyR2ppMXE0OElSTXNpS1U5UjlYTmszUWp2bmhiNEEwWUlPSGNwV21qZXZCckhfVnc?oc=5",
+            "published": "2026-11-30T21:00:00.000Z",
+            "snippet": "믿고 쓰는 국산 컬러강판…철강협회, ‘품질신뢰 캠페인’ 카드뉴스 공개 철강금속신문",
+            "isNew": true
+          }
+        },
+        {
+          "index": 69,
+          "title_ko": "[동국제강] 하나증권, 내년 철강업 '비중확대'…수익성 개선 전망",
+          "summary": "하나증권이 2027년 철강업 투자의견을 비중확대로 제시하며 업계 수익성이 개선될 것으로 내다봤습니다. 올해 구조조정을 거친 철강사들의 실적 반등 기대가 반영됐습니다.",
+          "why": "업황 바닥 통과 기대가 커지면서 동국제강의 내년 실적 개선 가능성에도 긍정적인 신호입니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "하나證, 내년 철강업 비중확대…수익성 개선 전망 - 철강금속신문",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FWllQclBrSFV3U3Uta3ZFUGVVdE55NjN2UHZaYkJfTVkxalAya1h4MmRleGZ5Y1djWnJOS1lUalY4RUZXdGpMMmlTY1VZV0JBdXlFNU9leW1FUU90NjIwMnhuU3NEWENNTkE?oc=5",
+            "published": "2026-12-02T00:11:50.000Z",
+            "snippet": "하나證, 내년 철강업 비중확대…수익성 개선 전망 철강금속신문",
+            "isNew": true
+          }
+        },
+        {
+          "index": 57,
+          "title_ko": "[동국제강] 정기선·장선익·유석훈, 82년생 '청운중 재계 3인방'의 현재",
+          "summary": "청운중 동문인 82년생 정기선(HD현대), 장선익(동국제강), 유석훈(유진그룹)의 경영 행보를 조명한 기사입니다. 최근 사장으로 승진한 장선익 사장의 위상 변화도 함께 다룹니다.",
+          "why": "장선익 사장 체제가 본격화하면서 동국제강의 오너 4세 경영에 대한 관심이 이어지고 있음을 보여줍니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "정기선·장선익·유석훈···82년생 ‘청운중 재계 3인방’의 오늘은 - 시사저널e",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9icWVTa1Y4R2pZNmMzdmJkUF9BZFlJNTBhaEx5bWRLNjBVU2JKUmxFMlFfWklNSHJjdlc5THRMNllaeGhwVmh3Q3Y0X2VkZGFBQjltS1RhTE9ZR2xqeG9aVU1QeHZQRlZDMkxVU2tPZXNlUdIBdkFVX3lxTE9meHNqT0dMMy1ySEU2d0FhRU1nS0VYOFdtSmVIQ1o4XzhSTERiMVJnV1dzMi1YLUFkX20yVHoxMU1sS2d3ZTFQWW5TbDBvUFk3WkExUDgxRDVSUnJHV3J4eEh1TE5PTWdmanpiUC1PTnFvc2kwS1E?oc=5",
+            "published": "2026-12-03T05:50:54.000Z",
+            "snippet": "정기선·장선익·유석훈···82년생 ‘청운중 재계 3인방’의 오늘은 시사저널e",
+            "isNew": true
+          }
+        }
+      ]
+    }
+  ]
+}
