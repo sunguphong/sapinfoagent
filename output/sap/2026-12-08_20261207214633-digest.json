@@ -1,0 +1,230 @@
+{
+  "overview": "국내에서는 SAP코리아가 한국AI반도체팹리스산업협회와 MOU를 맺고 국내 팹리스 기업의 ERP 도입과 AI 전환을 지원하기로 해 여러 매체가 일제히 보도했습니다. 글로벌에서는 자율 구매(Autonomous Procurement) 비전, 사우디 국방부와의 AI 엔지니어링 랩 설립, UBS 테크 컨퍼런스에서 밝힌 AI 전략과 신중한 전망 등 AI 중심 행보가 이어졌습니다. SAP Community에서는 SAP Cloud ALM의 이벤트 처리 방식과 ServiceNow 연동 이슈, 멀티 에이전트 AI 스트레스 테스트 경험 등 운영 실무 팁이 공유됐습니다. 이 밖에 SAP는 2027년 2월부로 재무 부문 리더십 개편을 발표했습니다.",
+  "categories": [
+    {
+      "name": "국내 동향",
+      "items": [
+        {
+          "index": 23,
+          "title_ko": "SAP코리아, 한국AI반도체팹리스산업협회와 MOU 체결",
+          "summary": "SAP코리아가 한국AI반도체팹리스산업협회와 업무협약을 맺고 협회 회원사인 국내 팹리스 기업의 ERP 도입과 디지털·AI 전환을 지원하기로 했습니다. 양측은 반도체 설계 생태계를 겨냥한 ERP·AI 전환 패키지 제공과 AX 공동 프로그램 운영 등을 추진하며, 연합뉴스·서울경제·지디넷코리아 등 다수 매체가 이를 보도했습니다.",
+          "why": "중견·중소 팹리스 기업 대상 S/4HANA 및 AI 도입 프로젝트 수요가 늘어날 수 있어 국내 반도체 업종 영업과 구축 기회를 눈여겨볼 만합니다.",
+          "article": {
+            "source": "Google News (KR)",
+            "title": "SAP코리아, 한국AI반도체팹리스산업협회와 MOU 체결 - SAP News Center",
+            "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNX2V6RFBfYmcxQUNZYW8tZ3VOdlViMzdsdDU1WmRSdGo4OXlyRXBCelZqeDYxclRraHBTZmJLaWoxOHRhV1hDaXhucDdkMHc5OFE4dXpiODhCUGRHUnNLVVBUSVdJOTJtLVpvNUNCclFwbnQ3Y0xKQkFHQk9aN2hTSVpBTVdTaURUcktRZFdXckxDcnF6TWM2YzF3cUVEUi11X1I2dnVpWjd4OFlLY09FTmdELWdyVnZrR284X3pOZFRLLXhPZGtfbFFrOWt1d1ZxNk5xcXlMQ2d2akdGOHAxdUwtQmRRWU5kN05YRVdQMlNTM0paRjB6VVNXSzJaTVlsT3RIejNyYVR0WUFRWllFUG1KdDBUdk5iYnNxTHI2cTNNdXJWRWFuR191XzR6V0tNbWFQSTRGLThYVjg?oc=5",
+            "published": "2026-12-07T01:52:09.000Z",
+            "snippet": "SAP코리아, 한국AI반도체팹리스산업협회와 MOU 체결 SAP News Center"
+          }
+        }
+      ]
+    },
+    {
+      "name": "제품/기술",
+      "items": [
+        {
+          "index": 8,
+          "title_ko": "SAP 백그라운드 프로세스를 안정적으로 운영하는 방법",
+          "summary": "SAP Store에서 제공되는 Redwood Software의 RunMyJobs는 대규모·복잡한 SAP 환경에서 필수적인 백그라운드 프로세스를 오케스트레이션합니다. SAP News Center는 이 솔루션이 SAP 잡 스케줄링과 자동화를 어떻게 지원하는지 소개했습니다.",
+          "why": "RISE with SAP와 클라우드 전환 과정에서 배치 잡 스케줄링 도구를 선정할 때 참고할 만한 SAP 공인 옵션입니다.",
+          "article": {
+            "source": "SAP News Center",
+            "title": "Keeping SAP’s Background Processes Running",
+            "link": "https://news.sap.com/2026/12/redwood-keeps-sap-background-processes-running/",
+            "published": "2026-12-07T12:15:00.000Z",
+            "snippet": "Available on SAP Store, Redwood Software's RunMyJobs orchestrates the background processes that large, complex SAP environments depend on."
+          }
+        }
+      ]
+    },
+    {
+      "name": "AI·BTP",
+      "items": [
+        {
+          "index": 36,
+          "title_ko": "SAP가 제시하는 자율 구매(Autonomous Procurement)의 미래 비전",
+          "summary": "Procurement Magazine이 SAP가 그리는 자율 구매의 미래 비전을 다뤘습니다. AI가 구매 프로세스를 점점 더 자동으로 수행하는 방향성을 조명한 기사입니다.",
+          "why": "SAP Ariba·S/4HANA 구매 영역 컨설턴트라면 향후 로드맵과 AI 에이전트 적용 방향을 파악하는 데 도움이 됩니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP's Vision for the Future of Autonomous Procurement - Procurement Magazine",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRERfUlJpU1RzaWdDLVZSWDcxU0ZVdnc5WXYyNEV4NTdCQjN0d1pzZTR5cFcxWldGaHJpdVl5UWxiakl3UnRaN1hiaHdRVWhDWGdGWGJVZkttZWcxMF96SWEwUmhQVlpRLUtfTFF3dFVtem5PdHpmM1BPekVrTU1ScUpINnlGbEVScGV6X3VxWkNIbDB0T08zdFdMT3VRUQ?oc=5",
+            "published": "2026-12-02T17:58:34.000Z",
+            "snippet": "SAP's Vision for the Future of Autonomous Procurement Procurement Magazine"
+          }
+        },
+        {
+          "index": 35,
+          "title_ko": "사우디 국방부와 SAP, 사우디아라비아에 AI 엔지니어링 랩 및 대학 교육 이니셔티브 발표",
+          "summary": "사우디아라비아 국방부와 SAP가 현지에 AI 엔지니어링 랩을 세우고 대학과 연계한 교육 이니셔티브를 추진한다고 발표했습니다. 중동 지역의 AI 인재 양성과 공공 부문 AI 도입을 겨냥한 협력입니다.",
+          "why": "SAP가 국가 단위 AI 역량 구축과 공공·국방 분야로 사업을 넓히는 흐름을 보여주는 사례입니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "Saudi Ministry of Defense and SAP Announces AI Engineering Lab and University Learning Initiative in Saudi Arabia - SAP News Center",
+            "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbTVKZzFNa05HNFdyVXl3X2puNFY0RWhKZDRwWk9JbG82WVpDN1FWRDhSOGVaTExvZlFrOC1xU3RlaTlfSDMyQzBuaDdkeUlKcU5zWENTNkdUcURoOTd6Ulp2RlozOExWMUdrQ0x5M28zVkRHUVZ4OTdFTEFLbjFTMmcxTld6WXpYckxuVHFlaWdkdHpPTWppWFJmNlpuZHpqNjU2Nk5oX3BRS2pKdU1pY1J3aV9pVHRsOEl3NENMT2o1RjZiRmtZX3prQ2F2M3RxSW0tZ1FGTHIyZ2NMWlN1NV9B?oc=5",
+            "published": "2026-12-03T08:00:00.000Z",
+            "snippet": "Saudi Ministry of Defense and SAP Announces AI Engineering Lab and University Learning Initiative in Saudi Arabia SAP News Center"
+          }
+        },
+        {
+          "index": 4,
+          "title_ko": "Artificio, 기업의 AI 전략을 실제 성과로 연결하는 SAP AI 컨설팅 서비스 출시",
+          "summary": "Artificio가 기업이 AI 전략을 실질적인 비즈니스 성과로 전환하도록 돕는 SAP AI 컨설팅 서비스를 내놓았습니다. SAP 환경에 특화된 AI 도입 컨설팅 시장이 커지고 있음을 보여줍니다.",
+          "why": "SAP AI 컨설팅 경쟁이 본격화되는 만큼 Joule·BTP AI 관련 역량을 갖춰야 할 필요성이 커지고 있습니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "Artificio Launches SAP AI Consulting Services to Help Enterprises Turn AI Strategy into Real Business Results - The Columbus Dispatch",
+            "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcHlpcW1HR1JQRkNRcnFPcDBUc0tzNnBEV3psYlZPMjIzanRqVC1KTDVBQTlRUmhaSEJKTmJ0cmJ3UkhWVEYzYTdMTEdNeFlSelZITDRRMmVYNmZEeTk2RFctbUhvUDdXMXhDOU1zUk56aGgxVWlabk9VZ1FsS21uMVRHb0JTWGNYaFJQTkZ2LXUyRTU1LTE0WmZLOWFrVDI4WW5GVDR6eHA1dzdEaE9tUE5RZWI1SW5jNWlONjdRNHYySkQzWU5oTlI0Z2tha3lOakQ3eFVNOEFwWGQyQ0J0cXVTR2EwVDg3UkJaSkVvN1BRTTU0?oc=5",
+            "published": "2026-12-07T15:00:33.000Z",
+            "snippet": "Artificio Launches SAP AI Consulting Services to Help Enterprises Turn AI Strategy into Real Business Results The Columbus Dispatch"
+          }
+        },
+        {
+          "index": 14,
+          "title_ko": "ASPN, 자율형 기업으로 진화하는 'SAP AI Autonomous Enterprise' 전략 웨비나 진행",
+          "summary": "SAP 파트너인 ASPN이 SAP AI 기반 자율형 기업(Autonomous Enterprise) 전략을 주제로 웨비나를 진행한다고 헬로티가 보도했습니다. 웨비나의 구체적인 일시와 신청 방법은 기사 제목만으로는 확인되지 않습니다.",
+          "why": "국내 파트너가 SAP 자율형 기업 메시지를 고객에게 어떻게 풀어내는지 참고할 수 있습니다.",
+          "article": {
+            "source": "Google News (KR)",
+            "title": "ASPN, 자율형 기업으로 진화하는 SAP AI Autonomous Enterprise 전략 웨비나 진행 - 헬로티",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JVWxTaGk4eDNIOEg5VTRuY0llc0dVbXFzMWFIUlNHZ1d0OVN6d281TmF5czc3NDJIcFlnSm9fRUdXeXVWdHg2alNmd3NiMl9jLVp4eEFCemN3eU5ENVFB?oc=5",
+            "published": "2026-12-07T08:14:06.000Z",
+            "snippet": "ASPN, 자율형 기업으로 진화하는 SAP AI Autonomous Enterprise 전략 웨비나 진행 헬로티"
+          }
+        },
+        {
+          "index": 6,
+          "title_ko": "월요일 운영 장애를 막기 위해 주말에 AI를 망가뜨려 보다",
+          "summary": "한 Basis·플랫폼 아키텍트가 멀티 에이전트 AI를 대상으로 스트레스 테스트를 수행하며 얻은 현장 경험을 정리했습니다. 이 결과가 SAP BTP와 Joule 운영에 실제로 어떤 의미가 있는지를 다룹니다.",
+          "why": "AI 에이전트를 운영 환경에 투입하기 전에 Basis 관점에서 무엇을 검증해야 하는지 실전 시사점을 얻을 수 있습니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "Breaking AI on the Weekend (So We Don't Break Production on Monday)",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/breaking-ai-on-the-weekend-so-we-don-t-break-production-on-monday/ba-p/14537202",
+            "published": "2026-12-07T14:57:49.000Z",
+            "snippet": "Field notes from a Basis & Platform Architect stress-testing multi-agent AI—and what it actually means for SAP BTP and Joule."
+          }
+        }
+      ]
+    },
+    {
+      "name": "비즈니스·시장",
+      "items": [
+        {
+          "index": 38,
+          "title_ko": "UBS 테크 컨퍼런스에 나선 SAP: AI 드라이브와 신중한 전망",
+          "summary": "SAP가 UBS 테크 컨퍼런스에서 AI 전략을 적극적으로 강조하면서도 향후 실적 전망에는 신중한 태도를 보였다고 Investing.com이 전했습니다.",
+          "why": "SAP의 AI 투자 우선순위와 시장 전망을 함께 파악하면 고객사 투자 심리를 읽는 데 도움이 됩니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP at UBS tech conference: ai push meets cautious outlook - Investing.com",
+            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSC1HaGVySFF3R0lOTmpDYVFoY1huOG4xdE5jNTlQNF8zTXk0RmNqeE9VcThUaGdaVnN2bWFiRjFEOG13Q1VORXEzMTlXMk05U0ViRUlFTnNiN251TmloSFptQmc4a29DTUVHRWtURzlHNktIblpMeGlOb3dmclVaUXJwUWRscy1ITnBZOVNpX2cycUVTYkg1TlluaXJIVFpjRU1DZDFYNTctY21zdlJyR3pmWQ?oc=5",
+            "published": "2026-12-01T21:19:56.000Z",
+            "snippet": "SAP at UBS tech conference: ai push meets cautious outlook Investing.com"
+          }
+        },
+        {
+          "index": 15,
+          "title_ko": "SAP, Sebastian Behrendt·Alexandra Steiger의 재무 리더십 역할 확대",
+          "summary": "SAP가 글로벌 재무·관리(Global Finance and Administration) 조직 내에서 Sebastian Behrendt와 Alexandra Steiger의 역할을 확대한다고 발표했습니다. 이번 변경은 2027년 2월부터 적용됩니다.",
+          "why": "SAP 본사 재무 조직 개편은 향후 가이던스와 투자자 커뮤니케이션 방향에 영향을 줄 수 있습니다.",
+          "article": {
+            "source": "SAP News Center",
+            "title": "SAP Expands Finance Leadership Roles of Sebastian Behrendt and Alexandra Steiger",
+            "link": "https://news.sap.com/2026/12/sap-expands-finance-leadership-roles-of-sebastian-behrendt-and-alexandra-steiger/",
+            "published": "2026-12-07T08:00:00.000Z",
+            "snippet": "WALLDORF — Changes within Global Finance and Administration will be effective February 2027."
+          }
+        },
+        {
+          "index": 5,
+          "title_ko": "ISG \"AI와 소프트웨어 연결성이 ERP 플랫폼 경쟁력 강화\"",
+          "summary": "리서치 기업 ISG가 AI와 소프트웨어 간 연결성이 ERP 플랫폼의 역량을 높이고 있다는 분석을 내놓았습니다. ERP 시장 평가 보고서의 주요 메시지를 Business Wire가 전했습니다.",
+          "why": "SAP를 포함한 ERP 벤더 비교 평가는 고객사의 솔루션 선정 논리와 제안 전략 수립에 활용할 수 있습니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "AI, Software Connectivity Enhance ERP Platforms, ISG says - Business Wire",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZlZUdkhoTkxEX1doZnl3LTdkc3BjRUx6Q1B6YzQxcmkxS2xMN29zSnlkTDVZX2xrSWVxWGN0Ujg3MnY0UkRKM3ZLQW41alRucUVScndxMTY3VmJyUTJFVV9xYzc3R2NsWGVUZDJxVEFrWm5iNjJYUWdlYWNJdHFkWWNMc0ZpeWNGOF90UFhMZWl2S3BuZC1kbzNoZmEtZ01mZXk1c016ZEpBYzJtdEJQQ0VR?oc=5",
+            "published": "2026-12-07T15:00:00.000Z",
+            "snippet": "AI, Software Connectivity Enhance ERP Platforms, ISG says Business Wire"
+          }
+        },
+        {
+          "index": 11,
+          "title_ko": "올바른 ERP 선택하기: 향후 10년을 위한 CIO 입문서",
+          "summary": "CIO 매체가 앞으로 10년을 내다보고 ERP를 선택할 때 CIO가 고려해야 할 사항을 정리했습니다. 클라우드 전환과 AI 시대의 ERP 선정 기준을 다룬 가이드 성격의 기사입니다.",
+          "why": "ECC 지원 종료를 앞두고 고객사 경영진이 ERP 선정을 어떤 관점으로 바라보는지 이해하는 데 유용합니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "Choosing the right ERP: A CIO’s primer for the next decade - CIO",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONkFiNngzQkljV0xCSEF1cWt6OEVNR3RXdEJKb3JnQmg2cHlKQm5mUnZtV1RULVBPazNqMUdJNWllUE9BdmJDLXZrck9SN3dsU2VuQllZcnlrVFloUlpoVXBqY3NTSjRjdi1GSzkwQUx5UmxwYXppMkJ1X1ZCR2pvN0RkeGhQT0NES2tnR0pIeWtTbXJDSWZjZW5CR1N3QQ?oc=5",
+            "published": "2026-12-07T10:05:33.000Z",
+            "snippet": "Choosing the right ERP: A CIO’s primer for the next decade CIO"
+          }
+        },
+        {
+          "index": 3,
+          "title_ko": "인증된 SAP 아동 양육비 시스템을 일리노이주에 맞게 적용하기",
+          "summary": "ERP Today가 인증을 받은 SAP 기반 아동 양육비 관리 시스템을 미국 일리노이주 환경에 맞춰 적용한 사례를 소개했습니다.",
+          "why": "공공 부문에서 검증된 SAP 솔루션을 재사용해 구축 리스크를 줄이는 접근법을 참고할 수 있습니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "Adapting a Certified SAP Child Support System for Illinois - ERP Today",
+            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWGN5M3JYMHF4NE80czVzYjB3WDdCX25TT2FTN2h1YTY0ZEJLSV9GRy1iemthR0toWHlqRGtiWTdwV0VsVTU5cHp0ei1YWElMNXgyc0JUcW5pbjA1QjhmSnJPc0xaWDVpVGtZVkxrM0VYcmMwR0RDMlQtaWtTWWFBYm50NVFITG9CWmVBOV96bW1vUngwQXYtVVN3UlVKa3FNd1ltaUVhZVhTNkZlUFQtdHowbHp6cUdCQjUxalBIS3lVazhDaEwzaVZuajFhTU03WTFNRA?oc=5",
+            "published": "2026-12-07T15:32:45.000Z",
+            "snippet": "Adapting a Certified SAP Child Support System for Illinois ERP Today"
+          }
+        }
+      ]
+    },
+    {
+      "name": "커뮤니티·기술팁",
+      "items": [
+        {
+          "index": 12,
+          "title_ko": "Stateful 이벤트와 Stateless 이벤트: 이벤트 상황의 라이프사이클 이해하기",
+          "summary": "SAP Cloud ALM이 이벤트를 처리하는 방식을 결정하는 Stateful·Stateless 이벤트 분류를 설명합니다. 문제가 언제 시작되고, 어떻게 진행되며, 언제 종료되는지를 Cloud ALM이 어떻게 판단하는지 다룹니다.",
+          "why": "Cloud ALM 기반 운영 모니터링에서 알림 노이즈를 줄이고 이벤트 설계를 제대로 하려면 반드시 알아야 할 개념입니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "Stateful and Stateless Events: Understanding the lifecycle of an event situation",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/stateful-and-stateless-events-understanding-the-lifecycle-of-an-event/ba-p/14537034",
+            "published": "2026-12-07T10:00:21.000Z",
+            "snippet": "Learn about Stateful and Stateless events, the classification that determines how SAP Cloud ALM handles events: identifying when a problem begins, how it evolves, and when it ends."
+          }
+        },
+        {
+          "index": 7,
+          "title_ko": "Cloud ALM 연동 Integration Suite 알림으로 생성된 ServiceNow 인시던트의 설명이 비어 있는 문제",
+          "summary": "SAP Integration Suite의 Integration & Exception Monitoring을 SAP Cloud ALM for Operations와 연동하면 알림 발생 시 ServiceNow에 인시던트가 자동으로 생성됩니다. 그런데 인시던트는 정상적으로 만들어지지만 설명란의 Service Name과 Service Type 필드가 채워지지 않는 문제가 있어, 그 원인과 해결 방법을 정리한 글입니다.",
+          "why": "Cloud ALM과 ServiceNow 연동을 구성하는 운영 담당자가 같은 문제를 겪을 때 바로 참고할 수 있는 트러블슈팅 팁입니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "Incident description is empty  for  CALM Integration suite alerts in snow",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/incident-description-is-empty-for-calm-integration-suite-alerts-in-snow/ba-p/14537192",
+            "published": "2026-12-07T14:48:38.000Z",
+            "snippet": "ScenarioYou have configured Integration & Exception Monitoring in SAP Integration Suite and integrated it with SAP Cloud ALM for Operations. When an alert is triggered in Cloud ALM, an incident is automatically created in ServiceNow (SNOW).ProblemAlthough the incident is successfully created in ServiceNow, the Service Name and Service Type fields are not populated in the incident description."
+          }
+        }
+      ]
+    },
+    {
+      "name": "세미나·박람회·웨비나",
+      "items": [
+        {
+          "index": 0,
+          "title_ko": "[12.10] 2027년 대비 SAP ABAP 학습 및 자격증 준비 세미나 (LIVE)",
+          "summary": "2026년 12월 10일(목) 14:00~15:00에 온라인으로 열리는 무료 세미나입니다. 2027년에 대비한 SAP ABAP 학습 방법과 자격증 준비를 다루며, 오늘 기준으로 99명이 더 신청할 수 있고 마감은 2일 전입니다. 주최자는 확인되지 않습니다.",
+          "why": "ABAP 역량을 강화하거나 SAP 자격증 취득을 준비하는 실무자가 부담 없이 참여할 수 있는 무료 온라인 행사입니다.",
+          "article": {
+            "source": "온오프믹스 SAP 행사",
+            "title": "[12월 10일  LIVE] 2027년 대비 SAP ABAP 학습 및 자격증 준비 세미나",
+            "link": "https://onoffmix.com/event/354431",
+            "published": "2026-12-07T21:46:34.399Z",
+            "snippet": "일시: 2026.12.10 (목) 14:00 ~ 15:00 / 장소: 온라인 / 무료 교육/워크숍 / 접수 상태(오늘 기준): 99 명 신청가능 마감 2일전 / 태그: #sap #무료 #무료세미나 #세미나"
+          }
+        }
+      ]
+    }
+  ]
+}
