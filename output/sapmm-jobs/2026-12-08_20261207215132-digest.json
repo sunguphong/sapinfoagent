@@ -1,0 +1,252 @@
+{
+  "overview": "오늘 MM이 포함된 신규 공고는 2건으로, 모두 서울 강남구 중견기업의 SAP SD/MM 운영 포지션입니다. 하나는 화장품 업체의 SCM 운영·기획, 다른 하나는 ECC 기반 운영·ABAP 개발이며, 두 공고 모두 경력 5년 이상에 정규직이고 12/22(화)에 마감합니다. 신규 구축이나 S/4HANA 전환 공고는 없어 운영(SM) 중심 흐름이 이어지고 있습니다. 기존 공고 중에서는 글로벌 컨설팅펌 PI·SAP ERP 컨설턴트(12/9 마감)와 석세스코리아컨설팅 SM 운영(12/11 마감)의 마감이 가깝고, 현대오토에버 SD·MM·PM 운영은 12/28까지 접수합니다. 동국 계열에서는 오너 4세 장선익 체제의 책임경영 평가, 중국산 0.5mm 도금강판 공세와 한일 도금강판 관세 갈등, AI 데이터센터용 철강 수요 관련 소식이 새로 나왔습니다.",
+  "categories": [
+    {
+      "name": "운영(SM)·유지보수",
+      "items": [
+        {
+          "index": 38,
+          "title_ko": "에이치알코어스(중견 화장품 업체) · SCM 운영 및 기획(SAP SD/MM)",
+          "summary": "헤드헌팅사 에이치알코어스가 중견 화장품 업체의 SCM 운영·기획 담당자를 찾는 공고이며, SAP SD/MM 모듈 경험을 요구합니다. 근무지는 서울 강남구이고 경력 5~10년, 대졸 이상, 정규직이며 마감은 12/22(화)입니다.",
+          "why": "MM 실무에 SCM 기획 역량이 더해지는 현업 운영직으로, 경력 5~10년·대졸 이상·정규직·강남 근무 조건이며 12/22까지 지원할 수 있습니다.",
+          "article": {
+            "source": "사람인",
+            "title": "[중견 화장품 업체] SCM 운영 및 기획(SAP SD/MM)",
+            "company": "에이치알코어스",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55775287",
+            "published": "2026-12-07T00:00:00.000Z",
+            "snippet": "회사: 에이치알코어스 / 조건: 서울 강남구 경력 5~10년 대졸↑ 정규직 / 마감: ~ 12/22(화) / 분야: SAP , 화장품",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EC%97%90%EC%9D%B4%EC%B9%98%EC%95%8C%EC%BD%94%EC%96%B4%EC%8A%A4"
+            },
+            "isNew": true
+          }
+        },
+        {
+          "index": 39,
+          "title_ko": "HR컨설팅(주)(중견기업) · SAP ERP 운영 및 개발(SD/MM)",
+          "summary": "중견기업의 SAP ERP 운영·개발 담당자를 SD/MM 모듈 중심으로 뽑는 공고이며, 분야에 ABAP와 ECC가 함께 적혀 있습니다. 근무지는 서울 강남구이고 경력 5년 이상, 학력 무관, 정규직이며 마감은 12/22(화)입니다.",
+          "why": "ECC 환경에서 MM 운영과 ABAP 개발을 함께 할 수 있는 경력 5년 이상에게 맞는 정규직 공고이며, 학력 제한이 없습니다.",
+          "article": {
+            "source": "사람인",
+            "title": "[중견기업] SAP ERP 운영 및 개발 (SD/MM)",
+            "company": "HR컨설팅(주)",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55770550",
+            "published": "2026-12-07T00:00:00.000Z",
+            "snippet": "회사: HR컨설팅(주) / 조건: 서울 강남구 경력5년↑ 학력무관 정규직 / 마감: ~ 12/22(화) / 분야: ABAP , SAP , ERP , ERP , ECC 외",
+            "jobHistory": {
+              "count": 4,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=HR%EC%BB%A8%EC%84%A4%ED%8C%85(%EC%A3%BC)"
+            },
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "계속 모집 중",
+      "items": [
+        {
+          "index": 87,
+          "title_ko": "프로써치코리아(글로벌 컨설팅펌) · PI 및 SAP ERP 컨설턴트",
+          "summary": "세계적인 글로벌 컨설팅펌에서 SAP 전 모듈을 대상으로 PI 컨설팅과 SAP ERP 구축 컨설팅을 할 인력을 모집합니다. 근무지는 서울 용산구, 경력 5~12년이며 마감은 2026-12-09입니다.",
+          "why": "MM을 포함한 전 모듈 구축·PI 컨설팅 포지션으로, 마감이 내일(12/9)이라 지원하려면 바로 서둘러야 합니다.",
+          "article": {
+            "source": "리멤버",
+            "title": "[세계적 글로벌 컨설팅펌] PI 및 SAP ERP 컨설턴트(5년이상)",
+            "company": "(주)프로써치코리아",
+            "link": "https://career.rememberapp.co.kr/job/posting/275025",
+            "published": "2026-12-02T03:30:00.000Z",
+            "snippet": "회사: (주)프로써치코리아 / 경력: 5~12년 / 지역: 서울특별시 용산구 / 마감: 2026-12-09 / [모집 분야] - SAP 전 모듈 [담당업무] - SAP ERP 기반 프로세스 혁신(PI) 컨설팅 - SAP ERP 구축 컨설팅",
+            "jobHistory": {
+              "count": 5,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=(%EC%A3%BC)%ED%94%84%EB%A1%9C%EC%8D%A8%EC%B9%98%EC%BD%94%EB%A6%AC%EC%95%84"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 48,
+          "title_ko": "석세스코리아컨설팅 · SAP SM 모듈 운영 담당자(FI·CO·SD·PP·MM)",
+          "summary": "FI·CO·SD·PP·MM 모듈의 SM 운영 담당자를 모집합니다. 근무지는 서울 마포구이고 경력 3년 이상, 대졸 이상, 정규직이며 마감은 12/11(금)입니다.",
+          "why": "경력 3년 이상이면 지원할 수 있는 MM 포함 운영직이며, 12/11(금) 마감이 임박했습니다.",
+          "article": {
+            "source": "사람인",
+            "title": "SAP SM 모듈 운영 (FI, CO, SD, PP, MM) 담당자",
+            "company": "주) 석세스코리아컨설팅",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55763547",
+            "published": "2026-12-05T00:00:00.000Z",
+            "snippet": "회사: 주) 석세스코리아컨설팅 / 조건: 서울 마포구 경력3년↑ 대졸↑ 정규직 / 마감: ~ 12/11(금) / 분야: SAP , SI·시스템통합 , ERP , CRM , SCM 외",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EC%A3%BC)%20%EC%84%9D%EC%84%B8%EC%8A%A4%EC%BD%94%EB%A6%AC%EC%95%84%EC%BB%A8%EC%84%A4%ED%8C%85"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 103,
+          "title_ko": "현대오토에버 · SAP ERP 컨설팅/운영(SD·MM·PM)",
+          "summary": "MM 담당은 현대차·기아 본사와 해외법인의 생산자재 영역 개발·개선 요청에 대응하고, 프로세스를 설계해 개발조직(GDC)에 전달한 뒤 개발 내용을 검수합니다. 근무지는 서울 강남구, 경력 3년 이상이며 마감은 2026-12-28입니다. 원티드·잡코리아·LinkedIn에도 같은 포지션이 올라와 있으며, 원티드 기준 경력 3~8년·정규직입니다.",
+          "why": "사원 6천여 명 규모 현대차그룹 계열사에서 글로벌 생산자재 MM을 다룰 수 있는 정규직으로, 경력 3년 이상이면 12/28까지 지원할 수 있습니다.",
+          "article": {
+            "source": "리멤버",
+            "title": "SAP ERP 운영 (SD, MM, PM)",
+            "company": "현대오토에버(주)",
+            "link": "https://career.rememberapp.co.kr/job/posting/310292",
+            "published": "2026-12-01T15:00:00.000Z",
+            "snippet": "회사: 현대오토에버(주) / 경력: 3~년 / 지역: 서울특별시 강남구 / 마감: 2026-12-28 / [SD] - 그룹사 글로벌 법인 SAP 운영 (SD) : 법인 프로세스 개선사항 대응 및 설계 : SAP 개발 Spec 작성 : SAP 개발 사항 테스트 및 배포 [MM] - 현대차/기아 본사 및 해외법인의 생산자재 영역 개발/개선 사항 대응 - 프로세스 설계 및 개발조직(GDC; Global Development Center) 전달 - 개발내용 검수 및  / 회사정보: 사원수 6,444명 / 매출액 3조 2,500억원 (2025년) / 영업이익 2,155억 9천만원 (2025년)",
+            "companyInfo": {
+              "title": "현대오토에버㈜",
+              "employees": "6,444명",
+              "revenue": "3조 2,500억원 (2025년)",
+              "operatingProfit": "2,155억 9천만원 (2025년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/19481"
+            },
+            "jobHistory": {
+              "count": 8,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%ED%98%84%EB%8C%80%EC%98%A4%ED%86%A0%EC%97%90%EB%B2%84(%EC%A3%BC)"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 88,
+          "title_ko": "제이투이 · SAP MM 모듈 운영(SM)",
+          "summary": "동대문역사문화공원역 인근 고객사에서 SAP MM 모듈을 운영하는 SM 포지션입니다. 근무지는 서울 중구, 경력 6년 이상이며 즉시 지원할 수 있습니다.",
+          "why": "MM 단일 모듈 운영 공고여서 MM 전문 경력 6년 이상에게 가장 직접적으로 맞는 자리입니다.",
+          "article": {
+            "source": "잡코리아",
+            "title": "[SAP SM 동대문역사문화공원역] SAP MM모듈 운영 (2)",
+            "company": "㈜제이투이",
+            "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50469249",
+            "published": "2026-12-02T01:23:44.823Z",
+            "jkCompanyNo": "23226043",
+            "snippet": "회사: ㈜제이투이 / 서울 중구 / 솔루션·SI·CRM·ERP, 웹개발자 / 즉시 지원 / 경력6년↑ / 회사정보: 사원수 120명 / 매출액 97억 6천만원 (2025년) / 영업이익 1억 1,482만원 (2025년)",
+            "companyInfo": {
+              "title": "㈜제이투이",
+              "employees": "120명",
+              "revenue": "97억 6천만원 (2025년)",
+              "operatingProfit": "1억 1,482만원 (2025년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/23226043"
+            },
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%E3%88%9C%EC%A0%9C%EC%9D%B4%ED%88%AC%EC%9D%B4"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 114,
+          "title_ko": "비즈테크아이(LG CNS 자회사) · SAP SM 모듈 운영 담당자",
+          "summary": "FI·CO·SD·PP·MM 모듈 운영과 유지보수·개발, IMG 설정과 시스템 고도화, SM 기반 SI 프로젝트, S/4HANA Cloud(Public Edition) 신규 구축(모듈별 상이)을 맡습니다. 근무지는 서울 마포구이고 경력 3~15년이며 마감은 2026-12-31입니다. 사람인 공고 기준으로는 대졸 이상이고 정규직·계약직 모두 뽑습니다.",
+          "why": "운영과 함께 S/4HANA Cloud 구축 경험을 쌓을 수 있는 LG CNS 계열 포지션이며, 마감까지 여유가 있습니다.",
+          "article": {
+            "source": "리멤버",
+            "title": "SAP SM 모듈 운영 담당자 (경력)",
+            "company": "(주)비즈테크아이",
+            "link": "https://career.rememberapp.co.kr/job/posting/358392",
+            "published": "2026-11-30T15:00:00.000Z",
+            "snippet": "회사: (주)비즈테크아이 / 경력: 3~15년 / 지역: 서울특별시 마포구 / 마감: 2026-12-31 / ■ 이런 일을 하시게 될 거예요 ㆍSAP 모듈 운영(FI, CO, SD, PP, MM) 및 유지보수·개발 ㆍSAP Standard configuration(IMG) 설정 및 시스템 고도화 작업 ㆍSM based SI 프로젝트 수행 및 고객사 비즈니스 분석/설계 ㆍS/4HANA Cloud(Public Edition) 신규 구축 (모듈 별 상이)",
+            "jobHistory": {
+              "count": 7,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=(%EC%A3%BC)%EB%B9%84%EC%A6%88%ED%85%8C%ED%81%AC%EC%95%84%EC%9D%B4"
+            },
+            "isNew": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "동국제강·동국씨엠·동국시스템즈 소식",
+      "items": [
+        {
+          "index": 31,
+          "title_ko": "[동국제강] '오너 4세' 동국 vs '전문경영인' 세아, 책임경영에 방점",
+          "summary": "동국제강그룹은 오너 4세 경영을, 세아그룹은 전문경영인 체제를 앞세워 연말 인사에서 책임경영을 강조했다는 비교 기사입니다. 장선익 사장이 경영 전면에 나선 동국제강의 체제 변화가 핵심입니다.",
+          "why": "장선익 체제가 출범하면서 동국제강의 의사결정 구조와 경영 방향이 달라질 수 있다는 점을 보여줍니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "'오너 4세' 동국·'전문경영인' 세아…책임 경영에 방점 - 데일리한국",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrb3NZeGVNdy1DRzUtWUV0NURua0lKVWNtc3pZZ3RmZXM0b3hSQkRpWURQd0g0TlpnWUZyQUF0TXNnaWNCZmdQdS1fVUtFa2s1UmNlck9MRTdSYjRmZVRRR29DRWNyMTIzQW9HdENJWdIBc0FVX3lxTE5KM09tNk1GM1dvX1d2Zl9mcXE0OE1fNWZ3TVl5dEE1S1pqRzY4VmhKQVcyTGphQ01YdVJxQWI2Z3Jhaks2OGVPM2R3OGZieXIxY01XekpENEpwOW5vR2pyVk5GUUl5NkJkRHpOOXBzb3ZKeFU?oc=5",
+            "published": "2026-12-07T06:47:28.000Z",
+            "snippet": "'오너 4세' 동국·'전문경영인' 세아…책임 경영에 방점 데일리한국",
+            "isNew": true
+          }
+        },
+        {
+          "index": 43,
+          "title_ko": "[동국씨엠] 중국 저가 철강 막았더니 이번엔 '0.5mm' 도금강판 공세",
+          "summary": "기존 저가 중국산 철강재에 대한 견제가 시작되자, 이번에는 0.5mm 두께의 도금강판이 대량으로 들어오며 국내 시장을 압박하고 있다는 내용입니다.",
+          "why": "도금·컬러강판이 주력인 동국씨엠의 판매가격과 점유율에 직접 부담이 되는 수입재 위협입니다.",
+          "article": {
+            "source": "Google News 동국씨엠",
+            "title": "中 저가 철강 막았더니···이번엔 ‘0.5mm’ 도금강판 공세 - 시사저널e",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53S3FLei1CMm5yWVdrTnhoUm5SNG4tdDFPNE9yLWlWeWxoZ0ZIeXAxczl1dHlSR2Q4M21yM19zMjE1ejY5dDlmdGFBUlNNMS1lOHNsMnk2STloSHl5RWtzeWt5Xy14ZWo0SnN5N0l5MWF0anRQNmfSAXZBVV95cUxOd0txS3otQjJucllXa054aFJuUjRuLXQxTzRPci1pVnlsaGdGSHlwMXM5dXR5UkdkODNtcjNfczIxNXo2OXQ5ZnRhQVJTTTEtZThzbDJ5Nkk5aEh5eUVrc3lreV8teGVqNEpzeTdJeTFhdGp0UDZn?oc=5",
+            "published": "2026-12-06T00:46:05.000Z",
+            "snippet": "中 저가 철강 막았더니···이번엔 ‘0.5mm’ 도금강판 공세 시사저널e",
+            "isNew": true
+          }
+        },
+        {
+          "index": 62,
+          "title_ko": "[동국씨엠] 일본산 도금강판 관세 최고 38%…한일 철강 관세전 격화",
+          "summary": "일본산 도금강판에 최고 38%의 관세가 매겨지면서, 업계는 열연·냉연으로 대응이 번질 가능성을 더 우려하고 있습니다. 한일 간의 이례적인 관세 갈등 뒤에는 중국산 철강의 대량 유입이 있다는 분석도 함께 나왔습니다.",
+          "why": "도금강판 수입 규제는 동국씨엠에 유리하지만, 원자재인 열연·냉연까지 통상 갈등이 번지면 원가 부담이 커질 수 있습니다.",
+          "article": {
+            "source": "Google News 동국씨엠",
+            "title": "日 도금강판 관세 최고 38%…철강업계가 더 긴장하는 건 열연·냉연 - 아이뉴스24",
+            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0zZ3BCc2xMQ2s3cDA2Y05UNkZFdjZWNjJ6MHpzUk51c0ZUOEtkWVJOcEhLTFhlcmNselQtSnl5WDRrQWsyNzE3X01jQQ?oc=5",
+            "published": "2026-12-03T22:00:00.000Z",
+            "snippet": "日 도금강판 관세 최고 38%…철강업계가 더 긴장하는 건 열연·냉연 아이뉴스24",
+            "isNew": true
+          }
+        },
+        {
+          "index": 85,
+          "title_ko": "[동국제강·동국씨엠] 철강업계 새 먹거리 'AI 데이터센터'",
+          "summary": "AI 데이터센터 건설이 늘면서 형강·강판 같은 철강재 수요가 새로운 성장 동력으로 떠오르고 있다는 기사입니다.",
+          "why": "데이터센터용 H형강 판매가 늘고 있는 동국제강에 건설 경기 침체를 일부 상쇄할 수요처가 된다는 의미입니다.",
+          "article": {
+            "source": "Google News 동국씨엠",
+            "title": "철강업계 새 먹거리 ‘AI 데이터센터’ - https://www.yonhapmidas.com/",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnMENNenNyZm15dW02Sll5UlRJVG9DdTJTNU9maXIxMHRmZ0xxOGJ2RGNWUnhvMGVmOEExOXI3THZfTk41ZmVydEhUTDlqQXVYNzNYRVNpUE10emZQNlZ1T0JFTmV2cllOdk5oS1p3?oc=5",
+            "published": "2026-12-02T05:15:39.000Z",
+            "snippet": "철강업계 새 먹거리 ‘AI 데이터센터’ https://www.yonhapmidas.com/",
+            "isNew": true
+          }
+        },
+        {
+          "index": 41,
+          "title_ko": "[동국제강] 봉형강 시장 주간 리뷰: 동절기 돌입",
+          "summary": "봉형강 시장이 동절기 비수기에 들어서면서 수요가 위축되고 시황 부담이 커지고 있다는 주간 시장 정리입니다.",
+          "why": "봉형강이 주력인 동국제강의 연말·연초 판매와 가격 방어에 부담이 이어질 수 있음을 보여줍니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "[주간리뷰-봉형강] 동절기 돌입 - 스틸데일리",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Pdmc1UUpENHVjWE9PeFJ1ZjJiNnl5NFhBQ1h4WXJEZjN5Q2lzSEdmWkVaejdRTlI4bF9zZ25ha192M01TQldBMlhFdGJlRWpDWHRvcHBKdnpYNWtfc1VGSk5zTUV6bU15MllrZVF6ZG9pSzRz0gF0QVVfeXFMTU92ZzVRSkQ0dWNYT094UnVmMmI2eXk0WEFDWHhZckRmM3lDaXNIR2ZaRVp6N1FOUjhsX3NnbmFrX3YzTVNCV0EyWEV0YmVFakNYdG9wcEp2elg1a19zVUZKTnNNRXptTXkyWWtlUXpkb2lLNHM?oc=5",
+            "published": "2026-12-06T20:05:42.000Z",
+            "snippet": "[주간리뷰-봉형강] 동절기 돌입 스틸데일리",
+            "isNew": true
+          }
+        },
+        {
+          "index": 35,
+          "title_ko": "[철강업계] 한·중 2026 정기 민관철강회의 개최…조기경보 체계 구축 모색",
+          "summary": "한국과 중국의 정부·업계가 정기 민관철강회의를 열어 통상 현안과 저탄소 전환을 논의했습니다. 수출입 급변에 대응할 조기경보 체계 구축도 함께 검토하고 있습니다.",
+          "why": "중국산 저가재 유입이 완화되면 동국제강·동국씨엠의 내수 시장 환경이 나아질 수 있는 변수입니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "韓·中, 2026 정기 ‘민관철강회의’ 개최…통상·저탄소 논의 - 철강금속신문",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUWDdCRzVxN3haZURxaWZJN25yYW8tOWFlMUJIRjU0LVpfM2JtbTRoR0lsR01fTU93b2s4RDRmVjV0M0JWOXR2THFwWmljNWs1bmNfY0E5T093THctZWp4aVpaX2lFWnNZVGc?oc=5",
+            "published": "2026-12-07T03:22:00.000Z",
+            "snippet": "韓·中, 2026 정기 ‘민관철강회의’ 개최…통상·저탄소 논의 철강금속신문",
+            "isNew": true
+          }
+        }
+      ]
+    }
+  ]
+}
