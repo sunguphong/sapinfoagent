@@ -1,0 +1,168 @@
+{
+  "overview": "오늘은 2026년 12월 8일로, 1월 6일 개막하는 CES 2027까지 D-29입니다. 올해 CES의 핵심 키워드는 AI와 로보틱스이며, 특히 집안일·공장·건강관리로 확장되는 'AI 홈'과 '피지컬 AI'가 주요 흐름으로 꼽힙니다. 국내 기업 중에서는 LG전자가 개막 이틀 전인 1월 4일 '더 프리뷰' 행사에서 에이전틱 AI를 적용한 2027년형 TV를 공개합니다. 삼성전자는 열 손가락 휴머노이드로 맞불을 놓고, 현대모비스는 로보틱스 부품 27종을 내놓습니다. 서울통합관에는 스타트업 71곳이 참가하고 이 가운데 20곳이 혁신상을 받는 등, 국내 스타트업의 존재감도 커지고 있습니다.",
+  "categories": [
+    {
+      "name": "CES 주요 발표·일정",
+      "items": [
+        {
+          "index": 16,
+          "title_ko": "CES 2027 일정 총정리: 개막일·기조연설·생중계",
+          "summary": "CES 2027은 2027년 1월 6일 미국 라스베이거스에서 개막하며, 올해의 핵심 주제는 AI와 로보틱스입니다. 기사는 행사 일정과 주요 기조연설, 생중계 시청 방법을 정리했습니다.",
+          "why": "현장에 가지 않는 국내 직장인도 생중계 일정을 미리 챙겨 핵심 발표를 놓치지 않을 수 있습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "CES 2027 Schedule: Dates, Keynotes and Livestream - SSBCrack",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zQWpyaHFkRUNadnlVb1UyUmlZamlyQXh3T04yVnVnSFdsQzd5eXhiVnFlRkQ0c2s5S1RRSnU1YVBrQTM1QWQxSi1lOEt4c0lIdkNzQVc1VQ?oc=5",
+            "published": "2026-12-07T14:00:54.000Z",
+            "snippet": "CES 2027 Schedule: Dates, Keynotes and Livestream SSBCrack"
+          }
+        },
+        {
+          "index": 36,
+          "title_ko": "\"집안일·공장·건강관리까지 파고든 AI\"…삼정KPMG가 꼽은 CES 2027 핵심 트렌드",
+          "summary": "삼정KPMG는 CES 2027의 핵심 트렌드로 가사·제조·헬스케어 등 생활과 산업 전반으로 퍼지는 AI를 꼽았습니다. 집안일을 대신하는 'AI 홈'이 본격적으로 일상화하는 흐름도 주요 관전 포인트로 제시됐습니다.",
+          "why": "가전·제조·헬스케어 분야 국내 기업들이 AI 상용화 경쟁에서 어디에 무게를 둘지 가늠할 수 있는 지표입니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "\"집안일·공장·건강관리까지 파고든 AI…\" 삼정KPMG가 꼽은 CES 2027 핵심 트렌드 - 파이낸셜뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92Sm91WGpoRGRFWUQzSDNQaDVRNUtDZmhsZjFGaU1mMnRvdEdVT2NGZHpqcTFWN29FYUpWQW51QXhfdXNSOHZsdUFqYlRGcTNkbFFwaHNpS0xGZw?oc=5",
+            "published": "2026-12-07T06:56:57.000Z",
+            "snippet": "\"집안일·공장·건강관리까지 파고든 AI…\" 삼정KPMG가 꼽은 CES 2027 핵심 트렌드 파이낸셜뉴스"
+          }
+        }
+      ]
+    },
+    {
+      "name": "국내 기업 동향",
+      "items": [
+        {
+          "index": 27,
+          "title_ko": "LG전자, CES 2027 개막 전 1월 4일 '더 프리뷰' 개최…에이전틱 AI TV 첫선",
+          "summary": "LG전자는 CES 2027 개막에 앞서 2027년 1월 4일 '더 프리뷰' 행사를 열고 MS사업본부의 2027년 신제품을 공개합니다. 사용자가 말하지 않아도 필요한 기능을 먼저 제안하는 '에이전틱 AI' TV가 처음 선보입니다. 신형 올레드·마이크로 RGB TV와 오디오·IT 기기도 함께 공개됩니다.",
+          "why": "TV 경쟁의 축이 화질에서 AI 기반 사용자 경험으로 옮겨가고 있어, 국내 TV·콘텐츠 업계의 전략 변화가 예상됩니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "LG전자, CES 2027 개막에 앞서 내달 4일 ‘더 프리뷰’ 행사 개최 - 디지털경제뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlUU4wZ196SWJ0VndRcndibm1UR01KYUxEM1h0YzEyTkNFYVlvZFZDOTVWVUwweHdYRUh3cm13LWVsWGVGRGE0NW5KRXFBLUNiZFF4TDRQMVEwSnMzVWR5VUNqRmd6N3VwUnc?oc=5",
+            "published": "2026-12-07T08:25:06.000Z",
+            "snippet": "LG전자, CES 2027 개막에 앞서 내달 4일 ‘더 프리뷰’ 행사 개최 디지털경제뉴스"
+          }
+        },
+        {
+          "index": 6,
+          "title_ko": "LG전자, CES 2027 전시 주제로 '피지컬 AI가 삶을 앞으로 움직인다' 제시",
+          "summary": "LG전자는 CES 2027 전시 주제를 'Life's Good. Where Physical AI Moves Life Forward'로 정했습니다. 단순한 소프트웨어 AI를 넘어 실제로 움직이며 생활을 돕는 피지컬 AI를 전시 전면에 내세웁니다.",
+          "why": "LG가 가전 전반을 로봇·피지컬 AI 중심으로 재편하려 한다는 신호입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "LG ELECTRONICS TO SHOWCASE“LIFE's GOOD. WHERE PHYSICAL AI MOVES LIFE FORWARD” AT CES 2027 - MENAFN.com",
+            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVHRvek42WnQ3c1VqUkVGN3ZMd1k2VFZjRXRMa0s5Vm5TdlR2TF9kUHc5TlJyVjE5NEwtcDFlcmtnSmU5cGVkbjM5ejB1clRGWE44YlozeDBYOHNMWFRFeE05Ymk4X1dObjdkY0x3V2h2SFVxcTU1Nl9qclpnUl83SVVXeTRHdXl4dWhhZ1BOcWV0S0NzMlgwY0syN1hJOXNtb3c4cmZ1dVo1cmdPZHZTM2RyQ0lDQQ?oc=5",
+            "published": "2026-12-07T17:30:10.000Z",
+            "snippet": "LG ELECTRONICS TO SHOWCASE“LIFE's GOOD. WHERE PHYSICAL AI MOVES LIFE FORWARD” AT CES 2027 MENAFN.com"
+          }
+        },
+        {
+          "index": 44,
+          "title_ko": "삼성, CES서 '열 손가락 휴머노이드' 공개…피지컬 AI 승부수",
+          "summary": "삼성전자는 CES 2027에서 사람처럼 열 손가락을 갖춘 휴머노이드 로봇을 공개할 계획입니다. 업계에서는 이번 CES가 삼성과 LG가 '인간을 닮은 로봇'으로 맞붙는 휴머노이드 경쟁의 무대가 될 것으로 보고 있습니다.",
+          "why": "국내 양대 전자 기업이 휴머노이드 경쟁에 본격 뛰어들면서 정밀 부품·센서·액추에이터 등 국내 로봇 공급망에도 기회가 생길 수 있습니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "삼성, CES서 '열 손가락 휴머노이드' 공개…피지컬 AI 승부수 - 글로벌이코노믹",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU2Ryb01EMWtSZHd1WERGUUNTa3B2T096MkxuNGQ4Y3ZHMW9IM2V4YmVIaFJ2a3VVQllReE1ZWURtclBQOF80WW5Ya0pJMW5zZmlZaUVZZ2d3aWRaTEdYMGFwRGtveGhIYWlDWVZMXzdlbGQ2MVdPakxEZzQ1dVFvbmJ4U2Q?oc=5",
+            "published": "2026-12-07T05:35:16.000Z",
+            "snippet": "삼성, CES서 '열 손가락 휴머노이드' 공개…피지컬 AI 승부수 글로벌이코노믹"
+          }
+        },
+        {
+          "index": 25,
+          "title_ko": "삼성전자, CES 2027 앞두고 '더 퍼스트 룩'에서 AI TV·가전 신제품 공개",
+          "summary": "삼성전자는 CES 2027에 앞서 '더 퍼스트 룩' 행사를 열고 AI 기능을 강화한 TV와 가전 신제품을 공개할 예정입니다. 같은 시기 LG전자의 '더 프리뷰'와 맞물려, 개막 전부터 국내 양사의 AI TV 경쟁이 펼쳐질 전망입니다.",
+          "why": "삼성과 LG의 2027년형 TV·가전 전략이 연초에 동시에 드러나, 국내 소비자의 제품 선택과 시장 판도에 영향을 줄 것입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "The First Look: Samsung to unveil new AI-powered TVs and home appliances ahead of CES 2027 - SoyaCincau",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQTk2OTB6R19ick5DYS1RNjZFM3U4Y0tfZzAxX3IwYXQyWXJIV1ppZC1qbW1MbzJnSzBxR2FPVHJsSWtaZHRjQjVBYldnUldWMFU4ZXhsVXpoVk1jWmt5RGFjMHFQUWdKODhXdVZtSEZwa3cxSlo0VEZjamUwV1hKazlUbnI4MDVoWmowM3B6WXFNZzFjMngweFhVYzhXLWV1cTJRMFNCUWkwVWFwUVE2bHluS1Jicy0xT3lRcmNqRUFVQQ?oc=5",
+            "published": "2026-12-07T09:15:44.000Z",
+            "snippet": "The First Look: Samsung to unveil new AI-powered TVs and home appliances ahead of CES 2027 SoyaCincau"
+          }
+        },
+        {
+          "index": 37,
+          "title_ko": "현대모비스, CES 2027서 로보틱스 핵심 부품·신기술 27종 공개",
+          "summary": "현대모비스는 CES 2027에서 로보틱스 핵심 부품과 신기술 27종을 선보입니다. 자동차 부품사를 넘어 로봇 부품 공급사로 영역을 넓히려는 행보로 풀이됩니다.",
+          "why": "휴머노이드 시장이 커지면 자동차 부품 기술력이 로봇 부품 사업으로 옮겨갈 수 있음을 보여주는 사례입니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "현대모비스, CES 2027서 로보틱스 핵심 부품·신기술 27종 공개 - 이뉴스투데이",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LS3JjX3NHVDJMQlFCWXpJR1M4MWdpclV4NUtwclg3VDF0Tzl3VWNMZ3l2NExTMlYwdlNkdkxWRmx5NUhyaTZ2Z0wxSHpaZHpoME1jQ2toNTJTdkVKRnFJWW1sUGo5cW1JVkM4UUVnSjTSAXRBVV95cUxPaFJHb3pqOFY5NGJlSktQRkhwZm9tLWNuUUpsenFKRzBjbndSdmNFS0l5V1RQVUJnV2kxN185MDFVUUtQZk96MmdvTndzQ3BLMTQ4WUh6aS00ejF5SnFnekhOeGl1TklMMXRzNWFfN2lFVnp2ZA?oc=5",
+            "published": "2026-12-07T06:55:46.000Z",
+            "snippet": "현대모비스, CES 2027서 로보틱스 핵심 부품·신기술 27종 공개 이뉴스투데이"
+          }
+        }
+      ]
+    },
+    {
+      "name": "혁신상·스타트업",
+      "items": [
+        {
+          "index": 29,
+          "title_ko": "CES 2027 서울통합관에 스타트업 71곳 참가…20곳은 혁신상 수상",
+          "summary": "서울경제진흥원(SBA)이 운영하는 CES 2027 서울통합관에 스타트업 71곳이 참가합니다. 이 가운데 20곳이 CES 혁신상을 받아 기술력을 인정받았습니다.",
+          "why": "서울 스타트업이 글로벌 투자자·바이어와 만날 접점이 넓어지며, 해외 진출의 발판이 될 것으로 기대됩니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "CES 2027 서울통합관에 스타트업 71곳 참가, 20곳은 혁신상 수상 - 플래텀(Platum)",
+            "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5DeThpRl82SzJuOGdkRmNmY2NrMTFtTHF1dG5OWktUb2JGblAyM2VHQjZQLUV0LVNydzJYejdzSGwyR3d3dmNfcw?oc=5",
+            "published": "2026-12-07T08:01:10.000Z",
+            "snippet": "CES 2027 서울통합관에 스타트업 71곳 참가, 20곳은 혁신상 수상 플래텀(Platum)"
+          }
+        },
+        {
+          "index": 10,
+          "title_ko": "CES 2027 엔터테크 혁신상, 콘텐츠 '제작 도구'에 쏠려…한국 모션트래커·AI 믹싱 수상",
+          "summary": "CES 2027 엔터테크 부문 혁신상은 콘텐츠 제작 도구에 집중됐습니다. 칸이 선택한 AI 편집 도구가 수상했고, 한국 기업의 모션트래커와 AI 오디오 믹싱 기술도 혁신상을 받았습니다.",
+          "why": "K-콘텐츠 제작 현장의 기술이 세계 무대에서 경쟁력을 인정받아, 국내 엔터테크 기업의 해외 사업 기회가 넓어질 수 있습니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "CES 2027 엔터테크 혁신상, 콘텐츠 ‘제작 도구’에 쏠렸다…칸이 고른 AI 편집, 한국 모션트래커·AI 믹싱 - K-EnterTech Hub",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WUm9GZ0FjekViNEg3R1hiQ3VYOFRuYTN0X3BuckhVeE1xZnpSQU94SXlwOXdRZGhzRDVBYzdlTFJKZkx6dmlkM0Z2N1JWWXBZUGMyYXQ4WDZEWTJGbzBMdzZCd0dxV2NObnJpcm1waUJjS1Jm?oc=5",
+            "published": "2026-12-07T14:48:08.000Z",
+            "snippet": "CES 2027 엔터테크 혁신상, 콘텐츠 ‘제작 도구’에 쏠렸다…칸이 고른 AI 편집, 한국 모션트래커·AI 믹싱 K-EnterTech Hub"
+          }
+        }
+      ]
+    },
+    {
+      "name": "해외 주요 기업",
+      "items": [
+        {
+          "index": 24,
+          "title_ko": "홍콩, 역대 최대 66개 기술 기업으로 CES 2027 대표단 구성",
+          "summary": "홍콩은 CES 2027에 역대 최대 규모인 66개 기술 기업으로 대표단을 꾸려 참가합니다. 아시아 각국이 국가·도시 단위 통합관을 앞세워 CES 진출을 늘리는 흐름을 보여줍니다.",
+          "why": "유레카파크 등에서 한국 스타트업과 홍콩·중화권 기업 간 경쟁이 한층 치열해질 전망입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Hong Kong Tech Delegation of 66 Companies Sets Record for CES 2027 - citybuzz -",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV2hYUzR3ell2WGNFUGJlTTB2dklNZEdxdXFCZmhYQUNqTGRSMkdJYlBHRlNZTmV1RjNVZ1R5cG9ZU00tWi1EOFpKQ05lQlFQVlRWalRXZ3lMZ1QwTmhkSEtEQVVsZzJYcms4bWhuVTd1LXB3ZDl3dUxDLThOdXB0SjBHcXYxUGZ3MVdtdjQ2bElUcndOSTNUVjZ1Z0VCUVByQ1Nsaw?oc=5",
+            "published": "2026-12-07T09:42:39.000Z",
+            "snippet": "Hong Kong Tech Delegation of 66 Companies Sets Record for CES 2027 citybuzz -"
+          }
+        },
+        {
+          "index": 14,
+          "title_ko": "히타치, CES 2027서 '지능형 인프라의 세계' 선보인다",
+          "summary": "일본 히타치는 CES 2027에서 '지능형 인프라'를 주제로 AI를 접목한 사회 인프라 솔루션을 전시합니다. 소비자 가전보다는 산업·인프라 분야 AI에 초점을 맞춘 전시입니다.",
+          "why": "CES가 B2B·인프라 AI 기술의 무대로도 커지고 있어, 국내 산업 솔루션 기업에도 참고가 될 만한 사례입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Hitachi at CES 2027: Welcome to the World of Intelligent Infrastructure - PR Newswire",
+            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZWI2c1NNNERTeXNxNHRQRUI5UnZ0cTRqZjByc0tlT0xKZC1OQkVjeEd3TFhMdmhFTWR2S0lnOVZWWFQyUjNwSUQ0S2htYjR4ekQteEFmYjNWemVaU1RGbXpUNmFLRnduMTctTjVKSlVKdVFuY1JsYVRITnBhNC1tOWw2cndFVkpMOVE2R2xKbmNXQTZOMVI0aTJSenl3WnpCc3J0VGtzcXRLaW5zV3RiMWlJbV90M3lSQ3h5M0xoX2ZaQzhZ?oc=5",
+            "published": "2026-12-07T14:15:00.000Z",
+            "snippet": "Hitachi at CES 2027: Welcome to the World of Intelligent Infrastructure PR Newswire"
+          }
+        }
+      ]
+    }
+  ]
+}

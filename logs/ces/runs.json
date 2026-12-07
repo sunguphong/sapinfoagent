@@ -1019,5 +1019,28 @@
     "mailTo": "upsan77@gmail.com",
     "mailSentAt": "2026-12-06T22:22:12.155Z",
     "finishedAt": "2026-12-06T22:22:12.155Z"
+  },
+  {
+    "id": "20261207222136",
+    "agent": "ces",
+    "startedAt": "2026-12-07T22:21:36.556Z",
+    "date": "2026-12-08",
+    "source": "github",
+    "mode": "send",
+    "status": "success",
+    "log": "run-20261207222136.log",
+    "base": "2026-12-08_20261207222136",
+    "fetched": 232,
+    "selected": 50,
+    "usedHours": 48,
+    "feedErrors": [
+      "Google News CES 혁신상·전시 (KR): Status code 429"
+    ],
+    "picked": 11,
+    "html": "2026-12-08_20261207222136.html",
+    "mailId": "<b2cfd835-cb90-89da-6ddc-9799628b5ec6@gmail.com>",
+    "mailTo": "upsan77@gmail.com",
+    "mailSentAt": "2026-12-07T22:22:16.511Z",
+    "finishedAt": "2026-12-07T22:22:16.511Z"
   }
 ]
