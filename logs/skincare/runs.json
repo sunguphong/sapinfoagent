@@ -1110,5 +1110,28 @@
     "mailTo": "zheng0107@daum.net",
     "mailSentAt": "2026-12-07T22:52:29.169Z",
     "finishedAt": "2026-12-07T22:52:29.169Z"
+  },
+  {
+    "id": "20261208225135",
+    "agent": "skincare",
+    "startedAt": "2026-12-08T22:51:35.867Z",
+    "date": "2026-12-09",
+    "source": "github",
+    "mode": "send",
+    "status": "success",
+    "log": "run-20261208225135.log",
+    "base": "2026-12-09_20261208225135",
+    "fetched": 253,
+    "selected": 40,
+    "usedHours": 24,
+    "feedErrors": [
+      "Google News (동탄 피부관리실·뷰티): Status code 429"
+    ],
+    "picked": 15,
+    "html": "2026-12-09_20261208225135.html",
+    "mailId": "<5ba74e2c-3b38-9d65-3b47-9c42319ced69@gmail.com>",
+    "mailTo": "zheng0107@daum.net",
+    "mailSentAt": "2026-12-08T22:52:21.147Z",
+    "finishedAt": "2026-12-08T22:52:21.147Z"
   }
 ]
