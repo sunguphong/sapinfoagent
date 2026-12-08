@@ -1,0 +1,280 @@
+{
+  "overview": "오늘 새로 올라온 SAP 공고 중 MM이 포함되었거나 포함 가능성이 있는 공고는 4건으로 많지 않습니다. 대웅그룹 IT 계열사 아이디에스앤트러스트가 SD·MM·PP·CO·FI 모듈 담당자를 정규직으로 뽑고, 케이맨파워는 유명 중견그룹의 SD·MM·PP 개발자를 찾고 있습니다. 요구 경력은 대체로 3~12년이고, 정규직 운영·개발 공고가 중심입니다. 구축·S/4HANA 전환 신규 공고는 없었고, 휴먼정보기술 프로젝트 1건만 계약직·프리랜서입니다. 이미 소개한 공고 중에는 프로써치코리아의 글로벌 컨설팅펌 SAP ERP 컨설턴트가 오늘(12/9) 마감하고 석세스코리아컨설팅 SM 운영이 12/11에 마감하니 확인이 필요합니다. 동국 계열사에서는 이현식 사장이 동국씨엠에 복귀했고, 철강주가 수익성 회복 기대감으로 강세를 보이며 동국제강 주가도 7% 가까이 올랐습니다.",
+  "categories": [
+    {
+      "name": "운영(SM)·유지보수",
+      "items": [
+        {
+          "index": 50,
+          "title_ko": "아이디에스앤트러스트(대웅그룹) · SAP 모듈 담당자(SD·MM·PP·CO·FI)",
+          "summary": "대웅그룹 IT 계열사 idsTrust가 SD·MM·PP·CO·FI 모듈 담당자를 채용합니다. 근무지는 서울 강남구이고, 경력 3~10년, 학력 무관, 정규직입니다. 마감은 2027년 1월 7일(목)입니다.",
+          "why": "MM이 명시된 그룹사 정규직 공고이고 경력 3~10년 폭이 넓으며, 마감(1/7)까지 여유가 있습니다.",
+          "article": {
+            "source": "사람인",
+            "title": "[대웅그룹/idsTrust] SAP 모듈 담당자(SD, MM, PP, CO, FI) 채용",
+            "company": "(주)아이디에스앤트러스트",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55783855",
+            "published": "2026-12-08T00:00:00.000Z",
+            "snippet": "회사: (주)아이디에스앤트러스트 / 조건: 서울 강남구 경력 3~10년 학력무관 정규직 / 마감: ~ 01/07(목) / 분야: ABAP , SAP , SAP",
+            "jobHistory": {
+              "count": 2,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=(%EC%A3%BC)%EC%95%84%EC%9D%B4%EB%94%94%EC%97%90%EC%8A%A4%EC%95%A4%ED%8A%B8%EB%9F%AC%EC%8A%A4%ED%8A%B8"
+            },
+            "isNew": true
+          }
+        },
+        {
+          "index": 48,
+          "title_ko": "케이맨파워(유명 중견그룹) · SAP 개발(SD·MM·PP)",
+          "summary": "헤드헌팅사 케이맨파워가 유명 중견그룹의 SAP SD·MM·PP 개발 인력을 찾고 있습니다. 근무지는 서울 강남구이고, 경력 3년 이상, 대졸 이상, 정규직입니다. 마감은 12월 23일(수)이며, 분야에 ABAP가 함께 기재되어 있습니다.",
+          "why": "MM이 포함된 정규직이지만 ABAP 개발 비중이 클 수 있어, 기능 컨설턴트라면 담당 업무 범위를 확인하는 것이 좋습니다(마감 12/23).",
+          "article": {
+            "source": "사람인",
+            "title": "[유명 중견그룹] SAP 개발 - SD, MM, PP",
+            "company": "(주)케이맨파워",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55787796",
+            "published": "2026-12-08T00:00:00.000Z",
+            "snippet": "회사: (주)케이맨파워 / 조건: 서울 강남구 경력3년↑ 대졸↑ 정규직 / 마감: ~ 12/23(수) / 분야: ABAP , SAP , IT컨설팅 , SI개발 , S/W 외",
+            "jobHistory": {
+              "count": 2,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=(%EC%A3%BC)%EC%BC%80%EC%9D%B4%EB%A7%A8%ED%8C%8C%EC%9B%8C"
+            },
+            "isNew": true
+          }
+        },
+        {
+          "index": 65,
+          "title_ko": "롯데이노베이트 · LEM IS담당 SAP 운영",
+          "summary": "롯데이노베이트 LEM IS담당이 SAP 운영 인력을 모집합니다. 업무는 시스템 개발·수정, 운영관리, 장애·이슈 관리, 고객 업무 지원입니다. 근무지는 서울 동작구, 경력 6~12년이며 마감은 12월 20일입니다.",
+          "why": "공고에 담당 모듈이 적혀 있지 않아 MM 포함 여부를 확인해야 하며, 대기업 계열 운영 포지션입니다(경력 6~12년, 마감 12/20).",
+          "article": {
+            "source": "리멤버",
+            "title": "[LEM IS담당] SAP 운영",
+            "company": "롯데이노베이트(주)",
+            "link": "https://career.rememberapp.co.kr/job/posting/359732",
+            "published": "2026-12-06T15:00:00.000Z",
+            "snippet": "회사: 롯데이노베이트(주) / 경력: 6~12년 / 지역: 서울특별시 동작구 / 마감: 2026-12-20 / ㆍ시스템 개발/수정 ㆍ시스템 운영관리 ㆍ장애 관리 ㆍ이슈 관리 ㆍ고객 업무 지원",
+            "jobHistory": {
+              "count": 4,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EB%A1%AF%EB%8D%B0%EC%9D%B4%EB%85%B8%EB%B2%A0%EC%9D%B4%ED%8A%B8(%EC%A3%BC)"
+            },
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "프리랜서·계약직",
+      "items": [
+        {
+          "index": 47,
+          "title_ko": "휴먼정보기술 · SAP ERP 프로젝트",
+          "summary": "휴먼정보기술이 SAP ERP 프로젝트 인력을 모집합니다. 근무지는 서울 강서구이고, 경력 5년 이상, 고졸 이상, 계약직·프리랜서입니다. 마감은 12월 15일(화)입니다.",
+          "why": "공고에 담당 모듈이 적혀 있지 않아 MM 투입 여부를 확인해야 하는 단기 프로젝트성 공고입니다(경력 5년 이상, 마감 12/15).",
+          "article": {
+            "source": "사람인",
+            "title": "SAP ERP 프로젝트",
+            "company": "(주)휴먼정보기술",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55787847",
+            "published": "2026-12-08T00:00:00.000Z",
+            "snippet": "회사: (주)휴먼정보기술 / 조건: 서울 강서구 경력5년↑ 고졸↑ 계약직·프리랜서 / 마감: ~ 12/15(화) / 분야: SAP , IT컨설팅 , ERP , IT컨설팅 , SAP 외",
+            "jobHistory": {
+              "count": 2,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=(%EC%A3%BC)%ED%9C%B4%EB%A8%BC%EC%A0%95%EB%B3%B4%EA%B8%B0%EC%88%A0"
+            },
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "계속 모집 중",
+      "items": [
+        {
+          "index": 97,
+          "title_ko": "프로써치코리아(세계적 글로벌 컨설팅펌) · PI 및 SAP ERP 컨설턴트",
+          "summary": "글로벌 컨설팅펌에서 SAP 전 모듈 대상으로 SAP ERP 기반 프로세스 혁신(PI) 컨설팅과 구축 컨설팅을 맡을 인력을 찾습니다. 근무지는 서울 용산구, 경력 5~12년이며 마감은 2026년 12월 9일입니다.",
+          "why": "오늘(12/9) 마감이므로 지원하려면 바로 해야 합니다.",
+          "article": {
+            "source": "리멤버",
+            "title": "[세계적 글로벌 컨설팅펌] PI 및 SAP ERP 컨설턴트(5년이상)",
+            "company": "(주)프로써치코리아",
+            "link": "https://career.rememberapp.co.kr/job/posting/275025",
+            "published": "2026-12-02T03:30:00.000Z",
+            "snippet": "회사: (주)프로써치코리아 / 경력: 5~12년 / 지역: 서울특별시 용산구 / 마감: 2026-12-09 / [모집 분야] - SAP 전 모듈 [담당업무] - SAP ERP 기반 프로세스 혁신(PI) 컨설팅 - SAP ERP 구축 컨설팅",
+            "jobHistory": {
+              "count": 5,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=(%EC%A3%BC)%ED%94%84%EB%A1%9C%EC%8D%A8%EC%B9%98%EC%BD%94%EB%A6%AC%EC%95%84"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 71,
+          "title_ko": "석세스코리아컨설팅 · SAP SM 모듈 운영(FI·CO·SD·PP·MM) 담당자",
+          "summary": "FI·CO·SD·PP·MM 모듈의 SM 운영 담당자를 모집합니다. 근무지는 서울 마포구이고, 경력 3년 이상, 대졸 이상, 정규직입니다. 마감은 12월 11일(금)입니다.",
+          "why": "MM이 명시된 정규직 운영 공고로 마감(12/11)이 이틀 남았습니다.",
+          "article": {
+            "source": "사람인",
+            "title": "SAP SM 모듈 운영 (FI, CO, SD, PP, MM) 담당자",
+            "company": "주) 석세스코리아컨설팅",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55763547",
+            "published": "2026-12-05T00:00:00.000Z",
+            "snippet": "회사: 주) 석세스코리아컨설팅 / 조건: 서울 마포구 경력3년↑ 대졸↑ 정규직 / 마감: ~ 12/11(금) / 분야: SAP , SI·시스템통합 , ERP , CRM , SCM 외",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EC%A3%BC)%20%EC%84%9D%EC%84%B8%EC%8A%A4%EC%BD%94%EB%A6%AC%EC%95%84%EC%BB%A8%EC%84%A4%ED%8C%85"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 39,
+          "title_ko": "프로써치코리아(세계적 회계·경영컨설팅) · SAP ERP 컨설턴트",
+          "summary": "글로벌 회계·경영컨설팅사에서 SAP ERP 전 모듈 대상으로 ERP 기반 프로세스 혁신 컨설팅과 구축 컨설팅을 맡을 인력을 찾습니다. 근무지는 서울 용산구, 경력 3~10년이며 마감은 12월 15일입니다.",
+          "why": "MM을 포함한 전 모듈 구축 컨설팅 포지션으로 마감(12/15)이 가깝습니다.",
+          "article": {
+            "source": "리멤버",
+            "title": "[세계적 회계·경영컨설팅] 컨설팅 SAP ERP 컨설턴트 (5년이상)",
+            "company": "(주)프로써치코리아",
+            "link": "https://career.rememberapp.co.kr/job/posting/252151",
+            "published": "2026-12-08T06:30:00.000Z",
+            "snippet": "회사: (주)프로써치코리아 / 경력: 3~10년 / 지역: 서울특별시 용산구 / 마감: 2026-12-15 / [모집 분야] - SAP ERP 전 모듈 [담당업무] - ERP 기반 프로세스 혁신 컨설팅 - ERP 구축 컨설팅",
+            "jobHistory": {
+              "count": 5,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=(%EC%A3%BC)%ED%94%84%EB%A1%9C%EC%8D%A8%EC%B9%98%EC%BD%94%EB%A6%AC%EC%95%84"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 59,
+          "title_ko": "에이치알코어스(중견 화장품 업체) · SCM 운영 및 기획(SAP SD/MM)",
+          "summary": "중견 화장품 업체가 SAP SD/MM 기반 SCM 운영·기획 인력을 찾고 있습니다. 근무지는 서울 강남구이고, 경력 5~10년, 대졸 이상, 정규직입니다. 마감은 12월 22일(화)입니다.",
+          "why": "MM 실무와 SCM 기획을 함께 하는 현업 정규직 포지션입니다(마감 12/22).",
+          "article": {
+            "source": "사람인",
+            "title": "[중견 화장품 업체] SCM 운영 및 기획(SAP SD/MM)",
+            "company": "에이치알코어스",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55775287",
+            "published": "2026-12-07T00:00:00.000Z",
+            "snippet": "회사: 에이치알코어스 / 조건: 서울 강남구 경력 5~10년 대졸↑ 정규직 / 마감: ~ 12/22(화) / 분야: SAP , 화장품",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EC%97%90%EC%9D%B4%EC%B9%98%EC%95%8C%EC%BD%94%EC%96%B4%EC%8A%A4"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 60,
+          "title_ko": "HR컨설팅(중견기업) · SAP ERP 운영 및 개발(SD/MM)",
+          "summary": "중견기업의 SAP SD/MM 운영·개발 인력을 모집합니다. 근무지는 서울 강남구이고, 경력 5년 이상, 학력 무관, 정규직입니다. 마감은 12월 22일(화)이며 분야에 ABAP·ECC가 함께 기재되어 있습니다.",
+          "why": "ECC 기반 SD/MM 운영 정규직이지만 ABAP 개발 역량도 요구될 수 있습니다(마감 12/22).",
+          "article": {
+            "source": "사람인",
+            "title": "[중견기업] SAP ERP 운영 및 개발 (SD/MM)",
+            "company": "HR컨설팅(주)",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55770550",
+            "published": "2026-12-07T00:00:00.000Z",
+            "snippet": "회사: HR컨설팅(주) / 조건: 서울 강남구 경력5년↑ 학력무관 정규직 / 마감: ~ 12/22(화) / 분야: ABAP , SAP , ERP , ERP , ECC 외",
+            "jobHistory": {
+              "count": 4,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=HR%EC%BB%A8%EC%84%A4%ED%8C%85(%EC%A3%BC)"
+            },
+            "isNew": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "동국제강·동국씨엠·동국시스템즈 소식",
+      "items": [
+        {
+          "index": 36,
+          "title_ko": "[동국씨엠] '구원투수' 이현식 사장, 2년 만에 복귀…수익성 회복 특명",
+          "summary": "이현식 사장이 2년 만에 동국씨엠 대표로 돌아왔습니다. 수익성 회복이 핵심 과제로 꼽힙니다.",
+          "why": "경영진 교체와 함께 조직 재편·비용 효율화가 진행될 가능성이 커, 동국씨엠의 사업 방향이 바뀌는 신호로 볼 수 있습니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "‘구원투수’ 이현식 사장, 2년 만에 동국씨엠 복귀…수익성 회복 특명 - 인사이트코리아",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDQWR5WENEVHprQ3l1bkU4b21kREF6eWY2MFJHdG4xSk1uN1paMWdSSmpiM2xvVkg1YlNWSVhKbVV3Y3RROWpvQkJqMkVTMnJMWW5iNEJPRm14dUxES1hGajkyX1BwREYxOFZoZjNUNExpOFnSAXdBVV95cUxPaE1FWHphM19ZNG1WNUxTZG1yRlIydzZ2OER2ZXYxdk1jOVBnRzhPMW1JUzA4TmZIcGlNa2FwWDFydkZGYWdmQTh5NGNodTdfMlZtYW5YcHRQclNKMWRYamJBV2JOazl4WXdqNTQ3R0dWaHJwM1Qtdw?oc=5",
+            "published": "2026-12-08T07:02:12.000Z",
+            "snippet": "‘구원투수’ 이현식 사장, 2년 만에 동국씨엠 복귀…수익성 회복 특명 인사이트코리아",
+            "isNew": true
+          }
+        },
+        {
+          "index": 52,
+          "title_ko": "[동국씨엠] 15년 만에 수출탑 앞자리 바꿔…8억달러 수출의 탑",
+          "summary": "동국씨엠이 무역의 날에 8억달러 수출의 탑을 받았습니다. 15년 만에 수출탑의 앞자리 숫자를 바꾼 성과입니다.",
+          "why": "내수가 부진한 가운데 컬러강판 등 수출 비중이 커지고 있음을 보여줍니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "동국씨엠, 15년 만에 수출탑 앞자리 바꿨다…8억달러탑 - 스틸데일리",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAyUVZ3eU9iQ3dxazlJZ3Q1WmNaQXVQanlXY0pKblJwd3RQZG9uUkwzU1VaN0FhbURhVzU5QWFWcjBIYlgwMXQzTVR4ZU9hMVpuRE1rNVM5Xy10Y2lmMHpWOER2QVpaTkN4cDEzQ2taRF9RSVNK0gF0QVVfeXFMUDJRVnd5T2JDd3FrOUlndDVaY1pBdVBqeVdjSkpuUnB3dFBkb25STDNTVVo3QWFtRGFXNTlBYVZyMEhiWDAxdDNNVHhlT2ExWm5ETWs1UzlfLXRjaWYwelY4RHZBWlpOQ3hwMTNDa1pEX1FJU0o?oc=5",
+            "published": "2026-12-07T20:38:02.000Z",
+            "snippet": "동국씨엠, 15년 만에 수출탑 앞자리 바꿨다…8억달러탑 스틸데일리",
+            "isNew": true
+          }
+        },
+        {
+          "index": 46,
+          "title_ko": "[동국제강] '4세 경영' 장선익, 수익성 확보·경쟁력 제고 과제",
+          "summary": "오너 4세 장선익 사장이 경영 전면에 나섰지만 철강 불황 속에서 수익성 확보와 경쟁력 강화가 시급한 과제로 지적됩니다. 같은 날 재계 오너 3·4세가 실적으로 역량을 증명해야 한다는 분석 기사들도 나왔습니다.",
+          "why": "세대교체 이후 첫해 실적이 새 경영진에 대한 평가를 좌우할 전망입니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "[초점] '4세 경영' 동국제강 장선익, 수익성 확보·경쟁력 제고 '발등에 불' - 뉴스워치",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaZlhFOVFwUXA0U1BVYU5IYkRCUl9aNkNJRENjV1JaWWNtOUZOeEFlT1FhSkFRTUZQS2VQVGJzMG5Xd29qLVkxd2h5dF9sYllqTUw5Q0t6elpWb05RanJwdnpra3FYa2dJU1E?oc=5",
+            "published": "2026-12-08T00:10:31.000Z",
+            "snippet": "[초점] '4세 경영' 동국제강 장선익, 수익성 확보·경쟁력 제고 '발등에 불' 뉴스워치",
+            "isNew": true
+          }
+        },
+        {
+          "index": 33,
+          "title_ko": "[동국제강] 철강주 수익성 회복 기대에 일제 강세…동국제강 기관 26일 연속 순매수",
+          "summary": "철강주가 바닥을 찍었다는 기대감에 현대제철이 12% 넘게 오르는 등 업종 전반이 강세를 보였습니다. 동국제강도 장중 6.99% 올랐고, 기관은 26거래일 연속 순매수했습니다.",
+          "why": "시장이 철강 업황의 반등 가능성에 베팅하기 시작했다는 신호입니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "[마감] 현대제철부터 동국제강까지…철강주 모처럼 달렸다 - 한스경제",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MR3dSRF9vTFBiOXRXeUN5aVhwV3Z5Y1NkLWFVYW1oR0w2ZTlKcVUxay1mNU5HTm4xTjJVSHFneUU4YXZDMkRNNS1qVzh1c0plZlJuaXVMdGVyYlRQdFotSnhDMGxKVWdXYnBV?oc=5",
+            "published": "2026-12-08T08:02:52.000Z",
+            "snippet": "[마감] 현대제철부터 동국제강까지…철강주 모처럼 달렸다 한스경제",
+            "isNew": true
+          }
+        },
+        {
+          "index": 30,
+          "title_ko": "[동국제강] 장세주 회장 등 오너들의 '셈법'…주가 누르기 방지법 랠리의 역설",
+          "summary": "이른바 '주가 누르기 방지법' 기대감으로 주가가 오르면서 장세주 회장을 비롯한 오너 일가의 지분 승계 비용 셈법이 복잡해졌다는 분석입니다.",
+          "why": "장선익 사장으로의 지분 승계 일정과 비용에 영향을 줄 수 있는 변수입니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "장세주(동국제강)·신동원(농심)·이장한(종근당)·홍석조(BGF)의 '셈법'…주가 누르기 방지법 랠리의 역설 - 더 이코노미",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84LUVVckhfSGRzUHFSRFgzZWZZQmxwTDZiaDFBYWpGN19TaDFiUmxKbEgyQ0pWTTZrWXNiYW9HSnZfejdLbEZNd0kwcVFzTGo0eGVvYTJRTzFkYl9ocVpwdTR3ekM4ZmNOYkw3Y3pWdw?oc=5",
+            "published": "2026-12-08T21:19:44.000Z",
+            "snippet": "장세주(동국제강)·신동원(농심)·이장한(종근당)·홍석조(BGF)의 '셈법'…주가 누르기 방지법 랠리의 역설 더 이코노미",
+            "isNew": true
+          }
+        },
+        {
+          "index": 64,
+          "title_ko": "[동국제강] 올해도 재고 감축에 방점…달라진 12월 철근 생산 전략",
+          "summary": "철근 수요 부진이 이어지면서 제강사들이 12월에도 재고 감축 중심의 생산 전략을 펴고 있습니다.",
+          "why": "주력 제품인 철근 시황이 약해 동국제강의 감산 기조가 계속되고 있음을 보여줍니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "올해도 재고 감축에 방점...달라진 12월 철근 생산 전략 - 스틸데일리",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yZUQzcUdnTG50a2VJaVZJMDJPRFlNT0l6dVJGS0R5X2dNWmZLVzJ2OFN0X2hkcGswT2JjUW10akhrZWxURjFCQU1teWNqYVN5M3lFLVRDU3d1ajJYckN5Nlc0enFNVTk2c3lld3k4RnjSAXRBVV95cUxPRFlBSmpxekVYVV9MMVNNSFN4WjlESXlPR05XbVV4OXk0Tm1SQ1kwYV9LaWtyZXVkUEpDZzYzYXJ4aGpiSDJvV1E0YUJXbGhIMDU0QzRNZFJwcTVzM2RhT1RhMWoySWg4WTJNWUx1dTZVREV2Tg?oc=5",
+            "published": "2026-12-06T20:00:00.000Z",
+            "snippet": "올해도 재고 감축에 방점...달라진 12월 철근 생산 전략 스틸데일리",
+            "isNew": true
+          }
+        }
+      ]
+    }
+  ]
+}
