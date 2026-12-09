@@ -1,0 +1,225 @@
+{
+  "overview": "■ 전날 미국 증시\n9일(현지) 뉴욕증시는 연준의 금리 인상 충격에 장중 출렁였지만, 막판 낙폭을 되돌려 3대 지수 모두 보합권에서 마감했습니다. 다우지수는 0.01% 하락했고, S&P500은 7,258로 사실상 보합이었으며, 나스닥은 0.16% 올랐습니다. 연준은 만장일치로 기준금리를 0.25%포인트 인상했고, 2027년에도 두 차례 추가 인상을 시사하는 매파적 점도표를 내놨습니다. 그럼에도 장기 국채금리가 하락하면서 증시의 낙폭이 줄었고, 마이크론이 11% 급등하며 필라델피아 반도체지수가 3.29% 뛰는 등 반도체주가 반등을 이끌었습니다. 기사에서 달러와 유가의 구체적인 흐름은 확인되지 않았습니다. 한편 엔비디아 회계 스캔들 여파와 빅테크 회사채 경고 신호, 건들락의 신용 악화 경고처럼 하방 리스크를 지적하는 목소리도 이어졌습니다.\n\n■ 오늘 국내 증시 전망\n코스피는 전날 미국 금리 인상 우려를 선반영해 1.27% 하락하며 5,300선을 내준 상태입니다. 연준 결과가 예상 범위 안에서 소화되고 미국 반도체지수가 3%대 급등한 만큼, 오늘은 반도체 대형주 중심으로 기술적 반등이 나타나 '상승 우세' 가능성이 있습니다. 다만 연준이 2027년 추가 인상을 예고해 외국인 수급과 원·달러 환율에는 부담이 남아 있어 반등 폭은 제한적일 수 있습니다. 또 FOMC 발표 전 나스닥 선물 약세로 숨죽였던 코스피 야간선물이 마감 반등을 얼마나 반영할지도 확인해야 합니다. 업종별로는 마이크론 급등과 연결되는 삼성전자·SK하이닉스 등 메모리 반도체에 주목할 만합니다. 리스크로는 '슈퍼 목요일'로 불리는 오늘(12월 둘째 목요일, 선물·옵션 동시만기)의 수급 변동성과 엔비디아 관련 불확실성, ASML 수출 규제 우려가 꼽힙니다.",
+  "categories": [
+    {
+      "name": "미국 증시 마감",
+      "items": [
+        {
+          "index": 21,
+          "title_ko": "[뉴욕마감] 매파 연준에도 장 막판 대부분 반등…반도체지수 3.29% 급등",
+          "summary": "연준의 금리 인상과 추가 인상 시사로 뉴욕증시는 장중 큰 폭으로 흔들렸지만, 장 막판 대부분 낙폭을 회복했습니다. 다우는 0.01% 하락, 나스닥은 0.16% 상승으로 혼조 마감했습니다. 필라델피아 반도체지수가 3.29% 급등하며 반등을 주도했습니다.",
+          "why": "미국 반도체지수 급등은 오늘 삼성전자·SK하이닉스 등 국내 반도체 대형주의 반등 재료가 될 가능성이 큽니다.",
+          "article": {
+            "source": "Google News 뉴욕증시 마감 (KR)",
+            "title": "[뉴욕마감] 매파 연준에도 장 막판 대부분 반등…반도체지수 3.29% 급등 - 뉴스1",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCSUZrbzlQcEpRR0YzMGdkdVNSVHROMFdYQ0ItVldrckVXaHY0QTZGU0VxZXZfVG1pT183RzZSMWVod1FHYVc4R2VfZ3B0X3JWMDBmX2hnZnZFV2toOEM5allJRzBEaDg?oc=5",
+            "published": "2026-12-09T21:19:19.000Z",
+            "snippet": "[뉴욕마감] 매파 연준에도 장 막판 대부분 반등…반도체지수 3.29% 급등 뉴스1"
+          }
+        },
+        {
+          "index": 33,
+          "title_ko": "연준 금리 인상·추가 인상 예고에도 S&P500 보합 마감",
+          "summary": "S&P500은 연준이 금리를 올리고 추가 인상을 예고한 뒤에도 7,258 부근에서 사실상 보합으로 마감했습니다. 2027년 점도표가 반등 폭을 제한했다는 평가가 나옵니다.",
+          "why": "미국 증시가 금리 인상을 큰 충격 없이 소화하면서, 전날 선반영 하락한 코스피의 하방 압력은 완화될 가능성이 있습니다.",
+          "article": {
+            "source": "Google News Fed·macro (EN)",
+            "title": "S&P 500 finishes about flat after Fed raises rates, flags more hikes - Reuters",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5",
+            "published": "2026-12-09T21:02:59.000Z",
+            "snippet": "S&P 500 finishes about flat after Fed raises rates, flags more hikes Reuters"
+          }
+        },
+        {
+          "index": 24,
+          "title_ko": "연준 매파적 전망에 출렁인 뉴욕증시…장기금리 하락에 보합 마감",
+          "summary": "연준의 매파적 전망에 증시가 출렁였지만, 장기 국채금리가 하락하면서 주가가 낙폭을 되돌렸습니다. 금리 인상 발표 이후 국채금리가 오히려 되밀리는 흐름이 나타났습니다.",
+          "why": "장기금리 하락은 성장주·기술주 밸류에이션 부담을 덜어 국내 반도체·바이오 등 성장 업종에 우호적인 신호입니다.",
+          "article": {
+            "source": "Google News 뉴욕증시 마감 (KR)",
+            "title": "Fed 매파적 전망에 출렁인 뉴욕증시…장기금리 하락에 보합 마감 [월가 업&다운] - 한국경제",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiZi04azkwazdMQ2xYNTFJenBzZGl2LThVQXliMTBjaFFPem5kWmF4WDJ1S3FtdFNQdFFNdXRGSW5NX242OGp0QjJEX201b25HYkRUM2JhbkFjUQ?oc=5",
+            "published": "2026-12-09T21:15:28.000Z",
+            "snippet": "Fed 매파적 전망에 출렁인 뉴욕증시…장기금리 하락에 보합 마감 [월가 업&다운] 한국경제"
+          }
+        }
+      ]
+    },
+    {
+      "name": "매크로·금리·환율",
+      "items": [
+        {
+          "index": 8,
+          "title_ko": "연준, 기준금리 0.25%p 인상…내년 복수 인상 전망",
+          "summary": "연준이 만장일치로 기준금리를 0.25%포인트 올렸습니다. 끈질긴 인플레이션과 견조한 성장·고용을 근거로 들었고, 2027년에도 두 차례 추가 인상을 예상했습니다. 트럼프 대통령의 금리 인하 요구와는 반대되는 결정입니다.",
+          "why": "미국의 추가 긴축 기조는 달러 강세와 외국인 자금 유출 압력으로 이어질 수 있어 코스피 반등 폭을 제한하는 요인입니다.",
+          "article": {
+            "source": "Google News Fed·macro (EN)",
+            "title": "Fed raises rates by quarter percentage point, sees multiple hikes next year - Reuters",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+            "published": "2026-12-09T21:34:05.000Z",
+            "snippet": "Fed raises rates by quarter percentage point, sees multiple hikes next year Reuters"
+          }
+        },
+        {
+          "index": 43,
+          "title_ko": "워시 연준 의장 \"경제는 강하고 노동시장은 견조\"",
+          "summary": "케빈 워시 연준 의장은 미국 경제가 강하고 노동시장도 탄탄하다고 평가했습니다. 증시에 대한 우려는 일축하면서 2% 물가 목표 달성 의지를 재확인했습니다.",
+          "why": "연준이 증시 조정보다 물가를 우선하겠다는 신호여서 국내 증시에도 고금리 장기화 부담이 이어질 가능성이 있습니다.",
+          "article": {
+            "source": "Google News Fed·macro (EN)",
+            "title": "Fed Chairman Warsh: Economy staying strong, labor market staying solid - CNBC",
+            "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYkM4RVJsWUJyaE1sQnZ5Zk9xS1pHUlFUQWVFQmkwLTd4YnBqZFE4b25vN3JhYTF0ODZ1cmN1TmJLZ00yTzRmTFltZE1uQ051S0EtX2xqV0hNNmVCdGVPci1XdldpM0VjUjN6Y0I3dU9sU09ZZ1ZRNFNCZDlYS2VIUHhTdVkxN0lzN1dLZ2RQc3BMWU1oTkkzal9USHhRTnZsWXRpMmFrZ0VCTzgwZjVZTlctdGJ5SThDTHc4OGVFdXdhTXctemJKMm1mSi03UjRkVWdHaUxmd1dKRXBrLW1aS0EwMEs4V19JOENIQUdzZExhZnYtbG9nQTEyNnZ1Rml3N3c?oc=5",
+            "published": "2026-12-09T20:12:02.000Z",
+            "snippet": "Fed Chairman Warsh: Economy staying strong, labor market staying solid CNBC"
+          }
+        },
+        {
+          "index": 35,
+          "title_ko": "더블라인 건들락 \"전형적인 신용 악화 신호\"…연준 추가 인상에 경고",
+          "summary": "더블라인 CEO 제프리 건들락은 연준의 금리 인상과 높아진 2027년 정책금리 경로를 두고 신용 여건이 악화되고 있다고 경고했습니다. 금리 상승이 기업 신용에 부담을 줄 수 있다는 지적입니다.",
+          "why": "신용 리스크가 부각되면 위험자산 회피 심리가 커져 국내 증시의 외국인 수급에 부정적으로 작용할 수 있습니다.",
+          "article": {
+            "source": "CNBC Markets",
+            "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+            "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+            "published": "2026-12-09T20:57:44.000Z",
+            "snippet": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path."
+          }
+        }
+      ]
+    },
+    {
+      "name": "국내 증시 전망",
+      "items": [
+        {
+          "index": 49,
+          "title_ko": "\"美 금리 인상 전망에 뒷걸음질\"…코스피 1.27% 하락, 5,300선 내줘",
+          "summary": "전날 코스피는 미국 금리 인상 전망에 1.27% 하락하며 반등 하루 만에 5,300선을 반납했습니다. FOMC 경계심이 선반영된 만큼, 결과가 예상 범위 안에 들면 오늘은 기술적 반등이 나올 여지가 있습니다.",
+          "why": "선반영된 하락 덕분에 오늘 코스피는 미국 반도체 강세를 따라 '상승 우세' 출발 가능성이 있으나, 추가 인상 시사로 상단은 제한적일 수 있습니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "“美 금리 인상 전망에 뒷걸음질”…코스피 1.27% 하락, 5300선 내줘 - 디지털데일리",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85WDQwODF5M3ppaGVDYlhuTC1aZk9tM3VSUk9oMnh6RlUxLUpFYXY4V21PYzdZNllkc1dndm5FYVBULTZOWGhGRk5nN1RKQXc3SmtKREZ1cDdJZGFwQUdfWWpNOVI?oc=5",
+            "published": "2026-12-09T06:53:31.000Z",
+            "snippet": "“美 금리 인상 전망에 뒷걸음질”…코스피 1.27% 하락, 5300선 내줘 디지털데일리"
+          }
+        },
+        {
+          "index": 48,
+          "title_ko": "코스피, '슈퍼 목요일' 하루 앞두고 1%대 하락…코스닥 약보합",
+          "summary": "코스피는 이른바 '슈퍼 목요일'을 하루 앞두고 1%대 하락했고, 코스닥은 약보합에 그쳤습니다. 오늘은 FOMC 결과를 소화하는 동시에 12월 선물·옵션 동시만기가 겹치는 날입니다.",
+          "why": "동시만기에 따른 프로그램 매매로 장 막판 지수 변동성이 커질 수 있어 수급 확인이 필요합니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "코스피, '슈퍼 목요일' 하루 앞두고 1%대 ↓…코스닥 약보합 - 글로벌경제신문",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtY1N2aXpjWmxfMExGV3V0VXV1OTNIUFo5NkJxUHVIOGJSR3ZEUjdMSlVBYU5COElkSGg3ckdQY0JPSFZURHdvUk9XTU4wYkw3aWRBV1lUNThwYlV4VVZod0tmenZ4VHpYY2p0a2xlbmrSAXBBVV95cUxQbWNTdml6Y1psXzBMRld1dFV1dTkzSFBaOTZCcVB1SDhiUkd2RFI3TEpVQWFOQjhJZEhoN3JHUGNCT0hWVER3b1JPV01OMGJMN2lkQVdZVDU4cGJVeFVWaHdLZnp2eFR6WGNqdGtsZW5q?oc=5",
+            "published": "2026-12-09T07:32:11.000Z",
+            "snippet": "코스피, '슈퍼 목요일' 하루 앞두고 1%대 ↓…코스닥 약보합 글로벌경제신문"
+          }
+        },
+        {
+          "index": 46,
+          "title_ko": "연준 발표 앞둔 폭풍전야…코스피 야간선물 '숨죽이고' 나스닥 선물 1% 가까이 하락",
+          "summary": "FOMC 발표 전 코스피 야간선물은 관망세를 보였고, 나스닥 선물은 1% 가까이 떨어졌습니다. 이후 미국 증시가 막판 낙폭을 만회한 만큼 야간선물의 마감 흐름을 다시 확인할 필요가 있습니다.",
+          "why": "발표 전 약세가 이후 반등으로 바뀐 점은 오늘 코스피 출발에 긍정적이지만, 실제 시초가는 야간선물 마감 수준에 좌우될 전망입니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "연준 금리 발표 앞둔 폭풍전야…코스피 야간선물 '숨죽이고' 나스닥 선물 1% 가까이 '털썩' - 콕스뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DX0NLUGhadjN4OVdmWG1fdEJXYktLQzlkY0N1Vll3VGVzWERmdHd3NUp1VzZQQnE2YnlFRkE2NkZENHRwOFA4cnEzakREVEwwYzlkRlA0SzhmUm9XRnl1NDE0LTBXQUtxRnc?oc=5",
+            "published": "2026-12-09T12:21:10.000Z",
+            "snippet": "연준 금리 발표 앞둔 폭풍전야…코스피 야간선물 '숨죽이고' 나스닥 선물 1% 가까이 '털썩' 콕스뉴스"
+          }
+        },
+        {
+          "index": 7,
+          "title_ko": "뉴욕증시, 매파 연준 충격에도 반등…삼성전자·SK하이닉스에 미칠 영향은",
+          "summary": "매파적 연준에도 미국 증시가 반도체주 중심으로 반등하면서 국내 반도체 대형주에 미칠 영향이 주목받고 있습니다. 마이크론 급등과 반도체지수 3%대 상승이 국내 메모리 업종 투자심리를 개선할 수 있다는 분석입니다.",
+          "why": "삼성전자·SK하이닉스 등 반도체 대형주가 오늘 코스피 반등을 주도할 가능성이 있습니다.",
+          "article": {
+            "source": "Google News 뉴욕증시 마감 (KR)",
+            "title": "뉴욕증시 매파 연준 충격에도 반등…삼성전자·SK하이닉스에 미칠 영향은 - 핀포인트뉴스",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DOHh6Y1BHOUJyenJEVFNQVFhBUWRScVhIelpXazNLdlhheHpWbUJSSUY2bnRmQTlzM1JGZlo0MFJINjhoOTdCWlo4TE1DREZDUmV1dnpzMmRsaFdMdlRRbGRtaWpNTnhObWlqc2tpaTlTS1nSAXdBVV95cUxOQ1N6VFV6RWtzV1czWmxzSlVZRkNRNkc2WGZ0WVJwX0s4XzRUTU54UnpsNUgyOFVaeGZRZ3NjVzM4eVQya0U4N1F2ZVJ2WE44X0xtdmtabURuZlNKeUhxbG9qMjBmSEJwa3JCTmg0eEYxT0hvcnRLTQ?oc=5",
+            "published": "2026-12-09T21:35:15.000Z",
+            "snippet": "뉴욕증시 매파 연준 충격에도 반등…삼성전자·SK하이닉스에 미칠 영향은 핀포인트뉴스"
+          }
+        },
+        {
+          "index": 45,
+          "title_ko": "2027년 코스피, 어디로 가나? 증권가 전망 한눈에 보기",
+          "summary": "증권가의 2027년 코스피 전망은 4,000까지 밀린다는 비관론부터 9,300까지 간다는 낙관론까지 크게 엇갈립니다. 금리 경로와 반도체 업황이 핵심 변수로 꼽힙니다.",
+          "why": "전망이 크게 엇갈린다는 점은 연말 국내 증시의 변동성이 확대될 수 있음을 보여줍니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "2027 코스피, 그래서 어디로? 증권가 전망 한 번에 읽기 - 이데일리",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUm1KY1lJZG0xSVExUUJOMk03LXZPMWtxakhvSDJhQ0d6a25IZnFVN1NmX2lqb0M2ZWI5X1Myb25PSGZFMGd0QjBwSEpLaDdLdC1wSWZsT05zMGZSaDRpMW5EenVSYjJqTm9Kcm1fc2EyR1hSck9jTDhaUWRaQjRJQQ?oc=5",
+            "published": "2026-12-09T13:41:34.000Z",
+            "snippet": "2027 코스피, 그래서 어디로? 증권가 전망 한 번에 읽기 이데일리"
+          }
+        }
+      ]
+    },
+    {
+      "name": "반도체·주요 업종",
+      "items": [
+        {
+          "index": 14,
+          "title_ko": "마이크론, 자사주 매입 기대에 11% 폭등…美 반도체지수 3.3% 급등",
+          "summary": "마이크론 주가가 자사주 매입 기대감에 11% 급등했습니다. 이에 힘입어 필라델피아 반도체지수도 3.3% 뛰었습니다.",
+          "why": "같은 메모리 업종인 SK하이닉스·삼성전자에 직접적인 투자심리 개선 효과를 줄 가능성이 큽니다.",
+          "article": {
+            "source": "Google News 반도체·대형주 (KR)",
+            "title": "마이크론 자사주 매입 기대에 11% 폭등…美 반도체지수 3.3% 급등 - 뉴스1",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BWmhnZl9TbjB1amdRcklCT1AydnZVUVNtc0U0Q0x1ZUNUOHNDY3Nld0JlSFZranNlTklndEpUWnd4WEVlY1RMNUhqcEJLVUhsTlVaSXhwM0JBWWREcW94ODBndzFXX1E?oc=5",
+            "published": "2026-12-09T21:26:53.000Z",
+            "snippet": "마이크론 자사주 매입 기대에 11% 폭등…美 반도체지수 3.3% 급등 뉴스1"
+          }
+        },
+        {
+          "index": 36,
+          "title_ko": "엔비디아 주가 반토막 수준…빅테크 회사채 '경고 신호', S&P500의 견조함은 '착시'",
+          "summary": "회계 스캔들 여파로 엔비디아 주가가 고점 대비 반토막 수준까지 떨어졌습니다. 빅테크 회사채에서도 경고 신호가 나타나고 있어, S&P500의 견조한 흐름이 착시일 수 있다는 지적이 나옵니다. 엔비디아는 스캔들 대응을 위해 공시 기한 연장을 요청해 새 제출 기한을 앞두고 있습니다.",
+          "why": "엔비디아에 HBM을 공급하는 SK하이닉스와 AI 서버 밸류체인 종목에는 불확실성 요인으로 남아 있습니다.",
+          "article": {
+            "source": "Google News chips·big tech (EN)",
+            "title": "Nvidia's Shares Nearly Halve; Big Tech Corporate Bonds Flash 'Warning Signs'... S&P 500's Resilience Is an 'Illusion' - 파이낸셜뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XcnpRejI4WkJPc2h2RzVIUGdjc1pqRXRxbkc3bGFNM0ZaLWRvcVRlY1F1cTQ4bnF6MW8td3Z2RTBqTmxXS1Npd2I0WVdnWTNkWkxZV1hRX3g?oc=5",
+            "published": "2026-12-09T20:57:18.000Z",
+            "snippet": "Nvidia's Shares Nearly Halve; Big Tech Corporate Bonds Flash 'Warning Signs'... S&P 500's Resilience Is an 'Illusion' 파이낸셜뉴스"
+          }
+        },
+        {
+          "index": 41,
+          "title_ko": "ASML, 美 대중국 반도체 수출 규제 강화 우려에 주가 3% 하락",
+          "summary": "미국의 대중국 반도체 수출 규제가 강화될 수 있다는 우려에 ASML 주가가 3% 떨어졌습니다. 반도체 장비 업종 전반에 규제 리스크가 다시 부각됐습니다.",
+          "why": "중국 매출 비중이 큰 국내 반도체 장비주와 삼성전자·SK하이닉스의 중국 공장 운영에 부담 요인이 될 수 있습니다.",
+          "article": {
+            "source": "Google News 반도체·대형주 (KR)",
+            "title": "ASML홀딩, 美 대중국 반도체 수출 규제 강화 우려에 주가 3%↓ - 마켓인",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnc21SbVpXZ2dKTDRXcTdNNXJpTmtjTnFTd1N6UVQ3Vlozd2dFUThYb0FlelNld2VaVVZZTGViTGhNZi0xT2tuejJxMUlyOXNkZWFoVkxZeU0yRjNNYTB5Njk0YjNtS1hGMl8wZjBHNGZFZ0E?oc=5",
+            "published": "2026-12-09T20:19:27.000Z",
+            "snippet": "ASML홀딩, 美 대중국 반도체 수출 규제 강화 우려에 주가 3%↓ 마켓인"
+          }
+        }
+      ]
+    },
+    {
+      "name": "오늘의 일정·이벤트",
+      "items": [
+        {
+          "index": 6,
+          "title_ko": "선물시장: 연준발 저점서 반등한 증시, 엔비디아 10-Q·브로드컴이 다음 관건",
+          "summary": "연준 발표 직후 저점에서 반등한 미국 증시의 다음 변수로 엔비디아의 분기보고서(10-Q) 제출과 브로드컴 실적이 꼽혔습니다. 두 이벤트가 AI 반도체 투자심리의 방향을 가를 전망입니다.",
+          "why": "엔비디아 공시와 브로드컴 실적 결과에 따라 SK하이닉스·삼성전자 등 국내 AI 반도체 관련주의 변동성이 커질 수 있습니다.",
+          "article": {
+            "source": "Google News Wall Street close (EN)",
+            "title": "Futures: Nvidia 10-Q, Broadcom Key After Stocks Rally Off Fed Lows - Investor's Business Daily",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFZ2cnQ1dlY2QzZSNFJoSVFpVzNkQ3RzbXY3VmtKYjNqaU54dTNoYU5GVE9yOEs5UUdVZ3lhS3R2SXJReWxqLTFXTHJZTFlaam55RWE5TVZFQXlUcmtOeERfa0xFeUJ4R2sxLUs3RDBvRG9saGFfd3RPX1JwSDVzdlc2WkVuMUx4RXBxU1VJMDlVWE5zS2VNVnY3RjdNZUduVWpSZXFxMkRwODhnNDRWUERxdko5RTZOVDBoWUk1Tkl5WHZjby1B?oc=5",
+            "published": "2026-12-09T21:36:00.000Z",
+            "snippet": "Futures: Nvidia 10-Q, Broadcom Key After Stocks Rally Off Fed Lows Investor's Business Daily"
+          }
+        }
+      ]
+    }
+  ]
+}
