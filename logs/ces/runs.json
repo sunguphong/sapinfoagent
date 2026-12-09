@@ -1063,5 +1063,28 @@
     "mailTo": "upsan77@gmail.com",
     "mailSentAt": "2026-12-08T22:22:14.325Z",
     "finishedAt": "2026-12-08T22:22:14.325Z"
+  },
+  {
+    "id": "20261209222129",
+    "agent": "ces",
+    "startedAt": "2026-12-09T22:21:29.851Z",
+    "date": "2026-12-10",
+    "source": "github",
+    "mode": "send",
+    "status": "success",
+    "log": "run-20261209222129.log",
+    "base": "2026-12-10_20261209222129",
+    "fetched": 261,
+    "selected": 50,
+    "usedHours": 48,
+    "feedErrors": [
+      "Google News CES 2027 (EN): Status code 429"
+    ],
+    "picked": 12,
+    "html": "2026-12-10_20261209222129.html",
+    "mailId": "<bebdd097-3bf3-cf4e-3b93-311ce683cbe9@gmail.com>",
+    "mailTo": "upsan77@gmail.com",
+    "mailSentAt": "2026-12-09T22:22:07.413Z",
+    "finishedAt": "2026-12-09T22:22:07.413Z"
   }
 ]
