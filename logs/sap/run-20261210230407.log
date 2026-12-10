@@ -1,0 +1,8 @@
+2026-12-10T23:04:08.017Z run 20261210230407 start (agent=sap "SAP 브리핑", source=github, mode=send)
+2026-12-10T23:04:08.018Z collecting from 7 feeds...
+2026-12-10T23:04:18.531Z fetched 147, selected 40 (last 24h), feed errors: 1
+2026-12-10T23:04:18.532Z feed error: 온오프믹스 SAP 행사: fetch failed
+2026-12-10T23:04:18.533Z summarizing with claude (opus)...
+2026-12-10T23:05:03.950Z html saved: /home/runner/work/sapinfoagent/sapinfoagent/output/sap/2026-12-11_20261210230407.html
+2026-12-10T23:05:05.309Z mail sent: <1c82c9d9-7f1d-3afd-39bd-287ee703b3ea@gmail.com> -> upsan77@gmail.com
+2026-12-10T23:05:05.310Z done

@@ -1126,5 +1126,28 @@
     "mailTo": "upsan77@gmail.com",
     "mailSentAt": "2026-12-09T21:47:19.876Z",
     "finishedAt": "2026-12-09T21:47:19.876Z"
+  },
+  {
+    "id": "20261210230407",
+    "agent": "sap",
+    "startedAt": "2026-12-10T23:04:07.816Z",
+    "date": "2026-12-11",
+    "source": "github",
+    "mode": "send",
+    "status": "success",
+    "log": "run-20261210230407.log",
+    "base": "2026-12-11_20261210230407",
+    "fetched": 147,
+    "selected": 40,
+    "usedHours": 24,
+    "feedErrors": [
+      "온오프믹스 SAP 행사: fetch failed"
+    ],
+    "picked": 16,
+    "html": "2026-12-11_20261210230407.html",
+    "mailId": "<1c82c9d9-7f1d-3afd-39bd-287ee703b3ea@gmail.com>",
+    "mailTo": "upsan77@gmail.com",
+    "mailSentAt": "2026-12-10T23:05:05.309Z",
+    "finishedAt": "2026-12-10T23:05:05.309Z"
   }
 ]
