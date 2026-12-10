@@ -1,0 +1,8 @@
+2026-12-10T23:04:17.069Z run 20261210230417 start (agent=stock "증시 브리핑", source=github, mode=send)
+2026-12-10T23:04:17.069Z collecting from 9 feeds...
+2026-12-10T23:04:17.576Z fetched 570, selected 50 (last 24h), feed errors: 1
+2026-12-10T23:04:17.576Z feed error: Yahoo Finance: Status code 404
+2026-12-10T23:04:17.576Z summarizing with claude (opus)...
+2026-12-10T23:05:10.088Z html saved: /home/runner/work/sapinfoagent/sapinfoagent/output/stock/2026-12-11_20261210230417.html
+2026-12-10T23:05:12.527Z mail sent: <e49fda14-a656-cd5c-1072-aedae0d8ba2b@gmail.com>, <255fa7d7-9b12-99f4-e2b1-79e18393c0ae@gmail.com> -> upsan77@gmail.com,zheng0107@daum.net
+2026-12-10T23:05:12.528Z done
