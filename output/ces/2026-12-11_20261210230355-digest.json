@@ -1,0 +1,181 @@
+{
+  "overview": "CES 2027 개막이 약 4주(D-26) 앞으로 다가왔습니다. 60주년을 맞는 이번 행사에는 전 세계 약 4,100개 기업이 참가하며, 주최 측과 업계는 '답하는 AI'에서 '행동하는(일하는) AI'로의 전환과 양산 단계에 들어선 로봇을 핵심 화두로 꼽고 있습니다. 국내에서는 LG전자가 차량용 통신·디스플레이 기술로 혁신상 3개를 받았습니다. 삼성·LG는 AI TV부터 휴머노이드까지 맞대결을 예고했고, 삼성·SK하이닉스는 AI 메모리 전시를 준비 중입니다. 해외에서는 레노버가 스피어(Sphere)에서 리사 수·립부 탄·얀 르쿤 등이 함께하는 대형 행사를 예고했으며, 피지컬 AI·로봇 관련 사전 공개도 잇따르고 있습니다.",
+  "categories": [
+    {
+      "name": "CES 주요 발표·일정",
+      "items": [
+        {
+          "index": 17,
+          "title_ko": "'일하는 AI'·양산 앞둔 로봇…60주년 CES에 글로벌 기업 4,100곳 참가",
+          "summary": "60주년을 맞는 CES 2027이 개막 26일을 앞두고 있으며, 약 4,100개 기업이 라스베이거스에 모입니다. 올해 핵심 화두는 실제 업무를 수행하는 '일하는 AI'와 기술 시연을 넘어 양산 경쟁에 들어선 로봇입니다. 주최 측인 CTA도 로봇을 핵심 테마로 강조했습니다.",
+          "why": "AI가 실제 쓸모를 증명해야 하는 국면에 들어서면서, 국내 기업도 데모보다 상용화·양산 역량을 보여줘야 하는 무대가 될 전망입니다.",
+          "article": {
+            "source": "Google News CES 혁신상·전시 (KR)",
+            "title": "'일하는 AI'·양산 앞둔 로봇…60주년 CES에 글로벌 기업들 4100곳 참가 - 파이낸셜뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83VW9pNHU1TzluN1kzUnQyTlZKSTZxaTR2WEhJTlYyamFfRHlCcjIxQ0pRLU53S0NPeWl2VzFMdzA3bmZJcUFZdVloc3hpN0M2ZkxEb1dZdHJDZw?oc=5",
+            "published": "2026-12-10T15:45:06.000Z",
+            "snippet": "'일하는 AI'·양산 앞둔 로봇…60주년 CES에 글로벌 기업들 4100곳 참가 파이낸셜뉴스"
+          }
+        },
+        {
+          "index": 11,
+          "title_ko": "레노버 'Tech World @ CES 2027', 스피어서 얀 르쿤·리사 수·립부 탄·데이비드 베컴 등 초청",
+          "summary": "레노버가 CES 2027 기간 라스베이거스 스피어(Sphere)에서 기조연설 성격의 'Tech World' 행사를 몰입형 경험으로 연다고 발표했습니다. AI 석학 얀 르쿤, AMD CEO 리사 수, 인텔 CEO 립부 탄, 데이비드 베컴과 유명 엔터테이너들이 무대에 오를 예정입니다.",
+          "why": "PC·칩 업계 수장이 한자리에 모이는 만큼, 내년 AI PC와 반도체 협력 방향을 가늠할 수 있는 자리가 될 것으로 보입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Lenovo Tech World @CES 2027 Brings Yann LeCun, Lisa Su, Lip-Bu Tan, Sir David Beckham, and World-Class Entertainers to Sphere - WebWire",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ieEZ2VlFLSHpoZmM5eThDZ0tLN2l0TFZrTVlxbnVKSDFiQVpWbDdWSVJfX0VVTHk5TzNxM19RckIzd1ljX2NjdV8xUEE3LUlXQno4cy1ZZl9GbThpQXMySQ?oc=5",
+            "published": "2026-12-10T19:12:24.000Z",
+            "snippet": "Lenovo Tech World @CES 2027 Brings Yann LeCun, Lisa Su, Lip-Bu Tan, Sir David Beckham, and World-Class Entertainers to Sphere WebWire"
+          }
+        }
+      ]
+    },
+    {
+      "name": "국내 기업 동향",
+      "items": [
+        {
+          "index": 9,
+          "title_ko": "LG전자, 차량 통신·디스플레이 기술로 CES 2027 혁신상 3개 수상",
+          "summary": "LG전자가 차량용 텔레매틱스(통신) 솔루션과 헤드업 디스플레이(HUD) 등 전장 기술로 CES 2027 혁신상 3개를 받았습니다. 가전을 넘어 모빌리티 부품 분야에서도 기술력을 인정받았습니다.",
+          "why": "LG전자의 전장(VS) 사업이 글로벌 무대에서 경쟁력을 입증하며 미래 성장축으로 자리 잡고 있음을 보여줍니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "LG전자, 차량 통신·디스플레이 기술로 CES 혁신상 3개 수상 - elec4",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Rel9VTjZYWkRVVG9BcThjRjlySFJQRm90Q3RDWGZxSnpUWHRZQko2dVhtaVBZNEJUTTktWHpYeDRwWGxjc2pMOTM0RXk1OG9TUWU1ZVVDM0dIcnpDTkRlVEM1eTBuX1N1RTFSeXB3?oc=5",
+            "published": "2026-12-10T19:52:15.000Z",
+            "snippet": "LG전자, 차량 통신·디스플레이 기술로 CES 혁신상 3개 수상 elec4"
+          }
+        },
+        {
+          "index": 41,
+          "title_ko": "AI TV부터 휴머노이드까지…삼성·LG, CES 2027서 기술 맞대결 예고",
+          "summary": "삼성전자와 LG전자가 CES 2027에서 AI TV, AI 가전, 로봇 등 전 분야에서 맞붙을 전망입니다. 증권가에서는 삼성전자가 이번 행사에서 휴머노이드 로봇을 공개할 것이라는 관측도 나옵니다.",
+          "why": "삼성의 휴머노이드 공개 여부에 따라 국내 로봇·부품 생태계와 관련 투자 흐름이 크게 달라질 수 있습니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "AI TV부터 휴머노이드까지…삼성·LG, CES 2027서 기술 맞대결 예고 - 파이낸셜투데이",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PZUgzX0FzTE5HRjdmQlFIZUItXy1qRTI2VXZveWo0aGFpcjkyYWF2SS1oZ25CT2p1cTBnLW9uODZDRW8tSzhpN0V1OTBYcjg4cTRJeXgybVQ4NmlqcHkwQm1fZWVUeHhmTmfSAW5BVV95cUxOTWlaYkNDUjV4YzAzdWk2Tjc2dExrYmNuY2YtUExDWmtmN0s5WWRMUERQVVh5WkRvTjJheGRVU3Fub2JvMzNZcUNxeFNaSnhBeWF6UGVIc3BrQUlVZ2d1LTI1bXp2UmI1NjBGUXEydw?oc=5",
+            "published": "2026-12-10T10:05:27.000Z",
+            "snippet": "AI TV부터 휴머노이드까지…삼성·LG, CES 2027서 기술 맞대결 예고 파이낸셜투데이"
+          }
+        },
+        {
+          "index": 40,
+          "title_ko": "삼성·SK하이닉스·마이크론, CES 2027서 AI 메모리 전시",
+          "summary": "삼성전자, SK하이닉스, 마이크론 등 메모리 3사가 CES 2027에서 AI용 메모리 제품을 선보입니다. AI 서버와 온디바이스 AI 수요를 겨냥한 차세대 메모리 기술 경쟁이 펼쳐질 것으로 예상됩니다.",
+          "why": "국내 반도체 양사의 AI 메모리 주도권 경쟁이 소비자 가전 무대로까지 넓어지고 있다는 신호입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Samsung, SK Hynix, Micron to showcase AI memory at CES 2027 - digitimes",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVUMyX0pTM0dRaG9kYnl0dlM4bWVRMHdMWGdLWkM2RFcwdnZnUlppdzBiNjk2UHQxSmY1WmFGX2ZlaXl6VDBLdXhhV2NSZVdzQ1M0dmpIdFhfcWVtdzljdkJ3Vm1MNkc3UVFOemIyaDhTSW1BZ1REZ0YxQkZyWWVNNkxwSVFudUtUUm5n?oc=5",
+            "published": "2026-12-10T10:19:05.000Z",
+            "snippet": "Samsung, SK Hynix, Micron to showcase AI memory at CES 2027 digitimes"
+          }
+        },
+        {
+          "index": 36,
+          "title_ko": "LG, CES 2027서 소형 FlexConnect 사운드바·서브우퍼로 'Sound Suite' 라인업 확장",
+          "summary": "LG전자가 CES 2027에서 공간 제약 없이 연결해 쓸 수 있는 FlexConnect 기반 소형 사운드바와 서브우퍼를 공개하며 'Sound Suite' 오디오 라인업을 넓힙니다.",
+          "why": "TV와 연동하는 홈오디오 라인업을 강화해 프리미엄 홈엔터테인먼트 시장에서 생태계 경쟁력을 높이려는 행보입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "LG expands Sound Suite range with compact FlexConnect soundbar and sub at CES 2027 - Inside CI",
+            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX0Y5d1VSRk5PaTRKMUM2QzZKWGFYazJmQmdpZlNOZnlNVGhKbDZsLWJ5czYzUzJQTlpCcy1MMy1lOVlYblgySWttcnhyY25PaTBnUmxZeWo5TW4zMF8zQ2ZONzR5TmZIZEQ1d1QwN1pFUjI1TGdJRzQ2dm16YTFzMWlOWURoRlN5dUdiQ0ZLVGdTTzZlTURHbGVWMjdsdnZTNlA5MTZTQ2xGcHJkbjUwVUhFdWY3eWE3T0NJ?oc=5",
+            "published": "2026-12-10T12:17:44.000Z",
+            "snippet": "LG expands Sound Suite range with compact FlexConnect soundbar and sub at CES 2027 Inside CI"
+          }
+        }
+      ]
+    },
+    {
+      "name": "혁신상·스타트업",
+      "items": [
+        {
+          "index": 49,
+          "title_ko": "딥엑스, CES 2027서 삼성 2나노 기반 AI 칩 'DX-M2'·로봇 플랫폼 공개",
+          "summary": "국내 AI 반도체 스타트업 딥엑스가 CES 2027에서 삼성 파운드리 2나노 공정 기반 차세대 칩 DX-M2와 로봇 플랫폼을 공개합니다. '작은 칩이 움직이는 세상'을 주제로 피지컬 AI 기술 전반을 선보일 계획입니다.",
+          "why": "국산 온디바이스 AI 칩이 삼성 최선단 공정과 손잡고 로봇·피지컬 AI 시장 진입을 본격화한다는 의미가 있습니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "딥엑스, CES 2027서 삼성 2나노 AI칩·로봇 플랫폼 공개 - 아이뉴스24",
+            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fVWU0U2JMYVNqdXFpLTVfTkFVMEtiZkZ3bjF0NUNNTXR5ZFFDNHg4aE00eTZjeUpNcGZqUDFSSFNUQlZHczdjekNscw?oc=5",
+            "published": "2026-12-10T08:59:42.000Z",
+            "snippet": "딥엑스, CES 2027서 삼성 2나노 AI칩·로봇 플랫폼 공개 아이뉴스24"
+          }
+        },
+        {
+          "index": 47,
+          "title_ko": "K헬스케어 가전·로봇, \"내년 CES도 휩쓴다\"",
+          "summary": "국내 헬스케어 가전·로봇 기업들이 CES 2027에서도 혁신상 수상과 전시를 통해 두각을 나타낼 것으로 보입니다. 헬스케어와 AI·로봇을 결합한 제품이 주목받고 있습니다.",
+          "why": "고령화와 디지털 헬스 수요에 맞춘 국내 중소·스타트업의 북미 시장 진출 기회가 커지고 있습니다.",
+          "article": {
+            "source": "Google News CES 혁신상·전시 (KR)",
+            "title": "K헬스케어 가전·로봇 \"내년 CES도 휩쓴다\" - 파이낸셜뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WMWpVM2Zuekgwejk0eTZYT1I4a0pGTGtSMkJPWHhOR1V0c0RuZzJ0T1hIcWxTS0c3VWsycGJSWEZXMFJmM29GZ0ZLMUZVdXZ0eFgzeEphNkd6QQ?oc=5",
+            "published": "2026-12-10T09:08:43.000Z",
+            "snippet": "K헬스케어 가전·로봇 \"내년 CES도 휩쓴다\" 파이낸셜뉴스"
+          }
+        }
+      ]
+    },
+    {
+      "name": "신제품·기술 트렌드",
+      "items": [
+        {
+          "index": 32,
+          "title_ko": "HP, CES 2027서 AI PC 'EliteBook X·X Flip G3i' 공개…5G·재활용 소재 적용",
+          "summary": "HP가 CES 2027에서 AI 성능을 강화한 비즈니스 노트북 EliteBook X와 X Flip G3i를 선보입니다. 5G 연결과 재활용 소재 사용이 특징입니다.",
+          "why": "기업용 AI PC 교체 수요가 본격화되면서 국내 PC·부품 공급망에도 영향을 줄 수 있습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "CES 2027: HP EliteBook X & X Flip G3i Notebook AI PC Features AI Power, 5G, and Recycled Materials - Techaeris",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdVBWTEY5bTBTRFRXZlhsOFJoQkw3WEVCbXNCaFUtVFlkREwzMkNkSG5zQ1VuMzV5OEFNcURYZldFVjBhVVhxNnduWjFkNW9lVk94Sk1ieVRjYUE2eVVhY1AtSDMyWkp4dU5PeFduUmJIcTdKbklmN1NwVFdzNXdjdw?oc=5",
+            "published": "2026-12-10T14:15:00.000Z",
+            "snippet": "CES 2027: HP EliteBook X & X Flip G3i Notebook AI PC Features AI Power, 5G, and Recycled Materials Techaeris"
+          }
+        },
+        {
+          "index": 4,
+          "title_ko": "InDro Robotics·ENVO, CES 2027서 모듈형 로봇 유틸리티 차량 공개",
+          "summary": "캐나다 로봇 기업 InDro Robotics와 ENVO가 CES 2027에서 용도에 따라 구성을 바꿀 수 있는 모듈형 로봇 유틸리티 차량을 공개합니다.",
+          "why": "물류·현장 작업용 자율 로봇의 상용화 경쟁이 가속화되고 있음을 보여주는 사례입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "InDro Robotics and ENVO to unveil modular robotic utility vehicle at CES 2027 - Robotics & Automation News",
+            "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT1FUck5jSUV1eTdUTFozQ1Y5V0lsSmlyZkRoZmpPMjQ2NWRLLVlHUVdoYzRPSklHUjZacTZQdkpKS096LWFHU2pRZ3VidWpNYnlwVWNNczNYclVOSVVyVWZSVFY4YVB2SW1PNk1jblNBVTA4Rmh2emxnXzBpd1VKQXJjMFBCdlZReDdiemxEeTgzOUlUN0ItVHp2Y0F5RllGNjYxWlVILTgtUElEREc4NWJ4WldEcGMxcThuWkV3MzctMzJuWkw4NDVRaWluRG8?oc=5",
+            "published": "2026-12-10T21:20:24.000Z",
+            "snippet": "InDro Robotics and ENVO to unveil modular robotic utility vehicle at CES 2027 Robotics & Automation News"
+          }
+        },
+        {
+          "index": 25,
+          "title_ko": "Treble, '로봇에게 청각을'…CES 2027서 피지컬 AI용 음향 지능 플랫폼 선보여",
+          "summary": "음향 기술 기업 Treble이 로봇이 소리를 인식하고 이해하도록 돕는 음향 지능 플랫폼을 CES 2027에서 선보입니다. 시각 중심이던 피지컬 AI에 청각 인지 능력을 더하는 기술입니다.",
+          "why": "로봇 센싱 기술이 시각을 넘어 다감각으로 확장되면서 국내 로봇·음향 부품 업계에도 새로운 기회가 열릴 수 있습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Treble Enables Robots To Hear: Showcases Acoustic Intelligence Platform for Physical AI at CES 2027 - TMCnet",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM1ozR2lPUF9ybEtfTzh5MjVZZU5BRUs0ZEplc0ZRNHdKNlc5QmQxRHZtdkhpb3JJVTdDMVVLT0F6a3FKX21MeFNYU1hYV19PcFZvaFZiZHpXcUtSdmpxNXAwVFoweWZZdmJfRFJBTHFMWF9STXJUZGI0ZElPTE9mQkd0cXlsNVFYZUZaWDdJTTZENzh1TmhxUjVRUVNzWkJ1cnZzal9QUlFQbzIxRHQtb1BnZW14SDJjeEdMTUd2Nk5PUQ?oc=5",
+            "published": "2026-12-10T15:25:23.000Z",
+            "snippet": "Treble Enables Robots To Hear: Showcases Acoustic Intelligence Platform for Physical AI at CES 2027 TMCnet"
+          }
+        },
+        {
+          "index": 28,
+          "title_ko": "Adata, CES 2027 앞두고 전자종이 디스플레이 탑재 외장 SSD 예고",
+          "summary": "대만 메모리 기업 Adata가 CES 2027을 앞두고 외장 SSD에 전자종이(E-Paper) 화면을 단 제품을 예고했습니다. 전원 없이도 저장 정보 등을 표시할 수 있는 것이 특징입니다.",
+          "why": "저장장치 시장에서도 기능 차별화 경쟁이 이어지면서 소비자 선택지가 넓어질 전망입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Adata Teases External SSD With E-Paper Display Ahead of CES 2027 - Wisevoter",
+            "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxNWhCY3gxSHNIaWJoc25SOWV1ZG1IdzJmRFd6WHJtSjAwVWc2WDRDc0lKR0p6LVlvZG83Vk5kcmdoR0VjNF9tZFpfdmFYV2F6b05WZ3BvUmdFTXVNVEVYdTZyMXo5Mllxa05KUkxfTW10VWR5REs0RVVTeVR4QQ?oc=5",
+            "published": "2026-12-10T15:07:00.000Z",
+            "snippet": "Adata Teases External SSD With E-Paper Display Ahead of CES 2027 Wisevoter"
+          }
+        }
+      ]
+    }
+  ]
+}
