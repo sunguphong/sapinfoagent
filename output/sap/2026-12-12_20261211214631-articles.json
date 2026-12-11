@@ -1,0 +1,282 @@
+[
+  {
+    "source": "Google News (EN)",
+    "title": "SAP’s December Patch Day Arrives With the GitHub Incident Unresolved - ERP Today",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43clNkdGc0NEVROFc0T2ZPRzFXOWR4ck1zcWJ4a3NMcGE3RGlXVUpiTzZ4c3ZiMU1JTGRWQjg4OWlDcHByTjJmWHhTS0wxMFFOaFJKME51Snc3Ni1ZRFZ5Z2xFbU5wS1IwSy0yTHNEMA?oc=5",
+    "published": "2026-12-11T21:14:09.000Z",
+    "snippet": "SAP’s December Patch Day Arrives With the GitHub Incident Unresolved ERP Today"
+  },
+  {
+    "source": "Google News 행사 (KR)",
+    "title": "'KOL과 법' 세미나가 곧 국립 컨벤션 센터에서 개최될 예정입니다. - Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVmZ3c1ZhZHh5Sl8ydmsyWE9JOG1tUEVacmdnV1FGak5WQWlQVzFYeUNyRWUtLXlvTW83TW5OSkZlcC1SSUwyR01oUjZDTm5hbElTVkg5bjIwOURXOWwyZEpDeWJLNGpySkkxQnJMNkxLVjdCUmxzMmFFWi1WcmlQWjg4aE5FZ2ozaE56QjBKRU9wR1dESldza215VUw?oc=5",
+    "published": "2026-12-11T18:59:25.000Z",
+    "snippet": "'KOL과 법' 세미나가 곧 국립 컨벤션 센터에서 개최될 예정입니다. Vietnam.vn"
+  },
+  {
+    "source": "Google News (EN)",
+    "title": "Spar goes from hero to zero - MyBroadband",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcHNGUkgzaWxxRjF2a3JlZmlmV0hfcFlncUpaWFlMeHZ2X1Bzd0w2ZzlYc0tGYVBmUHVkM3hoQl9NN0lWSzJGa1hGNDZLQkEyMU1kUG5vME81WXVvQmJfWGhKOFpuWTlPeWtQVGlkaVpaVmJrcjdXUEtfSTl2cHV1OWV6eUdvdw?oc=5",
+    "published": "2026-12-11T18:59:00.000Z",
+    "snippet": "Spar goes from hero to zero MyBroadband"
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "Joule Studio Is Reaching Your Hands — Here Is What Partners Need to Know",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/joule-studio-is-reaching-your-hands-here-is-what-partners-need-to-know/ba-p/14540392",
+    "published": "2026-12-11T17:55:42.000Z",
+    "snippet": "We are excited to share that Joule Studio is now generally available — and partners are a core part of this journey. This post gives you an up-to-date picture of the rollout, the resources at your disposal, and how to stay connected as we move forward together."
+  },
+  {
+    "source": "Google News (EN)",
+    "title": "Ignite SAP Xcelerate Programme 2027 Opens for Applications - NewzTodays",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRXFlMjB0NUNCQkFIM20tZVZZYUwzeDg5djJNdVNRbzgweEw2LThQZVFXenhHelBGb3FlVE5Lb3FvUjhrazc5N3NnTGtwSENqai1iR3Y2UncwZXMzSzVEOFZoSFpzV2tzM28tZ0pKVGdGSGphaUxBWXk2MlhmQV9IdUszWnBiQlJHU0E?oc=5",
+    "published": "2026-12-11T16:40:15.000Z",
+    "snippet": "Ignite SAP Xcelerate Programme 2027 Opens for Applications NewzTodays"
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "Admin Guide for SAP Document AI (Document Grounding) – SAP-managed provisioning for Joule",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/admin-guide-for-sap-document-ai-document-grounding-sap-managed-provisioning/ba-p/14539705",
+    "published": "2026-12-11T16:12:24.000Z",
+    "snippet": "Admin Guide for SAP Document AI (Document Grounding) – SAP-managed provisioning for JouleWith SAP-managed provisioning for Joule Work, we're happy to introduce SAP Document AI. I understand your question, well, wasn't this service already part of SAP Business Technology Platform (SAP BTP)? Yes, and it's now also available through SAP-managed provisioning. It's included by default when you provisio"
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "AI-Driven Datasphere Modeling: Why You Need a Three-Layer Validation Pipeline to Improve Deployment",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/ai-driven-datasphere-modeling-why-you-need-a-three-layer-validation/ba-p/14540320",
+    "published": "2026-12-11T16:08:08.000Z",
+    "snippet": "The ProblemWhen I first started building an AI-powered model deployment pipeline for SAP Datasphere earlier this year, the approach seemed obvious: reverse-engineer the CSN structure by fetching existing models via @sap/datasphere-cli, study the JSON patterns, and have the AI generate new CSN directly from natural language descriptions.Using Claude Code and Natural Language to Create SAP Dataspher"
+  },
+  {
+    "source": "Google News (EN)",
+    "title": "Ignite SAP Xcelerate Programme 2027: Apply Before Dec 20 - Academia Mag",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE40aXRVR2dQSXVsTmlXWmNZRndSWHBaU0EzYjYtdU1pVE10M0pFdG01OUwteUtzQ3dHenJ2d0tQVUc0T1NXMHl6RjNoUE5sc285ekxtRk1ROEJLRHFWQVI3cHNJZHNHSUpkeldyUnNXMlY5VUNkdWg2cEY5ZDg?oc=5",
+    "published": "2026-12-11T15:56:16.000Z",
+    "snippet": "Ignite SAP Xcelerate Programme 2027: Apply Before Dec 20 Academia Mag"
+  },
+  {
+    "source": "Google News (EN)",
+    "title": "SAP Builds AI Tools Into Every Phase of S/4HANA Migration, Feature Says - Wisevoter",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqMEEyME8zanZMUC1vRnNROGtQMFBoZjk3NzdfOHc3U0o5THo1NFhJR0NsakRWSEVKZUp1NjBnYVB4dHBrRS1JczRpaUxZYUZ0Y25LblNvNE1wdE01R0Ffdm1kbXF3Vl82TWRGeEVTMTdxc0VodkJR?oc=5",
+    "published": "2026-12-11T15:53:00.000Z",
+    "snippet": "SAP Builds AI Tools Into Every Phase of S/4HANA Migration, Feature Says Wisevoter"
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "Writeback with SAP Signavio and SAP Integration Suite: Architecture, Implementation and Limitations",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/writeback-with-sap-signavio-and-sap-integration-suite-architecture/ba-p/14540084",
+    "published": "2026-12-11T13:53:12.000Z",
+    "snippet": "Operational writeback connects process mining insights with actions in SAP and non-SAP systems. This article examines when this approach creates business value, where its limitations lie, and how to implement it using SAP Signavio Process Intelligence and SAP Integration Suite. A practical proof of concept covers Analysis Workflows, operational execution, duplicate prevention, and feedback integra"
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "Writeback with SAP Signavio: SAP Build Process Automation, SAP Integration Suite or a Combination?",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/writeback-with-sap-signavio-sap-build-process-automation-sap-integration/ba-p/14540222",
+    "published": "2026-12-11T13:47:27.000Z",
+    "snippet": "Writeback with SAP Signavio Process Intelligence can be implemented through human-in-the-loop workflows, automated system-to-system integration, or a combination of both. This article compares SAP Build Process Automation and SAP Integration Suite (Cloud Integration), explains their respective architectural roles, and provides guidance on selecting the appropriate approach. Three practical impleme"
+  },
+  {
+    "source": "Google News (EN)",
+    "title": "SAP vs The Specialists: Who Wins The CSO's Budget? - Sustainability Magazine",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc2NyVC0wYlI3Yk10bExETzROVFRURjBrb09OeE9NYlFoSWt1emJXbEFmZ0MzRDdRZWdJb1pVQmg5bE9VVTQ1UXlVS0c5b2xXM05jUEhqRmhZNHY2TzJZbVI5cTJ5SjlVdk4yMnRkM0ZOUTBXZlE2N3BPdUlucTdjS0dlYTdoZkh2ZnZHUXFn?oc=5",
+    "published": "2026-12-11T12:12:59.000Z",
+    "snippet": "SAP vs The Specialists: Who Wins The CSO's Budget? Sustainability Magazine"
+  },
+  {
+    "source": "Google News (EN)",
+    "title": "SAP’s Deadline Just Minted a $1.35 Billion AI Startup - Business Model Analyst",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWUNmcUFYTnozemdLOTR2eGZUelpqcjFZaEI3UUtUV0FHZXVsdjg2TVp1R29vVU9GNmFwOVh2bUtiSnFPMVV3ZzJORzExMFJnQzJONzB2d1laclJFdXVwQmpuMnQ1SF9mdGh3ZmRTZzUwUFB3dkRNcHVqTXdtRFRhU2gyYXRhbEZEUXRJ?oc=5",
+    "published": "2026-12-11T12:00:00.000Z",
+    "snippet": "SAP’s Deadline Just Minted a $1.35 Billion AI Startup Business Model Analyst"
+  },
+  {
+    "source": "Google News (EN)",
+    "title": "How SAP and Palantir Pair AI and Data to Speed Cloud ERP - AI Magazine",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX25XOHZQYlFtbTU5b2p1MnhGLUxRZkN5eFdsRDlOenBCLTdNcWhoM3FNbzlhQ0FpT0I2d1lKRFprbmdXbVlsWWlIS3htVFRLRlBUMzZsZEdjUXlDQXRiSllEdzVzVmZfMTgxUVF2b3U2M1UtTDdSRl9OR05GOW1La3Z5SHhkb0twSnZ6TWg3WGNpVTJIX2JjSXYxX0VuZWFVWEkwbm1iOGNZSEFCTllKYzNYd081UQ?oc=5",
+    "published": "2026-12-11T11:29:21.000Z",
+    "snippet": "How SAP and Palantir Pair AI and Data to Speed Cloud ERP AI Magazine"
+  },
+  {
+    "source": "SAP News Center",
+    "title": "SAP CX Wins TrustRadius Buyer’s Choice 2027: Unveiling the SAP Autonomous Enterprise",
+    "link": "https://news.sap.com/2026/12/sap-cx-wins-trustradius-buyers-choice-2027-unveiling-the-sap-autonomous-enterprise/",
+    "published": "2026-12-11T11:15:00.000Z",
+    "snippet": "The award is earned through authentic, verified customer feedback."
+  },
+  {
+    "source": "Google News (KR)",
+    "title": "298513_GettyImages-1307216100-technician-laying-CPU-in-the-motherboard-socket - SAP News Center",
+    "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxNME5XVmswOE1mYUJ6YURqZmZfRVZwQlkyWVkzSDNmSkgzVG5TNVRfVmhMSVE5b3gtWXl2ZzZ0U2c0U3pDRGdWRlBfNFlPS2hBUEVDOU84TXRoVE5jSmdhZklnWUY1VkppNWxaQ01HY2t5X3oyQ1FXQ19lZF8yU0M3ang2TmVPODJhdjdWSHlsUFN6UV9wbGZmeGxQN1pXRXUtcV9nV0tqQXNmMlJ1X3l0WTEwaTNFeEZDN1p0N1ZiUHUyeW5GLXNDUEVLaENNcEhBdk00SmVMeVFjdE9vT1RNRVNSX2xHY1A5WE9feE1vWEpiRTNVaWFXUXlSQWlQRG1kZ1VFdHZYR21SZ2ZsUDZTMGxRNW8wd0VaU0lyM0VPeVhOZXNTSlRUdU1KRW5uNC1jTU05SkVSNXBNN1hkb2J4NUwtR3JycVdRc04zWmh5Qm5taDE0ZWZuTVFoOGxUY2ZTZ095dXQ5Xy1uY0pMQkRsUV9SWUNHLXE4cjlSQkVMVFh2SEhkNzVmaVAxcnBVNEhUS1ZKb2c1bkxud28?oc=5",
+    "published": "2026-12-11T11:08:18.000Z",
+    "snippet": "298513_GettyImages-1307216100-technician-laying-CPU-in-the-motherboard-socket SAP News Center"
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "Persisting email meta-data into a document",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/persisting-email-meta-data-into-a-document/ba-p/14509108",
+    "published": "2026-12-11T09:50:01.000Z",
+    "snippet": "When a document arrives via email or as a file upload, there is often valuable context surrounding it that gets lost: who sent it, what the subject line said, how many pages it has. SAP Document AI Workflows lets you capture this information and store it directly in your document — without any manual effort. This post is the first in a series exploring practical workflow features that help you get"
+  },
+  {
+    "source": "Google News (EN)",
+    "title": "New Relic launches SAP observability cloud edition - IT Brief Asia",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV0RHQTlsOEpmN1A4SGtjeWdtUE12VWtYLWVPZW1GbGtRSXp4ZjAtY1BmWllEeVVYLVdmaDZvS3ZhQ1hXamVDYmdiTWlCOUF5UV9yUWdOelBYcVc3ZmFiRG5FLTZLTUQtT0Eya0t3Y3hrTFJqajE1M1hnd2xkSVJTM2tFdw?oc=5",
+    "published": "2026-12-11T09:15:00.000Z",
+    "snippet": "New Relic launches SAP observability cloud edition IT Brief Asia"
+  },
+  {
+    "source": "Google News 행사 (KR)",
+    "title": "꽝닌, 2차 공립학교 합병 시작 - Laodong.vn",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaDY0aTVUSTZVUUFfcHdDRU9YcjhRTnVSZWRNZnk1ZEIyMXBodDloZHRCNk93QVdGT2NueUJJMGl0UFdPeGpoQ1BleGNEa0NnNmdHaDNka29yVkd5d0ktZnVXUU1YRFl3cmJmMFNFQjh3Ykt4Uzh6aC1CNFlzTXNLd0JYX2gzZDk1WmRtaWNfSHBYZUtoUnA0?oc=5",
+    "published": "2026-12-11T08:33:41.000Z",
+    "snippet": "꽝닌, 2차 공립학교 합병 시작 Laodong.vn"
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "Stop Reacting, Start Preventing: How Transport Checks Protect Your Production System",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/stop-reacting-start-preventing-how-transport-checks-protect-your-production/ba-p/14535259",
+    "published": "2026-12-11T08:14:28.000Z",
+    "snippet": "Most risks to your production imports — from incorrect import sequences that overwrite newer object versions to missing dependencies that cause Return Code 8 errors — can be prevented if you spot them in time. In this post, we walk through all five Transport Checks: what each one validates, when it matters most, and how to run them in transaction /SDF/TRCHECK or SAP Cloud ALM."
+  },
+  {
+    "source": "Google News (KR)",
+    "title": "\"AI로 장난감 앱 말고 기업 핵심 ERP 짠다\"…거대 SaaS 밥그릇 흔드는 '헤라클레스' - AI포스트",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56NjVTLUZVbnZtc3oxWnF5MG5SMVFFNG5TME9wRWpCNkhpY2otXzZjS0JDRFZ6ZmxNelFhMHJtWnZIRzJzNDVjSjBjQWI3OF9xY01JaDZOaFgtZzJocE5LaUVpcmxGTlpwUElkRlR30gFyQVVfeXFMTnhrNlcxQjM2RDdCM1U4U1ZUMWVOZHl1VGNwSFZpSmNoaE1GUmkxaTlnQVZzd0ZibXktZFk2RENwUDFQZW01Z2FrUTRib3dZS0JDcjlOX1AtVW83VGM2by1SeEZmMWJVWHFGVjdidU01UlV3?oc=5",
+    "published": "2026-12-11T07:49:16.000Z",
+    "snippet": "\"AI로 장난감 앱 말고 기업 핵심 ERP 짠다\"…거대 SaaS 밥그릇 흔드는 '헤라클레스' AI포스트"
+  },
+  {
+    "source": "Google News (EN)",
+    "title": "HSCACE Technology strengthens Cambodia–Myanmar partnership to accelerate Enterprise Digital Transformation - Khmer Times",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOFZ6Zm9YeEpWbzh5aDY0RlpydVJaVlFXOEQ1SGlPQTV4R1hfeGFMbmpxbTQ0SWwwYUMyVEhjbjhJV1JYWFBTWldvVWFUeldDVFJPZFZfODY4czhvWTl1SWpDYXlPOTQ0N1MzOVVEOEdrMGVvTjRLMlk2aHFXdllQaDhnTTNJeEZrRzVUOTlmeXhmVzZZSkZldDNweGRpU2dJQjUtd3AzalFON2M4akFkY1N6YlhSbGkyVnY5S2FUNGVWM1hsRlhabGEwdHVPTTZ4dVBqNGIyWGRMaVJvUnhj?oc=5",
+    "published": "2026-12-11T07:11:49.000Z",
+    "snippet": "HSCACE Technology strengthens Cambodia–Myanmar partnership to accelerate Enterprise Digital Transformation Khmer Times"
+  },
+  {
+    "source": "Google News (EN)",
+    "title": "Cloud ERP Market to Reach US$289.48 Billion by 2035 as SAP Reports - openPR.com",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNUMtREtVVjhMRFdzal8wMWtiYV9wZ2xRZkNFejl2Z0xsMXZ5Xy01MTk2YzYwRDdIYkx2a0paV2ZsRWEwam5tbks2bUlpeG5JNFQ4YTZ6NjNYaEZTamhiN1FUazVHMzJoMUNsRnJxc1V2Z05oRHFZcDVfY2hiWUg3RXZ1czRqU1lPQnFsdkFSb28xdTlSWHVXdFJDdXF1NllJcjZsRg?oc=5",
+    "published": "2026-12-11T06:45:24.000Z",
+    "snippet": "Cloud ERP Market to Reach US$289.48 Billion by 2035 as SAP Reports openPR.com"
+  },
+  {
+    "source": "Google News (EN)",
+    "title": "SAP Logistics Execution (LE) Market Outlook to 2032: Robust - openPR.com",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWklDWHNaTmNhTjFYQWlCMTRtVUk3ZVBWeE5MRnMyUUhKbzBfU043dWVWbGJjOTB0SFBGeHBaaFJHY3VGRFlRc3V6YVZYdjhBMk9ZLW1kaGlGRk5NaGl3aVRSWmtab1dTeG5FMVVrTmZHMVEwYmVYVDJLUjJqNFBrRmV1OXBveDNuWXBuYUpMU29KYjdqcGFj?oc=5",
+    "published": "2026-12-11T06:05:33.000Z",
+    "snippet": "SAP Logistics Execution (LE) Market Outlook to 2032: Robust openPR.com"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "BigPay Moves Stashes Withdrawals to Email as Disruption Enters Second Week - Fintech News Malaysia",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPckRGVUVJMTJzYkVxSkp1dzlEWUtnOExxcVBySGRxRmJzLVQ3Q0xKQzV0TXNqS2RWYnVXQWFTWHdudXRoTlpsME9QNDV0aWR6cTRxb3hnc1M5QmcyMnh4ZnpVTUxRV0hCbVBEM3FlbTNQbU9TZUh0NWdQay04NHdMeDR0YWpSYm5ock40MFdFQ280QQ?oc=5",
+    "published": "2026-12-11T03:52:33.000Z",
+    "snippet": "BigPay Moves Stashes Withdrawals to Email as Disruption Enters Second Week Fintech News Malaysia"
+  },
+  {
+    "source": "Google News (EN)",
+    "title": "The ERP Decision Point: Reducing Migration Risk and Unlocking AI Value in Manufacturing - The Manufacturer",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUkdlZzdCeGl1YmdjTUpxNWk3dUdBOTladmt1ZXVzeWpsZm94S2hTbjhiS21qVng1QnVrUS1FYWxIQmRzRkxZUm1SWGt6UVpYSk9NckVrSVlPZWVURDJ5OFRLcHRDb2lIUkp3XzJvOWJmUUFQZnpPMmFITy1JRnJhdEppdkY3WE13S3FENERNTWNXbTFZSUlNTXNGY0Vlc2U1aWZIamhhUmhjT2dFVXVoSVRRQTR6Vzc3X1NrZ05NMXI3NmdmLXdN?oc=5",
+    "published": "2026-12-11T03:38:11.000Z",
+    "snippet": "The ERP Decision Point: Reducing Migration Risk and Unlocking AI Value in Manufacturing The Manufacturer"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "Huawei Cloud Launches AI Agent Platforms in APAC - Fintech Singapore",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ3BLUThIYWZBbW5OVHdydVJSdFpUdGxSUUlDamJBZnVuUHFBd2Y1SVR1S0VnMmlVWlFhZUdNNnNkTVFBZjdhdVo4dzU0OVEwLTZEeVVaT2VLcGJzWWRGdnhfbno1UjZVenNVaV9JVVdxWVdyRVYwTGZ0eW1kLW5lcU04Tmk4c2dz?oc=5",
+    "published": "2026-12-11T02:27:31.000Z",
+    "snippet": "Huawei Cloud Launches AI Agent Platforms in APAC Fintech Singapore"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "TNG eWallet to Charge Merchants 0.5% on QR Payments From 1 January - Fintech News Malaysia",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcWRLNVFOZ1d6aEh4YTJ1SkxCUDFBcWdXN2ZSRlpkNGJWWUZwMC0zWjhzdVg5d2xJSHdZZkZMWVZpYWdvMHJBQmF1TGZCQzQ1a1F5NC1KaUZMcDhSR2s5Q3JFd3h5VTBweUxERHdCcHFpbGNqQnBQTGlIYlNJUURpQ3dTRHlWeFRueFNUNFh1MVlpZUFBU3FQLVlRRQ?oc=5",
+    "published": "2026-12-11T01:17:28.000Z",
+    "snippet": "TNG eWallet to Charge Merchants 0.5% on QR Payments From 1 January Fintech News Malaysia"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "When Code is Cheap, Data Becomes the Difference - SupplyChainBrain",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbU8wMU03TEZvZFN3NkdhYTZzVEhRTG1fZE9WbFN1MHZjcGhJQ1NxOUlOSUZjYU1aRzBuZHVXMGxpZGFwMGFJTmUxYkMyUVhVdjluZTd3TElRVnQ5dkZJQkJGc2NhQlpCdlVyX3Nqd3RMay16a0tjR3B5Q1dWZ052MV90NV9uYzZtc3huY0lwOF9jTTdsNWtacHNZbGpFazlMNjFrLTdWWU1XbnZqeV9Wa2t3YUI?oc=5",
+    "published": "2026-12-11T00:50:17.000Z",
+    "snippet": "When Code is Cheap, Data Becomes the Difference SupplyChainBrain"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "Foodservice Delivery Under Pressure - SupplyChainBrain",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0ZGZWlHUGFYMHExUEtrNzJmdDY5b1pHM2ZWNmd4MHBnNk1vbEZkb1UyN1JTaXNtY2RBOWNOaDdxNUFhUTdLWWlQbmllbV9fSUo0MkoyblFoZk1rM0MwQ2dwV0R5QmJsTk5TSjczeFQ5SGhJS24yUU10Zm9ZeC1GUGJsek13ZXVWX3k0dHF2eG1TaThnbnFVMlVHMXowOERlajZGVjhkWQ?oc=5",
+    "published": "2026-12-11T00:26:18.000Z",
+    "snippet": "Foodservice Delivery Under Pressure SupplyChainBrain"
+  },
+  {
+    "source": "Google News (EN)",
+    "title": "AI and connectivity reshape ERP platforms, ISG finds - Portal ERP",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeDFEUVUzTkw4VDNCUkRKVW9ZZ0lHZlg2Sk1ZY3QyR2JRVkRBQWFvLXQyREJhclEzNVMwMHJjTzlxY3dmdEFvVXVPd0Zsd2pnZkZ1Qmt2eTJCV0hRSVYwY2VUV19jVWdrd0d4MWtlUUVNVlJSdVU5VER4SktncGlfU21XMTQ?oc=5",
+    "published": "2026-12-10T22:12:28.000Z",
+    "snippet": "AI and connectivity reshape ERP platforms, ISG finds Portal ERP"
+  },
+  {
+    "source": "Google News (EN)",
+    "title": "SAP Technology Leaders Planned 2026 Around Growth and AI, but Pivoted to Protecting the Business, SAPinsider Research Finds - ERP Today",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSXgxbkI5cGRZWWF1aW1Ick9aeHBLX3lXYUJNR3p6MFdTSWRTVmNSb0FxcVNvaFE0ZXBSTVNCNUg1dFIxNV8tY2RINkZKMnRnYmc2aXRYWUh2LUk2a0Rkb2NDMWF5elZmZjI2dE93SjFES1g3TlAzaF9HQUs4d0pJVkJMc0cwd3dXV3dfeTlSVzN6SnRkVXZoV01vb1lFNWdFTHRJNXlfUEZySGFiNGJqeXpEOVpaNjYwODhkSUk1OXZ5V2hyZEVOUmdaSUJfdXFvZGxKbzNiUQ?oc=5",
+    "published": "2026-12-10T22:05:03.000Z",
+    "snippet": "SAP Technology Leaders Planned 2026 Around Growth and AI, but Pivoted to Protecting the Business, SAPinsider Research Finds ERP Today"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "Can SAP Engagement Cloud and Service Cloud Connect the Whole Journey? - CX Today",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNWRZd3FpcGxUdm4xRkFZVkc1ZVZLYXJRV1VWMjRlSkVKMWlybGJBc0NLOTZhejB0Ml9la25JdkEzU0haNXNlUnN2empYQ3JrMWlpbU5Qa2VsNTM5TWhpaUZFZFcxLXE3VGdlUHV5SDlYVUZwa19oY2F0enJ1Y3owSjFobGM4bHQ1V00tNmZaYVF1UQ?oc=5",
+    "published": "2026-12-10T15:53:29.000Z",
+    "snippet": "Can SAP Engagement Cloud and Service Cloud Connect the Whole Journey? CX Today"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "The Resilience Premium: Why the Next Growth Model Must Be Intelligent by Design - SAP News Center",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObUZtekVCRmlTQV9kR2pKUVZ1VzkzTlZ5UmJUTzlfNlVIbjRadTFjRU5Ea3RNTUdmcG0yRHBqWUptaWtnTW84RGxWd1RFVnBHN2pKT2ZYTThac0JxMDZ4YW1Ma0daamY2T2wwamYwdGZrVGRXazRRam9uNC1tQ241S0pEcTYyajBRUkdTdGJJRlQwTW5lS0NHamJDX0lnMzVRNlZHZXE4YnMtMFFudTROalhWemZ3QQ?oc=5",
+    "published": "2026-12-10T15:14:19.000Z",
+    "snippet": "The Resilience Premium: Why the Next Growth Model Must Be Intelligent by Design SAP News Center"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "Boost Bank Loan Book Reaches RM800 Million, Group Financing Tops RM7 Billion - Fintech News Malaysia",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU2I0VDRVQ212Ni1COXJySWJmV2xfbkxyWjVhMFhUQkRza1N6ZU5MZHA1eUJYYW9xZnVJcHhuVy01OE1lM2o1cVhrZnhTclltOHZTemtBRGNqTVllcHpPWWRYdnlDaEQwYzJsQXQ2SUZlc0E3ckF6UmhadVJXWGdqaUk4WHhOb2M?oc=5",
+    "published": "2026-12-10T09:14:52.000Z",
+    "snippet": "Boost Bank Loan Book Reaches RM800 Million, Group Financing Tops RM7 Billion Fintech News Malaysia"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "Instarem Users Begin Receiving PayNow Refunds Amid Ongoing Outage - Fintech Singapore",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKTllPdlVlemVBZTN3eEVHTEtWS3hHUWpPZVRRT2hzd0dlc1I0VFZGRE16a25VMGU0c3ExNG9jcWwyYkRpdXNYbWF0OXFyVkZxd3RBcEJqbF80MFg3VVhZclJNbms2ZWJkQ2NiamhuZ3k?oc=5",
+    "published": "2026-12-10T08:41:32.000Z",
+    "snippet": "Instarem Users Begin Receiving PayNow Refunds Amid Ongoing Outage Fintech Singapore"
+  },
+  {
+    "source": "Google News 행사 (KR)",
+    "title": "탄호아, 곧 전자상거래 플랫폼 운영 시작 - Laodong.vn",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeERta09TUWxreXlRRjgtZ183dTM4WFNlSlQ3ekxzMkdIaGVUY25WNWRCS3BXU0Y4TTNZb1pnNzhOTVc4OW1aOWZIVjV0a2RaRkw4czdNLVpXNDlBdTdYUHdzeDBDZjBzTDUyZlUzRVAxTDE0aXF2VjY5TmpyV29Qbl9xUXhZNGZnN0xRYS1Zd0xId3hvMVhVWXZuOEdHT2Y1VEN4OWNKYjNGZ1BJ?oc=5",
+    "published": "2026-12-10T05:31:48.000Z",
+    "snippet": "탄호아, 곧 전자상거래 플랫폼 운영 시작 Laodong.vn"
+  },
+  {
+    "source": "Google News 행사 (KR)",
+    "title": "하이퐁에서 두 번째 취업 박람회가 개최될 예정이며, 이를 통해 구직자들에게 더 많은 일자리 기회를 제공할 것입니다. - Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaldTU0FpVXZLVVlaLUd1WEtwaTdDV3hoZ0JvSGw2aDdSNXZJelJfWE8wcTRWR1ZGWmpRY3hsaG1hemZSWG1NWi1nS28wQWdwaGdYN1V5LWp6MkowaEpvZUwwbmU4Rjh0X1lDVVFzRFFTdU52eGVDQXZKOVF6eU5oWndVY0E3RkhZTDY5T09XOGhjQU5JWkVRS2ctb2Jzb0p5RUV2eVNpZGxDOEJHdzlJaWJiT0VOdw?oc=5",
+    "published": "2026-12-09T19:05:38.000Z",
+    "snippet": "하이퐁에서 두 번째 취업 박람회가 개최될 예정이며, 이를 통해 구직자들에게 더 많은 일자리 기회를 제공할 것입니다. Vietnam.vn"
+  },
+  {
+    "source": "Google News 행사 (KR)",
+    "title": "하이퐁, 제2회 취업 박람회 개최 예정, 노동자에게 더 많은 취업 기회 제공 - Laodong.vn",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMU44WWswczd3OVdEdlNDRzJ2dldSMExmZTRueURmM1lrZkQxa0ZQN3RYN1pGal91Qkl1MklwRFc1Q09MYUNTNDlaUmhTVnhDdm1VOXcwNnZMMFRsR1V5TTR2MlFnNy1hNVlERGlnZkZ6azh0ZHRuXzFpZVdpZDk1TlN2QXhUcURuWkFFSFBuNUdYeXQ0LWNteVpDby1XTmhCOWJSYUN3Y2FLQjlVNU03UnlHc3RZY2FkRXYyVHpZRTBPMkM5dVdGTEhONmZCUQ?oc=5",
+    "published": "2026-12-09T00:03:04.000Z",
+    "snippet": "하이퐁, 제2회 취업 박람회 개최 예정, 노동자에게 더 많은 취업 기회 제공 Laodong.vn"
+  },
+  {
+    "source": "Google News 행사 (KR)",
+    "title": "350명의 대표단과 의료 전문가들이 참석할 것으로 예상되는 제2026 동나이 보건 부문 과학기술 컨퍼런스가 곧 개최될 예정입니다. - Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVEM4cTJHUnBtWGZIcUpGYUVJcTdoaG1fNnVmcmVBcUp0MWduZkY3LXpHZENmaEpVcHMtVThWZ2Y2eDdHQlM4ZkI1cDNJTElIWVdXRUlxOXgzMHpSSEhENktVX2lYcHZDZnhCWGoxRFZiVzFFdS1STGs4eC0wVmxhLXQxRkVhWUNHSm5VeUExUXUzUkhyd0c0R213TTIxaEFOdXdaYW5RZGRlTDdhUnp4aEZ1cjhFbTNHelRjNzdHaE51WE84ZUY1ak9fRERKZnJBUzVpbmVGMmUwbDV1TWJV?oc=5",
+    "published": "2026-12-08T09:18:24.000Z",
+    "snippet": "350명의 대표단과 의료 전문가들이 참석할 것으로 예상되는 제2026 동나이 보건 부문 과학기술 컨퍼런스가 곧 개최될 예정입니다. Vietnam.vn"
+  }
+]
