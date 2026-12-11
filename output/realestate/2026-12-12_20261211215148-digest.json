@@ -1,0 +1,331 @@
+{
+  "overview": "서울 아파트값이 2주 연속 하락했습니다. 송파구가 -0.58%로 205주 만에 가장 크게 떨어졌고 분당·과천도 내림세로 돌아섰습니다. 반대로 서울 전셋값은 역대 최고치를 넘어섰고, 입주 물량이 절반 가까이 줄면서 '매매 약세·전세 강세'의 엇갈린 흐름이 뚜렷합니다. 대출 규제 속에 소형 아파트 거래 비중이 늘고 중산층이 살 수 있는 서울 아파트가 6%에 그친다는 분석도 나와, 무주택자의 부담은 커지고 있습니다. 동탄에서는 본공사를 앞둔 동탄트램의 사업 계획과 운영 적자 가능성을 다시 점검해야 한다는 시의회 지적이 나왔습니다.",
+  "categories": [
+    {
+      "name": "시장·시세",
+      "items": [
+        {
+          "index": 22,
+          "title_ko": "서울 아파트값 2주째 하락…송파 -0.58%, 전세는 0.10%로 상승폭 확대",
+          "summary": "서울 아파트 매매가격이 2주 연속 하락했습니다. 송파구는 -0.58%로 205주 만에 가장 큰 낙폭을 기록했고, 분당·과천 등 수도권 상급지도 내림세로 돌아섰습니다. 반면 서울 전셋값은 주간 0.10% 올라 상승폭이 더 커졌습니다.",
+          "why": "강남권·상급지부터 가격 조정이 나타나고 있어 매수 시점을 판단하는 데 중요한 신호입니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "[수도권 집값 뉴스센터 리포트] 서울 아파트값 2주째 하락…송파 -0.58%, 전세는 0.10%로 더 올라 - https://www.newscenterkorea.com/",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wdFlPcFR6YXJFWURaMTFJRmpBaUw4LWt0UjRQZ2VtSTQwZTBZS2JlY0lyNFdIZkRSMGs0ZkNRem5TeWU5cWFrUF91TUtjdjhCQjA2OUYtUkY0UEZBNUJ6NEh6R19CMTFNeThPMy1ZVDh2QQ?oc=5",
+            "published": "2026-12-11T09:02:25.000Z",
+            "snippet": "[수도권 집값 뉴스센터 리포트] 서울 아파트값 2주째 하락…송파 -0.58%, 전세는 0.10%로 더 올라 https://www.newscenterkorea.com/"
+          }
+        },
+        {
+          "index": 7,
+          "title_ko": "서울 전셋값 역대 최고, 입주 물량은 '반토막'…전세 불안 이어질 듯",
+          "summary": "서울 아파트 전셋값이 과거 전세대란 때의 고점을 넘어 역대 최고 수준에 올랐습니다. 성북·노원구 등 동북권이 상승을 이끌고 있습니다. 내년 입주 물량이 크게 줄어들 것으로 보여 전세 불안은 당분간 계속될 것으로 전망됩니다.",
+          "why": "전세 재계약이나 이사를 앞둔 세입자라면 보증금 상승에 미리 대비해야 합니다.",
+          "article": {
+            "source": "Google News 부동산 시장",
+            "title": "\"서울 전셋값 역대 최고·입주 물량은 '반토막'…전세 긴장 이어질 듯\" - 뉴시스",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tcGJBazM0Ymo4em5kckJpeFJPRUVkQlAyamZJV1oxLWJjV2Z4MTF4YkVJVzYxT0ZmaS1HbkZwZUlpMG92M2lNOEZUUVlkbklvN3BMU3BGUGU5a0x3d0tlVdIBeEFVX3lxTE9QZWNFdkJCSjhzOHF0SUxMM3lGVmF5Mmk0a2F3NGk1Y3NTRDZ2eHE0dU1zT0tFa19mczJGREw3YUpZZjRNVnhxeWhLTFRJdzNUR3RmeXZIcVE0ZUtKV3k2N2Q1NzB1LVQwVENscnota3BQNnB6Nnh1NQ?oc=5",
+            "published": "2026-12-11T15:10:00.000Z",
+            "snippet": "\"서울 전셋값 역대 최고·입주 물량은 '반토막'…전세 긴장 이어질 듯\" 뉴시스"
+          }
+        },
+        {
+          "index": 31,
+          "title_ko": "집값은 꺾였는데 전셋값은 10% 상승…선택지 좁아지는 무주택자",
+          "summary": "매매가격은 꺾였지만 전셋값은 약 10% 올라 무주택자의 주거 부담이 커지고 있습니다. 매수는 대출 규제로 어렵고 전세는 비싸져 선택지가 줄어드는 상황입니다.",
+          "why": "매수와 전세 사이에서 고민하는 무주택자가 주거 전략을 다시 세워야 할 근거가 됩니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "집값은 꺾였는데 전셋값은 10% 상승…갈 곳 좁아지는 무주택자 - 데일리팝",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1leGlLREk2M0Z3R2pBemtpeTdRQTlXUkxMcjljZ0VqVVdRb2Z2MnZ2Q2JQZUFXLTVSNlYtVy1iMWRUeHo3V0ktSkl1eElyTUUzc2lCeGhqbHBDd09mM25XVXMwb3BLakRz?oc=5",
+            "published": "2026-12-11T07:20:00.000Z",
+            "snippet": "집값은 꺾였는데 전셋값은 10% 상승…갈 곳 좁아지는 무주택자 데일리팝"
+          }
+        },
+        {
+          "index": 30,
+          "title_ko": "'집값 하락·전세 상승' 엇갈린 시장…입주전망지수 7개월 만에 최저",
+          "summary": "매매가는 내리고 전셋값은 오르는 엇갈린 흐름 속에 아파트 입주전망지수가 7개월 만에 가장 낮은 수준으로 떨어졌습니다. 기존 집이 팔리지 않거나 잔금 대출이 어려워 입주에 차질을 빚는 사례가 늘 것이라는 우려가 반영된 결과입니다.",
+          "why": "입주를 앞둔 수분양자는 잔금 마련과 기존 주택 처분 계획을 미리 점검해야 합니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "'집값 하락·전세 상승' 엇갈린 시장…입주전망 7개월 만에 최저 - 뉴스투데이",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxbzdRV2hHczJwWmNvcG1yWEVsRFoydnQyQUdEblZldDZ4VF9BcUJEVGpqWTRBdTVlZ3J6NGw5SkpKODJGUU1PZXAxNDI5WUhKNk5YbnRyTjRXYkJZdUE?oc=5",
+            "published": "2026-12-11T07:23:00.000Z",
+            "snippet": "'집값 하락·전세 상승' 엇갈린 시장…입주전망 7개월 만에 최저 뉴스투데이"
+          }
+        },
+        {
+          "index": 10,
+          "title_ko": "대출 규제·집값 상승에 서울 소형 아파트 거래 비중 늘어",
+          "summary": "대출 규제가 이어지고 집값 부담이 커지면서 서울 아파트 거래 가운데 소형 면적이 차지하는 비중이 늘었습니다. 자금 여력이 줄어든 수요자들이 작은 평형으로 눈을 돌린 결과로 풀이됩니다.",
+          "why": "소형 평형 수요가 늘면 해당 면적의 가격 방어력과 환금성이 높아질 수 있습니다.",
+          "article": {
+            "source": "Google News 부동산 시장",
+            "title": "대출 규제·집값 상승에 서울 소형 아파트 거래 비중 늘어 - 더구루",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pVDcwTHBRei1rb1RLN0ZBWjh0dmVfcFk1dVV0Vm13WWtYaHExckpoakJhTTdWbktiYUhfRGxGM3ZVUUdVTk5uMVBPT2c4LWhyOER1SGZtTTJqTnNxTWJ3YUdubw?oc=5",
+            "published": "2026-12-11T15:00:45.000Z",
+            "snippet": "대출 규제·집값 상승에 서울 소형 아파트 거래 비중 늘어 더구루"
+          }
+        },
+        {
+          "index": 8,
+          "title_ko": "보증금 없이 월세 1,100만원…서울 중구에선 '월세 5만원'도",
+          "summary": "서울 임대차 시장에서 보증금 없이 월세 1,100만원인 초고가 매물부터 중구의 월세 5만원짜리 저가 매물까지 가격 격차가 극심하게 나타났습니다. 전세의 월세화가 진행되면서 월세 시장이 양극화되고 있습니다.",
+          "why": "월세 전환이 빨라지는 흐름을 보여줘 세입자의 주거비 계획에 참고가 됩니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "보증금 없이 월세 1100만원…서울 중구선 '월세 5만원'도 - https://www.newfilenews.com/",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uRlM0cmRLX09tZmVXOUZvdVVFOEM4NWx0U3g4Qm9JSjM3dnhxYzlVbDlTS01kMGU5WDVaTkFYdVFqazVQY0QzUmJzODlrMy1Rb19IaWhiVENCcWRjUElUU1d0NjlYN3RfYzNvd0VR?oc=5",
+            "published": "2026-12-11T15:04:28.000Z",
+            "snippet": "보증금 없이 월세 1100만원…서울 중구선 '월세 5만원'도 https://www.newfilenews.com/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "전망·분석",
+      "items": [
+        {
+          "index": 2,
+          "title_ko": "내년 집값 '상저하중'이냐 '상저하고'냐…입주 감소·전세난이 변수 [2027 부동산 전망①]",
+          "summary": "2027년 집값이 상반기에 약세를 보인 뒤 하반기에 소폭 반등할지(상저하중), 크게 오를지(상저하고)를 두고 전망이 엇갈립니다. 입주 물량 감소와 전세난이 하반기 집값을 밀어 올릴 핵심 변수로 꼽힙니다.",
+          "why": "내년 매수 시기를 정할 때 상·하반기 흐름 전망을 참고할 수 있습니다.",
+          "article": {
+            "source": "Google News 대출·금리",
+            "title": "내년 집값 '상저하중'이냐 '상저하고'냐…입주 감소·전세난 변수[2027 부동산 전망①] - 뉴시스",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WRWVxaWxGVXhOdFdQcnhieWtReXBtV3NDQVhzNWJfb3RvRlBuSkxpQlhyX2pxNzk3Y1VoUno4OFpyMXFtSzBhaXNnYmFuUWdkTk0xTFdTT1UzTl9zUHNQMdIBeEFVX3lxTFBtcnNMTHdMdklTd3R6NlA2QlNDSWN1YkdqaWF3WjNGSkM2cFZoS0J0cVRsWkEwZHJLR1NkZENjc2NkVW5OS1JxMlliWjZTOVBBb29SY3JPZGNRNjNjNmhIb0lYajE3WURqTl9VRklsbk5hajVkRkYzMg?oc=5",
+            "published": "2026-12-11T21:00:00.000Z",
+            "snippet": "내년 집값 '상저하중'이냐 '상저하고'냐…입주 감소·전세난 변수[2027 부동산 전망①] 뉴시스"
+          }
+        },
+        {
+          "index": 19,
+          "title_ko": "2027년 주택시장, '착공 실적'이 성패 가를 변수",
+          "summary": "내년 주택시장의 방향은 공급 대책이 실제 착공으로 이어지는지에 달려 있다는 분석입니다. 인허가에 그치지 않고 착공 실적이 뒷받침돼야 중장기 공급 불안을 덜 수 있다는 지적입니다.",
+          "why": "착공 실적은 2~3년 뒤 입주 물량을 가늠하는 선행지표라 중장기 시세 판단에 중요합니다.",
+          "article": {
+            "source": "Google News 부동산 시장",
+            "title": "2027년 주택시장, ‘착공 실적’이 성패 가를 변수 - ER 이코노믹리뷰",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzUnVIZmZnMmRaZEh3ZzRuSE5OT0wyU2RUQ1FwSXFvcldFR2p3bWVURzcwQXE3ZHhzcExReDJMUkJIZmVpRFdwMTc5blo2WFItaWUzVjk1NURxQXBER0VucDdDX1J5MEN0eGNHNA?oc=5",
+            "published": "2026-12-11T10:45:00.000Z",
+            "snippet": "2027년 주택시장, ‘착공 실적’이 성패 가를 변수 ER 이코노믹리뷰"
+          }
+        },
+        {
+          "index": 26,
+          "title_ko": "중산층이 살 수 있는 서울 아파트는 6%뿐…대출 규제·공공 공급 엇박자 논란",
+          "summary": "서울 아파트 가운데 중산층이 감당할 수 있는 가격대는 6%에 그친다는 분석이 나왔습니다. 대출 규제와 공공 공급 정책이 서로 맞물리지 않는다는 지적과 함께 향후 집값 방향에 대한 논란이 이어지고 있습니다.",
+          "why": "서울 내 집 마련의 현실적인 문턱을 보여줘, 지역과 예산 전략을 다시 세우는 데 참고가 됩니다.",
+          "article": {
+            "source": "Google News 대출·금리",
+            "title": "중산층이 살 서울 아파트 6%뿐…대출 규제·공공 공급 엇박자 논란 속 집값 어디로 - 데일리경제",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hdEo0eDVISHhLYnY1c05HUDlERF8xU2ZMZm1vRVp2SG53VVUyUGFXMG54U3pKSFZiTzVMQS1fNUVsTVhRSHgwM0RIalVORmVwVWEyWWhNbGRJYU9sVFJhMzB3V3F0ZktwRTJvLQ?oc=5",
+            "published": "2026-12-11T07:55:02.000Z",
+            "snippet": "중산층이 살 서울 아파트 6%뿐…대출 규제·공공 공급 엇박자 논란 속 집값 어디로 데일리경제"
+          }
+        },
+        {
+          "index": 28,
+          "title_ko": "팔려는 집주인과 기다리는 현금부자…반포가 시장 변수",
+          "summary": "강남권에서 매도하려는 집주인과 가격 조정을 기다리는 현금 부자 사이의 눈치싸움이 이어지고 있습니다. 반포 지역 거래 흐름이 상급지 시세의 방향을 가를 변수로 꼽힙니다.",
+          "why": "상급지 가격 흐름은 수도권 전반의 시세 분위기에 영향을 줍니다.",
+          "article": {
+            "source": "Google News 분양·청약",
+            "title": "팔려는 집주인, 기다리는 현금부자…반포가 변수 - 엠에스투데이",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmY1JUN3g1N3FhMmpud2Qydlo4eW5qcDlZNXJHWXZLS3laQ0NBX3JkRjdyaEJlR210dGNzOFRiVXVfQU15V1k5V2dJaWxjdk1xZ2F1dWQyczhMb19sbzJOa0d1QnVDUWlBRmdHQdIBcEFVX3lxTFAzdTRROF9zcVdURFctRUU1UmRFNmh6QTY2ckZwVGtoSGxKbkw4MFBFTm9KRnB5eEg5aFJzcF95NzktZUNlMWhlUFZla1EtUlJmQkZWTzd0Wm96Q2duZFRjRGUzQ3p5TXpxWU5Ga2xoTXk?oc=5",
+            "published": "2026-12-11T07:40:01.000Z",
+            "snippet": "팔려는 집주인, 기다리는 현금부자…반포가 변수 엠에스투데이"
+          }
+        }
+      ]
+    },
+    {
+      "name": "분양·청약",
+      "items": [
+        {
+          "index": 0,
+          "title_ko": "\"연말 막바지 시장\"…경기 지역 12월 아파트 분양 물량 1만112세대",
+          "summary": "12월 경기 지역에 아파트 1만112세대가 분양될 예정입니다. 건설사들이 연말 막바지 물량을 집중적으로 쏟아내는 모습입니다.",
+          "why": "경기권 청약을 노리는 수요자는 연말 일정을 확인해 기회를 잡을 수 있습니다.",
+          "article": {
+            "source": "Google News 분양·청약",
+            "title": "\"연말 막바지 시장\"…경기지역 12월 아파트 분양물량 1만112세대 - 뉴스1",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QQVFTTnBObTBqeTBtTDFzeXk5QVlZTVJlRVNVNDJuRUd6LUlmRUFqd2RvdER6ZU5FNXozZVpvVkZnN25waWQtVUFxekF6RE8wQnl2c2p3?oc=5",
+            "published": "2026-12-11T21:05:06.000Z",
+            "snippet": "\"연말 막바지 시장\"…경기지역 12월 아파트 분양물량 1만112세대 뉴스1"
+          }
+        },
+        {
+          "index": 12,
+          "title_ko": "'시세 반값' 분양가상한제 적용 서초 단지 다음 주 분양",
+          "summary": "분양가상한제가 적용돼 주변 시세의 절반 수준으로 공급되는 서울 서초구 단지가 다음 주 분양에 들어갑니다. 시세 차익 기대가 커 높은 청약 경쟁률이 예상됩니다.",
+          "why": "분양가상한제 단지는 시세 대비 저렴한 내 집 마련 기회지만, 전매 제한과 실거주 의무 등 조건을 확인해야 합니다.",
+          "article": {
+            "source": "Google News 분양·청약",
+            "title": "'시세 반값' 분양가상한제 적용 '서초 롯데캐슬 아트팰리스' 다음 주 분양 - 더구루",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WZTFBV3JhM1B4dy03SmVVZ2hWRUM1NVg2SzdvcFA0NnBQNHBzT3pjSW10bEpsR3ZRaUU4SmJIeXY2elY3aHJxeWZiQWtJZzNWazVrUmk0Wk9oSmdSUnAyNHVySQ?oc=5",
+            "published": "2026-12-11T15:00:02.000Z",
+            "snippet": "'시세 반값' 분양가상한제 적용 '서초 롯데캐슬 아트팰리스' 다음 주 분양 더구루"
+          }
+        }
+      ]
+    },
+    {
+      "name": "지역 동향",
+      "items": [
+        {
+          "index": 23,
+          "title_ko": "부산 아파트 매매가 낙폭 확대…영도·사하 약세, 전세는 해운대·강서가 견인",
+          "summary": "부산 아파트 매매가격의 하락폭이 커졌으며, 특히 영도·사하구가 약세를 보였습니다. 전세가격은 해운대·강서구가 상승을 이끌었습니다.",
+          "why": "지방 광역시는 매매 약세와 전세 강세가 함께 나타나 지역별로 차별화된 판단이 필요합니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "부산 아파트 매매 낙폭 확대… 영도·사하 약세, 전세는 해운대·강서가 견인 - 브릿지경제",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GMndzbGotMlluNjVpNXZQOU1FS0ZQSHZ4OWI0bWxBN0l0Z0tqQjQ3NFlqQ2Y5eHRYY245eHJqWGpfOGpwYjdpaWRYak1YcjV4ZEZCLWVNSFNoQQ?oc=5",
+            "published": "2026-12-11T08:28:00.000Z",
+            "snippet": "부산 아파트 매매 낙폭 확대… 영도·사하 약세, 전세는 해운대·강서가 견인 브릿지경제"
+          }
+        },
+        {
+          "index": 15,
+          "title_ko": "12월 둘째 주 충청권 아파트 전셋값 오름폭 둔화",
+          "summary": "12월 둘째 주 충청권 아파트 전셋값은 상승세를 유지했지만 오름폭은 줄었습니다.",
+          "why": "충청권 세입자와 투자자는 전세 상승 속도가 둔화되는 흐름을 참고할 수 있습니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "12월 둘째주 충청 아파트 전셋값 오름폭 둔화 - 충청신문",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14UEZzTUFUUE5NSG9mOC1BSjRRY0VSUXhiVE5PcDZ2TW5ncEhXeU9UcHJMUjBvNU1ENFF3QzRxZWVYRTJ2RHpidDVRX0hjLUZSU2RQcGc1di13ZE9EYVhOcUNqaVIzNUQ0Y3fSAW5BVV95cUxQaUxVTGhqclVlSmtXVXlrSDJ4cmFKclBSQmJrQkhwMUVMSndld0RjZzFqMzJpRmxFdjAtbnBZX1p2UGVZbGh0RE5UM1AwdVc2NTRXZno2Snp3SV9Keno4VWwyTE45MTRxVnlvTWxsdw?oc=5",
+            "published": "2026-12-11T13:17:54.000Z",
+            "snippet": "12월 둘째주 충청 아파트 전셋값 오름폭 둔화 충청신문"
+          }
+        }
+      ]
+    },
+    {
+      "name": "해외 동향",
+      "items": [
+        {
+          "index": 18,
+          "title_ko": "\"집값 6,600만원 내릴게요\" 해도 집 보러 안 와…16년 만에 얼어붙은 미국 부동산",
+          "summary": "미국 주택시장은 공급이 크게 늘고 매도인이 가격을 낮춰도 매수 문의가 끊길 만큼 침체돼, 16년 만의 최저 수준으로 얼어붙었습니다. 고금리 부담이 수요를 짓누른 영향으로 분석됩니다.",
+          "why": "금리가 주택 수요에 미치는 영향을 보여주는 사례로, 국내 금리 흐름을 판단하는 데 참고가 됩니다.",
+          "article": {
+            "source": "Google News 대출·금리",
+            "title": "“집값 6600만 원 내릴게요” 해도 집 보러 안 온다…16년 만에 얼어붙은 美 부동산, 무슨 일 - 서울경제",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1dlFTeE1Ec1ZxdkFKblFIa2lLRld4VU1HV19yUHlYUExVdDRsX2NrVGNxdFlSY3pKUktISjRiU1J4WU5HTGZlUzA3S3hBMk1lQXfSAVNBVV95cUxQODVNRkk3TGpfU3F6VjVmYXJzOGZtZDdRNkswYTdWd1dKWkZPOXluekh0bDBwc1lTbjdUdzFFUHlmcVc4VGpETTBnLTFnZklaUENaWQ?oc=5",
+            "published": "2026-12-11T12:42:52.000Z",
+            "snippet": "“집값 6600만 원 내릴게요” 해도 집 보러 안 온다…16년 만에 얼어붙은 美 부동산, 무슨 일 서울경제"
+          }
+        }
+      ]
+    },
+    {
+      "name": "동탄 소식",
+      "items": [
+        {
+          "index": 1,
+          "title_ko": "서울에서 더 멀지만 집값 상승률은 3배 차이…동탄·북수원 희비",
+          "summary": "서울과의 거리만 보면 동탄이 북수원보다 불리하지만, 두 지역의 집값 상승률은 3배 가량 차이가 나며 희비가 엇갈렸습니다. 교통 호재와 생활 인프라 등이 차이를 만든 요인으로 거론됩니다.",
+          "why": "동탄 집값의 상대적 경쟁력과 수요 요인을 비교하는 데 참고가 됩니다.",
+          "article": {
+            "source": "Google News 동탄",
+            "title": "서울 더 멀지만 집값 상승률 3배 차…동탄·북수원 희비 - 굿모닝경제",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RUW5qb00yLUxKaEo4X0NwQzZ4XzFWLWdRc0ZSWXM5R1FJR0ZQazdkRUt3cWxEQlVCZ0xpZ04wQThuMUFCd3NhaGpQMndFLVZtTVdkTHBlOG9IdW41STBqNGRSWldITV9iYmxjZQ?oc=5",
+            "published": "2026-12-11T21:00:00.000Z",
+            "snippet": "서울 더 멀지만 집값 상승률 3배 차…동탄·북수원 희비 굿모닝경제"
+          }
+        },
+        {
+          "index": 39,
+          "title_ko": "철도망 호재 기대감…동탄 인근 병점복합타운 공공분양 최고 92대 1",
+          "summary": "동탄과 맞닿은 화성 병점복합타운의 공공분양 청약에서 최고 92대 1의 경쟁률이 나왔습니다. 철도망 확충 기대감이 높은 경쟁률로 이어진 것으로 보입니다.",
+          "why": "화성 남부권 청약 열기를 보여줘 동탄 주변 신규 분양 수요를 가늠할 수 있습니다.",
+          "article": {
+            "source": "Google News 동탄",
+            "title": "철도망 호재 기대감…병점복합타운 공공분양 최고 92대 1 - 뉴시스",
+            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xWHphcHVKZTdzOEk5WkR0a25jbnRoSzRPNEkzdV82ZUt1Tkl5VGNPQV9OS0NiZ0xUZWRQOUJXVFNZaFVONU5zdU5LeG9JN19Oczc3aDFkMjhNM0tudVFCSTJSamtLUWhtb2FqeDlwOUUwc0lwczZOLdIBeEFVX3lxTE4xWHphcHVKZTdzOEk5WkR0a25jbnRoSzRPNEkzdV82ZUt1Tkl5VGNPQV9OS0NiZ0xUZWRQOUJXVFNZaFVONU5zdU5LeG9JN19Oczc3aDFkMjhNM0tudVFCSTJSamtLUWhtb2FqeDlwOUUwc0lwczZOLQ?oc=5",
+            "published": "2026-12-11T01:47:02.000Z",
+            "snippet": "철도망 호재 기대감…병점복합타운 공공분양 최고 92대 1 뉴시스"
+          }
+        },
+        {
+          "index": 35,
+          "title_ko": "'동탄호수공원 대방 엘리움 레이크파크' 상가, 교육·외식·편의시설 갖춘 생활 상권 형성",
+          "summary": "동탄호수공원 인근 단지 상가에 교육·외식·편의시설이 들어서며 주민 생활 중심의 상권이 자리 잡고 있습니다.",
+          "why": "호수공원 주변 거주자에게는 생활 편의 개선과 상권 활성화 여부를 확인할 수 있는 정보입니다.",
+          "article": {
+            "source": "Google News 동탄",
+            "title": "‘동탄호수공원 대방 엘리움 레이크파크’ 상가, 교육·외식·편의시설 갖춘 생활밀착형 상권 형성 - 이코노미스트",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tUGdiUURGUU5tY25jN3NJdURycDhJeGpIMk9vWmtXb3M2Y0pWVk05YkRXbkVpYzNVZmFBYmhUdmZueWVFYThRZkFxNkpTWmZMdzFKRWU2NVNwamF3OGYzVnJB?oc=5",
+            "published": "2026-12-11T05:19:00.000Z",
+            "snippet": "‘동탄호수공원 대방 엘리움 레이크파크’ 상가, 교육·외식·편의시설 갖춘 생활밀착형 상권 형성 이코노미스트"
+          }
+        },
+        {
+          "index": 37,
+          "title_ko": "동탄역 대방 디엠시티 더센텀, 스터디카페 재오픈…상권 활성화 기대",
+          "summary": "동탄역 인근 대방 디엠시티 더센텀 상가에 스터디카페가 다시 문을 열면서 상권 활성화 기대가 나오고 있습니다.",
+          "why": "동탄역 주변 상업시설의 공실 해소와 상권 회복 흐름을 가늠할 수 있습니다.",
+          "article": {
+            "source": "Google News 동탄",
+            "title": "동탄역 대방 디엠시티 더센텀, 스터디카페 재오픈… 상권 활성화 기대 - 한경매거진",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54TFBaTVR2MEhrVTdNdEZTcXhmZFluaE5zY3pSaFF3UG9NZGJ2Y2FTR1Z2anNTcFlZdldkNTVTQ3BUdGEwaWVjT3BQcG01RE03X0R5Q0dwMzFIUG9TdWFZTTNMZlU4XzdKYzdBaw?oc=5",
+            "published": "2026-12-11T02:09:00.000Z",
+            "snippet": "동탄역 대방 디엠시티 더센텀, 스터디카페 재오픈… 상권 활성화 기대 한경매거진"
+          }
+        }
+      ]
+    },
+    {
+      "name": "동탄 트램",
+      "items": [
+        {
+          "index": 42,
+          "title_ko": "장철규 화성시의원 \"본공사를 앞둔 지금, 동탄트램을 점검해야 할 때\"",
+          "summary": "장철규 화성특례시의회 의원이 시정 질문에서, 17년 전에 세운 동탄트램 계획이 달라진 교통 환경에 맞는지 본공사 전에 다시 점검해야 한다고 촉구했습니다. 노선과 수요 등 사업 전반을 재검토해야 한다는 주문입니다.",
+          "why": "트램 노선 인근 주민과 투자자는 사업 계획이 바뀌거나 일정이 늦어질 가능성을 눈여겨볼 필요가 있습니다.",
+          "article": {
+            "source": "Google News 동탄 트램",
+            "title": "화성특례시의회, 장철규 의원 시정 질문 \"본공사를 앞둔 지금, 동탄트램을 점검해야 할 때\" - 화성인터넷신문",
+            "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBKQ1BUekc2THhOOGoxU3UzQ3c3TktVR2JpUGtzb3dFNWo2c0hja3AzZDFSYXFaZkk0TmNka2FQeWlUZw?oc=5",
+            "published": "2026-12-10T04:39:00.000Z",
+            "snippet": "화성특례시의회, 장철규 의원 시정 질문 \"본공사를 앞둔 지금, 동탄트램을 점검해야 할 때\" 화성인터넷신문"
+          }
+        },
+        {
+          "index": 41,
+          "title_ko": "동탄트램, 하루 7만명 타야 운영비 충당…적자 나면 시민 부담",
+          "summary": "동탄트램이 운영비를 감당하려면 하루 약 7만 명이 이용해야 한다는 분석이 나왔습니다. 수요가 이에 못 미쳐 적자가 나면 시 재정, 결국 시민 부담으로 이어질 수 있다는 우려가 제기됩니다.",
+          "why": "개통 이후의 운영 지속성과 재정 부담 문제는 동탄 거주자의 생활과 지역 가치에 영향을 줄 수 있습니다.",
+          "article": {
+            "source": "Google News 동탄 트램",
+            "title": "동탄트램, 하루 7만명 타야 운영비 충당…적자 나면 시민 부담 - 아시아투데이",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sUmh4cXJWWG5ablNGeWgzT3p3cXAyaHVDQWltWFRLV0JpWmI3YVNkQnQ5U1J5dm82MlZQUzk0a0dsSnNWcnl5T1FGM0FEYW94cmt2UUVwQkRpNEhQQ2hwUHlsdXRqeXNOanNGZlZR?oc=5",
+            "published": "2026-12-10T04:46:48.000Z",
+            "snippet": "동탄트램, 하루 7만명 타야 운영비 충당…적자 나면 시민 부담 아시아투데이"
+          }
+        }
+      ]
+    },
+    {
+      "name": "GTX-C",
+      "items": [
+        {
+          "index": 36,
+          "title_ko": "군포시의회, 금정역 보도교 정비 중복 투자 우려…GTX-C·통합역사 사업과 연계 주문",
+          "summary": "군포시의회 예산결산특별위원회가 금정역 보도교 정비 사업이 GTX-C 정차와 통합역사 사업과 겹쳐 중복 투자가 될 수 있다고 우려했습니다. 의회는 관련 사업들과 일정·설계를 조율할 것을 주문했습니다.",
+          "why": "GTX-C 금정역 정차 관련 역사 개발 계획이 아직 조율 중임을 보여줘, 노선 주변 수요자는 진행 상황을 지켜볼 필요가 있습니다.",
+          "article": {
+            "source": "Google News GTX-C",
+            "title": "군포시의회, 금정역 보도교 정비 중복 투자 우려...GTX-C·통합역사 사업 연계 주문 - 경인매일",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VV194VERwV2FOUjczVmxnNy1yNkp3UzJXMEk4UFV4bmV5X3hDeXFLSzhOMHp1eVJqdU50NVdSZ29mdjR0eGZLcmdzWG41U2lmZ3lKemw1WmpzRUlXS3MzcE5aMTZ2d2tC?oc=5",
+            "published": "2026-12-11T03:09:37.000Z",
+            "snippet": "군포시의회, 금정역 보도교 정비 중복 투자 우려...GTX-C·통합역사 사업 연계 주문 경인매일"
+          }
+        }
+      ]
+    }
+  ]
+}
