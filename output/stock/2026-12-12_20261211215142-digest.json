@@ -1,0 +1,194 @@
+{
+  "overview": "■ 전날 미국 증시\n11일(현지시간, 금요일) 뉴욕증시는 혼조로 마감했습니다. 다우지수는 0.32% 내렸고, S&P500은 소폭 올랐으며, 나스닥은 1.09% 반등했습니다. 전날 '엔스케일 쇼크'로 나스닥이 3% 넘게 빠지고 엔비디아가 5%대 급락했는데, 하루 만에 저가 매수세가 반도체·기술주로 들어왔습니다. 필라델피아 반도체지수가 약 4% 급등했고, 브로드컴은 월가 AI 반도체 최선호주로 꼽히며 9% 올랐습니다. 국제유가 급락도 투자심리를 받쳤지만, 굴스비·월러 등 연준 인사들이 인플레이션 악화를 우려하고 추가 금리 인상을 주장하면서 긴축 부담이 남았습니다. 한 주 전체로는 AI 투자 거품론과 연준 긴축 우려 속에 주간 하락으로 끝났습니다.\n\n■ 다음 주(월요일) 국내 증시 전망\n코스피는 금요일 개장 7분 만에 매도 사이드카가 발동된 끝에 5.36% 폭락해 5,064.32로 마감했습니다. 금요일 밤 필라델피아 반도체지수가 4% 급반등한 만큼, 월요일에는 삼성전자·SK하이닉스 등 반도체 대형주를 중심으로 기술적 반등이 나타날 가능성이 있습니다. 다만 다우 약세와 연준 매파 발언, 'AI 자금 조달' 우려가 남아 있어 반등 폭은 제한적일 수 있습니다. 시장은 1월까지 변동성이 이어질 것으로 보고 있습니다. 다음 주에는 오라클과 마이크론 실적 발표가 예정돼 있어 AI 인프라 투자 지속성과 메모리 업황 확인이 핵심 변수가 될 전망입니다. 외국인 매도 지속 여부와 원·달러 환율 흐름, 주말 사이 연준 인사 발언도 함께 살펴야 합니다.",
+  "categories": [
+    {
+      "name": "미국 증시 마감",
+      "items": [
+        {
+          "index": 19,
+          "title_ko": "기술주 매도 진정·유가 하락에 나스닥·S&P500 상승 마감",
+          "summary": "금요일 뉴욕증시에서 기술주 매도세가 잠시 멈추고 국제유가가 내리면서 나스닥과 S&P500이 올랐습니다. 나스닥은 1.09% 상승했고, 다우지수는 0.32% 하락해 3대 지수가 엇갈렸습니다.",
+          "why": "기술주 반등은 월요일 코스피 반도체·IT 대형주의 반등 시도에 긍정적 신호가 될 수 있습니다.",
+          "article": {
+            "source": "Google News Wall Street close (EN)",
+            "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - Reuters",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
+            "published": "2026-12-11T21:01:35.000Z",
+            "snippet": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil Reuters"
+          }
+        },
+        {
+          "index": 9,
+          "title_ko": "유가 급락 속 반도체주 반발 매수…필라델피아 반도체지수 4% 급등 마감",
+          "summary": "전날 급락했던 반도체주에 반발 매수가 몰리면서 필라델피아 반도체지수가 약 4% 급등했습니다. 국제유가가 큰 폭으로 떨어진 점도 인플레이션 부담을 덜며 위험자산 선호를 일부 되살렸습니다.",
+          "why": "반도체지수 급반등은 금요일 폭락한 삼성전자·SK하이닉스 등 국내 반도체주의 낙폭 만회 기대를 키우는 요인입니다.",
+          "article": {
+            "source": "Google News 뉴욕증시 마감 (KR)",
+            "title": "[뉴욕증시] 유가 급락 속 반도체株 반발 매수…필리 4% 급등 마감 - 연합인포맥스",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WVzFsc1Y4ZFN4YXluRTkxRTVpRlNOMy1sZmdZV0dNVmgtTkdYbGhic09YRG80R2V5SUJac1lBR0pnenpFOEJLeFZWdE8xT1JjM0J5SkVjdEQwRDBhdjVidGVXZ1YzNlF5ZGtiTDZGZl8?oc=5",
+            "published": "2026-12-11T21:26:36.000Z",
+            "snippet": "[뉴욕증시] 유가 급락 속 반도체株 반발 매수…필리 4% 급등 마감 연합인포맥스"
+          }
+        },
+        {
+          "index": 12,
+          "title_ko": "AI 불안·연준 긴축 우려 속 증시 혼조…기술주는 반등",
+          "summary": "AI 투자 거품 우려와 연준의 추가 긴축 가능성이 겹치며 뉴욕증시가 혼조세를 보였습니다. 기술주는 저가 매수로 반등했지만 경기 민감주와 우량주 중심의 다우지수는 약세였습니다.",
+          "why": "AI 불안 심리가 완전히 가시지 않아 국내 AI·반도체 관련주의 반등은 변동성을 동반할 가능성이 큽니다.",
+          "article": {
+            "source": "Google News 뉴욕증시 마감 (KR)",
+            "title": "[뉴욕증시 마감] AI 불안·연준 긴축 속 증시 혼조…기술주 반등 - 블록미디어",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Ddm5ITElfeU9JeG5SNDdSUzJfMnVZeVNDWk0xTnR3X3k4VEVfc2dPZDYtLTFCUmtWYW1nSjJRbXUzb1YybGJZcGdaMWp3SVFIckdVamlOSU8?oc=5",
+            "published": "2026-12-11T21:12:40.000Z",
+            "snippet": "[뉴욕증시 마감] AI 불안·연준 긴축 속 증시 혼조…기술주 반등 블록미디어"
+          }
+        },
+        {
+          "index": 18,
+          "title_ko": "월가, 주간 하락으로 한 주 마감",
+          "summary": "금요일 반등에도 뉴욕증시는 AI 관련주 급락의 충격을 만회하지 못하고 주간 기준 하락으로 마감했습니다. 엔비디아 급락과 AI 인프라 자금 조달 우려가 한 주 내내 시장을 짓눌렀습니다.",
+          "why": "미국 증시의 주간 약세 흐름은 다음 주 국내 증시에서도 외국인 위험 회피 심리가 이어질 수 있음을 시사합니다.",
+          "article": {
+            "source": "Google News Wall Street close (EN)",
+            "title": "Wall Street Closes Out Losing Week for Stocks - TipRanks",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYzNkQWtoSU9DXzNEQ1lqZDltTjczTEFkRTlkaTlhLWV4R25YM3F5ZDJodF8xalBCTy1yTWJWWXR5OE5zN3JLS2Z5Z2VleWtoRVlYTTA5SzRJenVjcldaU3ptdHJHX01pQXpVTktfNWRxWkVhUEZySm9sR3VTN1BNRg?oc=5",
+            "published": "2026-12-11T21:02:36.000Z",
+            "snippet": "Wall Street Closes Out Losing Week for Stocks TipRanks"
+          }
+        }
+      ]
+    },
+    {
+      "name": "매크로·금리·환율",
+      "items": [
+        {
+          "index": 33,
+          "title_ko": "연준 굴스비 \"인플레이션 악화 중\" 우려…월러는 추가 금리 인상 주장",
+          "summary": "굴스비 시카고 연은 총재는 서비스 물가와 AI 인프라 구축 관련 품목의 가격 상승을 근거로 인플레이션이 나빠지고 있다고 우려했습니다. 월러 연준 이사는 추가 금리 인상이 필요하다는 입장을 거듭 밝혔습니다.",
+          "why": "연준의 매파 기조가 강해지면 달러 강세와 원·달러 환율 상승 압력이 커져 외국인 수급과 성장주·바이오주에 부담이 될 수 있습니다.",
+          "article": {
+            "source": "CNBC Markets",
+            "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+            "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+            "published": "2026-12-11T19:52:02.000Z",
+            "snippet": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas."
+          }
+        }
+      ]
+    },
+    {
+      "name": "다음 주 국내 증시 전망",
+      "items": [
+        {
+          "index": 47,
+          "title_ko": "'검은 금요일' 코스피 5.36% 폭락…5,064.32 마감",
+          "summary": "11일 코스피는 개장 7분 만에 매도 사이드카가 발동되는 등 투매가 나오며 5.36% 폭락한 5,064.32에 마감했습니다. 미국발 AI 관련주 급락 충격이 반도체 대형주 중심으로 번졌습니다.",
+          "why": "낙폭이 컸던 만큼 미국 반도체지수 반등과 맞물려 월요일 기술적 반등 가능성이 있지만, 투자심리 회복에는 시간이 걸릴 수 있습니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "[마감시황] '검은 금요일' 코스피 5.36% 폭락…5064.32 마감 - 뉴스핌",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oMXlnN25RdjN6VGE5cHg5YmlseE00NEhjNnNvTFA2c1Q3Ql9QMkRFeHpuTHlubC03cVI5SS1Yd1hpNmFZSk1XaWcxdGZpUk1BWVJXRU5VbXMtd1cy?oc=5",
+            "published": "2026-12-11T07:01:00.000Z",
+            "snippet": "[마감시황] '검은 금요일' 코스피 5.36% 폭락…5064.32 마감 뉴스핌"
+          }
+        },
+        {
+          "index": 45,
+          "title_ko": "또 찾아온 '검은 금요일'…코스피 5,064로 급락, 앞으로 전망은?",
+          "summary": "코스피가 5% 넘게 급락해 5,064선까지 밀리면서 향후 방향에 관심이 쏠리고 있습니다. AI 투자 과열 우려와 연준 긴축 부담이 맞물려 단기 변동성이 크게 높아진 상황입니다.",
+          "why": "변동성이 큰 장세에서는 반도체·2차전지 등 고베타 업종의 등락 폭이 커질 가능성에 유의해야 합니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "또 찾아온 '검은 금요일' 🥲 코스피 5.36% 급락해 5,064 마감, 앞으로 전망은? 📉 - 뉴닉",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96bzFMQUJGekdydmR0REUzS2pjcTFjLTZTZm4yZ0xGZWxxR1M3TUxRY2ZMenNYblJtdWltcDhDcGlJTDB4MmN5cDJOY05oY2NnRVBJ?oc=5",
+            "published": "2026-12-11T08:24:52.000Z",
+            "snippet": "또 찾아온 '검은 금요일' 🥲 코스피 5.36% 급락해 5,064 마감, 앞으로 전망은? 📉 뉴닉"
+          }
+        },
+        {
+          "index": 46,
+          "title_ko": "[주간증시전망] 'AI 자금 조달' 우려에 주저앉은 코스피…다음 주 오라클·마이크론 실적 발표",
+          "summary": "AI 인프라 투자 자금 조달 우려로 코스피가 크게 밀린 가운데, 다음 주에는 오라클과 마이크론의 실적 발표가 예정돼 있습니다. 두 기업의 실적과 전망이 AI 투자 지속성과 메모리 업황을 가늠할 핵심 변수로 꼽힙니다.",
+          "why": "마이크론 실적과 가이던스는 SK하이닉스·삼성전자 등 국내 메모리주의 방향성에 직접적인 영향을 줄 전망입니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "[주간증시전망] ‘AI 자금 조달’ 우려에 주저앉은 코스피… 오라클·마이크론, 실적 발표 - Chosunbiz",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQREdPcXY2eDhXZEV3ZlRaRV8yWkkwUU1iZEQ3dmJKTzZrVjBZc2pDcVc1cWZzbmk5NkZnZlF1YlVZMnZYUnV4ZVJDSFlhdkQ1WjdiaTlqbTN5ZjZ3and4Vm45U3ZfRzlLdHc2ZEcyMkNIcW16dm5HTEFCc2lndE9ZNWNTTkJjRVdzS2ZiWWN6MVBydGxaa1VLQnk4NUPSAZwBQVVfeXFMUERHT3F2Nng4V2RFd2ZUWkVfMlpJMFFNYmREN3ZiSk82a1YwWXNqQ3FXNXFmc25pOTZGZ2ZRdWJVWTJ2WFJ1eGVSQ0hZYXZENVo3Ymk5am0zeWY2d2p3eFZuOVN2X0c5S3R3NmRHMjJDSHFtenZuR0xBQnNpZ3RPWTVjU05CY0VXc0tmYlljejFQcnRsWmtVS0J5ODVD?oc=5",
+            "published": "2026-12-11T07:25:00.000Z",
+            "snippet": "[주간증시전망] ‘AI 자금 조달’ 우려에 주저앉은 코스피… 오라클·마이크론, 실적 발표 Chosunbiz"
+          }
+        },
+        {
+          "index": 0,
+          "title_ko": "반도체 반등에 나스닥 1% 상승…\"1월까지 변동성 이어질 것\"",
+          "summary": "반도체주 반등에 힘입어 나스닥이 1% 넘게 올랐지만, 시장에서는 1월까지 변동성 장세가 이어질 것이라는 전망이 나왔습니다. AI 관련 불확실성과 금리 경로를 둘러싼 논란이 지속될 수 있다는 분석입니다.",
+          "why": "국내 증시도 미국 기술주 흐름에 따라 연말까지 반도체 중심의 큰 등락이 반복될 가능성이 있습니다.",
+          "article": {
+            "source": "Google News 반도체·대형주 (KR)",
+            "title": "반도체 반등에 나스닥 1%↑…\"1월까지 변동성 이어질 것\"[월스트리트in] - 이데일리",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMGM1M0ZmSU5RbktBUTR5bmhkZmFpdkF5QXQ5TkFEeHV4U0xPWjV6dVZLdzNFcm1NQWpGRy1LeWJPMkVJMnJhVEdCSFozWmx3aElEb2NmMzNrQmx3dkR0N1p0TTVfd0pIeGwxMF91QUZlUnBhel9sT1c0dWdKLUdVcg?oc=5",
+            "published": "2026-12-11T21:47:05.000Z",
+            "snippet": "반도체 반등에 나스닥 1%↑…\"1월까지 변동성 이어질 것\"[월스트리트in] 이데일리"
+          }
+        }
+      ]
+    },
+    {
+      "name": "반도체·주요 업종",
+      "items": [
+        {
+          "index": 31,
+          "title_ko": "브로드컴, 월가 AI 반도체 최선호주로 부각되며 주가 9% 상승",
+          "summary": "브로드컴이 월가에서 AI 반도체 최선호주로 꼽히면서 주가가 9% 뛰었습니다. 맞춤형 AI 칩(ASIC) 수요에 대한 기대가 엔비디아 중심의 불안 심리를 일부 상쇄했습니다.",
+          "why": "맞춤형 AI 칩 수요 기대는 HBM을 공급하는 SK하이닉스·삼성전자와 국내 반도체 후공정 업체에 긍정적인 재료가 될 수 있습니다.",
+          "article": {
+            "source": "Google News 반도체·대형주 (KR)",
+            "title": "[美특징주]브로드컴, 월가 AI 반도체 최선호주 부각에 주가 9%↑ - 이데일리",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdmdNWUtkR1RIckpySmRKVjRBLVo5YVhRR2pwV3c5VG9WRGhDZHRTMnhpTW04ZzhBaXdQSWlxNDJJZEh0SlN3UFJyQmJ4cVcxWWUwemg1UURiWkZHSGVuZVNueUhZNFFNRjR0aXF0NHVndmJUYVdMeDVrWWZUV3c2Mg?oc=5",
+            "published": "2026-12-11T19:58:32.000Z",
+            "snippet": "[美특징주]브로드컴, 월가 AI 반도체 최선호주 부각에 주가 9%↑ 이데일리"
+          }
+        },
+        {
+          "index": 36,
+          "title_ko": "마이크론, LPDDR6 메모리 인증 샘플 출하 소식에 주가 상승",
+          "summary": "마이크론이 차세대 저전력 메모리인 LPDDR6의 인증 샘플을 출하한다고 밝히면서 주가가 올랐습니다. 다음 주 실적 발표를 앞두고 메모리 경쟁력에 대한 기대가 반영됐습니다.",
+          "why": "차세대 모바일 메모리 경쟁이 본격화되는 신호로, 삼성전자·SK하이닉스의 기술 경쟁과 메모리 업황 기대에 영향을 줄 수 있습니다.",
+          "article": {
+            "source": "Google News chips·big tech (EN)",
+            "title": "Micron Technology Shares Rise After Notice to Dispatch Qualified Samples of LPDDR6 Memory - marketscreener.com",
+            "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaXozdTE1RTRSeDJ1czRsdTlLdHlYalkxT1BJN2FSeGFJYU83aUpDNC05ZlJOZjVIWGhZVXVPbnpZd2F2bVZYREVFd3A3c3ZKcFEySTZoMXJocWFBcUFwWGpsVGNaRzJJc1hBaG9pRVQ5b0dsR013S19BdGhzMUkwaUU2TVc2RDVtTDlGZEFjSnlKc2UzbDdPVktSVXlrVkRfVFNiYkc3NHg0NjhiSlBOUmNXNlR1c252NDdyRWROelFwUWxXZ2VNX1BHRDBtOTdIMW9uMEp4c05Cdw?oc=5",
+            "published": "2026-12-11T19:18:10.000Z",
+            "snippet": "Micron Technology Shares Rise After Notice to Dispatch Qualified Samples of LPDDR6 Memory marketscreener.com"
+          }
+        },
+        {
+          "index": 25,
+          "title_ko": "[분석] 엔비디아, 칩 판매 대신 임대 모델로 전환…노후 하드웨어 위험 떠안아",
+          "summary": "엔비디아가 일부 고객에게 칩을 직접 판매하는 대신 임대하는 방식을 검토하고 있다는 분석이 나왔습니다. 이 경우 하드웨어 노후화에 따른 가치 하락 위험을 엔비디아가 떠안게 돼 수익성 우려가 제기됩니다.",
+          "why": "엔비디아 사업 모델 변화와 AI 수요 지속성 논란은 HBM 공급사인 SK하이닉스·삼성전자 주가의 변동성을 키울 수 있습니다.",
+          "article": {
+            "source": "Google News chips·big tech (EN)",
+            "title": "Analysis-Nvidia trades chip sales for rentals, taking on risks of aging hardware - WTVB",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNWgtVG5Iek9oeDBhckQ5Rm5wWEZWLWJ5N2M5aG9pOUx6UldWcEcwODJncUpuWjdJZlN5YXVleDJyWm5RZy02dm9JX0V5Z1owbXVJaVhYNUctVlBxalNGRTk3QkRKdW1seEcyU3NwdUFsd1o3TnFKVW5POE1mLVJYb2htV05TYS1kQ0RaeTZIa1VTTDVjbVRDcnNOa1V1QkRscHZjc014VVV6X2NZd3JJ?oc=5",
+            "published": "2026-12-11T20:25:27.000Z",
+            "snippet": "Analysis-Nvidia trades chip sales for rentals, taking on risks of aging hardware WTVB"
+          }
+        },
+        {
+          "index": 26,
+          "title_ko": "테슬라-스페이스X 합병 논의, 일단 중단",
+          "summary": "테슬라와 스페이스X 간 합병 논의가 당분간 중단됐다는 보도가 나왔습니다. 합병 기대감에 올랐던 테슬라 주가는 상승분을 대부분 반납한 상태입니다.",
+          "why": "테슬라 주가 약세는 LG에너지솔루션 등 국내 2차전지 공급망과 전기차 부품주의 투자심리에 부담이 될 수 있습니다.",
+          "article": {
+            "source": "Google News chips·big tech (EN)",
+            "title": "Tesla-SpaceX Merger Talks Are Over—for Now - Autoweek",
+            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRFVBbnkzM3pNeGlON1pzVnNmWG9scUdhQnVuOTZHNUZZLXQwSloteV9iUE10N2hvZjhFdHJfbTFUWS1MZzZZbVdMQnl4UkxYTG5wUEtlUEV0ZHRsZU1ONEhtTFh1SkFXRGgzb3A5S092S0JCTDlWUGRzdlRSNk9MTm03QTdRV1R4UlE?oc=5",
+            "published": "2026-12-11T20:10:00.000Z",
+            "snippet": "Tesla-SpaceX Merger Talks Are Over—for Now Autoweek"
+          }
+        }
+      ]
+    }
+  ]
+}
