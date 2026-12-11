@@ -1087,5 +1087,28 @@
     "mailTo": "upsan77@gmail.com,zheng0107@daum.net",
     "mailSentAt": "2026-12-10T23:04:41.085Z",
     "finishedAt": "2026-12-10T23:04:41.086Z"
+  },
+  {
+    "id": "20261211215138",
+    "agent": "smallbiz",
+    "startedAt": "2026-12-11T21:51:38.013Z",
+    "date": "2026-12-12",
+    "source": "github",
+    "mode": "send",
+    "status": "success",
+    "log": "run-20261211215138.log",
+    "base": "2026-12-12_20261211215138",
+    "fetched": 390,
+    "selected": 60,
+    "usedHours": 24,
+    "feedErrors": [
+      "Google News 자영업자 대책 (KR): Status code 429"
+    ],
+    "picked": 7,
+    "html": "2026-12-12_20261211215138.html",
+    "mailId": "<f1a1a523-b902-141a-19d1-d1263e5e0682@gmail.com>, <f7e1bbfd-f47c-e92b-7a0c-482265405006@gmail.com>",
+    "mailTo": "upsan77@gmail.com,zheng0107@daum.net",
+    "mailSentAt": "2026-12-11T21:52:17.128Z",
+    "finishedAt": "2026-12-11T21:52:17.128Z"
   }
 ]

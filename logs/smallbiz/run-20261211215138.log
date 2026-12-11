@@ -1,0 +1,8 @@
+2026-12-11T21:51:38.022Z run 20261211215138 start (agent=smallbiz "소상공인 지원 브리핑", source=github, mode=send)
+2026-12-11T21:51:38.022Z collecting from 14 feeds...
+2026-12-11T21:51:44.660Z fetched 390, selected 60 (last 24h), feed errors: 1
+2026-12-11T21:51:44.660Z feed error: Google News 자영업자 대책 (KR): Status code 429
+2026-12-11T21:51:44.661Z summarizing with claude (opus)...
+2026-12-11T21:52:13.984Z html saved: /home/runner/work/sapinfoagent/sapinfoagent/output/smallbiz/2026-12-12_20261211215138.html
+2026-12-11T21:52:17.128Z mail sent: <f1a1a523-b902-141a-19d1-d1263e5e0682@gmail.com>, <f7e1bbfd-f47c-e92b-7a0c-482265405006@gmail.com> -> upsan77@gmail.com,zheng0107@daum.net
+2026-12-11T21:52:17.129Z done
