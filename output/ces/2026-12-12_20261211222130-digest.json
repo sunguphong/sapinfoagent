@@ -1,0 +1,181 @@
+{
+  "overview": "CES 2027(1월 6일 라스베이거스 개막)이 D-25로 다가오면서 국내외 언론의 사전 프리뷰가 쏟아지고 있습니다. 60주년을 맞는 이번 CES는 '시연'보다 '실사용 성과'를 묻는 행사가 될 것으로 보이며, 휴머노이드 로봇과 AI 인프라가 핵심 테마로 꼽힙니다. 삼성·LG는 휴머노이드와 AI 홈, 삼성·SK하이닉스는 차세대 AI 메모리에서 맞붙을 전망입니다. 국내 증시에서는 코스피 급락에도 CES 기대감에 로봇·AI주가 강세를 보였습니다. LG전자의 혁신상 3관왕, 스타트업 108곳이 참가하는 통합한국관 등 국내 기업 소식도 이어졌습니다.",
+  "categories": [
+    {
+      "name": "CES 주요 발표·일정",
+      "items": [
+        {
+          "index": 24,
+          "title_ko": "CES 2027, 1월 6일 라스베이거스서 개막… 시연 대신 실사용 성과 묻는다",
+          "summary": "CES 2027이 2027년 1월 6일 미국 라스베이거스에서 개막합니다. 올해로 60주년을 맞는 이번 행사는 콘셉트 시연보다 AI·로봇 기술이 실제 현장에서 어떤 성과를 냈는지를 보여주는 방향으로 무게가 옮겨갈 것으로 보입니다.",
+          "why": "참가하는 국내 기업도 화려한 데모보다 상용화 실적과 실제 적용 사례로 평가받게 될 가능성이 큽니다.",
+          "article": {
+            "source": "Google News CES 혁신상·전시 (KR)",
+            "title": "CES 2027, 6일 라스베이거스서 개막… 시연 대신 실사용 성과 묻는다 - K-EnterTech Hub",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1KSUJPcVlRbTFuTkpaSFEwVW5QTzQtSF9HOS1UelF1R253bzB0VWxyeERXOE1vaTY2dlhqMXpOVDdvcVdjMUZlRVV5WnB3TFREQzFMdUxXNA?oc=5",
+            "published": "2026-12-11T08:53:09.000Z",
+            "snippet": "CES 2027, 6일 라스베이거스서 개막… 시연 대신 실사용 성과 묻는다 K-EnterTech Hub"
+          }
+        },
+        {
+          "index": 5,
+          "title_ko": "Agility 로보틱스 CEO 페기 존슨, CES 2027 '리더스 인 테크놀로지 디너' 기조연설",
+          "summary": "휴머노이드 로봇 기업 Agility Robotics의 페기 존슨 CEO가 CES 2027 부대행사인 '리더스 인 테크놀로지 디너'에서 기조연설을 맡습니다. 물류 현장에 휴머노이드를 투입해 온 기업의 수장이 연단에 서는 만큼, 로봇 상용화가 이번 CES의 핵심 의제라는 점을 보여주는 인선입니다.",
+          "why": "휴머노이드 사업을 키우는 국내 기업들이 글로벌 상용화 흐름과 경쟁 구도를 가늠할 수 있는 자리입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Agility CEO Peggy Johnson To Keynote CES 2027 Leaders In Technology Dinner - CES | Twice",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObW5Ba0QxZnRqNVRnSzYwUXFqV04yU3F0WWFGREMwdy1fdHAtYmdBWDFQWGRscm5QUl9PQTlvZGJvRXBGUjFhN1RhWHF2dzR0MEdXS3BXUEFUaFd1Y1hSYko4TWhSZkNVMEVOQW9KYURnVFF1b1ZLTTJFUVZYS2xrMGZkSzZHYVp0ZVhISndLZEVxNVhXLTAxS2hfbEVwZVpPYU1Kd1FWM1NXVEMyQWc?oc=5",
+            "published": "2026-12-11T18:26:11.000Z",
+            "snippet": "Agility CEO Peggy Johnson To Keynote CES 2027 Leaders In Technology Dinner CES | Twice"
+          }
+        }
+      ]
+    },
+    {
+      "name": "국내 기업 동향",
+      "items": [
+        {
+          "index": 4,
+          "title_ko": "라스베이거스서 펼쳐지는 한·미·중 '로봇 삼국지'… 삼성·LG '휴머노이드' 대결 [미리보는 CES 2027①]",
+          "summary": "CES 2027에서는 한국·미국·중국 기업 간 로봇 경쟁이 최대 관전 포인트로 꼽힙니다. 삼성전자와 LG전자가 휴머노이드 로봇으로 정면 대결을 펼칠 전망이며, 삼성은 이번 행사에서 정밀한 손 기술을 앞세운 첫 휴머노이드를 공개할 것으로 알려졌습니다.",
+          "why": "국내 가전 양강의 휴머노이드 전략이 처음 맞붙는 무대로, 국내 로봇 부품·소재 생태계에도 파급이 예상됩니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "라스베이거스서 펼쳐지는 韓·美·中 '로봇 삼국지'…삼성·LG '휴머노이드' 결투 [미리보는 CES2027①] - 뉴시스",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MUmdlQURjNXR4Umt5M3dUZXAwYVNVRUVkVjNVVXhfdkozYlBpaFlVLTNaLUo1UXNrY0hSY3VjM09hWEhQNWswTlhHVFpyRVBNQjBaX29YSnhCRERRSDNwONIBeEFVX3lxTE50TmpBbktaQm1fUlI4RElMenpLX2xsS3NMOWU0WjRTek5panExTjZqUEJXdkdVU2N2MXZlMHRnanBCX096NFBiNXR0VF9ZOFpqS3EwQmxKZHR3RFgzV1Z4ZGNJc3ItbHMxTnk2dlFtRFFhLXAzMnJ4aA?oc=5",
+            "published": "2026-12-11T20:00:00.000Z",
+            "snippet": "라스베이거스서 펼쳐지는 韓·美·中 '로봇 삼국지'…삼성·LG '휴머노이드' 결투 [미리보는 CES2027①] 뉴시스"
+          }
+        },
+        {
+          "index": 2,
+          "title_ko": "\"AI 반도체 큰 장 선다\"… 삼성·SK, 차세대 메모리 기술 경쟁 한눈에 [미리보는 CES 2027②]",
+          "summary": "삼성전자와 SK하이닉스가 CES 2027에서 차세대 AI 메모리 기술을 공개하며 서버 시장 공략에 나설 예정입니다. AI 데이터센터 수요가 늘면서 고성능 메모리가 이번 전시의 주요 격전지로 떠올랐습니다.",
+          "why": "국내 반도체 양사의 AI 메모리 경쟁력과 기술 로드맵을 미리 확인할 수 있는 기회입니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "\"AI 반도체 큰 장 선다\"…삼성·SK, 차세대 메모리 기술 경쟁 한눈에 [미리보는 CES 2027②] - 뉴시스",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oN2lpVnZENENCLUJidmZmZmY2U0QyMzgzZ281dTVCUVdhc0VncFZnVjFfSFh1Z0ZBTjhOVnlEVV9YZm1tOGJoYVVPNm80VEdFT2x0UFhpQWdNQnFlaTE5aNIBeEFVX3lxTFBUV2VvT1NBTV9KczNvMXNlM054SnVyT3QzYXNOUElZREdqU29rZFRhalNWNjloZ0JqTkxZdk52aENuVUlhb001WV81emozR1M1dnFzX2dZeHd5cWRob2dNSEd0SFBjekVMNHdjUnBudXdBMEl1WlRSSA?oc=5",
+            "published": "2026-12-11T21:00:00.000Z",
+            "snippet": "\"AI 반도체 큰 장 선다\"…삼성·SK, 차세대 메모리 기술 경쟁 한눈에 [미리보는 CES 2027②] 뉴시스"
+          }
+        },
+        {
+          "index": 0,
+          "title_ko": "TV·가전이 집을 움직인다… 삼성·LG전자 'AI 홈' 정면승부 [미리보는 CES 2027③]",
+          "summary": "삼성전자와 LG전자가 CES 2027에서 TV와 가전을 중심으로 집 전체를 연결·제어하는 'AI 홈' 전략을 놓고 경쟁할 전망입니다. 개별 기기 성능보다 가전끼리의 연결과 AI 기반 자동화가 핵심 경쟁 축이 될 것으로 보입니다.",
+          "why": "국내 소비자가 앞으로 접하게 될 스마트홈 서비스와 가전 생태계의 방향을 미리 엿볼 수 있습니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "TV·가전이 집을 움직인다…삼성·LG전자 'AI 홈' 정면승부 [미리보는 CES 2027③] - 뉴시스",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1UDJtdDJrYnR6Z1pKNjkyMnlnNGljRHAyUUJMYVRDUzhFWW10Y2tOakc5YXI2cHpETzYzeFlHWGRZRmF1dTV4M1hhTVFNR3I1aXVnSE95UEVWRFpILWFkQ9IBeEFVX3lxTE1faG1zb1pyd2IwZ1BOSE9zMnplcF84RmZWRFUzcUJrRHBNRmJ5TF9ha3FhVXBRa1J5SE1tS2M1Q3VwSVdRVmpyckw4bThZN3hmb0I3Mnp0ck9JSFJLM2pBVVFJMzdsVUxBSEl4bmtmSFZnbVdGSUxnRQ?oc=5",
+            "published": "2026-12-11T22:00:00.000Z",
+            "snippet": "TV·가전이 집을 움직인다…삼성·LG전자 'AI 홈' 정면승부 [미리보는 CES 2027③] 뉴시스"
+          }
+        },
+        {
+          "index": 23,
+          "title_ko": "LG전자, 차량 통신·디스플레이 기술로 CES 혁신상 3개 수상",
+          "summary": "LG전자가 차량용 통신과 디스플레이 기술로 CES 2027 혁신상 3개를 받았습니다. 가전을 넘어 전장(자동차 전자장비) 분야에서도 기술력을 인정받은 결과입니다.",
+          "why": "LG전자가 전장 사업을 미래 성장축으로 키우고 있다는 점이 글로벌 무대에서 다시 확인됐습니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "LG전자, 차량 통신·디스플레이 기술로 CES 혁신상 3개 수상 - elec4",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Rel9VTjZYWkRVVG9BcThjRjlySFJQRm90Q3RDWGZxSnpUWHRZQko2dVhtaVBZNEJUTTktWHpYeDRwWGxjc2pMOTM0RXk1OG9TUWU1ZVVDM0dIcnpDTkRlVEM1eTBuX1N1RTFSeXB3?oc=5",
+            "published": "2026-12-11T09:01:13.000Z",
+            "snippet": "LG전자, 차량 통신·디스플레이 기술로 CES 혁신상 3개 수상 elec4"
+          }
+        }
+      ]
+    },
+    {
+      "name": "혁신상·스타트업",
+      "items": [
+        {
+          "index": 9,
+          "title_ko": "CES 2027 통합한국관 1월 6일 개막… 투자자가 먼저 만날 한국 스타트업 108곳",
+          "summary": "CES 2027 개막일인 1월 6일 통합한국관이 문을 열고, 국내 스타트업 108곳이 참가해 해외 투자자들과 만납니다. 스타트업 전용 전시관인 유레카파크 등에서 국내 혁신 기업들이 기술을 선보일 예정입니다.",
+          "why": "국내 스타트업이 해외 투자 유치와 글로벌 파트너십을 확보할 핵심 창구가 될 전망입니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "CES 2027 통합한국관 6일 개막… 투자자가 먼저 만날 한국 스타트업 108곳 - K-EnterTech Hub",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBuc3lpMkg0dmg3WXNJOW9YdHc0SkZhRVd5SVo2V1d2NlhXb3NTUDk2c2ZUUk1VcDNxaGU4ZVo4RDZQYjhXcTBENFZvTkJwb2QyTnFqaFdiaw?oc=5",
+            "published": "2026-12-11T16:39:43.000Z",
+            "snippet": "CES 2027 통합한국관 6일 개막… 투자자가 먼저 만날 한국 스타트업 108곳 K-EnterTech Hub"
+          }
+        },
+        {
+          "index": 10,
+          "title_ko": "디밀리언, 사용후 배터리 해체·셀 판정 로봇 'BATON'으로 CES 혁신상",
+          "summary": "국내 스타트업 디밀리언이 사용후 배터리를 해체하고 셀 상태를 판정하는 로봇 'BATON'으로 CES 혁신상을 받았습니다. 전기차 보급 확대로 늘어나는 폐배터리 재활용 공정을 자동화하는 기술입니다.",
+          "why": "배터리 순환경제 분야에서 국내 스타트업의 자동화 기술이 글로벌 경쟁력을 인정받았다는 의미가 있습니다.",
+          "article": {
+            "source": "Google News CES 혁신상·전시 (KR)",
+            "title": "디밀리언, 사용후 배터리 해체·셀 판정 로봇 'BATON'으로 CES 혁신상 - K-EnterTech Hub",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEYzZObGU5Vng2VElGaHB0RVhuWVJLRHR3TS16ZmlzdE4ybHQ5dlJZZDZhY3VGcmpvbnc4Q3pjcjd6anNjYmpyUVlERzM5Y1U2VXpEWGpsSnVsT1I3X3c?oc=5",
+            "published": "2026-12-11T16:39:42.000Z",
+            "snippet": "디밀리언, 사용후 배터리 해체·셀 판정 로봇 'BATON'으로 CES 혁신상 K-EnterTech Hub"
+          }
+        },
+        {
+          "index": 30,
+          "title_ko": "딥엑스, CES 2027서 독자 원천기술 기반 AI 반도체 글로벌 상용화 성과 공개",
+          "summary": "국내 AI 반도체 스타트업 딥엑스가 CES 2027에서 독자 원천기술로 개발한 AI 반도체의 글로벌 상용화 성과를 선보입니다. 기술 시연을 넘어 실제 고객사 적용 사례를 강조할 것으로 보입니다.",
+          "why": "온디바이스 AI 반도체 분야에서 국내 팹리스의 해외 시장 안착 가능성을 가늠할 수 있습니다.",
+          "article": {
+            "source": "Google News CES 혁신상·전시 (KR)",
+            "title": "딥엑스, CES 2027에서 국내 독자 원천기술로 개발한 AI 반도체의 글로벌 상용화 성과 알린다 - 디지털경제뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zcGQwQ0d1SmhyV1VmMXg1NEJzbXlVMEdKX0JFQk1aWndWQU5wanUzNFgtXzZMV2IxLXRabk5MNzB4Tlh5SzlxdHdSOFR5aWowUy1aZjBwZW93Q1pFSUo0djNfaWpfNmg3dkE?oc=5",
+            "published": "2026-12-11T08:10:22.000Z",
+            "snippet": "딥엑스, CES 2027에서 국내 독자 원천기술로 개발한 AI 반도체의 글로벌 상용화 성과 알린다 디지털경제뉴스"
+          }
+        }
+      ]
+    },
+    {
+      "name": "해외 주요 기업",
+      "items": [
+        {
+          "index": 46,
+          "title_ko": "아날로그 바늘에 마이크로 LED… 아우모비오, CES 2027서 콕핏 콘셉트 공개",
+          "summary": "자동차 부품 기업 아우모비오(AUMOVIO)가 CES 2027에서 아날로그 계기 바늘과 마이크로 LED 디스플레이를 결합한 차세대 콕핏 콘셉트를 공개합니다. 화면을 보지 않고도 손끝 촉감만으로 온도 등을 조절할 수 있는 물리 조작계를 살린 점이 특징입니다.",
+          "why": "대형 터치스크린 일변도였던 차량 실내 설계가 물리 버튼·촉각 인터페이스로 일부 되돌아가는 흐름을 보여주며, 국내 완성차·전장 업계에도 참고가 됩니다.",
+          "article": {
+            "source": "Google News CES 혁신상·전시 (KR)",
+            "title": "아날로그 바늘에 마이크로 LED…아우모비오, CES 2027서 콕핏 콘셉트 공개 - 베타뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OYzJlRXhVZkFhSEJNU0JNT1ZIMUlMck54Q0RQWm1VdW1fRXhsQ0JsQXhJUGpBMkVVMmtDX2FxR2hkN3htaUx6WDBsU3ZpN1BhTFdTb0NqTlBpVkhNWkZCaWVhbmg?oc=5",
+            "published": "2026-12-11T04:38:52.000Z",
+            "snippet": "아날로그 바늘에 마이크로 LED…아우모비오, CES 2027서 콕핏 콘셉트 공개 베타뉴스"
+          }
+        },
+        {
+          "index": 6,
+          "title_ko": "교세라, CES 2027서 휴머노이드 로봇 부품·AI 데이터센터 기술 전시",
+          "summary": "일본 교세라가 CES 2027에서 휴머노이드 로봇용 부품과 AI 데이터센터 관련 기술을 전시합니다. 완제품 로봇이 아닌 핵심 부품 공급사로서 로봇·AI 인프라 시장을 공략하겠다는 전략입니다.",
+          "why": "휴머노이드 부품 공급망 경쟁이 본격화되면서 국내 로봇 부품 기업들과의 경쟁도 치열해질 전망입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Kyocera to Exhibit Humanoid Robot Components and AI Data Center Technology at CES 2027 - Wisevoter",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYnJXWm9DVVNCN3lPRHZxUi1qNlh3OTIwajltZC1FMWdLcDMtMkNKNnRNdkI4Q3NPQlJqaHBlZVViRDBSWUxWa2YwUkZHNjQwNFdpSS1STFpseDRocFh6RFBRVE1QcFhSaHc4ZXp0OVFHSG9lb0pGbnVZZFctRjNMXw?oc=5",
+            "published": "2026-12-11T16:54:00.000Z",
+            "snippet": "Kyocera to Exhibit Humanoid Robot Components and AI Data Center Technology at CES 2027 Wisevoter"
+          }
+        },
+        {
+          "index": 22,
+          "title_ko": "티엔마, CES 2027서 대규모 시연… 중국 디스플레이 경쟁력 과시",
+          "summary": "중국 디스플레이 기업 티엔마(Tianma)가 CES 2027에서 '보이는 지능(Visible Intelligence)'을 주제로 스마트 리빙·업무 공간·모빌리티 분야의 디스플레이 기술을 대거 시연합니다. 중국 디스플레이 업계의 기술 추격 속도를 보여주는 행보로 평가됩니다.",
+          "why": "차량용·IT용 디스플레이 시장에서 삼성디스플레이·LG디스플레이와 중국 업체 간 경쟁이 한층 거세질 것을 시사합니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Tianma’s CES 2027 demo blitz shows China’s display edge - NAI500",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRk01cnN5UTFBdWJyMGV3T3dWbU5Ed1lUTFhKT3d3VW9NMC1QTXc2X0NWbWFhcWcxZnBGQU53RFl2eVJQbjNvcTZCSEUtVS0wVExyeXNJdlkzb0o5ajJNQzRWdFo2Y2IzSDFzTlRFUzFoVzdLYTJjUEdmSkt6Q053Y1Znd0piMk5HVzd6WmpQS2Rldw?oc=5",
+            "published": "2026-12-11T09:25:47.000Z",
+            "snippet": "Tianma’s CES 2027 demo blitz shows China’s display edge NAI500"
+          }
+        }
+      ]
+    }
+  ]
+}
