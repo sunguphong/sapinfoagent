@@ -1,0 +1,7 @@
+2026-12-12T22:21:46.354Z run 20261212222145 start (agent=ces "CES 브리핑", source=github, mode=send)
+2026-12-12T22:21:46.355Z collecting from 5 feeds...
+2026-12-12T22:21:47.484Z fetched 181, selected 50 (last 48h), feed errors: 0
+2026-12-12T22:21:47.485Z summarizing with claude (opus)...
+2026-12-12T22:22:31.435Z html saved: /home/runner/work/sapinfoagent/sapinfoagent/output/ces/2026-12-13_20261212222145.html
+2026-12-12T22:22:34.093Z mail sent: <3beb960c-9c09-6eac-0d67-4598185deaff@gmail.com> -> upsan77@gmail.com
+2026-12-12T22:22:34.093Z done
