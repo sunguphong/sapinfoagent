@@ -1,0 +1,220 @@
+{
+  "overview": "이번 주 SAP 소식의 중심은 S/4HANA 마이그레이션의 AI 자동화입니다. Palantir와 협력한 'SAP Data Migration Acceleration by Palantir'가 SAP Solution Extensions로 정식 출시(GA)됐고, 마이그레이션 전 단계에 AI 도구를 넣는 방향도 소개됐습니다. 고객 사례도 여럿 나왔습니다. Fameccanica의 RISE with SAP 채택, Pirelli의 공급망 협업, Promocean과 Techem의 SAP Business AI 활용이 대표적입니다. 이 밖에 오만 국세청의 SAP 전자세금계산서 서비스 제공자 인증, SAP의 NeurIPS 2026 연구 발표, 재무 리더십 개편이 있었고, 커뮤니티에서는 SAP Agent Memory Service와 S/4HANA Cloud Private Edition 로드밸런서 구성 같은 실무 팁이 공유됐습니다.",
+  "categories": [
+    {
+      "name": "제품/기술",
+      "items": [
+        {
+          "index": 24,
+          "title_ko": "'SAP Data Migration Acceleration by Palantir', SAP Solution Extensions로 정식 출시",
+          "summary": "SAP가 Palantir 기술을 바탕으로 한 데이터 마이그레이션 가속 솔루션을 SAP Solution Extensions 제품군으로 정식 출시(GA)했다고 SAP News Center를 통해 발표했습니다. 클라우드 ERP 전환 과정의 데이터 이관 작업을 빠르게 하는 것이 목적입니다.",
+          "why": "S/4HANA 전환 프로젝트에서 가장 부담이 큰 데이터 마이그레이션 단계에 쓸 수 있는 공식 SAP 솔루션이 하나 늘었습니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP Data Migration Acceleration by Palantir Now Generally Available in SAP Solution Extensions - SAP News Center",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ0xwVXBKZFVNZ3FJR3JfM01PMXNnLWJGc0hGUlRVTHMxazJrQkxwOUlLMTRaR2FXUG9ueHg1MXJud1g5V1EyWmk2NE95aEFTcVNoMlViSWlLZEM5SDFwZzRucmtqN0lvZkRVeG1rTXRYQjB4WTBCRjV3N18zd0VrdXF6Y0paZncyOVEyZTlBQUdydFZqY3pxb2toNk42WUtaM0FDRThTQmNpSTBaY1ZIQTRhakZiRFE0?oc=5",
+            "published": "2026-12-09T13:00:32.000Z",
+            "snippet": "SAP Data Migration Acceleration by Palantir Now Generally Available in SAP Solution Extensions SAP News Center"
+          }
+        },
+        {
+          "index": 7,
+          "title_ko": "SAP, S/4HANA 마이그레이션 전 단계에 AI 도구 탑재",
+          "summary": "SAP가 S/4HANA 마이그레이션의 모든 단계에 AI 도구를 넣고 있다는 내용의 기획 기사입니다. 분석·계획부터 실제 전환까지 프로젝트 전반을 AI로 지원하려는 SAP의 방향을 다룹니다.",
+          "why": "2027년 ECC 유지보수 종료를 앞두고 전환 방법론과 도구가 AI 중심으로 바뀌는 흐름을 확인할 수 있습니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP Builds AI Tools Into Every Phase of S/4HANA Migration, Feature Says - Wisevoter",
+            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqMEEyME8zanZMUC1vRnNROGtQMFBoZjk3NzdfOHc3U0o5THo1NFhJR0NsakRWSEVKZUp1NjBnYVB4dHBrRS1JczRpaUxZYUZ0Y25LblNvNE1wdE01R0Ffdm1kbXF3Vl82TWRGeEVTMTdxc0VodkJR?oc=5",
+            "published": "2026-12-11T15:53:00.000Z",
+            "snippet": "SAP Builds AI Tools Into Every Phase of S/4HANA Migration, Feature Says Wisevoter"
+          }
+        },
+        {
+          "index": 30,
+          "title_ko": "'혁신은 기회를, 활용은 가치를 만든다': SAP 서비스·지원 부문 새 소식",
+          "summary": "SAP가 서비스·지원 부문의 새 기능과 프로그램을 소개했습니다. 혁신 기능을 출시하는 데서 그치지 않고 고객이 실제로 활용하도록 돕는 데 초점을 맞췄다는 메시지입니다.",
+          "why": "SAP 지원·도입 지원 프로그램의 변화는 고객사 운영과 컨설팅 제안에 바로 영향을 줍니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "Innovation Creates the Opportunity and Adoption Creates the Value: What's New in SAP Services and Support - SAP News Center",
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vbl9Ua2stSUhXRHFKc1YybTBSNlVvNm1fWkxiN2VjYkdmRVZPcElnMnJ6dXp3SFpwMXBsUkhxNUZvU2pleWVOUXpaSUg4MmdYb0VVdHpCeEdRVlp6dXFxSHFDZUloeGdDbmF6NkhBZmkzTVUzNnNBQ01n?oc=5",
+            "published": "2026-12-09T07:00:24.000Z",
+            "snippet": "Innovation Creates the Opportunity and Adoption Creates the Value: What's New in SAP Services and Support SAP News Center"
+          }
+        },
+        {
+          "index": 33,
+          "title_ko": "오만 국세청, SAP를 전자세금계산서 서비스 제공자로 인증",
+          "summary": "오만 국세청이 SAP를 공식 전자세금계산서(E-Invoicing) 서비스 제공자로 인증했습니다. 이에 따라 오만에서 SAP 솔루션으로 전자세금계산서 의무를 처리할 수 있게 됩니다.",
+          "why": "중동 지역 법인이나 글로벌 롤아웃 프로젝트에서 현지 전자세금계산서 규제 대응 방안을 정할 때 참고할 수 있습니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "Oman Tax Authority Accredits SAP as E-Invoicing Service Provider - SAP News Center",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTW8wUnk0SUNaY0U0ZkVzSVp4dWpEQ0U1ZmlzRkNSRHpsUmV6RlV6Nkc3N1g2ZjgwV3Y2TnczMWg3RjJpbnVOV1FVTjVwcy1UZERUdjE3RVBnajJmQ29Ja0hLdlR6UFZnekpUZTY4cEFfRVpZUy1tSjBnRXVhRy12SXVycExQbVBfZHN6dTNWWnFHTGR1WEdxUmc0Q2VPS1c5?oc=5",
+            "published": "2026-12-08T10:15:32.000Z",
+            "snippet": "Oman Tax Authority Accredits SAP as E-Invoicing Service Provider SAP News Center"
+          }
+        },
+        {
+          "index": 27,
+          "title_ko": "SAP, AI·ERP·분석·개발자 도구 무료 체험판 제공",
+          "summary": "SAP가 AI, ERP, 분석, 개발자 도구 전반에 걸쳐 무료 체험판을 제공한다는 소식입니다. 실제 환경에서 SAP 솔루션을 직접 써볼 수 있습니다.",
+          "why": "신규 기능 학습, 데모 준비, PoC 검토에 비용 없이 쓸 수 있는 환경입니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP Offers Free Trials of AI, ERP, Analytics and Developer Tools - Асоціація IT Ukraine",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQnVvNkVQZzRiSC1tVDYxVFdFdEFIeU9hT3FHREpqeE1JTFAxQjFvaXIyRV94eHdNRF9WTHBEcHRLZVM4ZjRqWVpJMnBHZ2tUdVhhbWl1U1AzOTRrOVlZQzhNeWdESXFMSzVwc3NXZUN3OGdENTRfczJESHdTYzJVT2NIS1dOX25mUHhrcU1XZFNlNjVIdUE?oc=5",
+            "published": "2026-12-09T12:11:18.000Z",
+            "snippet": "SAP Offers Free Trials of AI, ERP, Analytics and Developer Tools Асоціація IT Ukraine"
+          }
+        }
+      ]
+    },
+    {
+      "name": "AI·BTP",
+      "items": [
+        {
+          "index": 8,
+          "title_ko": "SAP와 Palantir, AI와 데이터를 결합해 클라우드 ERP 전환 가속",
+          "summary": "SAP와 Palantir가 AI와 데이터 역량을 결합해 클라우드 ERP 도입 속도를 높이는 협력 방식을 다룬 기사입니다. 앞서 정식 출시된 데이터 마이그레이션 가속 솔루션과 이어지는 내용입니다.",
+          "why": "SAP 생태계에서 서드파티 AI·데이터 플랫폼과의 협력이 어떻게 확대되는지 보여줍니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "How SAP and Palantir Pair AI and Data to Speed Cloud ERP - AI Magazine",
+            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX25XOHZQYlFtbTU5b2p1MnhGLUxRZkN5eFdsRDlOenBCLTdNcWhoM3FNbzlhQ0FpT0I2d1lKRFprbmdXbVlsWWlIS3htVFRLRlBUMzZsZEdjUXlDQXRiSllEdzVzVmZfMTgxUVF2b3U2M1UtTDdSRl9OR05GOW1La3Z5SHhkb0twSnZ6TWg3WGNpVTJIX2JjSXYxX0VuZWFVWEkwbm1iOGNZSEFCTllKYzNYd081UQ?oc=5",
+            "published": "2026-12-11T11:29:21.000Z",
+            "snippet": "How SAP and Palantir Pair AI and Data to Speed Cloud ERP AI Magazine"
+          }
+        },
+        {
+          "index": 11,
+          "title_ko": "대규모 엔터프라이즈 AI 구현: NeurIPS 2026에서 발표된 SAP의 연구",
+          "summary": "SAP가 세계적 AI 학회인 NeurIPS 2026에서 발표한 연구 성과를 소개했습니다. 기업 환경에서 AI를 대규모로 적용하기 위한 연구가 중심입니다.",
+          "why": "SAP Business AI와 Joule 등 앞으로 나올 AI 기능의 기술적 방향을 미리 가늠할 수 있습니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "Enabling Enterprise AI at Scale: SAP’s Research at NeurIPS 2026 - SAP News Center",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMnphQUthVWpzclhlbVhUYWlvMWdWVll1Mi1vRWtIeG5GWFdVYTNCVWoxZTFPaG1hM25xbVVWSTBjTnlvN3hvSHMtRzVSX3N2UHQyS3dKMlp3U2dmVXoyTkxNMXdUWXJzV0JDMFk1R2xqYmM1cjE0VThUVTh2YnNfak16bkU0dmU2Rk5tLVpyam9WM1M0TGc?oc=5",
+            "published": "2026-12-10T11:18:24.000Z",
+            "snippet": "Enabling Enterprise AI at Scale: SAP’s Research at NeurIPS 2026 SAP News Center"
+          }
+        },
+        {
+          "index": 26,
+          "title_ko": "Promocean, SAP Business AI로 구매 업무에 AI 적용",
+          "summary": "Promocean이 SAP Business AI를 구매·조달 업무에 적용한 사례입니다. 구매 프로세스를 AI로 효율화한 경험을 다룹니다.",
+          "why": "구매(MM/Ariba) 영역의 AI 적용 사례로 고객 제안에 활용할 수 있습니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "Promocean Puts AI to Work on Procurement with SAP Business AI - SAP News Center",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNmVmVW1EdjdTOFpkVWVCRVBfbER0UjdBOXNncEdxSXpaN0ZDUHZwaXpLVGltaG4ybFowOXoxY3J3UTdFWEZ2UUZ3VlF5STVZb1I1WmhFTmctWm9BcEdBbE9xNFA4U1dQbGFyQ0hzVEhyYktmWlFuLVhzQmlXLVRZSVFEdmY0ZEJhVDVPY2xqdUR2ZGNVQmc?oc=5",
+            "published": "2026-12-09T12:20:30.000Z",
+            "snippet": "Promocean Puts AI to Work on Procurement with SAP Business AI SAP News Center"
+          }
+        },
+        {
+          "index": 29,
+          "title_ko": "Techem, SAP 기반으로 차세대 AI 건물 에너지 인텔리전스 솔루션 구축",
+          "summary": "독일 에너지 서비스 기업 Techem이 SAP 기술을 활용해 AI 기반 건물 에너지 인텔리전스 솔루션을 만들고 있습니다. SAP 플랫폼 위에서 산업 특화 AI 솔루션을 개발한 사례입니다.",
+          "why": "BTP와 SAP AI를 활용한 산업별 확장 솔루션 개발의 참고 모델이 됩니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "Techem Leverages SAP to Build Next-Generation AI-Powered Building Energy Intelligence Solutions - SAP News Center",
+            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY1h4ZllIZW9GT3U2X0JabEtNZENYczFhSFIwRU9GLXAyM2poNjlVSVd6MUNoZXpGNFp2Vi1zNlM0U1N6Z0g2eEFiQzItd3lCNVpYM0Q5RHhISXFsRkd1VllSSlBMSC15ZHlMU011UldEYmRXS1hRak1oTFl2NmotbkpHY1ZGc1VOcG9WQ1R2TjZ6ZUg1TGZLSDNKNWJWTXVBZFBvMGtTOGxLUQ?oc=5",
+            "published": "2026-12-09T09:05:30.000Z",
+            "snippet": "Techem Leverages SAP to Build Next-Generation AI-Powered Building Energy Intelligence Solutions SAP News Center"
+          }
+        }
+      ]
+    },
+    {
+      "name": "비즈니스·시장",
+      "items": [
+        {
+          "index": 22,
+          "title_ko": "Angelini Technologies 계열 Fameccanica, 미래 성장을 위해 RISE with SAP 선택",
+          "summary": "이탈리아 Angelini Technologies 그룹의 산업용 기계 제조사 Fameccanica가 성장 기반을 다지기 위해 RISE with SAP를 채택했습니다.",
+          "why": "제조업의 RISE with SAP 전환이 이어지고 있다는 점을 보여주는 사례입니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "Angelini Technologies – Fameccanica Selects RISE with SAP to Drive Future Growth - SAP News Center",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOclNkNzlNdWo3SXQ2OFVDNHVQRkQxOTZCMW13TTI3bEVQdC1KTElRek1fU0pxb2tmUU56ZVRlbzhkbmtRMmhPRHFzbjcxd00wemZQUnlXLXAtMXV2VldjQ05IOHdlcmVMcDhLbXdJR2Z0T3VuQ2hEamQ1SXRkMjlKTG1vVHlQR3YxcDJJQUNhcEhpQnk5TTRhU3hNY0ZMeTFIWW5VbnJfX20?oc=5",
+            "published": "2026-12-09T21:10:32.000Z",
+            "snippet": "Angelini Technologies – Fameccanica Selects RISE with SAP to Drive Future Growth SAP News Center"
+          }
+        },
+        {
+          "index": 25,
+          "title_ko": "Pirelli와 SAP, 공급망 협업 연결",
+          "summary": "타이어 제조사 Pirelli가 SAP와 함께 공급망 협업 체계를 연결한 사례입니다. 협력사와의 공급망 가시성과 협업을 강화하는 내용입니다.",
+          "why": "SAP 공급망 협업 솔루션(Business Network 등)의 제조업 적용 사례로 참고할 만합니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "Pirelli and SAP Connect Supply Chain Collaboration - EME Outlook Magazine",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQzV3S2VaajNncmIxUW5zX3E4MlJQM0UxZjBtZHhSUWdSUWVSY09PWmR5dEcwT2hlZlVmWDFxVEJ1d3l5RDRTRkQyNndMUi1EbV9feVdUaFdJNENjeUc5bnctR0taSVlIODFGNkhpalU4S0pBMzYtU1NSQ2lKbFNubzBJZW42a2JUX2tQNWEzR210QW81bzQ2VEo3czdsWlk?oc=5",
+            "published": "2026-12-09T13:00:08.000Z",
+            "snippet": "Pirelli and SAP Connect Supply Chain Collaboration EME Outlook Magazine"
+          }
+        },
+        {
+          "index": 9,
+          "title_ko": "SAP CX, TrustRadius 'Buyer's Choice 2027' 수상 및 'SAP Autonomous Enterprise' 공개",
+          "summary": "SAP 고객경험(CX) 솔루션이 TrustRadius의 2027 Buyer's Choice 상을 받았습니다. SAP는 이와 함께 'SAP Autonomous Enterprise' 비전을 소개했습니다.",
+          "why": "SAP CX 제품군의 시장 평가와 '자율 기업'이라는 새 메시지를 확인할 수 있습니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP CX Wins TrustRadius Buyer’s Choice 2027: Unveiling the SAP Autonomous Enterprise - SAP News Center",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQm9xNlM4RkR2dlUyTzZUUmx3R084R3J4U09ZREJYV3hKZWo3eDd1a0tuM0lGbXdUYjBSdm10ZWZSNVkxV2dtZkJwTm1sLUZJclVjMHpVcU9JcEZoLVJRT0dseUFHb2lObzJ1VExxVnVOV3VUaWNEMjFrVEptMXNTUk8zd2ZUQlJaYklYY0tYai1uSFVXLS0zQk9xeGVzb2RPZklEUDRZN1Z0cmRjUjcwMm1R?oc=5",
+            "published": "2026-12-11T11:18:41.000Z",
+            "snippet": "SAP CX Wins TrustRadius Buyer’s Choice 2027: Unveiling the SAP Autonomous Enterprise SAP News Center"
+          }
+        },
+        {
+          "index": 39,
+          "title_ko": "SAP, 세바스티안 베렌트·알렉산드라 슈타이거의 재무 리더십 역할 확대",
+          "summary": "SAP가 재무 조직의 핵심 임원인 세바스티안 베렌트(Sebastian Behrendt)와 알렉산드라 슈타이거(Alexandra Steiger)의 역할을 넓혔다고 발표했습니다.",
+          "why": "SAP 본사 재무 조직 개편은 향후 사업 운영 방향을 읽는 단서가 됩니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP Expands Finance Leadership Roles of Sebastian Behrendt and Alexandra Steiger - SAP News Center",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNek5EOEVsZkthUl9kVXZ3NG1uSU10RXlJd3hrY1lRYkhtN0pWZzkzcEZteXJVM1JiNTdrNi15YWNzdVJlbUZ6dnBydm5wWHBzTWtyU25iMDlmbS10VU4tc2hwVHhKWkQwd3I4UmlEVGtwVDlkVURZVmtNRE1yY2ZVem40Yjg1c3NiWEtOOWx3bjhTM1NpaDFLVWN0dGxkeU1VNGR5OS0zQk00al9MSVRR?oc=5",
+            "published": "2026-12-07T13:56:20.000Z",
+            "snippet": "SAP Expands Finance Leadership Roles of Sebastian Behrendt and Alexandra Steiger SAP News Center"
+          }
+        }
+      ]
+    },
+    {
+      "name": "커뮤니티·기술팁",
+      "items": [
+        {
+          "index": 3,
+          "title_ko": "SAP Agent Memory Service로 여러 AI 코딩 에이전트 간 메모리 공유하기",
+          "summary": "Claude Code, OpenCode, Codex 같은 AI 코딩 도구를 오갈 때 메모리가 각 도구의 로컬 파일에 갇혀 맥락을 매번 다시 전달해야 하는 문제를 다룹니다. 글은 SAP HANA Cloud의 SAP Agent Memory Service를 MCP 브리지로 노출하고 XSUAA로 사용자 범위를 나누는 방법을 소개합니다. 이렇게 하면 아키텍처 결정, 근본 원인 수정 내역, 세션 맥락이 모든 코딩 도구에서 이어집니다.",
+          "why": "BTP·HANA Cloud 기반으로 AI 개발 도구를 팀 단위로 연동하려는 개발자에게 실전 레퍼런스가 됩니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "Shared Memory Across AI Coding Agents with SAP Agent Memory Service",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/shared-memory-across-ai-coding-agents-with-sap-agent-memory-service/ba-p/14540464",
+            "published": "2026-12-12T06:03:35.000Z",
+            "snippet": "Switching between Claude Code, OpenCode, and Codex creates a context tax when memory stays trapped in isolated local files. See how to expose SAP Agent Memory Service on SAP HANA Cloud via an MCP bridge with XSUAA identity scoping so architectural decisions, root-cause fixes, and session context carry across every coding tool."
+          }
+        },
+        {
+          "index": 5,
+          "title_ko": "S/4HANA Cloud Private Edition (015): 내부용 로드밸런서 생성 (AWS ALB)",
+          "summary": "S/4HANA Cloud Private Edition에서는 현재 추가 비용 없이 로드밸런서를 둘 수 있으며, 이를 이용해 백엔드 시스템을 이중화하거나 인터넷을 통해 S/4HANA에 접근할 수 있습니다. 글은 내부·외부 트래픽용 하이퍼스케일러 L7 로드밸런서 SR 템플릿을 정리하고, AWS ALB로 내부용 로드밸런서를 만드는 절차를 설명합니다.",
+          "why": "RISE with SAP(Private Edition)를 운영하는 Basis·인프라 담당자에게 바로 쓸 수 있는 구성 가이드입니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "S/4HANA Cloud Private Edition (015) - 内部向けのロードバランサを作成(AWS ALB)",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/s-4hana-cloud-private-edition-015-%E5%86%85%E9%83%A8%E5%90%91%E3%81%91%E3%81%AE%E3%83%AD%E3%83%BC%E3%83%89%E3%83%90%E3%83%A9%E3%83%B3%E3%82%B5%E3%82%92%E4%BD%9C%E6%88%90-aws-alb/ba-p/14540456",
+            "published": "2026-12-12T01:12:40.000Z",
+            "snippet": "はじめにSAP S/4HANA Cloud Private Editionでは、現時点では追加費用なしでロードバランサを設置できます。ロードバランサを利用することで、バックエンドシステムの冗長化や、インターネット経由でのS/4HANAシステムへのアクセスを実現できます。以下は、ロードバランサ関連でよく利用されるSRテンプレートです。SRテンプレートOSI参照モデルのレイヤ用途Create Hyperscaler LB for INBOUND traffic from an INTERNAL source (Azure/AWS/GCP)L7(アプリケーション層)内部向けのロードバランサを作成Create Hyperscaler LB for INBOUND traffic from an EXTERNAL source (Azure/AWS/GCP)L7(アプリケーション層)インターネット向"
+          }
+        }
+      ]
+    }
+  ]
+}
