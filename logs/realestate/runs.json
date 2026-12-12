@@ -1168,5 +1168,28 @@
     "mailTo": "upsan77@gmail.com,zheng0107@daum.net",
     "mailSentAt": "2026-12-11T21:52:58.111Z",
     "finishedAt": "2026-12-11T21:52:58.111Z"
+  },
+  {
+    "id": "20261212215141",
+    "agent": "realestate",
+    "startedAt": "2026-12-12T21:51:41.788Z",
+    "date": "2026-12-13",
+    "source": "github",
+    "mode": "send",
+    "status": "success",
+    "log": "run-20261212215141.log",
+    "base": "2026-12-13_20261212215141",
+    "fetched": 384,
+    "selected": 45,
+    "usedHours": 24,
+    "feedErrors": [
+      "Google News 동탄: Status code 429"
+    ],
+    "picked": 22,
+    "html": "2026-12-13_20261212215141.html",
+    "mailId": "<91f66124-5f29-a3ec-5fd2-2b0aee24e162@gmail.com>, <bfc22524-cd56-d183-8402-1f7058d36778@gmail.com>",
+    "mailTo": "upsan77@gmail.com,zheng0107@daum.net",
+    "mailSentAt": "2026-12-12T21:52:56.684Z",
+    "finishedAt": "2026-12-12T21:52:56.684Z"
   }
 ]

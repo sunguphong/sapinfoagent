@@ -1,0 +1,8 @@
+2026-12-12T21:51:42.211Z run 20261212215141 start (agent=realestate "부동산 브리핑", source=github, mode=send)
+2026-12-12T21:51:42.212Z collecting from 8 feeds...
+2026-12-12T21:51:42.640Z fetched 384, selected 45 (last 24h), feed errors: 1
+2026-12-12T21:51:42.640Z feed error: Google News 동탄: Status code 429
+2026-12-12T21:51:42.641Z summarizing with claude (opus)...
+2026-12-12T21:52:54.750Z html saved: /home/runner/work/sapinfoagent/sapinfoagent/output/realestate/2026-12-13_20261212215141.html
+2026-12-12T21:52:56.683Z mail sent: <91f66124-5f29-a3ec-5fd2-2b0aee24e162@gmail.com>, <bfc22524-cd56-d183-8402-1f7058d36778@gmail.com> -> upsan77@gmail.com,zheng0107@daum.net
+2026-12-12T21:52:56.684Z done
