@@ -1,0 +1,37 @@
+2026-12-12T21:51:38.924Z run 20261212215138 start (agent=sapmm-jobs "SAP MM 구인정보", source=github, mode=send)
+2026-12-12T21:51:38.925Z collecting from 9 feeds...
+2026-12-12T21:51:49.432Z fetched 190, selected 120 (last 336h), feed errors: 1
+2026-12-12T21:51:49.432Z feed error: 잡코리아: fetch failed
+2026-12-12T21:56:22.268Z company info: 0 / 26 companies
+2026-12-12T21:56:22.268Z company info error: 비에스지파트너스: fetch failed
+2026-12-12T21:56:22.268Z company info error: 원티드_일본 현지 채용: fetch failed
+2026-12-12T21:56:22.268Z company info error: 현대오토에버: fetch failed
+2026-12-12T21:56:22.268Z company info error: 디케이테크인: fetch failed
+2026-12-12T21:56:22.268Z company info error: 코오롱베니트: fetch failed
+2026-12-12T21:56:22.268Z company info error: 기웅정보통신: fetch failed
+2026-12-12T21:56:22.268Z company info error: 딜로이트(Deloitte): fetch failed
+2026-12-12T21:56:22.268Z company info error: 에스에이피(SAP): fetch failed
+2026-12-12T21:56:22.268Z company info error: 에스케이그룹 (SK): fetch failed
+2026-12-12T21:56:22.268Z company info error: 주) 석세스코리아컨설팅: fetch failed
+2026-12-12T21:56:22.268Z company info error: HR컨설팅(주): fetch failed
+2026-12-12T21:56:22.268Z company info error: (주)핀커스코리아: fetch failed
+2026-12-12T21:56:22.268Z company info error: SAP: fetch failed
+2026-12-12T21:56:22.268Z company info error: (주)두산 디지털이노베이션: fetch failed
+2026-12-12T21:56:22.268Z company info error: 주식회사시미바에치알: fetch failed
+2026-12-12T21:56:22.268Z company info error: (주)피플케어코리아: fetch failed
+2026-12-12T21:56:22.268Z company info error: (주)원익아이피에스: fetch failed
+2026-12-12T21:56:22.268Z company info error: 프로페셔날핸즈인핸즈코리아(주): fetch failed
+2026-12-12T21:56:22.268Z company info error: (주)비에이치컨설팅: fetch failed
+2026-12-12T21:56:22.268Z company info error: 에스에프인촌(주): fetch failed
+2026-12-12T21:56:22.268Z company info error: IBM: fetch failed
+2026-12-12T21:56:22.268Z company info error: (주)아이디에스앤트러스트: fetch failed
+2026-12-12T21:56:22.268Z company info error: 에이치알코어스: fetch failed
+2026-12-12T21:56:22.268Z company info error: CJ OliveNetworks: fetch failed
+2026-12-12T21:56:22.268Z company info error: Toss: fetch failed
+2026-12-12T21:56:22.268Z company info error: 롯데이노베이트(주): fetch failed
+2026-12-12T21:56:22.274Z job history: 404 postings, 35 cards with repeat company
+2026-12-12T21:56:22.278Z new: 20 / 120
+2026-12-12T21:56:22.278Z summarizing with claude (opus)...
+2026-12-12T21:57:07.108Z html saved: /home/runner/work/sapinfoagent/sapinfoagent/output/sapmm-jobs/2026-12-13_20261212215138.html
+2026-12-12T21:57:08.333Z mail sent: <b2442370-5c94-3dcd-f187-1ceefea50912@gmail.com> -> upsan77@gmail.com
+2026-12-12T21:57:08.338Z done

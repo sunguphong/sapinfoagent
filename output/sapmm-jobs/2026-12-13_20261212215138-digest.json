@@ -1,0 +1,223 @@
+{
+  "overview": "오늘 새로 올라온 공고 가운데 SAP MM이 포함된 공고는 2건이며, 모두 서울 지역 정규직 운영(SM) 포지션입니다. 석세스코리아컨설팅의 FI·CO·SD·PP·MM 통합 운영 담당자(경력 3년 이상)와 HR컨설팅의 중견기업 SD/MM 운영·개발(경력 5년 이상)이 대상이며, 신규 물량은 구축보다 운영 쪽에 몰려 있습니다. 계속 모집 중인 공고로는 두산 디지털이노베이션의 S/4HANA 전환 PS/PP/MM 컨설턴트(10~17년)가 대표적인 구축 프로젝트이고, 현대오토에버·대웅그룹 등에서 3~10년차 MM 포함 운영 인력을 찾고 있습니다. 동국제강은 12월 11일 포항제강소 CS공장 냉각탑 화재로 약 한 달간 생산을 중단했습니다.",
+  "categories": [
+    {
+      "name": "운영(SM)·유지보수",
+      "items": [
+        {
+          "index": 22,
+          "title_ko": "석세스코리아컨설팅 · SAP SM 모듈 운영 담당자 (FI·CO·SD·PP·MM)",
+          "summary": "FI·CO·SD·PP·MM 모듈을 운영하는 SAP SM 담당자를 뽑는 공고입니다. 근무지는 서울 마포구이고 경력 3년 이상, 대졸 이상, 정규직이며 마감일은 12월 18일(금)입니다.",
+          "why": "경력 3년 이상이면 지원할 수 있지만 마감이 12/18로 5일밖에 남지 않아 서둘러야 합니다.",
+          "article": {
+            "source": "사람인",
+            "title": "SAP SM 모듈 운영 (FI, CO, SD, PP, MM) 담당자",
+            "company": "주) 석세스코리아컨설팅",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55825240",
+            "published": "2026-12-12T00:00:00.000Z",
+            "snippet": "회사: 주) 석세스코리아컨설팅 / 조건: 서울 마포구 경력3년↑ 대졸↑ 정규직 / 마감: ~ 12/18(금) / 분야: SAP , SI·시스템통합 , ERP , CRM , SCM 외",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EC%A3%BC)%20%EC%84%9D%EC%84%B8%EC%8A%A4%EC%BD%94%EB%A6%AC%EC%95%84%EC%BB%A8%EC%84%A4%ED%8C%85"
+            },
+            "isNew": true
+          }
+        },
+        {
+          "index": 23,
+          "title_ko": "HR컨설팅 · 중견기업 SAP ERP 운영 및 개발 (SD/MM)",
+          "summary": "중견기업의 SAP ERP SD/MM 모듈 운영과 개발을 맡을 인력을 찾는 헤드헌팅 공고이며, 분야에 ABAP와 ECC가 함께 적혀 있습니다. 근무지는 서울 강남구이고 경력 5년 이상, 학력 무관, 정규직이며 마감일은 12월 27일(일)입니다.",
+          "why": "경력 5년 이상, 강남 근무, 12/27 마감이고 ECC·ABAP가 분야에 있어 개발을 병행할 수 있으면 유리해 보입니다.",
+          "article": {
+            "source": "사람인",
+            "title": "[중견기업] SAP ERP 운영 및 개발 (SD/MM)",
+            "company": "HR컨설팅(주)",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55824789",
+            "published": "2026-12-12T00:00:00.000Z",
+            "snippet": "회사: HR컨설팅(주) / 조건: 서울 강남구 경력5년↑ 학력무관 정규직 / 마감: ~ 12/27(일) / 분야: ABAP , SAP , ERP , ERP , ECC 외",
+            "jobHistory": {
+              "count": 5,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=HR%EC%BB%A8%EC%84%A4%ED%8C%85(%EC%A3%BC)"
+            },
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "계속 모집 중",
+      "items": [
+        {
+          "index": 109,
+          "title_ko": "에이치알코어스 · 중견 화장품 업체 SCM 운영 및 기획 (SAP SD/MM)",
+          "summary": "중견 화장품 업체에서 SAP SD/MM 기반 SCM 운영과 기획을 맡을 인력을 찾는 공고입니다. 근무지는 서울 강남구이고 경력 5~10년, 대졸 이상, 정규직이며 마감일은 12월 22일(화)입니다.",
+          "why": "경력 5~10년이 대상이고 마감이 12/22로 계속 모집 중인 공고 중 가장 빠릅니다.",
+          "article": {
+            "source": "사람인",
+            "title": "[중견 화장품 업체] SCM 운영 및 기획(SAP SD/MM)",
+            "company": "에이치알코어스",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55775287",
+            "published": "2026-12-07T00:00:00.000Z",
+            "snippet": "회사: 에이치알코어스 / 조건: 서울 강남구 경력 5~10년 대졸↑ 정규직 / 마감: ~ 12/22(화) / 분야: SAP , 화장품",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EC%97%90%EC%9D%B4%EC%B9%98%EC%95%8C%EC%BD%94%EC%96%B4%EC%8A%A4"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 79,
+          "title_ko": "두산 디지털이노베이션 · SAP PS/PP/MM 컨설턴트 (SCM)",
+          "summary": "SAP S/4HANA 전환 프로젝트에서 SCM·제조 영역의 솔루션 아키텍처를 정의하고 구축을 이끄는 포지션입니다. 구매계획부터 입고·재고·생산·출하까지 End-to-End 흐름과 모듈 간 통합을 설계합니다. 근무지는 서울 중구, 성남 분당, 창원 성산 중 하나이며 경력 10~17년, 마감일은 12월 27일입니다.",
+          "why": "S/4HANA 구축 리딩 경험이 있는 10년 이상 시니어에게 맞고, 마감은 12/27입니다.",
+          "article": {
+            "source": "리멤버",
+            "title": "SAP PS/PP/MM 컨설턴트 (SCM)",
+            "company": "(주)두산 디지털이노베이션",
+            "link": "https://career.rememberapp.co.kr/job/posting/360742",
+            "published": "2026-12-10T15:00:00.000Z",
+            "snippet": "회사: (주)두산 디지털이노베이션 / 경력: 10~17년 / 지역: 서울특별시 중구, 경기도 성남시 분당구, 경상남도 창원시 성산구 / 마감: 2026-12-27 / • SAP S/4HANA 전환 프로젝트의 SCM·Manufacturing 영역 Solution Architecture 정의 및 구축 리딩 • 구매계획부터 입고, 재고, 생산, 출하까지 이어지는 End-to-End 업무 흐름과 모듈 간 Integration 설계 • 수요·공급계획 및 생산계획 프로세스 설계, BOM·Routing·MRP·생산오더 등 제조 마스",
+            "jobHistory": {
+              "count": 4,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=(%EC%A3%BC)%EB%91%90%EC%82%B0%20%EB%94%94%EC%A7%80%ED%84%B8%EC%9D%B4%EB%85%B8%EB%B2%A0%EC%9D%B4%EC%85%98"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 4,
+          "title_ko": "현대오토에버 · 솔루션 아키텍트 - SAP ERP 컨설팅/운영 (SD·MM·PM)",
+          "summary": "현대오토에버 EnIT 조직에서 SD·MM·PM 모듈의 SAP ERP 컨설팅과 운영을 맡을 솔루션 아키텍트를 찾는 공고입니다. 경력 3~8년, 정규직입니다.",
+          "why": "경력 3~8년의 정규직이며, 공고에 근무지와 마감일은 나와 있지 않습니다.",
+          "article": {
+            "source": "원티드",
+            "title": "[EnIT] Solution Architect - SAP ERP 컨설팅/운영 (SD, MM, PM)",
+            "company": "현대오토에버",
+            "link": "https://www.wanted.co.kr/wd/385542",
+            "published": "2026-12-12T21:31:06.114Z",
+            "snippet": "회사: 현대오토에버 / 경력: 3~8년 / 정규직",
+            "jobHistory": {
+              "count": 8,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%ED%98%84%EB%8C%80%EC%98%A4%ED%86%A0%EC%97%90%EB%B2%84"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 105,
+          "title_ko": "아이디에스앤트러스트(대웅그룹) · SAP 모듈 담당자 (SD·MM·PP·CO·FI)",
+          "summary": "대웅그룹 IT 계열사에서 SD·MM·PP·CO·FI 모듈 담당자를 뽑는 공고입니다. 근무지는 서울 강남구이고 경력 3~10년, 학력 무관, 정규직이며 마감일은 1월 7일(목)입니다.",
+          "why": "경력 범위가 3~10년으로 넓고 마감이 1/7로 여유가 있습니다.",
+          "article": {
+            "source": "사람인",
+            "title": "[대웅그룹/idsTrust] SAP 모듈 담당자(SD, MM, PP, CO, FI) 채용",
+            "company": "(주)아이디에스앤트러스트",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55783855",
+            "published": "2026-12-08T00:00:00.000Z",
+            "snippet": "회사: (주)아이디에스앤트러스트 / 조건: 서울 강남구 경력 3~10년 학력무관 정규직 / 마감: ~ 01/07(목) / 분야: ABAP , SAP , SAP",
+            "jobHistory": {
+              "count": 2,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=(%EC%A3%BC)%EC%95%84%EC%9D%B4%EB%94%94%EC%97%90%EC%8A%A4%EC%95%A4%ED%8A%B8%EB%9F%AC%EC%8A%A4%ED%8A%B8"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 87,
+          "title_ko": "원익아이피에스 · SAP ERP 개발/운영 경력직",
+          "summary": "R&D·영업·구매·생산·물류·회계 등 전사 SAP ERP의 모듈별 개발 과제를 도출하고 고도화하는 포지션입니다. MES·PLM·WMS 등 기존 시스템과의 연계도 맡습니다. 근무지는 경기 화성시이고 경력 10년 이상이며 상시 채용입니다.",
+          "why": "구매 영역이 포함된 인하우스 포지션으로 경력 10년 이상이 필요하고, 화성에서 근무하며 상시 채용입니다.",
+          "article": {
+            "source": "리멤버",
+            "title": "[원익IPS] SAP ERP개발/운영 경력직",
+            "company": "(주)원익아이피에스",
+            "link": "https://career.rememberapp.co.kr/job/posting/360329",
+            "published": "2026-12-09T15:00:00.000Z",
+            "snippet": "회사: (주)원익아이피에스 / 경력: 10~년 / 지역: 경기도 화성시 / 상시 / · 전사 SAP 기반 ERP 시스템 개발 및 고도화 · 전사 Biz Process 진단 및 모듈별 개발 과제 도출 (R&D, 영업, 구매, 생산, 물류, 회계 등) · 전사 ERP 모듈별 기능 개발 및 기존 시스템 간 연계 (MES, PLM, WMS 등) · 현업 요구사항 분석 및 파트너사(SI)와의 기술협의 · 신규 시스템 확산 및 안정화를 위한 지속 M",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=(%EC%A3%BC)%EC%9B%90%EC%9D%B5%EC%95%84%EC%9D%B4%ED%94%BC%EC%97%90%EC%8A%A4"
+            },
+            "isNew": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "동국제강·동국씨엠·동국시스템즈 소식",
+      "items": [
+        {
+          "index": 26,
+          "title_ko": "[동국제강] 포항제강소 CS공장 화재로 약 한 달간 생산 중단",
+          "summary": "12월 11일 동국제강 포항제강소 CS공장의 냉각탑에서 보수공사 중 화재가 났고, 1시간여 만에 진화되어 인명피해는 없었습니다. 회사는 해당 공장의 생산을 약 한 달간 중단하기로 했으며, 공시상 이 공장의 매출액은 3,054억 원 규모이고 생산 차질액은 약 255억 원으로 알려졌습니다.",
+          "why": "봉형강 주력 사업장의 생산 공백이 연말·연초 실적과 공급 계획에 부담이 될 수 있습니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "[이슈&논란] 동국제강 포항 CS공장 화재…한 달 가동 멈춰, 매출 3054억분 공백 생겼다 - 뉴스스페이스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91VHMzYnBFNEcwMTBEUlRuQ1NJVkN6RmJaU29JVDNubUhGQzFxc0xqWDlzekZheUFNQVlRMHlGck9ZQW9Tdk5iOW8xN21BYkZZYmYzWEo5cHQ5RFU?oc=5",
+            "published": "2026-12-11T11:58:38.000Z",
+            "snippet": "[이슈&논란] 동국제강 포항 CS공장 화재…한 달 가동 멈춰, 매출 3054억분 공백 생겼다 뉴스스페이스",
+            "isNew": true
+          }
+        },
+        {
+          "index": 44,
+          "title_ko": "[동국제강] 신한투자증권 \"중국발 철강 공급 조정 본격화, 현대제철·동국제강 수혜 기대\"",
+          "summary": "신한투자증권은 중국의 철강 공급 조정이 본격화하면서 국내 철강사의 수혜 기대가 커지고 있다고 분석했습니다. 수혜 기업으로 현대제철과 동국제강이 거론됐습니다.",
+          "why": "화재에 따른 생산 차질과 별개로 업황 회복 기대감이 동국제강에 우호적인 요인으로 거론되고 있습니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "신한투자증권 \"중국발 철강 공급 조정 본격화…현대제철·동국제강 수혜 기대 커지나\" | - 핀포인트뉴스",
+            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MWkFvTW1pdVJRZExJXzlyODZwNFlpZGxobEZ2VkRGdmtaSDZaTUZrc29qMmNmRjAzWF9MTm91QWVLdUtGVTFKT05kUHZkVmRhcFhXbEM1aW8za2FSdkVUVzM4cnkwa2lmMjZQaW5IS0hnWW1kZXpZ?oc=5",
+            "published": "2026-12-11T04:48:44.000Z",
+            "snippet": "신한투자증권 \"중국발 철강 공급 조정 본격화…현대제철·동국제강 수혜 기대 커지나\" | 핀포인트뉴스",
+            "isNew": true
+          }
+        },
+        {
+          "index": 91,
+          "title_ko": "[동국씨엠] 열연강판 반덤핑, 파는 포스코와 사는 동국씨엠의 셈법 갈려",
+          "summary": "열연강판 반덤핑 조치를 두고 열연을 판매하는 포스코와 원자재로 구매하는 동국씨엠의 이해관계가 엇갈린다는 기사입니다. 원소재를 사는 동국씨엠에는 조달 비용 측면에서 다른 영향이 예상됩니다.",
+          "why": "냉연·도금재 업체인 동국씨엠의 원자재 조달 비용과 구매 전략에 영향을 줄 수 있는 사안입니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "파는 포스코 사는 동국씨엠....열연강판 반덤핑 셈법 갈렸다 - 한스경제",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWd2E2cHVsTDJBUDlXOTd4S3Z5V0JhUjBKQlhPNmxWQnc1aEYyY0dUUGZNMFlfUWVKRXFBaU1LcnZKNTl2clhXb25SVHlXbW9NNS1qU0p5SFVzb2pJY1NYRW52RTdSRUtEZ0pRSkZxWdIBb0FVX3lxTFBWd2E2cHVsTDJBUDlXOTd4S3Z5V0JhUjBKQlhPNmxWQnc1aEYyY0dUUGZNMFlfUWVKRXFBaU1LcnZKNTl2clhXb25SVHlXbW9NNS1qU0p5SFVzb2pJY1NYRW52RTdSRUtEZ0pRSkZxWQ?oc=5",
+            "published": "2026-12-09T01:51:51.000Z",
+            "snippet": "파는 포스코 사는 동국씨엠....열연강판 반덤핑 셈법 갈렸다 한스경제",
+            "isNew": true
+          }
+        },
+        {
+          "index": 21,
+          "title_ko": "[동국씨엠] 생산·구매 전문가가 직접 영업, 포스코 등 철강 4사의 수익성 승부수",
+          "summary": "포스코 등 철강 4사가 생산·구매 분야 출신 인력을 판매 일선에 배치해 수익성 개선에 나서고 있다는 기사입니다.",
+          "why": "철강사들이 구매·생산·영업 연계를 강화하는 흐름이라 구매 프로세스 관련 시스템 수요와도 연결해 볼 수 있습니다.",
+          "article": {
+            "source": "Google News 동국씨엠",
+            "title": "생산·구매통이 직접 판다⋯ 포스코 등 철강 4사 ‘수익성 승부수’ - 브릿지경제",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55SzMxZTB6bEJUNk9HZjduLUpIRzRMOUdNb2tJOWdaaThPTWVyUnR5T3NVeWRDZEpLbTA3QmpmZk50a2RGWUd0MERsbVZlb2taYjhOeDN0bkREQQ?oc=5",
+            "published": "2026-12-12T21:01:00.000Z",
+            "snippet": "생산·구매통이 직접 판다⋯ 포스코 등 철강 4사 ‘수익성 승부수’ 브릿지경제",
+            "isNew": true
+          }
+        },
+        {
+          "index": 68,
+          "title_ko": "[동국씨엠] 미국·EU에 이어 대만까지 수입 규제 움직임, 좁아지는 K철강 수출길",
+          "summary": "미국과 EU에 이어 대만도 철강 수입 규제를 추진하면서 한국 철강의 수출 여건이 악화되고 있다는 기사입니다.",
+          "why": "수출 비중이 있는 도금·컬러강판 업체인 동국씨엠에 통상 리스크가 커지고 있음을 보여 줍니다.",
+          "article": {
+            "source": "Google News 동국씨엠",
+            "title": "美·EU 이어 대만까지 수입 규제 움직임 … K철강 수출길 좁아진다 - 뉴데일리 경제",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVTVXOFJjRkFRcnAxTE5zcTlkeVM2eGdvMEI0S3EtUHVUYzVMaEJHZ0xla2tKVFRSczgzMFNlNEpTOEFTZjJ6UF94OGxkYi0wZ1J1UkpQcXNQdnplX21kcE1OcVVtMzhDNzFxVVFJUUtwRlhaQ1hOeUdLbnE0T21DQdIBgAFBVV95cUxNVTVXOFJjRkFRcnAxTE5zcTlkeVM2eGdvMEI0S3EtUHVUYzVMaEJHZ0xla2tKVFRSczgzMFNlNEpTOEFTZjJ6UF94OGxkYi0wZ1J1UkpQcXNQdnplX21kcE1OcVVtMzhDNzFxVVFJUUtwRlhaQ1hOeUdLbnE0T21DQQ?oc=5",
+            "published": "2026-12-11T02:06:17.000Z",
+            "snippet": "美·EU 이어 대만까지 수입 규제 움직임 … K철강 수출길 좁아진다 뉴데일리 경제",
+            "isNew": true
+          }
+        }
+      ]
+    }
+  ]
+}
