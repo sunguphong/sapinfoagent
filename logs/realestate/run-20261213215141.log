@@ -1,0 +1,7 @@
+2026-12-13T21:51:41.666Z run 20261213215141 start (agent=realestate "부동산 브리핑", source=github, mode=send)
+2026-12-13T21:51:41.666Z collecting from 8 feeds...
+2026-12-13T21:51:42.057Z fetched 428, selected 45 (last 24h), feed errors: 0
+2026-12-13T21:51:42.058Z summarizing with claude (opus)...
+2026-12-13T21:52:47.430Z html saved: /home/runner/work/sapinfoagent/sapinfoagent/output/realestate/2026-12-14_20261213215141.html
+2026-12-13T21:52:49.142Z mail sent: <9b47bcd6-e7be-b6dd-b49f-bfa3ec7a2ed4@gmail.com>, <139a65f8-733f-af9c-afa1-8bd47ae36157@gmail.com> -> upsan77@gmail.com,zheng0107@daum.net
+2026-12-13T21:52:49.143Z done
