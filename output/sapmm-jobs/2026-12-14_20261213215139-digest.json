@@ -1,0 +1,188 @@
+{
+  "overview": "오늘 새로 올라온 SAP 공고는 3건이며, 이 중 MM 모듈이 포함된 공고는 로이컨설팅의 전모듈 컨설턴트 1건뿐입니다(나머지 PI·ABAP 공고는 제외). 기존 공고 중에서는 두산디지털이노베이션의 S/4HANA 전환 SCM(PS/PP/MM) 컨설턴트, 현대오토에버의 SD·MM·PM 컨설팅/운영, 석세스코리아컨설팅·대웅그룹 계열 idsTrust의 다모듈 운영(SM) 포지션이 눈에 띕니다. 요구 경력은 운영(SM)은 3~5년 이상, S/4HANA 전환 리딩은 10년 이상으로 나뉩니다. 동국 계열사 소식으로는 동국제강 포항 CS공장 화재로 생산이 약 한 달간 중단되어 1월 10일 재개를 목표로 하고 있고, 동국씨엠이 아주스틸 인수 2년을 앞두고 도금강판 생산을 확대하고 있습니다.",
+  "categories": [
+    {
+      "name": "신규 공고",
+      "items": [
+        {
+          "index": 25,
+          "title_ko": "로이컨설팅(주) · SAP 모듈 컨설턴트(전모듈)",
+          "summary": "서치펌 로이컨설팅이 'SAP 분야 리딩 글로벌 컨설팅펌'의 전모듈 SAP 컨설턴트를 모집합니다. 근무지는 서울 강남구이고, 경력 4년 이상·대졸 이상·정규직이며 마감일은 12/20(일)입니다.",
+          "why": "전모듈 모집이라 MM 경력 4년 이상이면 지원할 수 있고, 마감(12/20)이 일주일도 남지 않았으니 서둘러야 합니다.",
+          "article": {
+            "source": "사람인",
+            "title": "[SAP분야 리딩 글로벌 컨설팅펌] SAP 모듈 컨설턴트 [전모듈]",
+            "company": "로이컨설팅(주)",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55826599",
+            "published": "2026-12-13T00:00:00.000Z",
+            "snippet": "회사: 로이컨설팅(주) / 조건: 서울 강남구 경력4년↑ 대졸↑ 정규직 / 마감: ~ 12/20(일) / 분야: SAP , 서치펌",
+            "jobHistory": {
+              "count": 5,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EB%A1%9C%EC%9D%B4%EC%BB%A8%EC%84%A4%ED%8C%85(%EC%A3%BC)"
+            },
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "계속 모집 중",
+      "items": [
+        {
+          "index": 28,
+          "title_ko": "석세스코리아컨설팅 · SAP SM 모듈 운영 담당자(FI·CO·SD·PP·MM)",
+          "summary": "FI·CO·SD·PP·MM 모듈 운영(SM) 담당자를 모집합니다. 근무지는 서울 마포구이고, 경력 3년 이상·대졸 이상·정규직이며 마감일은 12/18(금)입니다.",
+          "why": "MM이 포함된 운영(SM) 포지션으로 경력 3년 이상이면 지원할 수 있고, 마감(12/18)이 가장 임박했습니다.",
+          "article": {
+            "source": "사람인",
+            "title": "SAP SM 모듈 운영 (FI, CO, SD, PP, MM) 담당자",
+            "company": "주) 석세스코리아컨설팅",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55825240",
+            "published": "2026-12-12T00:00:00.000Z",
+            "snippet": "회사: 주) 석세스코리아컨설팅 / 조건: 서울 마포구 경력3년↑ 대졸↑ 정규직 / 마감: ~ 12/18(금) / 분야: SAP , SI·시스템통합 , ERP , CRM , SCM 외",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EC%A3%BC)%20%EC%84%9D%EC%84%B8%EC%8A%A4%EC%BD%94%EB%A6%AC%EC%95%84%EC%BB%A8%EC%84%A4%ED%8C%85"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 86,
+          "title_ko": "두산디지털이노베이션 · SAP PS/PP/MM 컨설턴트(SCM)",
+          "summary": "SAP S/4HANA 전환 프로젝트에서 SCM·제조 영역의 솔루션 아키텍처를 정의하고 구축을 리딩하는 포지션입니다. 구매계획부터 입고·재고·생산·출하까지 End-to-End 흐름과 모듈 간 통합을 설계합니다. 경력 10~17년이며, 근무지는 서울 중구·성남 분당·창원 성산구, 마감일은 2026-12-27입니다.",
+          "why": "대기업 S/4HANA 전환 구축을 리딩하는 시니어(10년 이상) 포지션으로, MM·PP·PS 통합 설계 경험이 핵심입니다.",
+          "article": {
+            "source": "리멤버",
+            "title": "SAP PS/PP/MM 컨설턴트 (SCM)",
+            "company": "(주)두산 디지털이노베이션",
+            "link": "https://career.rememberapp.co.kr/job/posting/360742",
+            "published": "2026-12-10T15:00:00.000Z",
+            "snippet": "회사: (주)두산 디지털이노베이션 / 경력: 10~17년 / 지역: 서울특별시 중구, 경기도 성남시 분당구, 경상남도 창원시 성산구 / 마감: 2026-12-27 / • SAP S/4HANA 전환 프로젝트의 SCM·Manufacturing 영역 Solution Architecture 정의 및 구축 리딩 • 구매계획부터 입고, 재고, 생산, 출하까지 이어지는 End-to-End 업무 흐름과 모듈 간 Integration 설계 • 수요·공급계획 및 생산계획 프로세스 설계, BOM·Routing·MRP·생산오더 등 제조 마스",
+            "jobHistory": {
+              "count": 4,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=(%EC%A3%BC)%EB%91%90%EC%82%B0%20%EB%94%94%EC%A7%80%ED%84%B8%EC%9D%B4%EB%85%B8%EB%B2%A0%EC%9D%B4%EC%85%98"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 5,
+          "title_ko": "현대오토에버 · 솔루션 아키텍트(SAP ERP 컨설팅/운영 – SD·MM·PM)",
+          "summary": "현대오토에버 EnIT 조직에서 SD·MM·PM 모듈의 SAP ERP 컨설팅과 운영을 담당할 솔루션 아키텍트를 모집합니다. 경력 3~8년, 정규직입니다.",
+          "why": "사원 6천여 명의 대형 IT 서비스사 정규직으로 MM 경력 3~8년이 대상이며, snippet에 마감일 정보는 없습니다.",
+          "article": {
+            "source": "원티드",
+            "title": "[EnIT] Solution Architect - SAP ERP 컨설팅/운영 (SD, MM, PM)",
+            "company": "현대오토에버",
+            "link": "https://www.wanted.co.kr/wd/385542",
+            "published": "2026-12-13T21:51:41.209Z",
+            "snippet": "회사: 현대오토에버 / 경력: 3~8년 / 정규직 / 회사정보: 사원수 6,444명 / 매출액 3조 2,500억원 (2025년) / 영업이익 2,155억 9천만원 (2025년)",
+            "companyInfo": {
+              "title": "현대오토에버㈜",
+              "employees": "6,444명",
+              "revenue": "3조 2,500억원 (2025년)",
+              "operatingProfit": "2,155억 9천만원 (2025년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/19481"
+            },
+            "jobHistory": {
+              "count": 8,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%ED%98%84%EB%8C%80%EC%98%A4%ED%86%A0%EC%97%90%EB%B2%84"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 29,
+          "title_ko": "HR컨설팅(주) · 중견기업 SAP ERP 운영 및 개발(SD/MM)",
+          "summary": "중견기업의 SAP ERP SD/MM 운영과 개발 담당자를 헤드헌팅으로 모집합니다. 근무지는 서울 강남구이고, 경력 5년 이상·학력무관·정규직이며 마감일은 12/27(일)입니다. 분야에 ABAP·ECC가 함께 기재되어 있습니다.",
+          "why": "MM 운영 경력 5년 이상이 대상이며, ABAP 개발 역량이 있으면 유리할 것으로 보입니다(마감 12/27).",
+          "article": {
+            "source": "사람인",
+            "title": "[중견기업] SAP ERP 운영 및 개발 (SD/MM)",
+            "company": "HR컨설팅(주)",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55824789",
+            "published": "2026-12-12T00:00:00.000Z",
+            "snippet": "회사: HR컨설팅(주) / 조건: 서울 강남구 경력5년↑ 학력무관 정규직 / 마감: ~ 12/27(일) / 분야: ABAP , SAP , ERP , ERP , ECC 외",
+            "jobHistory": {
+              "count": 5,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=HR%EC%BB%A8%EC%84%A4%ED%8C%85(%EC%A3%BC)"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 112,
+          "title_ko": "아이디에스앤트러스트(대웅그룹) · SAP 모듈 담당자(SD·MM·PP·CO·FI)",
+          "summary": "대웅그룹 IT 계열사 idsTrust가 SD·MM·PP·CO·FI 모듈 담당자를 모집합니다. 근무지는 서울 강남구이고, 경력 3~10년·학력무관·정규직이며 마감일은 01/07(목)입니다.",
+          "why": "그룹 계열 인하우스 IT 정규직으로 MM 경력 3~10년이면 지원할 수 있고, 마감(1/7)까지 여유가 있습니다.",
+          "article": {
+            "source": "사람인",
+            "title": "[대웅그룹/idsTrust] SAP 모듈 담당자(SD, MM, PP, CO, FI) 채용",
+            "company": "(주)아이디에스앤트러스트",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55783855",
+            "published": "2026-12-08T00:00:00.000Z",
+            "snippet": "회사: (주)아이디에스앤트러스트 / 조건: 서울 강남구 경력 3~10년 학력무관 정규직 / 마감: ~ 01/07(목) / 분야: ABAP , SAP , SAP",
+            "jobHistory": {
+              "count": 2,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=(%EC%A3%BC)%EC%95%84%EC%9D%B4%EB%94%94%EC%97%90%EC%8A%A4%EC%95%A4%ED%8A%B8%EB%9F%AC%EC%8A%A4%ED%8A%B8"
+            },
+            "isNew": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "동국제강·동국씨엠·동국시스템즈 소식",
+      "items": [
+        {
+          "index": 22,
+          "title_ko": "[동국제강] 포항 CS공장 화재로 생산 중단…1월 10일 재개 목표, 한 달간 255억 차질",
+          "summary": "12월 11일 포항 대송면 동국제강 CS공장에서 화재가 발생해 생산이 중단되었고, 회사는 다음 달 10일 재개를 목표로 하고 있습니다. 앞서 안전개선명령을 받은 공장에서 화재가 난 점이 지적되었고, 한 달간 약 255억 원의 생산 차질이 예상됩니다.",
+          "why": "주력 공장이 한 달가량 멈추면서 단기 실적 타격과 함께 안전관리 체계 강화 압박이 커질 전망입니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "동국제강 포항 CS공장 ‘안전개선명령’ 무색한 화재...한 달 멈춤에 255억 차질 - 경북매일",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvZjJqZ19mVmpqY0t2V3J2LXN5eHFnUUVNTlVLOWF6VGZFam9WRzBLZkNuWGhJcHNXYlNMdElfR3d2bG9vODR6Y0NIZ2FmQlROR2w4MUdscDZzdw?oc=5",
+            "published": "2026-12-13T01:14:00.000Z",
+            "snippet": "동국제강 포항 CS공장 ‘안전개선명령’ 무색한 화재...한 달 멈춤에 255억 차질 경북매일",
+            "isNew": true
+          }
+        },
+        {
+          "index": 23,
+          "title_ko": "[동국제강] 철강업계, 신제품 개발로 활로 모색",
+          "summary": "업황 부진 속에서 동국제강을 포함한 철강업계가 신제품 개발과 기술 혁신으로 돌파구를 찾고 있다는 업계 동향 기사입니다.",
+          "why": "수요 둔화와 수입재 압박 속에서 고부가 제품 중심으로 사업 구조를 재편하는 업계 흐름을 보여 줍니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "철강업계, 신제품 개발 ‘한창’…기술 혁신으로 활로 모색 - 미디어펜",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JcGhIdFRhTUI5NVpnLURuc1JMVzNTVTNVLUdwUHU5djdMM191RnJ6S24tX1lrNjdFUHdDMFNXTHNkcmtZWW5JbzlCWk5HLXZnQ2tZRHVxYVbSAVhBVV95cUxOSXBoSHRUYU1COTVaZy1EbnNSTFczU1UzVS1HcFB1OXY3TDNfdUZyektuLV9ZazY3RVB3QzBTV0xzZHJrWVluSW85QlpORy12Z0NrWUR1cWFW?oc=5",
+            "published": "2026-12-13T00:29:59.000Z",
+            "snippet": "철강업계, 신제품 개발 ‘한창’…기술 혁신으로 활로 모색 미디어펜",
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "아주스틸 소식",
+      "items": [
+        {
+          "index": 51,
+          "title_ko": "[아주스틸] 동국씨엠 인수 2년 눈앞…도금강판 생산 확대",
+          "summary": "동국씨엠의 아주스틸 인수가 2년을 앞둔 가운데, 아주스틸이 도금강판 생산을 늘리고 있다는 기사입니다.",
+          "why": "인수 뒤 동국씨엠과의 시너지가 도금강판 생산능력 확대로 이어지고 있음을 보여 줍니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "동국씨엠, 아주스틸 인수 2년 눈앞…도금강판 생산 확대 - 전자신문",
+            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ENVJsRGQ3RHVZRFVZY2prcl9qLXhrS0QtRllfWWM3U1hvTjBWN1ZoSVF4dlRZcGg1Y21CRk5FSmh1NXk0MVc5emUxMmRYZw?oc=5",
+            "published": "2026-12-11T04:37:00.000Z",
+            "snippet": "동국씨엠, 아주스틸 인수 2년 눈앞…도금강판 생산 확대 전자신문",
+            "isNew": true
+          }
+        }
+      ]
+    }
+  ]
+}
