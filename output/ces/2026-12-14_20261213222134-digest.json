@@ -1,0 +1,168 @@
+{
+  "overview": "CES 2027 개막(2027년 1월 초, 라스베이거스)을 3주가량 앞두고, 참가 기업들의 사전 공개와 혁신상 수상 소식이 이어지고 있습니다. 오늘 가장 많이 보도된 소식은 LG디스플레이가 휴머노이드 로봇용 '리얼 페이스 디스플레이'를 세계 최초로 공개하고 CES 혁신상을 받은 것입니다. 삼성전자의 702L 비스포크 AI 키친핏 냉장고와 LG전자의 77형 무선 투명 OLED TV도 주목받았습니다. 전체 흐름은 휴머노이드·피지컬 AI이며, 중국 로봇 기업의 대거 참가, 한국관 184개사 출전, 반도체·바이오 분야로의 전시 확장이 함께 나타나고 있습니다.",
+  "categories": [
+    {
+      "name": "국내 기업 동향",
+      "items": [
+        {
+          "index": 26,
+          "title_ko": "눈 맞추고 표정 짓는 LG디스플레이 로봇용 OLED, CES서 세계 첫 공개",
+          "summary": "LG디스플레이가 휴머노이드 로봇 전용 '리얼 페이스 디스플레이'를 CES 2027에서 세계 최초로 공개합니다. 사람과 눈을 맞추고 표정을 바꾸는 로봇 얼굴을 OLED로 구현했으며, 이 제품으로 CES 혁신상도 받았습니다.",
+          "why": "OLED의 새 수요처로 휴머노이드 시장을 겨냥한 것으로, 국내 디스플레이 업계가 로봇 부품 공급망에 진입할 수 있다는 신호입니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "눈 맞추고 표정 짓는 LGD 로봇용 OLED, CES서 세계 첫 공개 - 서울경제",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSZDhPMFFnSGNLWU1NRC0tT3hubTRIYV91YjlDZnk5UVVEbk1BNE95M2g0ZjRleERYR3djVE1qa25ZcTcyNWk0OTV3ZXJrbUVvTlHSAVNBVV95cUxNLTNwRi00dHhKM1ZqcEt0OFFZTUYzYmRVV1dqT3RUY3ktSzJhREJQQnF3TlUzWkYtQjhpQ3pMclR4Z19FenNLYk1xb3NTc1NTd2JRRQ?oc=5",
+            "published": "2026-12-13T09:49:15.000Z",
+            "snippet": "눈 맞추고 표정 짓는 LGD 로봇용 OLED, CES서 세계 첫 공개 서울경제"
+          }
+        },
+        {
+          "index": 28,
+          "title_ko": "삼성전자, 기존보다 62L 늘린 702L 비스포크 AI 키친핏 냉장고 CES 2027서 공개",
+          "summary": "삼성전자가 CES 2027에서 702L 용량의 '비스포크 AI 키친핏 냉장고'를 공개합니다. 주방 가구 깊이에 맞춰 설치하는 키친핏 제품 가운데 국내 최대 용량으로, 기존 모델보다 62L 커졌습니다.",
+          "why": "빌트인 디자인과 대용량을 함께 원하는 국내 소비자 수요를 겨냥한 제품으로, 프리미엄 가전 경쟁이 더 치열해질 전망입니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "[CES 2027] 삼성, 62L 키운 702L 키친핏 냉장고 공개 - 뉴스톱",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oNWRQN1pRREUzV0xLLU4wT1A2cGY3M0k5ck1yZ0dtQ05xcWduWWYta0xGSERlcXB4ZmMzZllNN0JnRzcwMC1HWTM2NjlCbGN3T2ZxbmtWSlhLaWN6RHc?oc=5",
+            "published": "2026-12-13T08:59:56.000Z",
+            "snippet": "[CES 2027] 삼성, 62L 키운 702L 키친핏 냉장고 공개 뉴스톱"
+          }
+        },
+        {
+          "index": 33,
+          "title_ko": "LG전자 77형 무선 투명 OLED TV 'T6', CES 2027 혁신상 수상",
+          "summary": "LG전자가 무선 투명 OLED TV 'LG 시그니처 OLED T6'를 CES 2027에서 선보이며 혁신상을 받았습니다. 77형 투명 화면에 무선 연결을 결합한 제품으로, 투명 TV 라인업을 다시 전면에 내세웠습니다.",
+          "why": "LG전자가 투명 OLED로 초프리미엄 TV 시장의 기술 우위를 이어가려 한다는 점을 보여줍니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "LG's 77-Inch Wireless Transparent OLED T6 TV Wins CES 2027 Innovation Award - Wisevoter",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yeTFCelFraVlzODgzQW1Gd29iUHlWd1UyRk5qLVFvaDBqRldHWGR1bnA3OWNaMHhxQldoWFB1Y25XM0NDZmx3MGcyeWhLZGl0Ukt3a0dhMmFxR0tISmZvbFhnemJPTnFoaXhnNW8xZS1oeGVacWJIa1otSjl0RFE?oc=5",
+            "published": "2026-12-13T07:54:00.000Z",
+            "snippet": "LG's 77-Inch Wireless Transparent OLED T6 TV Wins CES 2027 Innovation Award Wisevoter"
+          }
+        },
+        {
+          "index": 12,
+          "title_ko": "[단독] SK 최재원 수석부회장, 3년 만에 CES 방문… 새 투자처 물색",
+          "summary": "최재원 SK그룹 수석부회장이 3년 만에 CES 현장을 찾을 예정입니다. 그룹의 새 성장 동력이 될 투자처를 발굴하려는 목적으로 알려졌습니다.",
+          "why": "SK그룹의 신사업·투자 방향을 가늠할 단서가 될 수 있어 관련 업계의 관심이 쏠립니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "[단독]최재원, 3년만에 CES 찾는다… 새 먹거리 투자처 물색 - 동아일보",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOalhncEJFLS0taDN4eFBjOUQwY2w4YmVSVXVmRVVmS0FwV29RUjBJWWVrZEVkeXFpcnpaX0tDZjM2TTZ6Zk5LTnR6WF8zZG01TUkweV9oal9Jb280cFo0aGlVeDFhV1VBMGV0S01DdzdfaThDUnfSAWZBVV95cUxNQlVLQzBtbkZwNGQwZDVyaDZIbTRfNzdjVDhyQlN5N2NpUDE5VVhaMzJ5TDFwc210VnNtcURiNl81OXdFSzRnVmVJWFNNMWdNdFBLamF4dmdIVEVzQnh4VnBscEJ1N2c?oc=5",
+            "published": "2026-12-13T15:30:00.000Z",
+            "snippet": "[단독]최재원, 3년만에 CES 찾는다… 새 먹거리 투자처 물색 동아일보"
+          }
+        },
+        {
+          "index": 1,
+          "title_ko": "CES도 IFA도 반도체에 '러브콜'… 달라진 글로벌 전시회",
+          "summary": "가전 중심이던 CES와 IFA가 AI 확산에 따라 반도체 기업 유치와 반도체 관련 전시를 강화하고 있습니다. 글로벌 전시회에서 반도체의 비중과 위상이 커지는 흐름을 짚은 기사입니다.",
+          "why": "삼성전자·SK하이닉스 등 국내 반도체 기업이 CES를 고객·파트너 접점으로 활용할 여지가 넓어지고 있습니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "CES도 IFA도 반도체에 '러브콜'…달라진 글로벌 전시회 - 아이뉴스24",
+            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FTTZJNUJxbGJLX2tWenllZTJaNGkyT3ZsS0UtQ3pkS3VaRXUyUG5ZeFpNY212WEYzdkh4cVVmekV0aHNwam83Nnl0TQ?oc=5",
+            "published": "2026-12-13T22:00:00.000Z",
+            "snippet": "CES도 IFA도 반도체에 '러브콜'…달라진 글로벌 전시회 아이뉴스24"
+          }
+        }
+      ]
+    },
+    {
+      "name": "혁신상·스타트업",
+      "items": [
+        {
+          "index": 9,
+          "title_ko": "CES 2027 관전 포인트는 '일하는 AI'… 한국관 184개사 출전",
+          "summary": "CES 2027의 핵심 화두로 실제 업무와 생활에 쓰이는 '일하는 AI'가 꼽혔습니다. 한국관에는 184개 기업이 참가해 기술을 선보일 예정입니다.",
+          "why": "국내 중소·스타트업이 대거 출전하면서 해외 투자 유치와 판로 개척 기회가 커질 것으로 보입니다.",
+          "article": {
+            "source": "Google News CES 혁신상·전시 (KR)",
+            "title": "CES 2027 관전 기준은 ‘일하는 AI’… 한국관 184개사 출격 - K-EnterTech Hub",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zaDV3NGhNZUQyNHRCYURXRmFGcEtnQi1Bb2RmSFlUeFhRM3Vuc1FCdlUzQ28ydVVXUzB0cmp3ZndlR240RU1WX3NPT25jTVNIdGZXZjdqSGRubDVXVjI3bE02bw?oc=5",
+            "published": "2026-12-13T16:34:35.000Z",
+            "snippet": "CES 2027 관전 기준은 ‘일하는 AI’… 한국관 184개사 출격 K-EnterTech Hub"
+          }
+        },
+        {
+          "index": 3,
+          "title_ko": "'시차 3.5시간' 넘은 오리누, 인도 인재 영입한 SW 개발팀으로 CES 혁신상",
+          "summary": "국내 스타트업 오리누가 인도 인재로 꾸린 소프트웨어 개발팀을 운영하며 CES 혁신상을 받았습니다. 3.5시간의 시차를 극복한 원격 협업 방식이 성과로 이어진 사례로 소개됐습니다.",
+          "why": "해외 인재를 활용한 국내 스타트업의 글로벌 개발 모델이 성과를 낼 수 있음을 보여줍니다.",
+          "article": {
+            "source": "Google News CES 혁신상·전시 (KR)",
+            "title": "'시차 3.5시간' 넘은 오리누, 인도 인재 품은 SW개발팀으로 'CES 혁신상' - 뉴스1",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00SUFoSlNyZmxldFBqQmlaRUZ1VG1uajNVZVJEdXE5bm1QMGJFZzVUVVoweExzY3c4WVV4Vll3a3BpeFZFTmJwbkozNUZBUWlvbzBhdVUxSW0teTdo?oc=5",
+            "published": "2026-12-13T21:00:00.000Z",
+            "snippet": "'시차 3.5시간' 넘은 오리누, 인도 인재 품은 SW개발팀으로 'CES 혁신상' 뉴스1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "신제품·기술 트렌드",
+      "items": [
+        {
+          "index": 17,
+          "title_ko": "피지컬 AI 부상 속 중국 로봇 기업들, CES 2027서 신기술 대거 공개",
+          "summary": "피지컬 AI가 CES 2027의 중심 주제로 떠오르면서 중국 로봇 기업들이 휴머노이드 등 최신 기술을 대거 선보일 예정입니다. 라스베이거스 현장에서 중국 기업의 존재감이 더 커질 것으로 보입니다.",
+          "why": "휴머노이드 시장에서 중국과 경쟁해야 하는 국내 로봇·부품 기업에 견제와 협력의 과제를 동시에 던집니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Chinese robotics firms to showcase advances at CES 2027 as physical AI takes center stage - Global Times",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhYmVieERaZmx0WEJQa0J2T0I1MGxPQUoxMC1oZmxBUUdZTHRVX0ZJRXhRb0tVcUFKOF94a1lIckp0V3NDcFFXVlpNUFJiNExsYkFna0lfX3BjOU5JLUdhX0NR?oc=5",
+            "published": "2026-12-13T14:42:00.000Z",
+            "snippet": "Chinese robotics firms to showcase advances at CES 2027 as physical AI takes center stage Global Times"
+          }
+        },
+        {
+          "index": 14,
+          "title_ko": "CES 2027, AI 신약 개발·디지털 바이오마커 전면에… '가전쇼' 넘어 바이오·제약 각축장으로",
+          "summary": "CES 2027에서는 AI 신약 개발과 디지털 바이오마커 등 바이오·제약 분야의 혁신 기술이 비중 있게 다뤄질 전망입니다. 가전 전시회였던 CES가 헬스케어·바이오 기술 경쟁의 장으로 넓어지고 있습니다.",
+          "why": "국내 디지털 헬스·바이오 기업이 CES를 글로벌 진출 무대로 활용할 기회가 늘고 있습니다.",
+          "article": {
+            "source": "Google News CES 혁신상·전시 (KR)",
+            "title": "CES 2027 - AI 신약개발·디지털 바이오마커 전면에… ‘가전쇼’ 넘어 ‘바이오·제약 혁신 각축장’으로 - 한국의약통신",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyX09QTTR1RmZxbmJOaWZRbXU0N0xsUXoyMjJxMUwxdGZPTVUtMWJTa0duYnpjcENTOFYxb2NrUWhBWmpTVDJjNHVKUmZVY0M4ajNnaEc0cDRITmMyaUFVdlBmYURKYWlLdlJ3?oc=5",
+            "published": "2026-12-13T15:00:00.000Z",
+            "snippet": "CES 2027 - AI 신약개발·디지털 바이오마커 전면에… ‘가전쇼’ 넘어 ‘바이오·제약 혁신 각축장’으로 한국의약통신"
+          }
+        },
+        {
+          "index": 29,
+          "title_ko": "CES가 앞당긴 투자 시계… 연말 증시 달군 휴머노이드 ETF",
+          "summary": "CES 2027을 앞두고 휴머노이드 관련 기대감이 커지면서 연말 증시에서 휴머노이드 ETF가 강세를 보이고 있습니다. CES가 로봇 테마 투자 심리를 끌어올리는 계기가 되고 있다는 분석입니다.",
+          "why": "CES 발표 내용이 국내 로봇·부품주와 관련 ETF의 주가 흐름에 영향을 줄 수 있어 투자자들의 관심이 필요합니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "CES가 당긴 투자 시계… 연말 증시 달군 휴머노이드 ETF - 아시아투데이",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ieDFfb01tTzdzSk9xbXljM1BHOURlQ0xjZHZLT0RMY3VUOGNzaE5tRlFxRG05OUVVa2JiMVc5dFo0SFZZbVI2SUFSTWRjZHF0R3lLR0cwR3lrT1RvRFRpM2ZjczAwU0hQZnpPU3ln?oc=5",
+            "published": "2026-12-13T08:49:54.000Z",
+            "snippet": "CES가 당긴 투자 시계… 연말 증시 달군 휴머노이드 ETF 아시아투데이"
+          }
+        }
+      ]
+    },
+    {
+      "name": "해외 주요 기업",
+      "items": [
+        {
+          "index": 7,
+          "title_ko": "에일리언웨어, CES 2027 앞두고 인텔 노바레이크 탑재 초슬림 게이밍 노트북 예고",
+          "summary": "델의 게이밍 브랜드 에일리언웨어가 인텔 차세대 프로세서 '노바레이크(Nova Lake)'를 탑재한 초슬림 게이밍 노트북을 예고했습니다. 정식 공개는 CES 2027에서 이뤄질 전망입니다.",
+          "why": "인텔 차세대 칩 기반 노트북의 출시가 시작되면서 국내 PC·게이밍 노트북 시장의 신제품 경쟁도 본격화될 것으로 보입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Alienware teases ultra-slim Intel Nova Lake gaming laptop ahead of CES 2027 - VideoCardz.com",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOC1ndmo0T3BKQ0xTdS1rb1lKQVRrR0I5bjdUT3RwSmJpS0VSQmU4QS1IamFIWDBNemxmQ0YtMTZ2UkY0QTF0SGxGaTBtakVSc1JZanFUNjFucWtzVnMtaTEtcWFrLWUyd3dLd2xscDUtb0hjMF9MdjZHSzd2Q1VaRXQzR195TXRZQlVGNVU2aktUMDl0c1FyUFktVnBfcldPSkh6SzJn?oc=5",
+            "published": "2026-12-13T16:49:17.000Z",
+            "snippet": "Alienware teases ultra-slim Intel Nova Lake gaming laptop ahead of CES 2027 VideoCardz.com"
+          }
+        }
+      ]
+    }
+  ]
+}
