@@ -1,0 +1,7 @@
+2026-12-13T21:46:36.070Z run 20261213214636 start (agent=sap "SAP 브리핑", source=github, mode=send)
+2026-12-13T21:46:36.071Z collecting from 7 feeds...
+2026-12-13T21:46:37.174Z fetched 120, selected 40 (last 24h), feed errors: 0
+2026-12-13T21:46:37.176Z summarizing with claude (opus)...
+2026-12-13T21:47:23.794Z html saved: /home/runner/work/sapinfoagent/sapinfoagent/output/sap/2026-12-14_20261213214636.html
+2026-12-13T21:47:25.235Z mail sent: <caccd88c-64fe-35b6-62f0-8d3895630be0@gmail.com> -> upsan77@gmail.com
+2026-12-13T21:47:25.236Z done
