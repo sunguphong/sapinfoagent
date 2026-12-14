@@ -1,0 +1,281 @@
+{
+  "overview": "오늘 새로 올라온 SAP MM 관련 공고는 3건입니다. 두산 디지털이노베이션이 S/4HANA 전환 프로젝트의 PS/PP/MM(SCM) 컨설턴트를 잡코리아에 다시 올렸고, 서치펌 링크앤스카우트가 대기업 PS/PP/MM 과장~차장급을, 닥터파인드가 글로벌 패션기업 SAP 모듈별 운영 주임~과장급을 모집합니다. 요구 경력은 운영(SM)이 3~12년, 구축·컨설팅이 10~17년으로 시니어 비중이 높습니다. 구축(S/4HANA 전환)과 운영 공고가 고르게 섞여 있고, 기존 공고 중에는 12/18 마감인 석세스코리아컨설팅 SM 운영 건이 임박했습니다. 동국 계열사에서는 동국제강 포항 CS공장이 화재로 생산을 멈추고 1월 10일 재개 예정이며, 동국제강·동국씨엠·아주스틸이 모두 12월 29일 임시주총에서 사내이사 선임안을 다룹니다.",
+  "categories": [
+    {
+      "name": "구축·S/4HANA 프로젝트",
+      "items": [
+        {
+          "index": 32,
+          "title_ko": "두산 디지털이노베이션 · SAP PS/PP/MM 컨설턴트 (SCM)",
+          "summary": "두산 디지털이노베이션이 SAP ERP 분야별 경력채용 중 SCM 영역 PS/PP/MM 컨설턴트를 뽑습니다. 근무지는 경기 성남시이며 리멤버 공고 기준으로 서울 중구와 경남 창원시도 포함됩니다. 경력직 정규 채용이고 홈페이지에서 지원합니다. 리멤버 공고에는 S/4HANA 전환 프로젝트에서 구매계획부터 입고·재고·생산·출하까지 End-to-End 흐름과 모듈 간 Integration을 설계하고 구축을 리딩하는 역할로 나와 있습니다.",
+          "why": "경력 10~17년의 S/4HANA 전환 구축 리딩 포지션이며, 마감은 2026-12-27(리멤버 기준)입니다. 사원수 1,859명 규모의 그룹 IT 조직입니다.",
+          "article": {
+            "source": "잡코리아",
+            "title": "[디지털이노베이션] SAP ERP 분야별 경력채용-SAP PS/PP/MM 컨설턴트 (SCM)",
+            "company": "두산",
+            "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50535160",
+            "published": "2026-12-14T04:11:07.540Z",
+            "jkCompanyNo": "29750582",
+            "snippet": "회사: 두산 / 두산그룹 / 경기 성남시 / 금속·재료·자재, IT컨설팅 / 홈페이지 지원 / 경력 / 회사정보: 사원수 1,859명 / 매출액 1조 7,675억원 (2025년) / 영업이익 3,282억 1백만원 (2025년)",
+            "companyInfo": {
+              "title": "(주)두산",
+              "employees": "1,859명",
+              "revenue": "1조 7,675억원 (2025년)",
+              "operatingProfit": "3,282억 1백만원 (2025년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/29750582"
+            },
+            "jobHistory": {
+              "count": 2,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EB%91%90%EC%82%B0"
+            },
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "운영(SM)·유지보수",
+      "items": [
+        {
+          "index": 37,
+          "title_ko": "닥터파인드 · SAP ERP 모듈별 운영 담당 (SD·MM·PP·FI·CO, 주임~과장급)",
+          "summary": "글로벌 패션기업의 SAP ERP 운영 인력을 SD·MM·PP·FI·CO 모듈별로 모집합니다. 근무지는 서울 마포구, 경력 3~12년, 대졸 이상, 정규직이며 마감은 12/25(금)입니다.",
+          "why": "경력 3~12년 주임~과장급 정규직 운영(SM) 포지션으로, 패션·무역 업종이고 12/25에 마감합니다.",
+          "article": {
+            "source": "사람인",
+            "title": "SAP ERP 운영 모듈별(SD MM PP FI CO) 주임 과장급 글로벌 패션",
+            "company": "닥터파인드",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835842",
+            "published": "2026-12-14T00:00:00.000Z",
+            "snippet": "회사: 닥터파인드 / 조건: 서울 마포구 경력 3~12년 대졸↑ 정규직 / 마감: ~ 12/25(금) / 분야: 의류무역 , 해외영업 , 무역거래 , 수출입 , 해외영업관리 외",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EB%8B%A5%ED%84%B0%ED%8C%8C%EC%9D%B8%EB%93%9C"
+            },
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "신규 공고",
+      "items": [
+        {
+          "index": 38,
+          "title_ko": "링크앤스카우트(주요 대기업) · SAP SCM 컨설턴트 PS/PP/MM (과장~차장)",
+          "summary": "서치펌 링크앤스카우트가 주요 대기업의 SAP SCM 컨설턴트(PS/PP/MM)를 과장~차장급으로 찾습니다. 근무지는 서울 종로구, 경력 10~15년, 대졸 이상, 정규직이며 마감은 12/29(화)입니다.",
+          "why": "경력 10~15년 과장~차장급 정규직이며, 고객사가 공개되지 않은 서치펌 공고이고 12/29에 마감합니다.",
+          "article": {
+            "source": "사람인",
+            "title": "[주요 대기업] SAP SCM 컨설턴트 PS/PP/MM(과장~차장)",
+            "company": "(주)링크앤스카우트",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833313",
+            "published": "2026-12-14T00:00:00.000Z",
+            "snippet": "회사: (주)링크앤스카우트 / 조건: 서울 종로구 경력 10~15년 대졸↑ 정규직 / 마감: ~ 12/29(화) / 분야: IT컨설팅 , SCM , 서치펌",
+            "jobHistory": {
+              "count": 3,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=(%EC%A3%BC)%EB%A7%81%ED%81%AC%EC%95%A4%EC%8A%A4%EC%B9%B4%EC%9A%B0%ED%8A%B8"
+            },
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "계속 모집 중",
+      "items": [
+        {
+          "index": 52,
+          "title_ko": "석세스코리아컨설팅 · SAP SM 모듈 운영 담당 (FI·CO·SD·PP·MM)",
+          "summary": "FI·CO·SD·PP·MM 모듈을 운영(SM)할 담당자를 모집합니다. 근무지는 서울 마포구, 경력 3년 이상, 대졸 이상, 정규직이며 마감은 12/18(금)입니다.",
+          "why": "경력 3년 이상이면 지원할 수 있는 운영 포지션인데, 마감이 12/18로 임박했습니다.",
+          "article": {
+            "source": "사람인",
+            "title": "SAP SM 모듈 운영 (FI, CO, SD, PP, MM) 담당자",
+            "company": "주) 석세스코리아컨설팅",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55825240",
+            "published": "2026-12-12T00:00:00.000Z",
+            "snippet": "회사: 주) 석세스코리아컨설팅 / 조건: 서울 마포구 경력3년↑ 대졸↑ 정규직 / 마감: ~ 12/18(금) / 분야: SAP , SI·시스템통합 , ERP , CRM , SCM 외",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EC%A3%BC)%20%EC%84%9D%EC%84%B8%EC%8A%A4%EC%BD%94%EB%A6%AC%EC%95%84%EC%BB%A8%EC%84%A4%ED%8C%85"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 50,
+          "title_ko": "로이컨설팅(글로벌 컨설팅펌) · SAP 모듈 컨설턴트 (전 모듈)",
+          "summary": "SAP 분야를 이끄는 글로벌 컨설팅펌의 전 모듈 컨설턴트를 모집하며 MM도 포함됩니다. 근무지는 서울 강남구, 경력 4년 이상, 대졸 이상, 정규직이며 마감은 12/20(일)입니다.",
+          "why": "경력 4년 이상의 글로벌 컨설팅펌 정규직으로, 12/20에 마감합니다.",
+          "article": {
+            "source": "사람인",
+            "title": "[SAP분야 리딩 글로벌 컨설팅펌] SAP 모듈 컨설턴트 [전모듈]",
+            "company": "로이컨설팅(주)",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55826599",
+            "published": "2026-12-13T00:00:00.000Z",
+            "snippet": "회사: 로이컨설팅(주) / 조건: 서울 강남구 경력4년↑ 대졸↑ 정규직 / 마감: ~ 12/20(일) / 분야: SAP , 서치펌",
+            "jobHistory": {
+              "count": 5,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EB%A1%9C%EC%9D%B4%EC%BB%A8%EC%84%A4%ED%8C%85(%EC%A3%BC)"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 53,
+          "title_ko": "HR컨설팅(중견기업) · SAP ERP 운영 및 개발 (SD/MM)",
+          "summary": "중견기업의 SAP ERP SD/MM 운영·개발 인력을 모집합니다. 근무지는 서울 강남구, 경력 5년 이상, 학력 무관, 정규직이며 마감은 12/27(일)입니다.",
+          "why": "경력 5년 이상, 학력 무관의 SD/MM 운영·개발 정규직이며 12/27에 마감합니다.",
+          "article": {
+            "source": "사람인",
+            "title": "[중견기업] SAP ERP 운영 및 개발 (SD/MM)",
+            "company": "HR컨설팅(주)",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55824789",
+            "published": "2026-12-12T00:00:00.000Z",
+            "snippet": "회사: HR컨설팅(주) / 조건: 서울 강남구 경력5년↑ 학력무관 정규직 / 마감: ~ 12/27(일) / 분야: ABAP , SAP , ERP , ERP , ECC 외",
+            "jobHistory": {
+              "count": 5,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=HR%EC%BB%A8%EC%84%A4%ED%8C%85(%EC%A3%BC)"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 11,
+          "title_ko": "현대오토에버 · SAP ERP 컨설팅/운영 솔루션 아키텍트 (SD·MM·PM)",
+          "summary": "현대오토에버 EnIT 조직에서 SD·MM·PM 모듈의 SAP ERP 컨설팅·운영을 맡을 솔루션 아키텍트를 모집합니다. 경력 3~8년, 정규직입니다.",
+          "why": "경력 3~8년의 대기업 IT서비스사(사원수 6,444명) 정규직으로, 공고에 마감일은 나와 있지 않습니다.",
+          "article": {
+            "source": "원티드",
+            "title": "[EnIT] Solution Architect - SAP ERP 컨설팅/운영 (SD, MM, PM)",
+            "company": "현대오토에버",
+            "link": "https://www.wanted.co.kr/wd/385542",
+            "published": "2026-12-14T21:31:06.207Z",
+            "snippet": "회사: 현대오토에버 / 경력: 3~8년 / 정규직 / 회사정보: 사원수 6,444명 / 매출액 3조 2,500억원 (2025년) / 영업이익 2,155억 9천만원 (2025년)",
+            "companyInfo": {
+              "title": "현대오토에버㈜",
+              "employees": "6,444명",
+              "revenue": "3조 2,500억원 (2025년)",
+              "operatingProfit": "2,155억 9천만원 (2025년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/19481"
+            },
+            "jobHistory": {
+              "count": 8,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%ED%98%84%EB%8C%80%EC%98%A4%ED%86%A0%EC%97%90%EB%B2%84"
+            },
+            "isNew": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "동국제강·동국씨엠·동국시스템즈 소식",
+      "items": [
+        {
+          "index": 36,
+          "title_ko": "[동국제강] 포항 CS공장 화재로 생산 중단, 내년 1월 10일 재개 예정",
+          "summary": "동국제강 포항제강소 CS공장(형강 생산라인)이 화재로 생산을 멈추고 복구에 들어갔습니다. 회사는 약 한 달 뒤인 내년 1월 10일 생산을 재개할 계획이라고 공시했습니다.",
+          "why": "형강 생산이 한 달가량 멈추면 연말 매출과 공급 일정에 직접 차질이 생길 수 있습니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "동국제강, 포항 CS공장 내년 1월 10일 생산재개 예정 - 스틸데일리",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zLUtlWWc2dUpPSU95OWdCNmxTX0JpcnFPc2dTNzFhRmlXcnZPbmFmYkc4TFA5MVV5ZG0yMXlQcnZMYzN0clhhMC1PdER1U2diMVBaNWFXN0RtX29oY010SndGYmNwaE1JS0RaN2pBc2zSAXRBVV95cUxPSEtIc0E3eGU1Vk11bFpndzB1MHJSVUh6b1pHbEpDcmxFUG84NUxJQmxLUnhrMHo0WENjQ3dLeXIwWVJUQzFUTXFqaEY4enNfQWxBNmU0Nm9MRHgyVERHMXJvenJRWENSV3podlNxeWFhV1VzWg?oc=5",
+            "published": "2026-12-14T00:12:13.000Z",
+            "snippet": "동국제강, 포항 CS공장 내년 1월 10일 생산재개 예정 스틸데일리",
+            "isNew": true
+          }
+        },
+        {
+          "index": 24,
+          "title_ko": "[동국제강] 12월 29일 임시주총서 이치광 사내이사 신규 선임안 상정",
+          "summary": "동국제강이 12월 29일 임시주주총회를 열어 이치광 사내이사 신규 선임 안건을 다룹니다. 임기는 2년 이내입니다.",
+          "why": "최근 그룹 정기 인사에 이어 이사회 구성도 바뀌는 흐름입니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "동국제강, 12월29일 임시주총 개최…이치광 사내이사 신규 선임 안건 - 파이낸스투데이",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ocnFhdWZENHZ0aXJvYkRBM1RWbkI0RTBTV1RQbDdBOFJTbkZSQll6cWlqVkswVEdvbmxBZ2UxajF1ODNiamZPXzhRYnN6Y3owNUVEV3dNUnNKWi1xVjNmbjBNQW9aSllvTEc4eA?oc=5",
+            "published": "2026-12-14T08:35:48.000Z",
+            "snippet": "동국제강, 12월29일 임시주총 개최…이치광 사내이사 신규 선임 안건 파이낸스투데이",
+            "isNew": true
+          }
+        },
+        {
+          "index": 25,
+          "title_ko": "[동국씨엠] 12월 29일 임시주총서 이현식 사내이사 선임안 상정",
+          "summary": "동국씨엠이 12월 29일 임시주주총회에서 이현식 사내이사 선임안을 다룹니다. 전자투표도 함께 진행합니다.",
+          "why": "사장으로 승진한 이현식 대표가 이사회에 들어가면서 동국씨엠 경영진 재편이 마무리되는 단계로 보입니다.",
+          "article": {
+            "source": "Google News 동국씨엠",
+            "title": "동국씨엠, 12월 29일 임시주총서 이현식 사내이사 선임안 상정…전자투표도 진행 - 파이낸스투데이",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GVWVIVVo3bHgwLTBUbThQVmFaNzVyX2prZmxIaUs4LU5QRUlRQ2VPZWVaZXBHTjJoaThQZlZQTmZmVVF4LW5rakp2ZlRlX2ZwUmRZbjhIdlJaQ3ExanlTTmlTYm9uX0dfakJNUQ?oc=5",
+            "published": "2026-12-14T07:39:43.000Z",
+            "snippet": "동국씨엠, 12월 29일 임시주총서 이현식 사내이사 선임안 상정…전자투표도 진행 파이낸스투데이",
+            "isNew": true
+          }
+        },
+        {
+          "index": 27,
+          "title_ko": "[동국홀딩스] '20년 동행' 아름다운가게와 나눔축제 개최",
+          "summary": "동국홀딩스가 20년째 협력해 온 아름다운가게와 함께 나눔축제를 열었습니다.",
+          "why": "그룹 차원에서 오래 이어 온 사회공헌 활동 소식입니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "동국홀딩스, '20년 동행' 아름다운가게 손잡고 나눔축제 - 한국경제",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmUU1idllNVFFkVW5pSTVZY0cyZ092RjBpQXVBazJYOVJwR3BYeTF2aU9MRHgzZWxPVjFkM09iZXpVRHRIYU9uS1c0WEVJTDNiTDFEN3R4ZTdMZw?oc=5",
+            "published": "2026-12-14T06:30:45.000Z",
+            "snippet": "동국홀딩스, '20년 동행' 아름다운가게 손잡고 나눔축제 한국경제",
+            "isNew": true
+          }
+        },
+        {
+          "index": 96,
+          "title_ko": "[철강업계] 미국·EU에 이어 대만까지 수입 규제 움직임…한국 철강 수출길 좁아져",
+          "summary": "미국과 EU에 이어 대만까지 철강 수입 규제를 검토하면서 한국 철강업계의 수출 여건이 나빠지고 있습니다.",
+          "why": "도금·컬러강판 수출 비중이 큰 동국씨엠의 해외 판매 전략에 부담이 될 수 있는 업황 변화입니다.",
+          "article": {
+            "source": "Google News 동국씨엠",
+            "title": "美·EU 이어 대만까지 수입 규제 움직임 … K철강 수출길 좁아진다 - 뉴데일리 경제",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aMS1VX05LMUw2XzdtdTlzOVFpTkhOZjNpMlZyT0ZDREVXZndMejJhSk5VclJjRGM3Z2JqNXgyaFVHRUJ1V0FGS3B6OXozU2ZlT192WE1aX2ZEVXIydjA5bWZyakh6WWpyRjNLTkJ4TmlCbXRLSlp0Rkg2MNIBgAFBVV95cUxNVTVXOFJjRkFRcnAxTE5zcTlkeVM2eGdvMEI0S3EtUHVUYzVMaEJHZ0xla2tKVFRSczgzMFNlNEpTOEFTZjJ6UF94OGxkYi0wZ1J1UkpQcXNQdnplX21kcE1OcVVtMzhDNzFxVVFJUUtwRlhaQ1hOeUdLbnE0T21DQQ?oc=5",
+            "published": "2026-12-11T02:06:17.000Z",
+            "snippet": "美·EU 이어 대만까지 수입 규제 움직임 … K철강 수출길 좁아진다 뉴데일리 경제",
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "아주스틸 소식",
+      "items": [
+        {
+          "index": 29,
+          "title_ko": "[아주스틸] 12월 29일 임시주총서 정수환 부사장 사내이사 선임 추진",
+          "summary": "아주스틸이 12월 29일 임시주주총회에서 정수환 부사장을 사내이사로 새로 선임하는 안건을 다루며, 전자투표도 가능합니다. 업계에서는 경영진 재편에 속도를 내는 것으로 보고 있습니다.",
+          "why": "동국씨엠 인수 2년을 앞두고 아주스틸 경영진이 동국 체제로 정비되고 있음을 보여줍니다.",
+          "article": {
+            "source": "Google News 아주스틸",
+            "title": "아주스틸, 12월 29일 임시주총서 정수환 사내이사 선임안 상정… 전자투표 가능 - 파이낸스투데이",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiRXI3Ym40YTZTUjVEQmxwWjA2Vl9KSVByVXg5NVJpYVlkX3RJRmxQYXk4SDJacEZqbHJEeDJyVUZPM2tORTBJcTBVdkI5RFR6LXdlaWt6VXA3QjNfVFVBU3JQcmVMY0M3Z2RRQQ?oc=5",
+            "published": "2026-12-14T05:00:58.000Z",
+            "snippet": "아주스틸, 12월 29일 임시주총서 정수환 사내이사 선임안 상정… 전자투표 가능 파이낸스투데이",
+            "isNew": true
+          }
+        },
+        {
+          "index": 21,
+          "title_ko": "[아주스틸] 동국씨엠, 아주스틸 폴란드법인 정상화까지 '먼 길'…지분 직접 매입 효과는",
+          "summary": "동국씨엠이 아주스틸 폴란드법인 지분을 직접 사들였지만, 법인이 정상화되기까지는 시간이 더 걸릴 것이라는 분석입니다.",
+          "why": "아주스틸 해외 법인의 실적 회복이 동국씨엠의 인수 효과를 가늠하는 변수로 남아 있습니다.",
+          "article": {
+            "source": "Google News 동국씨엠",
+            "title": "동국씨엠, 아주스틸 폴란드법인 정상화 '먼길'…지분 직접 매입 효과는 - 블로터",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TdDZuNmdGMWt4VUdBdXNiMF9YVEl1WkZPcGJGaDFBcl9RblVMalh5cGdIVFVSOERTNWlub1MyQVJITGc0bFdmRUxpVFg2NjFpaUhGMl9jT3F5eVZhWnBtSGJjRzQwS0Nm0gFsQVVfeXFMUEFNVFhZaHdxNm9sUWNPMUVfVTktMjQ0YnVsZUI4MlNKV2xXbThVWjJXUGo5X05fTUNvX2YzNDhLUl9CcFlXU05vamNLd1FFYlZCY1RtSjc5WGY4eE8wTmlWSEN5djFISElzcGRH?oc=5",
+            "published": "2026-12-14T08:56:15.000Z",
+            "snippet": "동국씨엠, 아주스틸 폴란드법인 정상화 '먼길'…지분 직접 매입 효과는 블로터",
+            "isNew": true
+          }
+        }
+      ]
+    }
+  ]
+}
