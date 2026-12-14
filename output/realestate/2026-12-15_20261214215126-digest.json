@@ -1,0 +1,269 @@
+{
+  "overview": "서울 전셋값 상승률이 지난해의 3배에 이르자 정부가 이르면 다음 주 전세 안정화 방안을 내놓을 예정이며, 연말 만료를 앞둔 서울 전역과 경기 12곳의 토지거래허가구역을 1년 더 연장하는 방안도 검토하고 있습니다. 매매 시장에서는 20억 원 넘는 고가 아파트 거래가 주춤한 사이 6~9억 원대 중저가 아파트 거래가 늘었습니다. 반면 분당·과천은 매물이 70% 급증해 경기 남부의 가격 조정 가능성이 거론됩니다. 동탄에서는 반도체 벨트 수요로 고가 월세 거래가 1년 새 3배 늘었고, 동탄트램 본공사를 앞두고 사업 재점검을 요구하는 목소리가 나왔습니다.",
+  "categories": [
+    {
+      "name": "정책·규제",
+      "items": [
+        {
+          "index": 10,
+          "title_ko": "정부, 서울 전역·경기 12곳 토지거래허가구역 연장 검토",
+          "summary": "정부가 만료가 다가온 서울 전역과 경기 12개 지역의 토지거래허가구역 지정을 1년 더 연장하는 방안을 검토하고 있습니다. 시장에서는 '집을 팔기도, 전세를 구하기도 어렵다'는 불만이 나오고, 지역별 시장 상황에 따라 차등 조정해야 한다는 주장도 힘을 얻고 있습니다.",
+          "why": "연장되면 해당 지역에서는 실거주 목적이 아닌 매수와 갭투자가 계속 막히므로, 매수·매도 시점을 정할 때 반드시 확인해야 합니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "정부, 서울 전역-경기 12곳 토허제 연장 검토 - 동아일보",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qQ2xFOU4tc1lhNlFMblltRXpxSXYzQWRGV2h4WVVBVHdqTGZnRE1xbEZSNnU5TVlDcDY2cGhqMHQtazNpOUNxMWgwaHl1Y0V6aGV0YnU5cjVSRUdyMjJvZzJqYnN3R1JxLWpKd2x6bGtuMmxvRGfSAWZBVV95cUxQVzV1OUstWDZDd2RTUjJCUzBuWlk0UUhqT3NxWFdMVlhNUE53TjdKREVjUUhiSXhvblZSc0VHem9uY3hQSUJQMFNwUnZMRktJTDR4NDdmTmtiNFlJMFVoYmRBYnFRaUE?oc=5",
+            "published": "2026-12-14T19:30:00.000Z",
+            "snippet": "정부, 서울 전역-경기 12곳 토허제 연장 검토 동아일보"
+          }
+        },
+        {
+          "index": 5,
+          "title_ko": "서울 전셋값 상승률 작년의 3배…정부, 이르면 다음 주 전세 안정화 방안 발표",
+          "summary": "올해 서울 아파트 전셋값 상승률이 지난해의 약 3배에 이르자 정부가 이르면 다음 주 전세시장 안정화 대책을 발표할 예정입니다. 구체적인 대상과 지원 방식은 발표 때 공개될 전망입니다.",
+          "why": "전세 계약 갱신이나 이사를 앞둔 세입자라면 대책 내용에 따라 계약 시점과 대출·보증 전략이 달라질 수 있습니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "서울 전셋값 상승률 작년 3배…정부, 이르면 내주 안정화 방안 발표 - 뉴스1",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lZHpLdHE2c3ZtZ1ZqU0lLWGhSb3EtVm11eEdDT2hDcW1rZWg0TE5Ma2F4c19id2U4ZWR2RGFLVE1FOFlqVVJEOWowMFJYd3Y1X2JySGwwanY1V2c?oc=5",
+            "published": "2026-12-14T20:05:00.000Z",
+            "snippet": "서울 전셋값 상승률 작년 3배…정부, 이르면 내주 안정화 방안 발표 뉴스1"
+          }
+        },
+        {
+          "index": 32,
+          "title_ko": "내년 4만5000가구 재건축 추진 가능해진다",
+          "summary": "내년부터 약 4만5000가구가 재건축을 추진할 수 있는 요건을 갖추게 됩니다. 노후 단지의 정비사업 추진이 늘어나 중장기 공급 확대에 영향을 줄 것으로 보입니다.",
+          "why": "노후 단지 보유자나 정비사업 예정지 투자를 고민하는 사람에게는 사업 속도와 향후 공급량을 판단하는 근거가 됩니다.",
+          "article": {
+            "source": "Google News 분양·청약",
+            "title": "내년 4만5000가구 재건축 가능해진다 - 한국경제",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PMHhCeDg5ZVpldC1EdDNfbURaM2JNcnREQ0lycVExQ3VXM0RHaTBqc3dtU0xwc2hOLUhqdVo5TkVYc0YtZXplTFdVd3JqSzdfMDNLVFNkb3YxQQ?oc=5",
+            "published": "2026-12-14T09:29:07.000Z",
+            "snippet": "내년 4만5000가구 재건축 가능해진다 한국경제"
+          }
+        },
+        {
+          "index": 35,
+          "title_ko": "경찰, 부정청약을 1호 집중 수사과제로 지정해 엄단",
+          "summary": "경찰이 위장전입·청약통장 매매 같은 부정청약을 1호 집중 수사과제로 정하고 강하게 단속하겠다고 밝혔습니다. 실수요자의 내 집 마련 기회를 빼앗는 불법 행위를 뿌리 뽑겠다는 취지입니다.",
+          "why": "부정청약 단속이 강화되면 실수요자의 당첨 기회가 넓어지고, 부정 당첨 시 계약 취소 등 불이익도 커집니다.",
+          "article": {
+            "source": "Google News 분양·청약",
+            "title": "“내 집 마련 기회 뺏는 부정청약 꼼짝 마”… 경찰, 1호 집중 수사과제 지정·엄단 - 폴리스TV",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxTXFZdF95U1l4cnJSOXVkSDY1VTF4eDllOWh5Z1pjWUlZUjhZaHJYTlV1RmJyRmcyTnA0aHBmby1WcG9iQTJLcXRQeDZKSEhRYk8wa285ZlN3ajE0OWhHeDZCTHRTZGl3dGdJUg?oc=5",
+            "published": "2026-12-14T09:25:21.000Z",
+            "snippet": "“내 집 마련 기회 뺏는 부정청약 꼼짝 마”… 경찰, 1호 집중 수사과제 지정·엄단 폴리스TV"
+          }
+        }
+      ]
+    },
+    {
+      "name": "시장·시세",
+      "items": [
+        {
+          "index": 0,
+          "title_ko": "고가 아파트 주춤하자 중저가 거래 활발…4건 중 1건은 6~9억 원대",
+          "summary": "20억 원이 넘는 고가 아파트 거래가 줄어든 가운데 6~9억 원대 중저가 아파트로 매수세가 옮겨가고 있습니다. 최근 아파트 거래 4건 중 1건이 이 가격대에서 이뤄졌습니다.",
+          "why": "대출 규제 안에서 매수 가능한 중저가 구간으로 수요가 몰리고 있어, 이 가격대 실수요자는 가격 상승 압력을 감안해야 합니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "고가 아파트 주춤하자 중저가 '들썩'…거래 4건 중 1건은 6~9억 아파트 - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3aGZaUS1oU2ZZVmcwa2dJb0x5RVI3TmdReWxucFp6c293RE9LVDlnc2F4QWFkSFhqRGhqamkxa1hqclB5Vmw5anVLVnVFNkRoYmhUQV9WOEJOYS1aaHZkMTdiM2lqNWlpVVHSAW9BVV95cUxQOVNab09ndVhNaTZ5VnRiaFdranliaEFzMFFVdDBoVU9qdVhhU1k1azhqNmc4TkFhVkgxaFhwLVJoeFBxQjVaaWVQVEkzTEdpclc4d2E0OTRtUTNjTVdFNVhTTk8xWmpBWUtYSk1wSEE?oc=5",
+            "published": "2026-12-14T21:41:26.000Z",
+            "snippet": "고가 아파트 주춤하자 중저가 '들썩'…거래 4건 중 1건은 6~9억 아파트 머니투데이"
+          }
+        },
+        {
+          "index": 4,
+          "title_ko": "서울 준공 20년 넘은 아파트 전셋값 10.7% 상승…11년 만에 최대폭",
+          "summary": "서울에서 지은 지 20년이 넘은 구축 아파트 전셋값이 10.7% 올라 11년 만에 가장 큰 폭으로 상승했습니다. 신축 전세가 부담스러운 세입자들이 구축으로 옮겨가면서 구축 전셋값도 크게 뛰었습니다.",
+          "why": "상대적으로 저렴했던 구축 전세마저 오르고 있어 세입자의 주거비 부담이 전반적으로 커지고 있습니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "서울 20년 넘은 아파트 전셋값 10.7% 뛰었다… 11년 만에 최대폭 - Chosunbiz",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdU53WklfX3J6dFJON0NqRXFfRXhtcmJFR0p0TXZZSnFSMkxRZHpjU2MzVXk1YUNzMUFQaWlEWFhfRW5lZ2dQTEtIR29lR1prQVFmUmJfcXFkR015UG9zY25IVWE1ZDZLRXJ3V2Z0cS1KNnlTdzB4VlBhWkN5ZlF2ajIzQW5VMF9jZFVEdFA1dU1uek1UMWc4MtIBrAFBVV95cUxPQjY5VU9zbGpOcW1fQmVLVXA0YVFITjlqb2hTeERHOEw2Nnp0OFpWbGx0bHZtWTJXQTNybGdacWh5QlV4NTdRcmd5NUFUS3RDNjJRUGVpT1pNWkNmYXJsSUNySVc3SGVkUk1yS0NHVTBESGxrbDZYVGU3d2UtVi04QWJ6MGpqZEhSSzhTMlBMaHpWOEdqcThIQ3hRWnJ4TFFKMFhaNEtTUGRGYUVJ?oc=5",
+            "published": "2026-12-14T21:00:00.000Z",
+            "snippet": "서울 20년 넘은 아파트 전셋값 10.7% 뛰었다… 11년 만에 최대폭 Chosunbiz"
+          }
+        },
+        {
+          "index": 22,
+          "title_ko": "'노도강' 전세도 5억 원 이하 급감…10억 원 넘는 거래 속출",
+          "summary": "서울 외곽의 대표적 중저가 지역인 노원·도봉·강북구에서도 5억 원 이하 전세 거래가 크게 줄었습니다. 반면 10억 원이 넘는 전세 거래가 잇따르고 있습니다.",
+          "why": "서울에서 저렴한 전세를 찾을 수 있는 선택지가 빠르게 줄고 있어, 예산이 한정된 세입자는 경기권까지 대안을 넓혀야 할 수 있습니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "‘노도강’ 전세도 5억 이하는 확 줄었다…10억 넘는 거래 속출 - 한겨레",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kVTNiYmlEVGRtRTRsQ281eW1KdU43Y0xiVnN1OWdOUXAzd2d6TDRGNld3RWdzeXFfMlVxNHJUSldXeE9QLWUyRzJPeGRGckZsZ2s2VkR3TWZoTzVPVlgxQ1hnWWY5dXgw?oc=5",
+            "published": "2026-12-14T13:14:00.000Z",
+            "snippet": "‘노도강’ 전세도 5억 이하는 확 줄었다…10억 넘는 거래 속출 한겨레"
+          }
+        },
+        {
+          "index": 16,
+          "title_ko": "[전세의 역습] \"6억 원으로 갈 곳이 없다\"…2000가구 이주 앞둔 개포",
+          "summary": "강남구 개포동에서 재건축으로 약 2000가구의 이주가 예정되면서 주변 전세 수요가 급증하고 있습니다. 6억 원대 보증금으로는 인근에서 전셋집을 구하기 어려운 상황입니다.",
+          "why": "대규모 재건축 이주는 주변 전셋값을 끌어올리므로, 정비사업지 인근 세입자는 계약 갱신 시점에 대비해야 합니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "[전세의 역습] \"6억 들고 갈 곳 없다\"…2000가구 이주 앞둔 개포 - 경제 | 기사 - 더팩트",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JUnVMZ2tpelNtN2lOQ2Q5U0xvUjRVM3dCeF9qcTl0a1QxTHNRRlpoQ2hzMmJCckVkNzNwaUZpbUhoRlZ2UTZHS0Jkbk1qTG1nZWNJZTFYd3FvZw?oc=5",
+            "published": "2026-12-14T15:00:02.000Z",
+            "snippet": "[전세의 역습] \"6억 들고 갈 곳 없다\"…2000가구 이주 앞둔 개포 - 경제 | 기사 더팩트"
+          }
+        },
+        {
+          "index": 3,
+          "title_ko": "분당·과천 매물 70% 급증…경기 집값 하락 확산하나",
+          "summary": "성남 분당과 과천 등 경기 핵심 지역의 아파트 매물이 약 70% 급증했습니다. 매물이 쌓이면서 경기도 전반으로 집값 조정이 번질 수 있다는 관측이 나옵니다.",
+          "why": "매물이 늘면 매수자의 협상력이 커지므로, 경기 남부 매수를 고려하는 사람에게는 가격 흐름을 지켜볼 신호가 됩니다.",
+          "article": {
+            "source": "Google News 동탄",
+            "title": "분당·과천 매물 70% 급증…경기로 집값 하락 확산하나 - 뉴시스",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93LWJlM2tJZ3VnNDNtVkdHdC1WSjNSNFphZkhYeUpQZlpsVDRaS09Od2E4dklZWkNaNlBWUUdMSVowUkNCWTZ3YWhHZDdCdVJNQm9WNmtuaXNjX1h3bldNUdIBeEFVX3lxTFB6TWpHQTE1RHUwRlhRS3FYQlZoMk5UV1lCQUEyQVRvbVhUTk9Ddm1ya2NtNTBCZ3gtM0pUeHQxTi1EczZJcVFLelV1X2RPMFRwQkwzMGxnazk4c2w4aE51aFJEYzh6RXJhcHpuQnR5eFEyZ2szc3IzZQ?oc=5",
+            "published": "2026-12-14T21:00:00.000Z",
+            "snippet": "분당·과천 매물 70% 급증…경기로 집값 하락 확산하나 뉴시스"
+          }
+        }
+      ]
+    },
+    {
+      "name": "지역 동향",
+      "items": [
+        {
+          "index": 2,
+          "title_ko": "'군포 옆 규제지역' 의왕도 상승…집값 12.86% 오르고 84㎡ 14억 원",
+          "summary": "규제지역으로 묶인 의왕시 아파트값이 12.86% 올랐고, 국민평형(전용 84㎡)이 14억 원대에 거래됐습니다. 인근 군포와 함께 경기 남부 일부 지역의 상승세가 두드러집니다.",
+          "why": "규제지역 안에서도 교통·입지에 따라 상승 폭이 크게 갈린다는 점을 보여줍니다.",
+          "article": {
+            "source": "Google News 동탄",
+            "title": "'군포 옆 규제지역' 의왕도 들썩…집값 12.86% 뛰고 국평 14억 - 뉴스1",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91aDZfUWZKZHVOenI5ZGZIRFpJUWh1amtwSVZ6T1dmM09WMUxMQm93dWViZTNkWlphQ05PWlVlWjhDOWlNd0R5R09PRTg4cm52Um91b0Z4bl82Y28?oc=5",
+            "published": "2026-12-14T21:10:00.000Z",
+            "snippet": "'군포 옆 규제지역' 의왕도 들썩…집값 12.86% 뛰고 국평 14억 뉴스1"
+          }
+        },
+        {
+          "index": 30,
+          "title_ko": "경기 아파트값 함께 올랐지만…지역별 매수 양상은 제각각",
+          "summary": "경기도 아파트값이 전반적으로 올랐지만 지역마다 매수자 구성과 거래 양상은 크게 달랐습니다. 서울 수요 유입, 지역 실수요 등 지역별 특성에 따라 흐름이 엇갈립니다.",
+          "why": "경기권 매수를 고민한다면 지역별 수요 구조를 따로 살펴봐야 합니다.",
+          "article": {
+            "source": "Google News 동탄",
+            "title": "함께 오른 경기 아파트값…지역별 매수 양상 천차만별 - 인천일보",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16OVRyd3dWbUJFS0tLUHM3Q2lRNjkwSFp5bzRxYzJ5X0hsSnJhb0ZkX3NKRjRacEgtYXBrTW5RTFBMVzBBd2hyTFhvem5rU3VNVklkNmZTWlFZYlJKN0ozOElueU9ra1RGR1R2TEpNT0E?oc=5",
+            "published": "2026-12-14T09:39:00.000Z",
+            "snippet": "함께 오른 경기 아파트값…지역별 매수 양상 천차만별 인천일보"
+          }
+        },
+        {
+          "index": 26,
+          "title_ko": "위례과천선 의왕 연장 추진…1호선 의왕역까지 15.6㎞ 연결",
+          "summary": "위례과천선을 의왕까지 늘려 1호선 의왕역과 잇는 15.6㎞ 연장 사업이 추진됩니다. 성사되면 의왕 지역의 강남 접근성이 개선될 전망입니다.",
+          "why": "철도 연장 계획은 장기적으로 지역 집값과 거주 편의에 영향을 주는 주요 변수입니다.",
+          "article": {
+            "source": "Google News GTX-C",
+            "title": "위례과천선 의왕 연장 추진…1호선 의왕역까지 15.6km 연결 - 재경일보",
+            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QVGJlc2lVTTgxNWtKTm1lQk5GcjFBbWFoMmh2VE52ZWZRSDgwbWZqd3hLWTY3ck5wVU90SDhIR20zVFZoMTNEcVpKZw?oc=5",
+            "published": "2026-12-14T10:19:47.000Z",
+            "snippet": "위례과천선 의왕 연장 추진…1호선 의왕역까지 15.6km 연결 재경일보"
+          }
+        },
+        {
+          "index": 28,
+          "title_ko": "\"행복도시법 통과해도 세종 아파트값 전고점 회복 어려워\"",
+          "summary": "행정수도 특별법이 통과되더라도 세종시 아파트값이 이전 최고가를 되찾기는 어렵다는 전문가 진단이 나왔습니다. 행정수도 완성에 따른 경제 효과와 집값 영향을 두고 기대와 신중론이 엇갈립니다.",
+          "why": "정책 기대감만으로 세종 투자를 판단하기보다 실제 인구·수요 변화를 함께 따져봐야 합니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "\"행복도시법 통과해도 세종 아파트값 전고점 회복 어려워\" - 뉴스1",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12RXM3SmxKZnBKem41d0lmelh5ak5ZdzRLb3lERjlmTmY0bkZpLTdJYndaYmVnUnlJTGlfdTFBdG4wT29UeXRzaExSdnFWTDRtVHVoYzZ5STlvT1RKTk53?oc=5",
+            "published": "2026-12-14T10:00:00.000Z",
+            "snippet": "\"행복도시법 통과해도 세종 아파트값 전고점 회복 어려워\" 뉴스1"
+          }
+        },
+        {
+          "index": 36,
+          "title_ko": "공급 절벽 예고 속 부산 사하구 신축 분양 기대감",
+          "summary": "부산에서 신규 아파트 공급이 크게 줄어드는 '공급 절벽'이 예고되면서 사하구 신축 분양에 대한 관심이 높아지고 있습니다. 신축 희소성이 부각되는 분위기입니다.",
+          "why": "공급이 줄어드는 지역은 신축 가격 강세가 이어질 수 있어 지방 실수요자의 청약 전략에 참고가 됩니다.",
+          "article": {
+            "source": "Google News 부동산 시장",
+            "title": "예견된 ‘공급 절벽’ 앞… 사하구에 신축 분양 기대 ‘들썩’ - 부산일보",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HSG1kcVBPVy15ZVkyVVVxelJJQW40dFAxMGg1d1h0cml5U1VJdkV1Z0VENEs0SWp5VkRYSFlqT2ZGWWQ5eWs0R05lOFl6UGZqck1JYnRTdGNOMUxhWUxpVENkcUFhY2tBVHphUWpqOUpxeHhv?oc=5",
+            "published": "2026-12-14T09:14:55.000Z",
+            "snippet": "예견된 ‘공급 절벽’ 앞… 사하구에 신축 분양 기대 ‘들썩’ 부산일보"
+          }
+        }
+      ]
+    },
+    {
+      "name": "동탄 소식",
+      "items": [
+        {
+          "index": 29,
+          "title_ko": "반도체 벨트 따라 고가 월세 급증…동탄 거래량 1년 새 3배",
+          "summary": "반도체 산업 단지를 따라 고가 월세 수요가 늘면서 동탄의 고가 월세 거래량이 1년 새 약 3배로 늘었습니다. 삼성전자 등 반도체 기업 종사자의 임차 수요가 동탄 임대시장을 떠받치고 있습니다.",
+          "why": "동탄의 탄탄한 임차 수요는 임대 수익과 집값 하방을 지지하는 요인이지만, 세입자에게는 월세 부담이 커지는 신호입니다.",
+          "article": {
+            "source": "Google News 동탄",
+            "title": "반도체벨트 따라 고가 월세 급증… 동탄 1년새 거래량 3배 쑥 - 파이낸셜뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yZGdRdHlLRmpKU2FpcnZyQWs1SWFHUWZudjVRWlN6MDNZWmM4NUN0ZDFqT3JHME42cHNPQ1NSZ0ZmVVo3UUl4TzQ5ZWNKUUlPRGRkQ1VWaWQ4dw?oc=5",
+            "published": "2026-12-14T09:56:18.000Z",
+            "snippet": "반도체벨트 따라 고가 월세 급증… 동탄 1년새 거래량 3배 쑥 파이낸셜뉴스"
+          }
+        }
+      ]
+    },
+    {
+      "name": "동탄 트램",
+      "items": [
+        {
+          "index": 44,
+          "title_ko": "장철규 화성시의원, 동탄트램 본공사 앞두고 사업 전반 재점검 촉구",
+          "summary": "장철규 화성특례시의원이 시정질문에서 동탄트램 본공사 착수 전에 사업 전반을 다시 점검해야 한다고 촉구했습니다. 본공사에 들어가기 전이 계획상 문제를 바로잡을 마지막 시점이라는 지적입니다.",
+          "why": "재점검 결과에 따라 개통 일정과 노선 운영 방식이 달라질 수 있어 동탄 주민과 매수 예정자가 주목할 사안입니다.",
+          "article": {
+            "source": "Google News 동탄 트램",
+            "title": "장철규 화성시의원, 동탄트램 본공사 앞두고 사업 전반 재점검 촉구 - 신아일보",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LcHhnRGdib1h1UlBSbm0xem45VFFXSjdJUXB3OFdDWnFHT3ZIQ3JqWFdIeEZQSDJZcXJHRGJTNmRHWHVIWDdrakt1UUNITE9aY0M4RkU4eVZObnpyVzJGVjd1emtvdzZwdFViTTllaGk?oc=5",
+            "published": "2026-12-10T03:47:38.000Z",
+            "snippet": "장철규 화성시의원, 동탄트램 본공사 앞두고 사업 전반 재점검 촉구 신아일보"
+          }
+        },
+        {
+          "index": 41,
+          "title_ko": "꿈꾸던 교통수단이 될까…동탄트램을 둘러싼 걱정과 기대",
+          "summary": "동탄트램이 동탄 내부 교통을 크게 개선할 것이라는 기대와, 사업 진행과 실효성에 대한 우려가 함께 나오고 있습니다. 주민들 사이에서도 평가가 엇갈립니다.",
+          "why": "트램은 동탄 내 이동 편의와 역세권 단지의 가치에 직접 영향을 주는 핵심 교통 호재입니다.",
+          "article": {
+            "source": "Google News 동탄 트램",
+            "title": "꿈꾸던 교통수단이 될 건가요? 동탄트램, 걱정과 기대 - 미담플러스",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtT29UMmxMbW15SmhEalYwbXhDMkVaRTIzeElIWnF2Y0RWdUlMdGE4TUpmVnlvTDVRaU1xdTdJam5HdGNoOHhia0pDSGx2cmZYcU5kSExfbXZ5cTJWRy1ELVF3?oc=5",
+            "published": "2026-12-12T00:25:13.000Z",
+            "snippet": "꿈꾸던 교통수단이 될 건가요? 동탄트램, 걱정과 기대 미담플러스"
+          }
+        }
+      ]
+    },
+    {
+      "name": "GTX-C",
+      "items": [
+        {
+          "index": 38,
+          "title_ko": "유의동 의원, GTX-C 서정리역 추가 정차 추진…평택시는 내년 사전타당성 조사 예정",
+          "summary": "유의동 국회의원이 평택시와 정책협의회를 열고 GTX-C 노선의 서정리역 추가 정차를 비롯한 지역 현안을 논의했습니다. 평택시는 내년에 사전타당성 조사를 진행할 계획입니다.",
+          "why": "GTX-C 정차역이 늘어나면 남부 연장 구간의 운행 시간과 노선 효과에 영향을 줄 수 있어, 동탄을 포함한 경기 남부 수요자가 지켜볼 내용입니다.",
+          "article": {
+            "source": "Google News GTX-C",
+            "title": "유의동, GTX-C 서정리역 추가 정차 추진…평택시, 내년 사전타당성 조사 예고 - 더퍼블릭",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBiV1BIVDZxRXdoV3I2c1YyNkUxeWktWWpQbEJWUVVRU2tOekRuR0lDc3FENURVZnd0Snp6NmItWGIzWmxBanIwaUFLQ0RieTJKR2NjcmI0bkktbmdTRnNlN0pDejZ0S09Fb2FxTFhKUdIBb0FVX3lxTFBiV1BIVDZxRXdoV3I2c1YyNkUxeWktWWpQbEJWUVVRU2tOekRuR0lDc3FENURVZnd0Snp6NmItWGIzWmxBanIwaUFLQ0RieTJKR2NjcmI0bkktbmdTRnNlN0pDejZ0S09Fb2FxTFhKUQ?oc=5",
+            "published": "2026-12-14T08:16:03.000Z",
+            "snippet": "유의동, GTX-C 서정리역 추가 정차 추진…평택시, 내년 사전타당성 조사 예고 더퍼블릭"
+          }
+        }
+      ]
+    }
+  ]
+}

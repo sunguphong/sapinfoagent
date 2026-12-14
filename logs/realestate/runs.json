@@ -1212,5 +1212,28 @@
     "mailTo": "upsan77@gmail.com,zheng0107@daum.net",
     "mailSentAt": "2026-12-13T21:52:49.143Z",
     "finishedAt": "2026-12-13T21:52:49.143Z"
+  },
+  {
+    "id": "20261214215126",
+    "agent": "realestate",
+    "startedAt": "2026-12-14T21:51:26.929Z",
+    "date": "2026-12-15",
+    "source": "github",
+    "mode": "send",
+    "status": "success",
+    "log": "run-20261214215126.log",
+    "base": "2026-12-15_20261214215126",
+    "fetched": 410,
+    "selected": 45,
+    "usedHours": 24,
+    "feedErrors": [
+      "Google News 대출·금리: Status code 429"
+    ],
+    "picked": 18,
+    "html": "2026-12-15_20261214215126.html",
+    "mailId": "<9354f1db-435c-75ae-6218-c9d819356ed1@gmail.com>, <e2bc93ac-65a8-d21d-daf7-9a3d0ea373b8@gmail.com>",
+    "mailTo": "upsan77@gmail.com,zheng0107@daum.net",
+    "mailSentAt": "2026-12-14T21:52:24.601Z",
+    "finishedAt": "2026-12-14T21:52:24.601Z"
   }
 ]

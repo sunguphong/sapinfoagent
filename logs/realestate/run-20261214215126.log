@@ -1,0 +1,8 @@
+2026-12-14T21:51:26.951Z run 20261214215126 start (agent=realestate "부동산 브리핑", source=github, mode=send)
+2026-12-14T21:51:26.951Z collecting from 8 feeds...
+2026-12-14T21:51:27.496Z fetched 410, selected 45 (last 24h), feed errors: 1
+2026-12-14T21:51:27.496Z feed error: Google News 대출·금리: Status code 429
+2026-12-14T21:51:27.497Z summarizing with claude (opus)...
+2026-12-14T21:52:22.465Z html saved: /home/runner/work/sapinfoagent/sapinfoagent/output/realestate/2026-12-15_20261214215126.html
+2026-12-14T21:52:24.600Z mail sent: <9354f1db-435c-75ae-6218-c9d819356ed1@gmail.com>, <e2bc93ac-65a8-d21d-daf7-9a3d0ea373b8@gmail.com> -> upsan77@gmail.com,zheng0107@daum.net
+2026-12-14T21:52:24.601Z done
