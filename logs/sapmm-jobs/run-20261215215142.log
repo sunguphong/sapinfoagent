@@ -1,0 +1,31 @@
+2026-12-15T21:51:42.531Z run 20261215215142 start (agent=sapmm-jobs "SAP MM 구인정보", source=github, mode=send)
+2026-12-15T21:51:42.532Z collecting from 9 feeds...
+2026-12-15T21:51:54.871Z fetched 220, selected 120 (last 336h), feed errors: 1
+2026-12-15T21:51:54.871Z feed error: 잡코리아: fetch failed
+2026-12-15T21:55:24.748Z company info: 0 / 20 companies
+2026-12-15T21:55:24.748Z company info error: 비에스지파트너스: fetch failed
+2026-12-15T21:55:24.748Z company info error: 원티드_일본 현지 채용: fetch failed
+2026-12-15T21:55:24.748Z company info error: 현대오토에버: fetch failed
+2026-12-15T21:55:24.748Z company info error: 디케이테크인: fetch failed
+2026-12-15T21:55:24.748Z company info error: 코오롱베니트: fetch failed
+2026-12-15T21:55:24.748Z company info error: 기웅정보통신: fetch failed
+2026-12-15T21:55:24.748Z company info error: 딜로이트(Deloitte): fetch failed
+2026-12-15T21:55:24.748Z company info error: 에스에이피(SAP): fetch failed
+2026-12-15T21:55:24.748Z company info error: 에스케이그룹 (SK): fetch failed
+2026-12-15T21:55:24.748Z company info error: (주)제이투이: fetch failed
+2026-12-15T21:55:24.748Z company info error: IBM: fetch failed
+2026-12-15T21:55:24.748Z company info error: 한국아이비엠(주): fetch failed
+2026-12-15T21:55:24.748Z company info error: (주)링크앤스카우트: fetch failed
+2026-12-15T21:55:24.748Z company info error: 휴먼인써치: fetch failed
+2026-12-15T21:55:24.748Z company info error: 프로페셔날핸즈인핸즈코리아(주): fetch failed
+2026-12-15T21:55:24.748Z company info error: Recruit 121 Group: fetch failed
+2026-12-15T21:55:24.748Z company info error: 로이컨설팅(주): fetch failed
+2026-12-15T21:55:24.748Z company info error: 헌터스그룹(주): fetch failed
+2026-12-15T21:55:24.748Z company info error: 주) 석세스코리아컨설팅: fetch failed
+2026-12-15T21:55:24.748Z company info error: HR컨설팅(주): fetch failed
+2026-12-15T21:55:24.752Z job history: 420 postings, 30 cards with repeat company
+2026-12-15T21:55:24.754Z new: 59 / 120
+2026-12-15T21:55:24.754Z summarizing with claude (opus)...
+2026-12-15T21:56:11.345Z html saved: /home/runner/work/sapinfoagent/sapinfoagent/output/sapmm-jobs/2026-12-16_20261215215142.html
+2026-12-15T21:56:12.698Z mail sent: <97d56cda-70fc-a637-b1aa-a15a6e47114f@gmail.com> -> upsan77@gmail.com
+2026-12-15T21:56:12.702Z done

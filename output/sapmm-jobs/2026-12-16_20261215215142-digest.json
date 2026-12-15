@@ -1,0 +1,261 @@
+{
+  "overview": "오늘 새로 잡힌 SAP MM 관련 공고는 2건으로 많지 않습니다. 양재 소재 대기업 SI 프로젝트의 SD/MM/PP 개발 프리랜서(경력 5년 이상)와 한국IBM의 S/4HANA 모듈 컨설턴트(경력 5년 이상)이며, 둘 다 5년 이상 경력을 요구하고 S/4HANA 구축과 프리랜서 투입형 수요가 중심입니다. 계속 모집 중인 공고 가운데 석세스코리아컨설팅의 SM 모듈 운영(FI·CO·SD·PP·MM)은 12/18, 로이컨설팅 전모듈 컨설턴트는 12/20에 마감되니 서둘러야 합니다. 동국 계열사 쪽에서는 동국제강그룹이 소방청과 순직·공상 소방관 가족에 5년간 10억원을 후원하기로 했고, 이치광 생산부문장의 사내이사 선임을 추진하고 있으며, 동국씨엠은 아주스틸 폴란드법인 지분을 직접 매입했습니다.",
+  "categories": [
+    {
+      "name": "구축·S/4HANA 프로젝트",
+      "items": [
+        {
+          "index": 74,
+          "title_ko": "한국IBM · SAP 컨설턴트 (S/4HANA 모듈)",
+          "summary": "SAP S/4HANA 모듈 컨설턴트로서 고객사의 SAP 솔루션을 정의하고 실행하며, 비즈니스 요구사항 분석·솔루션 디자인·프로젝트 수행을 맡습니다. 근무지는 서울특별시, 경력은 5년 이상이고 상시 채용입니다.",
+          "why": "경력 5년 이상, 서울 근무, 상시 채용입니다. 담당 모듈이 명시되지 않았으므로 MM 포지션이 있는지 지원 전에 확인해야 합니다.",
+          "article": {
+            "source": "리멤버",
+            "title": "[IBM] SAP Consultant",
+            "company": "한국아이비엠(주)",
+            "link": "https://career.rememberapp.co.kr/job/posting/361135",
+            "published": "2026-12-14T15:00:00.000Z",
+            "snippet": "회사: 한국아이비엠(주) / 경력: 5~년 / 지역: 서울특별시 전체 / 상시 / • SAP S/4 HANA 모듈 컨설턴트로서, 고객사의 SAP 솔루션을 정의하고 실행하는 역할을 담당합니다. • 비즈니스 전문가로서의 high-quality의 결과를 도출하기위해 방향성을 제시하고, 실무 수행까지 A to Z 영역에서 전방위적으로 전문성을 제공합니다. • SAP HANA 솔루션에 대한 비즈니스 요구사항 분석, 솔루션 디자인, 프로젝트 수행에",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%ED%95%9C%EA%B5%AD%EC%95%84%EC%9D%B4%EB%B9%84%EC%97%A0(%EC%A3%BC)"
+            },
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "프리랜서·계약직",
+      "items": [
+        {
+          "index": 70,
+          "title_ko": "제이투이 · 대기업 SAP SD/MM/PP 개발 (양재)",
+          "summary": "대기업 SAP SI 프로젝트에서 SD/MM/PP 개발을 맡을 인력을 찾는 공고입니다. 근무지는 서울 서초구(양재), 경력 5년 이상, 대졸 이상, 프리랜서이며 마감은 01/14(목)입니다.",
+          "why": "경력 5년 이상, 프리랜서, 서울 서초구 근무, 마감 01/14입니다. MM 개발 경험이 있으면 지원할 만합니다.",
+          "article": {
+            "source": "사람인",
+            "title": "[SAP SI 양재] 대기업 SAP SD/MM/PP 개발 (1)",
+            "company": "(주)제이투이",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55846088",
+            "published": "2026-12-15T00:00:00.000Z",
+            "snippet": "회사: (주)제이투이 / 조건: 서울 서초구 경력5년↑ 대졸↑ 프리랜서 / 마감: ~ 01/14(목) / 분야: SAP , SI·시스템통합",
+            "jobHistory": {
+              "count": 2,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=(%EC%A3%BC)%EC%A0%9C%EC%9D%B4%ED%88%AC%EC%9D%B4"
+            },
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "계속 모집 중",
+      "items": [
+        {
+          "index": 101,
+          "title_ko": "석세스코리아컨설팅 · SAP SM 모듈 운영 (FI·CO·SD·PP·MM)",
+          "summary": "FI·CO·SD·PP·MM 모듈 운영(SM) 담당자를 뽑습니다. 근무지는 서울 마포구, 경력 3년 이상, 대졸 이상, 정규직이며 마감은 12/18(금)입니다.",
+          "why": "마감이 12/18로 이틀 남았습니다. 경력 3년 이상, 정규직, 서울 마포구 근무입니다.",
+          "article": {
+            "source": "사람인",
+            "title": "SAP SM 모듈 운영 (FI, CO, SD, PP, MM) 담당자",
+            "company": "주) 석세스코리아컨설팅",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55825240",
+            "published": "2026-12-12T00:00:00.000Z",
+            "snippet": "회사: 주) 석세스코리아컨설팅 / 조건: 서울 마포구 경력3년↑ 대졸↑ 정규직 / 마감: ~ 12/18(금) / 분야: SAP , SI·시스템통합 , ERP , CRM , SCM 외",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EC%A3%BC)%20%EC%84%9D%EC%84%B8%EC%8A%A4%EC%BD%94%EB%A6%AC%EC%95%84%EC%BB%A8%EC%84%A4%ED%8C%85"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 99,
+          "title_ko": "로이컨설팅 · SAP 리딩 글로벌 컨설팅펌 SAP 모듈 컨설턴트 (전모듈)",
+          "summary": "SAP 분야 글로벌 컨설팅펌의 전모듈 컨설턴트 포지션으로, 서치펌을 통한 채용입니다. 근무지는 서울 강남구, 경력 4년 이상, 대졸 이상, 정규직이며 마감은 12/20(일)입니다.",
+          "why": "마감 12/20, 경력 4년 이상, 정규직, 서울 강남구 근무입니다. 전모듈 모집이라 MM 컨설턴트도 대상입니다.",
+          "article": {
+            "source": "사람인",
+            "title": "[SAP분야 리딩 글로벌 컨설팅펌] SAP 모듈 컨설턴트 [전모듈]",
+            "company": "로이컨설팅(주)",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55826599",
+            "published": "2026-12-13T00:00:00.000Z",
+            "snippet": "회사: 로이컨설팅(주) / 조건: 서울 강남구 경력4년↑ 대졸↑ 정규직 / 마감: ~ 12/20(일) / 분야: SAP , 서치펌",
+            "jobHistory": {
+              "count": 5,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EB%A1%9C%EC%9D%B4%EC%BB%A8%EC%84%A4%ED%8C%85(%EC%A3%BC)"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 102,
+          "title_ko": "HR컨설팅 · 중견기업 SAP ERP 운영 및 개발 (SD/MM)",
+          "summary": "중견기업에서 SAP ERP SD/MM 운영과 개발을 맡을 인력을 찾습니다. 근무지는 서울 강남구, 경력 5년 이상, 학력무관, 정규직이며 마감은 12/27(일)입니다.",
+          "why": "경력 5년 이상, 학력무관, 정규직, 서울 강남구 근무, 마감 12/27입니다. 분야에 ABAP·ECC가 함께 표기되어 있습니다.",
+          "article": {
+            "source": "사람인",
+            "title": "[중견기업] SAP ERP 운영 및 개발 (SD/MM)",
+            "company": "HR컨설팅(주)",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55824789",
+            "published": "2026-12-12T00:00:00.000Z",
+            "snippet": "회사: HR컨설팅(주) / 조건: 서울 강남구 경력5년↑ 학력무관 정규직 / 마감: ~ 12/27(일) / 분야: ABAP , SAP , ERP , ERP , ECC 외",
+            "jobHistory": {
+              "count": 5,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=HR%EC%BB%A8%EC%84%A4%ED%8C%85(%EC%A3%BC)"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 88,
+          "title_ko": "링크앤스카우트 · 주요 대기업 SAP SCM 컨설턴트 PS/PP/MM (과장~차장)",
+          "summary": "주요 대기업의 SAP SCM(PS/PP/MM) 컨설턴트를 과장~차장급으로 뽑는 서치펌 공고입니다. 근무지는 서울 종로구, 경력 10~15년, 대졸 이상, 정규직이며 마감은 12/29(화)입니다.",
+          "why": "경력 10~15년의 시니어 대상이며, 정규직, 서울 종로구 근무, 마감 12/29입니다.",
+          "article": {
+            "source": "사람인",
+            "title": "[주요 대기업] SAP SCM 컨설턴트 PS/PP/MM(과장~차장)",
+            "company": "(주)링크앤스카우트",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833313",
+            "published": "2026-12-14T00:00:00.000Z",
+            "snippet": "회사: (주)링크앤스카우트 / 조건: 서울 종로구 경력 10~15년 대졸↑ 정규직 / 마감: ~ 12/29(화) / 분야: IT컨설팅 , SCM , 서치펌",
+            "jobHistory": {
+              "count": 3,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=(%EC%A3%BC)%EB%A7%81%ED%81%AC%EC%95%A4%EC%8A%A4%EC%B9%B4%EC%9A%B0%ED%8A%B8"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 5,
+          "title_ko": "현대오토에버 · 솔루션 아키텍트 - SAP ERP 컨설팅/운영 (SD, MM, PM)",
+          "summary": "현대오토에버 EnIT 조직에서 SAP ERP SD·MM·PM 모듈의 컨설팅과 운영을 맡을 솔루션 아키텍트를 뽑습니다. 경력은 3~8년이고 정규직입니다.",
+          "why": "경력 3~8년, 정규직입니다. 대기업 계열 IT서비스사의 MM 포함 포지션이라 조건이 좋은 편입니다.",
+          "article": {
+            "source": "원티드",
+            "title": "[EnIT] Solution Architect - SAP ERP 컨설팅/운영 (SD, MM, PM)",
+            "company": "현대오토에버",
+            "link": "https://www.wanted.co.kr/wd/385542",
+            "published": "2026-12-15T21:51:44.193Z",
+            "snippet": "회사: 현대오토에버 / 경력: 3~8년 / 정규직",
+            "jobHistory": {
+              "count": 8,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%ED%98%84%EB%8C%80%EC%98%A4%ED%86%A0%EC%97%90%EB%B2%84"
+            },
+            "isNew": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "동국제강·동국씨엠·동국시스템즈 소식",
+      "items": [
+        {
+          "index": 54,
+          "title_ko": "[동국제강그룹] 순직·공상 소방관 가족에 2030년까지 5년간 10억원 후원",
+          "summary": "동국제강그룹이 소방청과 업무협약을 맺고 순직·공상 소방공무원 가족의 복지 지원에 2030년까지 5년간 10억원을 후원하기로 했습니다. 소방가족 후원은 13년째 이어지는 장기 사업입니다. 장세욱 부회장은 \"실질적 지원이 중요하다\"고 강조했습니다.",
+          "why": "그룹 차원의 대표 사회공헌 사업을 장기 연장한 것으로, ESG 활동이 꾸준히 이어지고 있음을 보여줍니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "동국제강그룹, 순직 소방관 가족 위해 10억 후원 약속…장세욱 \"실질적 지원이 중요\" - 철강금속신문",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12SVRNbXlYWWNIWWQ2Q2c2OG9RR0hXMEdLbURqZmJESzB3bUxHQnZlWHVnd0FSZl80QmkyaFpIbmpTdEt1THdvRGJqdGNMSUxmU01lQVpvZUM5ckQ4NTFZeE9qYWhDUElILVE?oc=5",
+            "published": "2026-12-15T01:00:00.000Z",
+            "snippet": "동국제강그룹, 순직 소방관 가족 위해 10억 후원 약속…장세욱 \"실질적 지원이 중요\" 철강금속신문",
+            "isNew": true
+          }
+        },
+        {
+          "index": 31,
+          "title_ko": "[동국제강] 이치광 생산부문장 사내이사 선임 추진…수요 확대 전망도",
+          "summary": "동국제강이 이치광 생산부문장(전 포항공장장)을 사내이사로 선임하는 안건을 12월 29일 임시주총에 올려 이사회 합류를 추진합니다. 해당 기사는 향후 수요 확대 전망도 함께 다뤘습니다.",
+          "why": "생산 현장 출신을 이사회에 넣으려는 것은 포항 화재 이후 생산·안전 관리를 강화하려는 움직임으로 볼 수 있습니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "동국제강, 이치광 생산부문장 사내이사 선임 추진…수요 확대 전망도 - 페로타임즈",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mMU9samo3WktTTnhfdmFtZEdHMmVuOHMxMF9OZ09CR05felBTZFIyZlpLLXdQYXB5NVFsaWJwekpobE93SnpnaEtBcWVyaEdLSW0zcHhQUDZhVWdGRWdZb3czZFRqVE5TSzBFUA?oc=5",
+            "published": "2026-12-15T06:42:56.000Z",
+            "snippet": "동국제강, 이치광 생산부문장 사내이사 선임 추진…수요 확대 전망도 페로타임즈",
+            "isNew": true
+          }
+        },
+        {
+          "index": 25,
+          "title_ko": "[동국제강·동국씨엠] 동국제강 969억·동국씨엠 263억…해외 판로·고부가 제품으로 반전 모색",
+          "summary": "기사는 동국제강 969억원, 동국씨엠 263억원이라는 수치를 제목에 내세우고, 두 회사가 해외 판로 개척과 고부가 제품 확대로 실적 반전을 모색하고 있다고 전합니다. 두 수치가 구체적으로 어떤 실적 지표인지는 제목만으로는 확인되지 않습니다.",
+          "why": "업황이 부진한 가운데 두 회사가 수출과 고부가 제품 중심으로 전략을 바꾸고 있음을 보여줍니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "동국제강 969억·동국씨엠 263억···해외 판로·고부가 제품으로 반전 모색 - 뉴스웨이",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91bklBT2ljTXYzNFJKOXEtVy1Ra2Fhajd0UXJ4LXBkT0dMb3l0NmZYR243RGJ4ZXkya290ejdFai1ORmdNdDBBN2dsejg4ekNSbHRVWFdVSWdGZFFiWU1NRGFLUzNtQUZMNHc?oc=5",
+            "published": "2026-12-15T08:46:26.000Z",
+            "snippet": "동국제강 969억·동국씨엠 263억···해외 판로·고부가 제품으로 반전 모색 뉴스웨이",
+            "isNew": true
+          }
+        },
+        {
+          "index": 33,
+          "title_ko": "[동국제강] 포항 공장 화재로 대응 1단계 발령",
+          "summary": "소방방재신문은 12월 15일 경북 포항시 동국제강 공장에서 화재가 발생해 대응 1단계가 발령됐다고 보도했습니다. 지난 11일 CS공장 화재(이후 한 달간 생산 중단)와 같은 사안인지, 새로 난 화재인지는 제목만으로는 확인되지 않습니다.",
+          "why": "포항 사업장에서 화재 이슈가 이어지고 있어 생산 차질과 안전관리 리스크를 계속 지켜봐야 합니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "경북 포항시 동국제강 공장 화재… 대응 1단계 발령 - FPN-소방방재신문",
+            "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1tMXVKMzNnQ250QU1HR2lSejVxaXVJS1lheUV6TF9fY25pcXAwT19JUGlpRzhNdi16RU5hQ01Rbl9mUlBIaGc?oc=5",
+            "published": "2026-12-15T06:40:00.000Z",
+            "snippet": "경북 포항시 동국제강 공장 화재… 대응 1단계 발령 FPN-소방방재신문",
+            "isNew": true
+          }
+        },
+        {
+          "index": 73,
+          "title_ko": "[동국제강] 인천공장, 철 스크랩 실질 구매가격 인하",
+          "summary": "동국제강 인천공장이 철 스크랩의 실질 구매가격을 인하했습니다. 전기로 원료인 철 스크랩의 가격을 조정한 것입니다.",
+          "why": "원료 구매가격 인하는 원가 부담을 줄이려는 조치이자, 국내 철근 수요가 약하다는 신호로 읽힙니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "동국제강 인천, 철 스크랩 실질 구매가격 인하 - 스틸데일리",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KZkVKUng3NkRoRTgwaVJpb3p6SHB3ckRIZ080N3hJczlhSzdwTmZLSFFqc2JpWE9MYUg2el90X2ZsM0VzVEhFLTFBTzNNS2lTME91dVkwZUJ1Q0xFVW83QjFBUC1SNlRGU2h1NDQzeFjSAXRBVV95cUxPTWZVdUo0THNjVkZHY2JMS2paWjBEN1UybmljU0xHeFNCZWM2WUpvMHpzQzdFam51Vl92ZHFWblV3dGttalpmYURkY0szOXQwNm5SdkowVXNwRHZKcTlQbVN0eWFpZkxrZWNpZnB3dHdvUDd2aw?oc=5",
+            "published": "2026-12-14T20:00:00.000Z",
+            "snippet": "동국제강 인천, 철 스크랩 실질 구매가격 인하 스틸데일리",
+            "isNew": true
+          }
+        },
+        {
+          "index": 85,
+          "title_ko": "[동국씨엠] 특수강 이어 아연도금강판까지…中 저가 철강재 방어벽 강화",
+          "summary": "정부와 업계가 특수강에 이어 아연도금강판까지 중국산 저가 철강재에 대한 방어 조치를 넓히고 있다는 기사입니다. 동국씨엠 등 표면처리강판 업체와 관련된 내용입니다.",
+          "why": "아연도금강판 수입 규제가 강화되면 동국씨엠의 내수 판매 여건이 나아질 수 있습니다.",
+          "article": {
+            "source": "Google News 동국씨엠",
+            "title": "특수강 이어 아연도금강판까지…中 저가 철강재 방어벽 높인다 - 디지털데일리",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBSZ0lNUmRoNTEyV1RLek9FVTM4MWpOd1ZIMHhwakE3aFV0N3hjb2ZEekhEYWItVEVDcVJ1ajVhbEM0VFVndlFMUFpZcGJ0M3hLMUdfbTV5TktQaTdxUWZqcldB?oc=5",
+            "published": "2026-12-14T03:31:52.000Z",
+            "snippet": "특수강 이어 아연도금강판까지…中 저가 철강재 방어벽 높인다 디지털데일리",
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "아주스틸 소식",
+      "items": [
+        {
+          "index": 72,
+          "title_ko": "[아주스틸] 동국씨엠, 아주스틸 해외사업 재편…폴란드법인 지분 직접 매입",
+          "summary": "동국씨엠이 아주스틸의 폴란드법인 지분을 직접 매입해 아주스틸의 해외사업을 재편합니다. 블로터는 폴란드법인을 정상화하기까지는 갈 길이 멀다며 지분 직접 매입의 효과를 짚었습니다.",
+          "why": "인수 이후 동국씨엠이 아주스틸의 부실 해외법인을 직접 정리하기 시작했다는 의미가 있습니다.",
+          "article": {
+            "source": "Google News 동국씨엠",
+            "title": "동국씨엠, 아주스틸 해외사업 재편…폴란드법인 지분 매입 - 페로타임즈",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VcmFNMTBnOGdCT01ONElsa1JNam00ZmoteURBMzBrY2NnZWM4b2FxZTluTk1nWXJJa0FUNjB1MVN0cFpUUkRHbjNueVpHbTcwX09KYzBKd2MyeG8ySkhsTWtKcmpMbDBVM3BvSg?oc=5",
+            "published": "2026-12-14T20:00:00.000Z",
+            "snippet": "동국씨엠, 아주스틸 해외사업 재편…폴란드법인 지분 매입 페로타임즈",
+            "isNew": true
+          }
+        }
+      ]
+    }
+  ]
+}
