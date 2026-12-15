@@ -1,0 +1,220 @@
+{
+  "overview": "SAP가 Palantir 기술 기반의 클라우드 ERP 데이터 마이그레이션 도구를 정식 출시(GA)했다는 소식이 전해졌고, 핀란드 조선사 Meyer Turku가 SAP Cloud ERP 전환을 결정했습니다. AI 분야에서는 Joule Studio·Joule Work 기반 에이전트·스킬 개발 사례가 활발히 공유되고 있으며, SAP 컨텍스트 제공 여부에 따라 코딩 에이전트 품질이 크게 달라진다는 실험 결과도 나왔습니다. 2027년 ECC 메인스트림 유지보수 종료를 앞두고 S/4HANA 전환 인력 수요와 마이그레이션 실무 팁에 대한 관심도 계속 커지고 있습니다.",
+  "categories": [
+    {
+      "name": "제품/기술",
+      "items": [
+        {
+          "index": 9,
+          "title_ko": "SAP, Palantir 기반 데이터 마이그레이션 도구 정식 출시… 클라우드 ERP 전환 지원",
+          "summary": "SAP가 Palantir 기술을 활용한 데이터 마이그레이션 도구를 정식 출시(GA)했습니다. 이 도구는 고객의 클라우드 ERP 전환을 지원하는 용도로 소개되었습니다.",
+          "why": "S/4HANA Cloud 전환 프로젝트의 데이터 이관 방식과 도구 선택에 직접 영향을 줄 수 있는 소식입니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "SAP makes Palantir-powered data migration tool generally available for cloud ERP moves - Portal ERP",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWkgxaGRtc2lSc3R6Z09UQjMxU1VrNDNBVWk4RzNYdkxoeE9XeHU1UnlSZWp1VE93UE5PMzRGNVJBUDdqemFXNWJYOU90VkF5bTcybTNZYWRrcjI3Umx1T19lMHR6V1B1N01WWENjcC02bE9BVFRhQlBlSDlLc0c2anhjSGpXbXBhaU1qYndXRlVZbkFnckNJVw?oc=5",
+            "published": "2026-12-15T14:46:59.000Z",
+            "snippet": "SAP makes Palantir-powered data migration tool generally available for cloud ERP moves Portal ERP"
+          }
+        },
+        {
+          "index": 15,
+          "title_ko": "Meyer Turku, SAP Cloud ERP로 전환 결정",
+          "summary": "핀란드 조선사 Meyer Turku가 SAP Cloud ERP 도입을 결정했습니다. SAP는 이번 전환으로 회사가 새로운 성장 기회를 확보하고 사업 역량을 강화할 수 있다고 밝혔습니다.",
+          "why": "조선처럼 복잡한 프로젝트형 제조업에서 클라우드 ERP를 채택한 사례로, 유사 업종 제안에 참고할 수 있습니다.",
+          "article": {
+            "source": "SAP News Center",
+            "title": "Meyer Turku Sets Course for SAP Cloud ERP",
+            "link": "https://news.sap.com/2026/12/meyer-turku-sets-course-for-sap-cloud-erp/",
+            "published": "2026-12-15T11:15:00.000Z",
+            "snippet": "The move enables new growth opportunities and provides the ship builder with stronger capabilities to develop its business."
+          }
+        },
+        {
+          "index": 13,
+          "title_ko": "Pirelli, SAP Business Network로 공급업체 가시성 공유",
+          "summary": "Pirelli가 SAP Business Network를 활용해 공급업체와 정보를 공유하고 공급망 가시성을 높이는 사례가 소개되었습니다.",
+          "why": "SAP Business Network를 활용한 제조업 공급망 협업 사례로, 조달·SCM 프로젝트에서 참고할 만합니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "Pirelli & SAP Business Network: Shared Supplier Visibility - Manufacturing Digital",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa1ItNGRHZXNEb2pHRTdwZnFnRjhoSHRYLVhiVjhjOVYzN29PRjc3ZVBvUnQyd0MyYU95WlV6bEI1ckFhRVNsZnJ6aHpzS3ZGYV9FbDFBd1B3VXdSajExNFRHT2NWMTZOQ2Y4YzNxYkw1RTJha2dLT1hEWE54MHZqNTF1c1hLQ09Od3g3ZzN3QjVyN1VhS1d0LXdRcmlOay1PQlpDbmloYndVQXNSQ2Zn?oc=5",
+            "published": "2026-12-15T13:05:47.000Z",
+            "snippet": "Pirelli & SAP Business Network: Shared Supplier Visibility Manufacturing Digital"
+          }
+        }
+      ]
+    },
+    {
+      "name": "AI·BTP",
+      "items": [
+        {
+          "index": 6,
+          "title_ko": "같은 코딩 에이전트, 컨텍스트 유무에 따라 결과는 어떻게 달라질까?",
+          "summary": "동일한 모델과 프롬프트, 동일한 SAP 과제를 두고 Joule Studio를 통한 SAP 컨텍스트 제공 여부만 바꿔 비교한 실험입니다. 컨텍스트가 없으면 에이전트가 존재하지 않는 API·엔티티·필드를 지어냈고, 수정을 시도할 때마다 또 다른 잘못된 추측으로 바꾸기만 했습니다.",
+          "why": "SAP 개발에 AI 코딩 에이전트를 도입할 때 컨텍스트 제공이 정확도를 좌우한다는 점을 실증적으로 보여줍니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "Same Coding Agent with and without Context, who wins?",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/same-coding-agent-with-and-without-context-who-wins/ba-p/14542656",
+            "published": "2026-12-15T16:43:58.000Z",
+            "snippet": "We all assume that giving an AI agent more context makes it better, but nobody really says by how much. So I ran the test: same model, same prompt, same SAP tasks, and the only difference was whether the agent had access to SAP context through Joule Studio. Without it, the agent kept making up APIs, entities and fields that don't exist, and every attempt to fix them just swapped one wrong guess fo"
+          }
+        },
+        {
+          "index": 11,
+          "title_ko": "Joule 스킬 'SAP Error Resolution Advisor': Joule Work 안에서 바로 쓰는 AI 기반 오류 해결",
+          "summary": "FINS_ACDOC 001, F5 702 같은 난해한 SAP 오류가 발생했을 때, Support Portal·SAP Note·커뮤니티를 일일이 찾지 않고 Joule Work 안에서 원인과 해결책을 안내받는 스킬을 소개합니다.",
+          "why": "구축·운영 지원 과정에서 오류 분석 시간을 줄여 컨설턴트의 생산성을 높일 수 있습니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "Joule Skill_SAP Error Resolution Advisor: AI-Powered Troubleshooting — Right Inside Joule Work",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/joule-skill-sap-error-resolution-advisor-ai-powered-troubleshooting-right/ba-p/14541948",
+            "published": "2026-12-15T14:12:29.000Z",
+            "snippet": "The Problem We've All FacedIf you've spent any time on SAP implementation or support projects, you know the drill: a consultant or end user hits a cryptic error — something like FINS_ACDOC 001 or F5 702 — and the clock starts ticking. You open the SAP Support Portal, run a few searches, comb through SAP Notes, check the community, maybe ask a colleague — all before you can even begin to resolve th"
+          }
+        },
+        {
+          "index": 5,
+          "title_ko": "에이전트 주도 프로세스 인텔리전스: AI 에이전트가 바꾸는 프로세스 분석",
+          "summary": "기존 프로세스 마이닝은 데이터 모델 구성과 분석에 수 주가 걸려 일부 핵심 프로세스에만 적용되는 경우가 많았습니다. AI 에이전트가 이 과정을 대신 수행하면서 프로세스 분석의 적용 범위와 속도가 달라지고 있다는 내용입니다.",
+          "why": "SAP Signavio 등 프로세스 분석 기반의 개선 과제를 더 빠르고 폭넓게 수행할 가능성을 보여줍니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "Agent-led process intelligence: How AI agents are changing process analysis",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/agent-led-process-intelligence-how-ai-agents-are-changing-process-analysis/ba-p/14541988",
+            "published": "2026-12-15T17:05:15.000Z",
+            "snippet": "7 min readProcess mining & analysis has traditionally required significant effort from data engineers and process analysts. Setting up data models, exploring processes and identifying improvement opportunities could take weeks of work, often limiting its application to a relatively small number of business-critical processes. With agent-led process intelligence, this is changing. AI agents can now"
+          }
+        },
+        {
+          "index": 12,
+          "title_ko": "SAP Joule Studio로 AI 에이전트 개발하기: 처음부터 끝까지 가이드",
+          "summary": "Joule Studio에서 에이전트를 생성하고, 의도 문장(intent statement)을 정의한 뒤 Quick Create로 intent.md를 자동 생성·검토하는 과정 등을 단계별로 설명합니다. 같은 날 Joule Work 스킬 생성 실습 가이드도 함께 공개되었습니다.",
+          "why": "Joule 기반 커스텀 에이전트를 직접 만들어 보려는 실무자에게 바로 따라 할 수 있는 입문 자료입니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "SAP Joule Studio – End-to-End AI Agent Development Guide",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/sap-joule-studio-end-to-end-ai-agent-development-guide/ba-p/14542225",
+            "published": "2026-12-15T13:39:20.000Z",
+            "snippet": "Build an Agent Using SAP Joule Studio1. Create an AgentOpen Joule Studio.Select Create to open the Create Agent dialog. Enter the agent name.Provide the agent's intent statement.2. Define the Agent IntentSelect Quick Create. This automatically adds Fast Track to the intent statement.Submit the intent statement.Joule Studio generates an intent.md file and presents a summary in the chat.Review the g"
+          }
+        }
+      ]
+    },
+    {
+      "name": "비즈니스·시장",
+      "items": [
+        {
+          "index": 32,
+          "title_ko": "SAP ECC 유지보수 종료: 2027년이 커리어에 충격을 줄 이유",
+          "summary": "2027년 SAP ECC 메인스트림 유지보수 종료가 다가오면서 SAP 인력 시장과 개인 커리어에 미칠 영향을 다룬 기사입니다.",
+          "why": "ECC 기반 경력자에게 S/4HANA 역량 확보의 필요성을 다시 일깨워 주는 이슈입니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "SAP ECC Maintenance Cutoff: Why 2027 Will Shock Your Career! - Oneindia",
+            "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPclRydERkLWlScThwbW1TeU1Ddm1vUHNFSUdSOXhjdmZzTG5UdjdBYmo0dmVZblNyWUhGZ21jVUZCUC1XellpMjRTZmNHOWp6eHYwV1JKNG04T2JkS2pSS3V5QUJMT04yUUZlQlAwRkNRX0tyYlpJT3NMYkhkb3BrTmNLaUJnR3pGczY5QWdzVFR3YzZERVZ6X1FYV0dFcUNUOTlWQXFpX3dXX1ZQV2xsU0EyZE9qLUlXVnBySC04enV3Uy1LRTd0OVhFVW9qdw?oc=5",
+            "published": "2026-12-15T06:29:21.000Z",
+            "snippet": "SAP ECC Maintenance Cutoff: Why 2027 Will Shock Your Career! Oneindia"
+          }
+        },
+        {
+          "index": 10,
+          "title_ko": "Microsoft, Dynamics 365 ERP에 Copilot 통합 및 신규 에이전트 프리뷰 공개",
+          "summary": "Microsoft가 Dynamics 365 ERP에 Copilot을 통합하고, 새로운 AI 에이전트들을 프리뷰로 추가했습니다.",
+          "why": "경쟁 ERP 진영의 AI 에이전트 전략을 파악하면 Joule과의 비교 및 고객 대응에 도움이 됩니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "Microsoft brings Copilot into Dynamics 365 ERP and adds new agents in preview - Portal ERP",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObkk1ME5JSUI4a0tUUzA0VTFlQjBfM2RISDdvSHd5QjJGRjd3WHZvUWM1VXFoNG5wdm9ubE96TkVnQUdBV1dOenpPcnJXU1ZtcUhnLWhNd0JYNjdXaWkxRks3LVphRlAyUmJuMkRUb3NkTEMtamFMclctRGhGMjhaT0V6RUtjMzNpeXEyTnBxVDJuVW9DeV9JS3JnaG9sVVpYWFd2b2pYTQ?oc=5",
+            "published": "2026-12-15T14:46:59.000Z",
+            "snippet": "Microsoft brings Copilot into Dynamics 365 ERP and adds new agents in preview Portal ERP"
+          }
+        },
+        {
+          "index": 0,
+          "title_ko": "FPT, Microsoft와 AI 협력 확대하고 SAP Silver 파트너 등급 획득",
+          "summary": "베트남 IT 기업 FPT가 Microsoft와의 AI 협력을 확대하는 동시에 SAP Silver 파트너 등급을 획득했습니다.",
+          "why": "아시아권 SAP 딜리버리 파트너 생태계의 변화를 보여주는 사례입니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "FPT expands AI collaboration with Microsoft, achieves SAP Silver status - scanx.trade",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbk4xNWI1RDNWbTZPanp4Y1c1WGl0aGx3dTBZV1RPbEJLcTdrY0huWFhaUE9NZGN6elhCUWZHREVwWGZoT1lBRGhPVXYzd0R3SWoyWWJxV0FhSjNEa3RZZDFRd1FzeUd1bXRrYXI4YWFvaFY2M3k0VTRrWXpTZlE2QUFqS0xiOWpFa19udllscHVpRkFxN2hUZlJvR3hOYWpZN1lMeDIxTEVPTDhKMzNmcTdnSnh3U3IwbHlZdUh3?oc=5",
+            "published": "2026-12-15T19:54:05.000Z",
+            "snippet": "FPT expands AI collaboration with Microsoft, achieves SAP Silver status scanx.trade"
+          }
+        }
+      ]
+    },
+    {
+      "name": "커뮤니티·기술팁",
+      "items": [
+        {
+          "index": 19,
+          "title_ko": "SAP S/4HANA Public Cloud Migration Cockpit 중복 오류 완벽 가이드",
+          "summary": "'Contains records with duplicate keys', 'ITAB_DUPLICATE_KEY' 등 Migrate Your Data 앱에서 자주 보는 중복 오류 메시지들은 비슷해 보여도 원인이 서로 다릅니다. 글은 오류별 원인과 해결 방법을 정리합니다.",
+          "why": "Public Cloud 데이터 이관 과정에서 자주 막히는 오류를 빠르게 진단하는 데 유용합니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "Duplicate Errors in SAP S/4HANA Public Cloud Edition, Migration Cockpit: A Complete Guide",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/duplicate-errors-in-sap-s-4hana-public-cloud-edition-migration-cockpit-a/ba-p/14541801",
+            "published": "2026-12-15T09:22:25.000Z",
+            "snippet": "If you have used the Migrate Your Data app long enough, you have almost certainly run into some variation of these messages:\"Contains records with duplicate keys\" \"Instance already exists in the table\" \"A row already exists with this key\" \"Runtime error: ITAB_DUPLICATE_KEY\"They all sound like the same error, but they have very different causes.In the SAP S/4HANA Migration Cockpit, duplicate errors"
+          }
+        },
+        {
+          "index": 28,
+          "title_ko": "Data Transition Validation(DTV) 도구에 Automatic Data Transfer(ADT) 기능 도입",
+          "summary": "DTV 1.8부터 ADT 기능으로 DTV 프로젝트의 구성·시뮬레이션 데이터·추출 데이터를 IDoc을 통해 소스 시스템에서 타깃 시스템으로 옮길 수 있습니다. 글에서는 필요한 사전 조건과 소스·타깃 양쪽의 설정 절차를 안내합니다.",
+          "why": "전환 프로젝트의 데이터 검증 작업을 시스템 간에 재사용할 수 있어 검증 준비 시간을 줄여 줍니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "Introducing Automatic Data Transfer (ADT) in Data Transition Validation tool",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/introducing-automatic-data-transfer-adt-in-data-transition-validation-tool/ba-p/14541806",
+            "published": "2026-12-15T07:19:12.000Z",
+            "snippet": "With the introduction of Automatic Data Transfer (ADT) in DTV 1.8, users can now transfer DTV projects along with their configurations, simulation data, and extraction data from a source system to a target system using IDoc.Before utilizing this feature, certain configurations must be completed in both the source and target systems.This blog walks you through the prerequisites, configuration steps"
+          }
+        },
+        {
+          "index": 30,
+          "title_ko": "SAP S/4HANA와 SAP Integration Suite를 활용한 이벤트 기반 통합: 생산오더 사례",
+          "summary": "자체 개발했거나 서드파티 제품인 MES와 S/4HANA 간 생산오더 정보를 이벤트 기반으로 연동하는 방법을 생산오더 예제로 설명합니다. BTP와 SAP 클라우드 솔루션을 넘나드는 활용 사례 시리즈의 일부입니다.",
+          "why": "제조 현장 시스템과 S/4HANA를 실시간으로 연계하는 아키텍처를 설계할 때 참고할 수 있습니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "An Event-Driven Integration with SAP S/4HANA and SAP Integration Suite: Production Order Example",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/an-event-driven-integration-with-sap-s-4hana-and-sap-integration-suite/ba-p/14541575",
+            "published": "2026-12-15T07:08:19.000Z",
+            "snippet": "This blog is part of a series exploring cross-portfolio innovation use cases across SAP BTP/SAP Business AI Platform and SAP Cloud Solutions.1.BackgroundManufacturing execution systems (MES) sit at the operational core of a production floor. They track work orders, machine assignments, quality checks, and production confirmations in real time. When an MES is custom-built or comes from a third-part"
+          }
+        },
+        {
+          "index": 35,
+          "title_ko": "SAP Cloud ALM 통합 모니터링, 메시지 건수 이상 탐지에 동적 임계값 적용",
+          "summary": "SAP Cloud ALM 통합 모니터링에서 고정 임계값 대신 과거 패턴을 학습한 동적 임계값으로 메시지 건수 이상을 탐지하는 방법을 소개합니다.",
+          "why": "인터페이스 운영 시 불필요한 알림은 줄이고 실제 이상 징후는 더 정확하게 잡아낼 수 있습니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "Dynamic Thresholds for Message Count Anomalies in SAP Cloud ALM Integration Monitoring",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/dynamic-thresholds-for-message-count-anomalies-in-sap-cloud-alm-integration/ba-p/14541704",
+            "published": "2026-12-15T05:48:18.000Z",
+            "snippet": "Stop Guessing, Start Learning: Dynamic Thresholds for Message Count Anomalies in SAP Cloud ALM Integration Monitoring"
+          }
+        },
+        {
+          "index": 2,
+          "title_ko": "SAP Fiori Elements List Report(OData V4)의 KPI 태그, 2부: KPI 뒤의 차트",
+          "summary": "List Report의 KPI 태그를 누르면 금액이 통화 형식으로 표시된 도넛 차트가 열려 수치의 구성을 보여주도록 구현합니다. 분석용 어노테이션 없이 표준 OData V4 서비스에서 VizFrame과 ResponsivePopover로 만들었습니다.",
+          "why": "Fiori Elements 화면에 간단한 시각화를 더하려는 개발자에게 실용적인 구현 예시입니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "KPI Tags in SAP Fiori Elements List Report (OData V4), Part 2: Charts Behind the KPI",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/kpi-tags-in-sap-fiori-elements-list-report-odata-v4-part-2-charts-behind/ba-p/14542732",
+            "published": "2026-12-15T19:22:32.000Z",
+            "snippet": "In Part 1, pressing a KPI tag in a list report got you a message toast. In Part 2, it opens a donut chart that shows how the number is made up, with amounts formatted as currency. It's built with VizFrame and a ResponsivePopover on a standard OData V4 service, with no analytical annotations needed."
+          }
+        }
+      ]
+    }
+  ]
+}
