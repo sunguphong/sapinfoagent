@@ -1,0 +1,220 @@
+{
+  "overview": "SAP NetWeaver의 최고 심각도 취약점이 실제 공격에 악용되고 있다는 보도가 나와 패치와 보안 점검이 시급합니다. 기술 측면에서는 Advanced Event Mesh 오류 처리, HANA Cloud Knowledge Graph Engine의 멀티테넌시 도입, Data Transition Validation(DTV) 1.8의 자동 데이터 전송 기능 등 실무형 업데이트가 이어졌습니다. AI 영역에서는 Joule Studio의 컨텍스트 유무에 따른 코딩 에이전트 성능 비교와 AI 에이전트 운영 품질 검증 방법이 주목받았습니다. 국내에서는 CJ프레시웨이·일화의 리미니스트리트 SAP 유지보수 전환과 SAP 급여 시스템 고객 대상 연말정산 세미나 소식이 이어지며 제3자 유지보수 시장의 확대가 두드러졌습니다.",
+  "categories": [
+    {
+      "name": "제품/기술",
+      "items": [
+        {
+          "index": 9,
+          "title_ko": "최고 심각도 SAP NetWeaver 취약점, 실제 공격에 악용",
+          "summary": "SecurityWeek는 최고 심각도로 평가된 SAP NetWeaver 취약점이 실제 공격에 악용되고 있다고 보도했습니다. 공격자가 이미 해당 취약점을 활용하고 있는 만큼 영향받는 시스템은 즉시 조치해야 합니다.",
+          "why": "NetWeaver 기반 시스템을 운영하는 고객사는 관련 SAP Security Note 적용 여부와 침해 흔적을 바로 점검해야 합니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks - SecurityWeek",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOekpDbXZfNE1raUJzamZIcnZ0MWNEUW9NRXRrTHB4TDRFNDBDUzA4OV9YR1NnM1V0d2RKUmNzYlpnNmhfOFEyc1pkQ2VkR25BQVJKWURzdGxjNXc5eUxudEhTNndNc3lyWk42UjV6ZWxseXdLbzhYYTJYSUJMWnhzOG9SWVgtcWxmWlFIV0JxMDdYSlh2TFHSAZsBQVVfeXFMTWZlRU1XSldLYjlWTVFiem9DbUNwRWxaSWlXTEh4Slp5bFkwUmdseExnQ1NvWUFmMXpodFpzV0xBZ1hxUUt4OGhYRGtsRXRIb3Q0VDZnczBnMzdNdTBnZlQ5VG9VWGVHMmtZcFlMNWtxSXZ3cXAxTHpIdWVLMWRSM2NlUF85VTZkNDZabFpJaVJTX256Uzl6a01iZDA?oc=5",
+            "published": "2026-12-16T11:18:31.000Z",
+            "snippet": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks SecurityWeek"
+          }
+        },
+        {
+          "index": 0,
+          "title_ko": "Cloud Integration에서 Advanced Event Mesh 메시지를 위한 운영 수준의 오류 처리",
+          "summary": "SAP Integration Suite의 Advanced Event Mesh(AEM)에서 메시지를 소비하는 iFlow가 실패하면, 메시지는 재시도되거나 담당자가 확인할 수 있는 곳에 보관되어야 합니다. 이 글은 어떤 경우에도 바뀌지 않는 원칙과 데이터 특성에 따른 두 가지 선택지(성공할 때까지 재시도, 또는 재시도 후 DMQ로 이동)를 설명합니다. 아울러 AEM 송신 어댑터, 큐, 예외 처리 설정 방법도 다룹니다.",
+          "why": "이벤트 기반 통합을 운영 환경에 올릴 때 메시지 유실과 무한 재시도를 막는 설계 기준으로 바로 활용할 수 있습니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "Production-Ready Error Handling for Advanced Event Mesh Messages in Cloud Integration",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/production-ready-error-handling-for-advanced-event-mesh-messages-in-cloud/ba-p/14517279",
+            "published": "2026-12-16T20:26:54.000Z",
+            "snippet": "Retrying connectivity errors is only half the story. When an iFlow consuming from SAP Integration Suite, advanced event mesh fails, the message should be either retried or parked where someone will look. This post covers what never changes, the two choices that depend on your data (retry until it works, or retry and then move to the DMQ), and how to set up the AEM sender adapter, queue, exception "
+          }
+        },
+        {
+          "index": 4,
+          "title_ko": "SAP HANA Cloud Knowledge Graph Engine에 멀티테넌시 도입",
+          "summary": "SAP HANA Cloud Knowledge Graph Engine이 멀티테넌시를 지원할 예정입니다. 이 글은 기존 HANA Cloud 테넌트 프레임워크와 어떻게 통합되는지 설명하고, 테넌트 단위로 지식 그래프가 격리되는 실습 예제를 보여줍니다.",
+          "why": "여러 고객이나 조직의 지식 그래프를 하나의 인스턴스에서 안전하게 분리 운영해야 하는 SaaS형·AI 프로젝트에 유용합니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "Introducing Multitenancy in SAP HANA Cloud Knowledge Graph Engine",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/introducing-multitenancy-in-sap-hana-cloud-knowledge-graph-engine/ba-p/14531058",
+            "published": "2026-12-16T16:27:19.000Z",
+            "snippet": "Multitenancy support is coming to the SAP HANA Cloud Knowledge Graph Engine. In this blog, we look at what that means, how it integrates with SAP HANA Cloud's existing tenant framework, and walk through a hands-on example showing tenant-level isolation of knowledge graphs in practice."
+          }
+        },
+        {
+          "index": 28,
+          "title_ko": "Data Transition Validation(DTV) 도구에 자동 데이터 전송(ADT) 기능 도입",
+          "summary": "DTV 1.8에 추가된 자동 데이터 전송(ADT)을 이용하면 DTV 프로젝트를 설정, 시뮬레이션 데이터, 추출 데이터와 함께 IDoc으로 소스 시스템에서 타깃 시스템으로 옮길 수 있습니다. 이 글은 소스·타깃 시스템에서 먼저 해야 하는 사전 조건과 설정 단계를 안내합니다.",
+          "why": "S/4HANA 전환 시 데이터 검증 프로젝트를 시스템 간에 다시 구성하는 수작업을 줄일 수 있습니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "Introducing Automatic Data Transfer (ADT) in Data Transition Validation tool",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/introducing-automatic-data-transfer-adt-in-data-transition-validation-tool/ba-p/14541806",
+            "published": "2026-12-16T05:27:37.000Z",
+            "snippet": "With the introduction of Automatic Data Transfer (ADT) in DTV 1.8, users can now transfer DTV projects along with their configurations, simulation data, and extraction data from a source system to a target system using IDoc.Before utilizing this feature, certain configurations must be completed in both the source and target systems.This blog walks you through the prerequisites, configuration steps"
+          }
+        }
+      ]
+    },
+    {
+      "name": "AI·BTP",
+      "items": [
+        {
+          "index": 1,
+          "title_ko": "SAP Business AI Platform의 Context & Reason 기능을 활용한 피지컬 AI 통합",
+          "summary": "SAP TechEd 2026 베를린 개발자 기조연설에서 소개된 피지컬 AI 통합의 기술적 세부 내용을 다룹니다. 중심은 SAP Business AI Platform의 Context & Reason 기능입니다.",
+          "why": "로봇·IoT 등 물리 세계의 AI를 SAP 비즈니스 프로세스와 연결하는 SAP의 방향을 파악하는 데 참고가 됩니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "Physical AI integration with Context & Reason capabilities of SAP Business AI Platform",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/physical-ai-integration-with-context-amp-reason-capabilities-of-sap/ba-p/14543226",
+            "published": "2026-12-16T20:25:08.000Z",
+            "snippet": "Your mission, should you choose to accept it, is to explore the technical details behind the Physical AI Integration with Context & Reason capabilities of SAP Business AI Platform, presented at the developer keynote during SAP TechEd 2026 in Berlin!"
+          }
+        },
+        {
+          "index": 12,
+          "title_ko": "벤치마크: 같은 코딩 에이전트, 컨텍스트가 있을 때와 없을 때 누가 이길까?",
+          "summary": "같은 모델, 같은 프롬프트, 같은 SAP 작업으로 실험하되 Joule Studio를 통한 SAP 컨텍스트 접근 여부만 다르게 했습니다. 컨텍스트가 없는 에이전트는 존재하지 않는 API, 엔터티, 필드를 계속 지어냈고, 수정할 때마다 틀린 추측을 다른 틀린 추측으로 바꾸는 데 그쳤습니다.",
+          "why": "SAP 개발에 AI 코딩 도구를 쓸 때 SAP 메타데이터와 컨텍스트 제공이 품질을 좌우한다는 근거가 됩니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "Benchmark: Same Coding Agent with and without Context, who wins?",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/benchmark-same-coding-agent-with-and-without-context-who-wins/ba-p/14542656",
+            "published": "2026-12-16T10:53:53.000Z",
+            "snippet": "We all assume that giving an AI agent more context makes it better, but nobody really says by how much. So I ran the test: same model, same prompt, same SAP tasks, and the only difference was whether the agent had access to SAP context through Joule Studio. Without it, the agent kept making up APIs, entities and fields that don't exist, and every attempt to fix them just swapped one wrong guess fo"
+          }
+        },
+        {
+          "index": 13,
+          "title_ko": "데모를 통과한 AI 에이전트, 운영 투입 준비는 되었을까?",
+          "summary": "데모 성공은 준비된 상호작용 하나를 해냈다는 증거일 뿐입니다. 낯선 요청에 맞는 SAP 기능을 고르는지, 호출자의 권한을 지키는지, 비즈니스 규칙을 유지하는지, 타임아웃에서 안전하게 복구하는지, 기록 시스템을 의도한 상태로 남기는지는 따로 검증해야 합니다. 이 글은 그 간극을 에이전트형 애플리케이션 품질 엔지니어링의 출발점으로 제시합니다.",
+          "why": "Joule 에이전트 등을 운영에 올리기 전에 테스트 범위와 승인 기준을 정하는 데 실용적인 점검표가 됩니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "Your AI Agent Passed the Demo. Is It Ready for Production?",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/your-ai-agent-passed-the-demo-is-it-ready-for-production/ba-p/14543020",
+            "published": "2026-12-16T09:58:18.000Z",
+            "snippet": "A successful demo proves that an AI agent can complete a carefully prepared interaction. It does not prove that the agent will select the right SAP capability for an unfamiliar request, respect the caller’s authorization, preserve business rules, recover safely from a timeout, or leave the system of record in the intended state.That gap is where quality engineering for agentic applications begins."
+          }
+        }
+      ]
+    },
+    {
+      "name": "비즈니스·시장",
+      "items": [
+        {
+          "index": 5,
+          "title_ko": "SAP Signavio, QKS Group SPARK Matrix™ 프로세스 마이닝 부문 4년 연속 리더 선정",
+          "summary": "SAP Signavio가 QKS Group의 'SPARK Matrix™: Process Mining, 2026'에서 다시 리더로 선정되었습니다. 올해는 기술 우수성과 고객 영향력을 합한 평가에서 최고 점수를 받았습니다. SPARK Matrix는 분석 깊이, 플랫폼 범위, AI 성숙도, 고객 성과를 기준으로 전 세계 주요 벤더를 비교하는 연례 평가입니다.",
+          "why": "프로세스 마이닝 솔루션을 선정하거나 RISE with SAP 전환 진단에 Signavio를 제안할 때 근거 자료로 쓸 수 있습니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "SAP Signavio is a Leader in the SPARK Matrix™: Process Mining, 2026, 4th year in a row.",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/sap-signavio-is-a-leader-in-the-spark-matrix-process-mining-2026-4th-year/ba-p/14543378",
+            "published": "2026-12-16T15:55:43.000Z",
+            "snippet": "SAP Signavio has once again been named a Leader in the SPARK Matrix™ Process Mining, 2026 by QKS Group, this time achieving the highest combined rating across both Technology Excellence and Customer Impact.The SPARK Matrix™ is QKS Group's annual competitive evaluation of leading Process Mining vendors, assessing analytical depth, platform breadth, AI maturity, and customer outcomes globally.SAP Si"
+          }
+        },
+        {
+          "index": 14,
+          "title_ko": "ERP 고객, 변화관리를 다시 생각할 때인가? ASUG 연구 결과 공개",
+          "summary": "diginomica가 ASUG(미국 SAP 사용자 그룹)의 연구 결과를 바탕으로 ERP 고객의 변화관리 방식을 재검토할 필요가 있는지 다뤘습니다.",
+          "why": "S/4HANA 전환에서 자주 실패 요인으로 꼽히는 변화관리 전략을 고객과 논의할 때 참고할 수 있습니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "Is it time for ERP customers to rethink change management? An ASUG research reveal - diginomica",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWm1MUmFOLVp4NHhqU1d1UHpDSUNsSGZLcVJ4VE0xaXdtclREY1lYa3VPbkI4UnF6ZlE2dmQ2V0taNWlGVWx5Wjl4blAwS1VxbGhyZEFEbnh5M0VRYV9xc2hQUHpYbjFxcC1VTzBDdklmdEppNGV6WXEwYXFYOEJ2VHFyTWlGdkZpSXBKVnNTSW05NFdYQ1E?oc=5",
+            "published": "2026-12-16T09:21:15.000Z",
+            "snippet": "Is it time for ERP customers to rethink change management? An ASUG research reveal diginomica"
+          }
+        },
+        {
+          "index": 3,
+          "title_ko": "SAP 전문가 Arun Natesan, S/4HANA 마이그레이션을 말하다",
+          "summary": "Database Trends and Applications가 SAP 전문가 Arun Natesan과 S/4HANA 마이그레이션을 주제로 나눈 이야기를 소개했습니다.",
+          "why": "2027년 ECC 표준 유지보수 종료를 앞두고 전환 전략을 세우는 데 참고할 만한 현장 관점입니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "SAP Expert Arun Natesan Discusses Migration to S/4HANA - Database Trends and Applications",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTGFqNDJTcDN6NzduNlFhVFdCSE5uQUlaZ1h1Nk9iRzNTdnFqa2FfbGoxTDlhSDNfam1CNGh0Y0hIV1B4OXBRVVJ1TXcyU0RSTFd1Y2dHNTVWdnBLalk5YlpZcnZ6YVhjSVhpVTBYMHE5V1Q0a2RaM3FuTVUwYkJNcXljbUNEMlNjSzBVQnZQQjFuUUpzTmVxZW9LTmdwOXI4VXNsSEZPdHJkSDVDVDJETk5n?oc=5",
+            "published": "2026-12-16T16:33:44.000Z",
+            "snippet": "SAP Expert Arun Natesan Discusses Migration to S/4HANA Database Trends and Applications"
+          }
+        },
+        {
+          "index": 2,
+          "title_ko": "비즈니스 핵심 과제: AI 시대의 '블랙박스' ERP 시스템 보호",
+          "summary": "eSecurity Planet은 내부가 잘 보이지 않는 '블랙박스' ERP 시스템을 AI 시대에 어떻게 보호할지를 다뤘습니다. AI 도입으로 달라지는 위협 환경에서 비즈니스 핵심 시스템의 보안 과제를 짚었습니다.",
+          "why": "NetWeaver 취약점 악용 사례와 함께 SAP 시스템 보안 거버넌스를 강화해야 할 필요성을 보여줍니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "Business-Critical Challenges: Protecting “Black Box” ERP Systems in the AI Era - eSecurity Planet",
+            "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JaFNkZVNUNXR0R0daSFhGMzdaSFVLSFZ0MlVaN3BUdzlBQWRHWl9uSGpmNkc0Ml9XRXNEcG80cEtjcGo3MHczb0JVTGZka291ZElZWFVYYk5zRGtjSkdUOGlZRE4zellDVVRPVE1lRy12Y2F6UWM5WDgxSzFzQQ?oc=5",
+            "published": "2026-12-16T17:19:10.000Z",
+            "snippet": "Business-Critical Challenges: Protecting “Black Box” ERP Systems in the AI Era eSecurity Planet"
+          }
+        }
+      ]
+    },
+    {
+      "name": "국내 동향",
+      "items": [
+        {
+          "index": 7,
+          "title_ko": "CJ프레시웨이, SAP ERP 지원 효율화와 디지털 공급망 혁신을 위해 리미니스트리트 선택",
+          "summary": "CJ프레시웨이가 SAP ERP 지원 효율을 높이고 디지털 공급망 혁신을 앞당기기 위해 리미니스트리트의 제3자 유지보수를 도입했습니다. 리미니스트리트는 이를 통해 CJ프레시웨이의 SAP 유지보수 비용이 50% 넘게 줄었다고 밝혔습니다.",
+          "why": "국내 대기업 계열사의 제3자 유지보수 전환 사례로, 고객사의 S/4HANA 전환 시점과 비용 전략에 영향을 줄 수 있습니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "CJ Freshway Chooses Rimini Street to Improve SAP ERP Support Efficiency and Accelerate Digital Supply Chain Innovation - www.marketscreener.com",
+            "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRTQ5OU9lUFRmNXJkTGxkRnliTmYzVlFlT1dRbF9HM3djNWVZNXJnbEwycVltS3Jpb2V2UU94Qms1OUY1VFBPSnVRamFHQ1VvQkQ3NzJ4N1hBVlhHaU1UbHE0RTJSeVpPT1VRaVZVVWpWdGd3LWJCcG1ydFQzTXNfZmFjbjBmX0RuM0h1cUN4S3NZZm5IeWVrQzRWWUc3aEY0YVpJbjhKUmVRT29tcVRKQjlWMzFTejZOeDAwbXU2QlhDSV9ycW9XZkI5UTZHSnZBZUVzcjVCZGRiTVBHTm9NQjJULWVEQ05T?oc=5",
+            "published": "2026-12-16T14:02:03.000Z",
+            "snippet": "CJ Freshway Chooses Rimini Street to Improve SAP ERP Support Efficiency and Accelerate Digital Supply Chain Innovation www.marketscreener.com"
+          }
+        },
+        {
+          "index": 19,
+          "title_ko": "리미니스트리트, 일화 SAP 유지보수 지원",
+          "summary": "리미니스트리트가 일화의 SAP 시스템 유지보수를 지원한다고 데이터넷이 보도했습니다.",
+          "why": "국내 SAP 고객 사이에서 제3자 유지보수 전환이 잇따르고 있어 시장 흐름을 파악하는 데 참고가 됩니다.",
+          "article": {
+            "source": "Google News (KR)",
+            "title": "리미니스트리트, 일화 SAP 유지보수 지원 - 데이터넷",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjX3JMZlpKN3M2b251Ti1CWWNwY1BTUlhJWFNFcFlES3Uza3YtUHFrbFVkVDZYZ1Z5R0JfaTR5eGVxTkx1M09fUzJGMDY5b05MY0V3TlNNTE40QkxObFJ3ZTdiNU9LalhULXFfYw?oc=5",
+            "published": "2026-12-16T08:24:18.000Z",
+            "snippet": "리미니스트리트, 일화 SAP 유지보수 지원 데이터넷"
+          }
+        },
+        {
+          "index": 35,
+          "title_ko": "리미니스트리트, SAP 급여 시스템 고객 대상 2026년 연말정산 세미나 개최",
+          "summary": "리미니스트리트가 SAP 급여 시스템을 쓰는 고객을 대상으로 '2026년 연말정산 세미나'를 열었습니다. 여러 매체 보도에 따르면 이 자리에서 개정 세법과 그에 따른 시스템 업데이트 내용을 안내했습니다.",
+          "why": "SAP HCM(Payroll) 국내 고객은 연말정산 개정 세법 반영 일정과 지원 방식을 미리 점검해야 합니다.",
+          "article": {
+            "source": "Google News (KR)",
+            "title": "리미니스트리트, SAP 급여 시스템 고객 대상 연말정산 세미나 개최 - AI 매터스",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhUENBc052YVJ0alpNTG9PYmxMUk5TblRRQl95VUYxVzRtQ2VMZXFZMWRSZ1V0RVlrbjFHWThweV9KY1hOeTkxVWZFTUNLZ2k2Z29YUg?oc=5",
+            "published": "2026-12-16T01:27:43.000Z",
+            "snippet": "리미니스트리트, SAP 급여 시스템 고객 대상 연말정산 세미나 개최 AI 매터스"
+          }
+        },
+        {
+          "index": 24,
+          "title_ko": "ERP·생산 디지털화에 이어 AI로 업무 재설계…한독 이동국, 올해의 CIO상 수상",
+          "summary": "한독의 이동국 CIO가 올해의 CIO상을 받았습니다. ERP와 생산 부문 디지털화에 이어 AI로 업무를 다시 설계한 성과를 인정받았습니다.",
+          "why": "ERP 고도화 위에 AI 업무 혁신을 쌓아 올린 국내 제조·제약 기업의 사례로, 고객사 로드맵 제안에 참고할 수 있습니다.",
+          "article": {
+            "source": "Google News (KR)",
+            "title": "ERP·생산 디지털화 이어 AI로 업무 재설계…한독 이동국, 올해의 CIO상 - 뉴스탭",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NZHNBenVfSGdBRGVybkphUW1oelpPN3lZS1VZZ0MwWWpHVWlGNkdmWjJjb2ctM3dPbDZiak9TS0RicV9uVUNHckhWZXFoY08tX1JmeE12LXJXRFdZY2JHQWhhbkwwcjRVLUxIcA?oc=5",
+            "published": "2026-12-16T06:18:52.000Z",
+            "snippet": "ERP·생산 디지털화 이어 AI로 업무 재설계…한독 이동국, 올해의 CIO상 뉴스탭"
+          }
+        }
+      ]
+    }
+  ]
+}

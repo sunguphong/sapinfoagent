@@ -1,0 +1,282 @@
+[
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "Production-Ready Error Handling for Advanced Event Mesh Messages in Cloud Integration",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/production-ready-error-handling-for-advanced-event-mesh-messages-in-cloud/ba-p/14517279",
+    "published": "2026-12-16T20:26:54.000Z",
+    "snippet": "Retrying connectivity errors is only half the story. When an iFlow consuming from SAP Integration Suite, advanced event mesh fails, the message should be either retried or parked where someone will look. This post covers what never changes, the two choices that depend on your data (retry until it works, or retry and then move to the DMQ), and how to set up the AEM sender adapter, queue, exception "
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "Physical AI integration with Context & Reason capabilities of SAP Business AI Platform",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/physical-ai-integration-with-context-amp-reason-capabilities-of-sap/ba-p/14543226",
+    "published": "2026-12-16T20:25:08.000Z",
+    "snippet": "Your mission, should you choose to accept it, is to explore the technical details behind the Physical AI Integration with Context & Reason capabilities of SAP Business AI Platform, presented at the developer keynote during SAP TechEd 2026 in Berlin!"
+  },
+  {
+    "source": "Google News (EN)",
+    "title": "Business-Critical Challenges: Protecting “Black Box” ERP Systems in the AI Era - eSecurity Planet",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JaFNkZVNUNXR0R0daSFhGMzdaSFVLSFZ0MlVaN3BUdzlBQWRHWl9uSGpmNkc0Ml9XRXNEcG80cEtjcGo3MHczb0JVTGZka291ZElZWFVYYk5zRGtjSkdUOGlZRE4zellDVVRPVE1lRy12Y2F6UWM5WDgxSzFzQQ?oc=5",
+    "published": "2026-12-16T17:19:10.000Z",
+    "snippet": "Business-Critical Challenges: Protecting “Black Box” ERP Systems in the AI Era eSecurity Planet"
+  },
+  {
+    "source": "Google News (EN)",
+    "title": "SAP Expert Arun Natesan Discusses Migration to S/4HANA - Database Trends and Applications",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTGFqNDJTcDN6NzduNlFhVFdCSE5uQUlaZ1h1Nk9iRzNTdnFqa2FfbGoxTDlhSDNfam1CNGh0Y0hIV1B4OXBRVVJ1TXcyU0RSTFd1Y2dHNTVWdnBLalk5YlpZcnZ6YVhjSVhpVTBYMHE5V1Q0a2RaM3FuTVUwYkJNcXljbUNEMlNjSzBVQnZQQjFuUUpzTmVxZW9LTmdwOXI4VXNsSEZPdHJkSDVDVDJETk5n?oc=5",
+    "published": "2026-12-16T16:33:44.000Z",
+    "snippet": "SAP Expert Arun Natesan Discusses Migration to S/4HANA Database Trends and Applications"
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "Introducing Multitenancy in SAP HANA Cloud Knowledge Graph Engine",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/introducing-multitenancy-in-sap-hana-cloud-knowledge-graph-engine/ba-p/14531058",
+    "published": "2026-12-16T16:27:19.000Z",
+    "snippet": "Multitenancy support is coming to the SAP HANA Cloud Knowledge Graph Engine. In this blog, we look at what that means, how it integrates with SAP HANA Cloud's existing tenant framework, and walk through a hands-on example showing tenant-level isolation of knowledge graphs in practice."
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "SAP Signavio is a Leader in the SPARK Matrix™: Process Mining, 2026, 4th year in a row.",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/sap-signavio-is-a-leader-in-the-spark-matrix-process-mining-2026-4th-year/ba-p/14543378",
+    "published": "2026-12-16T15:55:43.000Z",
+    "snippet": "SAP Signavio has once again been named a Leader in the SPARK Matrix™ Process Mining, 2026 by QKS Group, this time achieving the highest combined rating across both Technology Excellence and Customer Impact.The SPARK Matrix™ is QKS Group's annual competitive evaluation of leading Process Mining vendors, assessing analytical depth, platform breadth, AI maturity, and customer outcomes globally.SAP Si"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "Retail TouchPoints Predictions 2027: SAP’s Christoph Schroeder - Retail TouchPoints",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSGJscE1kcXNzV005aEN3a2RBYXNsZ1g3c1RoSUwzUnFLRk9yMmNWQnAtcmFZQlRia2d1VkZSWFpqaTZpOHJLZVZNREJRaTJZU1JXeUNwMHRhdzFfZEdpZktneWg4UklXaGRUNVBoR3Z6SG9UOXhHNHNaVU1Ea2Y1Wjk0WXBVSXVLVW80MzlkcTJ0WlpaNzJfSkJkNVFfR19GbmZKZjZNNGJIQmxScGRPcl96THRWeUszRmlfdjVCMA?oc=5",
+    "published": "2026-12-16T15:04:24.000Z",
+    "snippet": "Retail TouchPoints Predictions 2027: SAP’s Christoph Schroeder Retail TouchPoints"
+  },
+  {
+    "source": "Google News (EN)",
+    "title": "CJ Freshway Chooses Rimini Street to Improve SAP ERP Support Efficiency and Accelerate Digital Supply Chain Innovation - www.marketscreener.com",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRTQ5OU9lUFRmNXJkTGxkRnliTmYzVlFlT1dRbF9HM3djNWVZNXJnbEwycVltS3Jpb2V2UU94Qms1OUY1VFBPSnVRamFHQ1VvQkQ3NzJ4N1hBVlhHaU1UbHE0RTJSeVpPT1VRaVZVVWpWdGd3LWJCcG1ydFQzTXNfZmFjbjBmX0RuM0h1cUN4S3NZZm5IeWVrQzRWWUc3aEY0YVpJbjhKUmVRT29tcVRKQjlWMzFTejZOeDAwbXU2QlhDSV9ycW9XZkI5UTZHSnZBZUVzcjVCZGRiTVBHTm9NQjJULWVEQ05T?oc=5",
+    "published": "2026-12-16T14:02:03.000Z",
+    "snippet": "CJ Freshway Chooses Rimini Street to Improve SAP ERP Support Efficiency and Accelerate Digital Supply Chain Innovation www.marketscreener.com"
+  },
+  {
+    "source": "Google News (EN)",
+    "title": "Rimini Street, Inc. (RMNI) Reports CJ Freshway Cut SAP Maintenance Costs Over 50% - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMTRGMlQyQnR3bDVRZ0tMaXlFbVRTRFZ6S2Q2SnRZVzlEWXF4M190WmRwcTkzeHA3SXE3Y1BTR0tDWlJpYzd4d2NkbEFtNmJYS2RBOHFaM3VlbWtFNG9PcEN6ODlQT0RkdFUwN1llbnUzMFBXVjhZUjFBR09vd2oySmRMOWVMamtuTzB1enU4Q1ZncExrN2s5cXpYZC1pVjE2dmJaa3FEYTRxcGxDRThRYmFpbWhrU1g5d3A4aVE4MFY4Z18tMlVWU0J3M1JCV1k4bmotUw?oc=5",
+    "published": "2026-12-16T14:00:00.000Z",
+    "snippet": "Rimini Street, Inc. (RMNI) Reports CJ Freshway Cut SAP Maintenance Costs Over 50% TradingView"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks - SecurityWeek",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOekpDbXZfNE1raUJzamZIcnZ0MWNEUW9NRXRrTHB4TDRFNDBDUzA4OV9YR1NnM1V0d2RKUmNzYlpnNmhfOFEyc1pkQ2VkR25BQVJKWURzdGxjNXc5eUxudEhTNndNc3lyWk42UjV6ZWxseXdLbzhYYTJYSUJMWnhzOG9SWVgtcWxmWlFIV0JxMDdYSlh2TFHSAZsBQVVfeXFMTWZlRU1XSldLYjlWTVFiem9DbUNwRWxaSWlXTEh4Slp5bFkwUmdseExnQ1NvWUFmMXpodFpzV0xBZ1hxUUt4OGhYRGtsRXRIb3Q0VDZnczBnMzdNdTBnZlQ5VG9VWGVHMmtZcFlMNWtxSXZ3cXAxTHpIdWVLMWRSM2NlUF85VTZkNDZabFpJaVJTX256Uzl6a01iZDA?oc=5",
+    "published": "2026-12-16T11:18:31.000Z",
+    "snippet": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks SecurityWeek"
+  },
+  {
+    "source": "SAP News Center",
+    "title": "Cracking the Code on HR Service Delivery: Enercon’s Enterprise Service Management Journey",
+    "link": "https://news.sap.com/2026/12/hr-service-delivery-enercon-enterprise-service-management-journey/",
+    "published": "2026-12-16T11:15:00.000Z",
+    "snippet": "At the wind energy pioneer, behind every turbine installation is an HR function."
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "A Governance Dream, and a Real Present",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/a-governance-dream-and-a-real-present/ba-p/14543143",
+    "published": "2026-12-16T11:02:01.000Z",
+    "snippet": "Imagine a governance case that opens on its own while the office is closed. Part of that is real today, and a ready-to-import workflow is our holiday gift."
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "Benchmark: Same Coding Agent with and without Context, who wins?",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/benchmark-same-coding-agent-with-and-without-context-who-wins/ba-p/14542656",
+    "published": "2026-12-16T10:53:53.000Z",
+    "snippet": "We all assume that giving an AI agent more context makes it better, but nobody really says by how much. So I ran the test: same model, same prompt, same SAP tasks, and the only difference was whether the agent had access to SAP context through Joule Studio. Without it, the agent kept making up APIs, entities and fields that don't exist, and every attempt to fix them just swapped one wrong guess fo"
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "Your AI Agent Passed the Demo. Is It Ready for Production?",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/your-ai-agent-passed-the-demo-is-it-ready-for-production/ba-p/14543020",
+    "published": "2026-12-16T09:58:18.000Z",
+    "snippet": "A successful demo proves that an AI agent can complete a carefully prepared interaction. It does not prove that the agent will select the right SAP capability for an unfamiliar request, respect the caller’s authorization, preserve business rules, recover safely from a timeout, or leave the system of record in the intended state.That gap is where quality engineering for agentic applications begins."
+  },
+  {
+    "source": "Google News (EN)",
+    "title": "Is it time for ERP customers to rethink change management? An ASUG research reveal - diginomica",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWm1MUmFOLVp4NHhqU1d1UHpDSUNsSGZLcVJ4VE0xaXdtclREY1lYa3VPbkI4UnF6ZlE2dmQ2V0taNWlGVWx5Wjl4blAwS1VxbGhyZEFEbnh5M0VRYV9xc2hQUHpYbjFxcC1VTzBDdklmdEppNGV6WXEwYXFYOEJ2VHFyTWlGdkZpSXBKVnNTSW05NFdYQ1E?oc=5",
+    "published": "2026-12-16T09:21:15.000Z",
+    "snippet": "Is it time for ERP customers to rethink change management? An ASUG research reveal diginomica"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "Bank of Singapore Deploys AI Agents to Analyse Over 16,000 Stocks - Fintech Singapore",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NLXdlZ0VtdGNMU1VZNW95Xy1WQkR5VGRfM1FnVzVfXzV5NTJUY2dEZW1oeWF0bGZJSm5JZDdTcUZFYk4wYkN2dm9McHVHT1lpcVZhWU1zQU16WjNkcjE1dnJ1SHYzR1RIRVpQRE1EV0hpXy1oNU1jaVNxcnVBTFk?oc=5",
+    "published": "2026-12-16T09:09:43.000Z",
+    "snippet": "Bank of Singapore Deploys AI Agents to Analyse Over 16,000 Stocks Fintech Singapore"
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "AI Bubble or Soft Landing:  Reading the Signs Before the Market Does, Part II",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/ai-bubble-or-soft-landing-reading-the-signs-before-the-market-does-part-ii/ba-p/14541142",
+    "published": "2026-12-16T08:29:36.000Z",
+    "snippet": "The speed and size of financial investments connected to AI infrastructure show similarities to the railroad boom of the nineteenth century or the e-commerce hype in the early twenty-first century. This blog series will analyze indicators for both a market crash and a soft landing."
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "AI Bubble or Soft Landing:  Reading the Signs Before the Market Does, Part III",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/ai-bubble-or-soft-landing-reading-the-signs-before-the-market-does-part-iii/ba-p/14541280",
+    "published": "2026-12-16T08:29:25.000Z",
+    "snippet": "The speed and size of financial investments connected to AI infrastructure show similarities to the railroad boom of the nineteenth century or the e-commerce hype in the early twenty-first century. This blog series will analyze indicators for both a market crash and a soft landing."
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "AI Bubble or Soft Landing:  Reading the Signs Before the Market Does, Part I",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/ai-bubble-or-soft-landing-reading-the-signs-before-the-market-does-part-i/ba-p/14540206",
+    "published": "2026-12-16T08:28:53.000Z",
+    "snippet": "The speed and size of financial investments connected to AI infrastructure show similarities to the railroad boom of the nineteenth century or the e-commerce hype in the early twenty-first century. This blog series will analyze indicators for both a market crash and a soft landing."
+  },
+  {
+    "source": "Google News (KR)",
+    "title": "리미니스트리트, 일화 SAP 유지보수 지원 - 데이터넷",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjX3JMZlpKN3M2b251Ti1CWWNwY1BTUlhJWFNFcFlES3Uza3YtUHFrbFVkVDZYZ1Z5R0JfaTR5eGVxTkx1M09fUzJGMDY5b05MY0V3TlNNTE40QkxObFJ3ZTdiNU9LalhULXFfYw?oc=5",
+    "published": "2026-12-16T08:24:18.000Z",
+    "snippet": "리미니스트리트, 일화 SAP 유지보수 지원 데이터넷"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "BPI Joins Apple Pay With Debit Mastercard, Omni and Free+ Cards - Fintech News Philippines",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX2tTR0xjS1B1dHRoemlmWjZ0eEJJeWZrZWlvcGtqalhLbUtubERiMkRTLTdSX1BLSHJTRDVtMzZBcUVXb3RsaEx3ODdhNGdxdlM1VUlCVE5MOWZNbVVESWxjTGtRZjBlRzZxVy1YcmZ5RjVTbE1wbUJWdDVMWmJza2xtRU5Yb0xQaXc?oc=5",
+    "published": "2026-12-16T08:15:20.000Z",
+    "snippet": "BPI Joins Apple Pay With Debit Mastercard, Omni and Free+ Cards Fintech News Philippines"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "Metrobank Heads to Shanghai to Court China’s Biggest Lender on Cross-Border Payments - Fintech News Philippines",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZVhlOFRpM05Ua2J5TEtkVnotZ0ZHdWhoRjEzYi1NTWE4RDN2eWlhNTFpRFdHejFyX1RhSkZVTUNZeG5jMFF2bThuYXp4cDhmVzZwZjR3SzFVTVRrQzFLTlZOOWxPcjZnMVlNLWd2UXRvUHZlX3dMalFBc1lNMURsRHRoZmRTNHhUR25uY19RUXpJTk5DOHpPag?oc=5",
+    "published": "2026-12-16T07:59:09.000Z",
+    "snippet": "Metrobank Heads to Shanghai to Court China’s Biggest Lender on Cross-Border Payments Fintech News Philippines"
+  },
+  {
+    "source": "Google News (KR)",
+    "title": "리미니스트리트, SAP 고객 연말정산 지원…개정세법·시스템 업데이트 안내 - 디지털데일리",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mZnJZcUtsOXZuNDd3dXA4MzlKdEptbGQyNHNzWW42LUhnTy1QNXM3Zlk1eW5mRlljRjlvaDBOTjhaMS0yd1JoeFFhZ3NTLUotMjg1ZWVrR2RHR2NYdlF1WHBtWHM?oc=5",
+    "published": "2026-12-16T07:25:32.000Z",
+    "snippet": "리미니스트리트, SAP 고객 연말정산 지원…개정세법·시스템 업데이트 안내 디지털데일리"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "BanKo Restores Balances as BSP Looks Into Unauthorised Transactions at BPI Unit - Fintech News Philippines",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObnZzRW1JOTkyZFVQdnVOcG5GNzFJQk1ycWk3bzFZNjFqLWVJRi1xYThPZzNqdzd3d05iVlRiMWlBZTJtcG9ZYVhOT1Q4MVdNdFR6SDBjUHF2UWJ5anBIa2VzN1g5alBSZkFNZHY2MEdfRU94UTFwdE1SZ0E4dWpIVFR0bFVYSnJMNTNab2tIZXRsSTQ4VEE?oc=5",
+    "published": "2026-12-16T06:25:00.000Z",
+    "snippet": "BanKo Restores Balances as BSP Looks Into Unauthorised Transactions at BPI Unit Fintech News Philippines"
+  },
+  {
+    "source": "Google News (KR)",
+    "title": "ERP·생산 디지털화 이어 AI로 업무 재설계…한독 이동국, 올해의 CIO상 - 뉴스탭",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NZHNBenVfSGdBRGVybkphUW1oelpPN3lZS1VZZ0MwWWpHVWlGNkdmWjJjb2ctM3dPbDZiak9TS0RicV9uVUNHckhWZXFoY08tX1JmeE12LXJXRFdZY2JHQWhhbkwwcjRVLUxIcA?oc=5",
+    "published": "2026-12-16T06:18:52.000Z",
+    "snippet": "ERP·생산 디지털화 이어 AI로 업무 재설계…한독 이동국, 올해의 CIO상 뉴스탭"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "Roblox Taps Coda to Give Southeast Asian Users More Ways to Pay - Fintech Singapore",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORGZrR2Z4LUZGelFySER3dDJiLUMtOHFMRFptR2xRaG5HNHNwMXRzN1lEZGZvdU5pZlg2STVZU1ZsVU95NEc4UmVHMHBTQTI4dFJZSlYyaXBxRlpSa1U1YlVPVUNsUUhkejh4c1RaU0RRSjRLUDRWanowclY1elJxSA?oc=5",
+    "published": "2026-12-16T06:18:35.000Z",
+    "snippet": "Roblox Taps Coda to Give Southeast Asian Users More Ways to Pay Fintech Singapore"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "NAPAS to Let Vietnamese Shoppers Pay With Their Own QR Codes - Fintech Singapore",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XOE94a2U5Nkt3RG9hSXdHS3EyTW5DV0VncFBaNmFiaDJlV19rU2pQeVgzWTgtTk5KbEh3LXA0dUh0U3JTVUZWcHVMY1h3anFEQ1BHZVkxTEVVYVdqZzJRaUJta0lXWm5wQ3paeFhQSy1xZw?oc=5",
+    "published": "2026-12-16T06:09:07.000Z",
+    "snippet": "NAPAS to Let Vietnamese Shoppers Pay With Their Own QR Codes Fintech Singapore"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "Former UnionDigital Lending Head Armani Alcayaga Becomes Tendo by Tonik CEO - Fintech News Philippines",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43bm0yc3BPdUp3cHpHQ1hGOFgwcVZfLTFFcU5RTXNxZGc2d3hycElULTZLM3lKTUZZTnctNXloMVdkSnp1UUVCbEcwUmd4d0xzTEdQLVd2VVI2ZVROeUV0RjdIb3ZJVkdzZzBFSk1BREZCUlV6dWIwQlZacTc?oc=5",
+    "published": "2026-12-16T05:54:27.000Z",
+    "snippet": "Former UnionDigital Lending Head Armani Alcayaga Becomes Tendo by Tonik CEO Fintech News Philippines"
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "Introducing Automatic Data Transfer (ADT) in Data Transition Validation tool",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/introducing-automatic-data-transfer-adt-in-data-transition-validation-tool/ba-p/14541806",
+    "published": "2026-12-16T05:27:37.000Z",
+    "snippet": "With the introduction of Automatic Data Transfer (ADT) in DTV 1.8, users can now transfer DTV projects along with their configurations, simulation data, and extraction data from a source system to a target system using IDoc.Before utilizing this feature, certain configurations must be completed in both the source and target systems.This blog walks you through the prerequisites, configuration steps"
+  },
+  {
+    "source": "Google News 행사 (KR)",
+    "title": "[AI서머리] 경기창경, 올해 스타트업 37건 투자‧IPX, BT21 10주년 기념 팝업 - 스타트업레시피",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4tVHhsNkljQS1SY25vcGExdjJhZ0ZyS0dzQS1nMzJNRFJWcVdxejk4dVBEYXpHUXhZRkNvTlJwbkNGWFJ5QTJtRHBPWWtOUXVGN0loQTlUcw?oc=5",
+    "published": "2026-12-16T05:25:27.000Z",
+    "snippet": "[AI서머리] 경기창경, 올해 스타트업 37건 투자‧IPX, BT21 10주년 기념 팝업 스타트업레시피"
+  },
+  {
+    "source": "Google News (EN)",
+    "title": "Top 10 Best Industrial ERP Software In India In 2027 - Inventiva",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdWpkeHlpbHRKOWlVT0dadXdGOXUtZ0ZYMUZlYmNNRnNTN3M4YTdZWWJ4b3h3S3dRQUtaNUEwU2czbXZsVFVFM1RTYll3bVRNQm5STXVBdGl6WER3YjdzVWpoRHBBVDNZaXRQbE95QkhIdmdnZ0Q5SlhZd0tqb1Bsa0VmZEJJNGlVVGNnNkRfUFQ5dw?oc=5",
+    "published": "2026-12-16T04:48:25.000Z",
+    "snippet": "Top 10 Best Industrial ERP Software In India In 2027 Inventiva"
+  },
+  {
+    "source": "Google News (EN)",
+    "title": "SAP's Buyback Tops 12 Million Shares as Pirelli, Techem and Meyer Turku Bet on Its Cloud Stack - AD HOC NEWS",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVHJtN2ZHOTZsT0VEWVk4NzBHS1ZpNmlYeFRWck1nWXRPdjhSYTBfUkpsaVZOdVNLbHV0VGlEMWltUDFOZG0wUWN2dUdjN1ZVNUs1OEhVeS11OElGRm5IcUh1ZVNsZm96TmliV1hPaE96VHlHY0JBT0g4RVdsZlVxRVlhSEhKbU0xSC1nVHBHN09PeDBqenMzVURNTlFNVnVSWW1UNGdybFU1OVJhNjkwQ2ppU2FtaTVUR2paaUxLMDJYVktWd0pma1BZZXA3N2Y5cFIzaXM1NHp0MlVrdFJXMVFZUmNBS1pPRi1BQ3hWZ1lKN2IzZGxwZw?oc=5",
+    "published": "2026-12-16T04:01:53.000Z",
+    "snippet": "SAP's Buyback Tops 12 Million Shares as Pirelli, Techem and Meyer Turku Bet on Its Cloud Stack AD HOC NEWS"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "Instarem Outage Hits Two Weeks With No Updates on Recovery - Fintech Singapore",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SYzgwUGJQcnZMN3BsenZQeXlmNHk0WlVOTlBZejBnSEpwRk1WVVgwZHRBT1JtYklrZGpOZlFhVFdIUHJhMkg3N1ZJYUh0QjNXUnpBSFRmVGhncXJhSGZEWm0wbTFiQVVaYjRpSXhvWkVsbjQ?oc=5",
+    "published": "2026-12-16T03:22:11.000Z",
+    "snippet": "Instarem Outage Hits Two Weeks With No Updates on Recovery Fintech Singapore"
+  },
+  {
+    "source": "Google News 행사 (KR)",
+    "title": "리미니스트리트, SAP 고객 대상 연말정산 세미나 개최 - 한스경제",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWckdFOVQzd2R6ekNWQXNWTXVsamV1aFNLdHJrV2NFaG5ZZ2JQSnhLeTZON1ZFTU5IYUhmcXNGLUhmcGxzWWdBUGJZLWFpalVIVzBkcnN3ZkJpUlNyUTd1OTlaeGNvdXU3RUo2RNIBb0FVX3lxTE9oaXZVSkhWXzFZNG5qUnp2N0ctRkVzNGNhWk9TbWJTTjcwNVY0Tlo2RFdsVzZGMnJpR0pNMVMyU3d2ZjExYmpYQ3hKcW9zSUQ1NnNNbDJkMEttUC1UbGlWcmwzSFY0RWpaTUtlTmJkaw?oc=5",
+    "published": "2026-12-16T02:14:33.000Z",
+    "snippet": "리미니스트리트, SAP 고객 대상 연말정산 세미나 개최 한스경제"
+  },
+  {
+    "source": "Google News 행사 (KR)",
+    "title": "리미니스트리트, SAP 고객 대상 ‘2026년 연말정산 세미나’ 열어 - 디지털경제뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZZ01CdXZIMEFRbmttdzdpQm92TE05dE1XSWxvZjFiTTZOYk45VHYtWG9fR0FKejMxVUMtZ2VPRTR6MTI5WlJEWnhqbXVEV2V6S3FCYnQtaDh3cGVwUUozTXFiWHlHLWQ1cXc?oc=5",
+    "published": "2026-12-16T01:54:19.000Z",
+    "snippet": "리미니스트리트, SAP 고객 대상 ‘2026년 연말정산 세미나’ 열어 디지털경제뉴스"
+  },
+  {
+    "source": "Google News (KR)",
+    "title": "리미니스트리트, SAP 급여 시스템 고객 대상 연말정산 세미나 개최 - AI 매터스",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhUENBc052YVJ0alpNTG9PYmxMUk5TblRRQl95VUYxVzRtQ2VMZXFZMWRSZ1V0RVlrbjFHWThweV9KY1hOeTkxVWZFTUNLZ2k2Z29YUg?oc=5",
+    "published": "2026-12-16T01:27:43.000Z",
+    "snippet": "리미니스트리트, SAP 급여 시스템 고객 대상 연말정산 세미나 개최 AI 매터스"
+  },
+  {
+    "source": "Google News 행사 (KR)",
+    "title": "연말정산 앞둔 SAP 고객 한자리에…리미니스트리트, 급여 시스템 업데이트 안내 - 뉴스탭",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85cHctVFJFY1JET1pnLTFBQ2ViLXdqT0o4SHhJZGZPWGZiQjNmWXk4RldNNThpMklfaFc4STl5d3duYWdNZTVnNGQtWjFjUUhvRVNVNUl6THpjRjREM09JZDFoUjJkZFBySkU3Qg?oc=5",
+    "published": "2026-12-16T00:08:19.000Z",
+    "snippet": "연말정산 앞둔 SAP 고객 한자리에…리미니스트리트, 급여 시스템 업데이트 안내 뉴스탭"
+  },
+  {
+    "source": "Google News (KR)",
+    "title": "리미니스트리트, SAP 고객 대상 ‘2026년 연말정산 세미나’ 개최 - BI KOREA",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nWVNxby1FZm1RYkp3ekV0U2ZrN2x0dTdfSC1MVEtXVkNpNm9iS2RZeWJMb0pnOU9BVVZKMVZ0cDJoQzhYS2NCVmhKWWpoZFA2WnVFQjZpb2RvVlpiVUl1OHpuZ0p6UQ?oc=5",
+    "published": "2026-12-15T23:56:11.000Z",
+    "snippet": "리미니스트리트, SAP 고객 대상 ‘2026년 연말정산 세미나’ 개최 BI KOREA"
+  },
+  {
+    "source": "Google News 행사 (KR)",
+    "title": "탄화성은 곧 다섯 가지 독특한 문화 및 관광 축제를 개최할 예정입니다. - Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYlBoU2l3MTBVbm9ubVVMZ3h4Y0JidUFDcGtnWFdiYlhjaWVqYmZqY2t5OFAyUlA4Vi0ycG9QTVY3Y2tNTkVJOE15WDRwOTM5TU0zYXI5X0dITGpnYzc1ZDdBZW1jZnJneEVtMUw0X3dpaUdsUWRSeGk2cUgtWEFiNk4tVQ?oc=5",
+    "published": "2026-12-14T13:20:18.000Z",
+    "snippet": "탄화성은 곧 다섯 가지 독특한 문화 및 관광 축제를 개최할 예정입니다. Vietnam.vn"
+  },
+  {
+    "source": "Google News 행사 (KR)",
+    "title": "\"새로운 시대의 베트남 은행: 현대화 가속화 및 미래 설계\" 세미나가 곧 개최될 예정입니다. - Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMkZvR2s5UFBybEkwU2hOMXFmamFNM0NQaWJGV1FZaktKYU5ESk5IcHhkZWhvOWtHaDBZdTVCU0VhYjE2ekNqRV9naUlSaFVnTFp3WmtYbVN5ZFBwRkhYME8xS3k0Q25NaXVuTklaMnpESnJoeGo1RmU5TS1UNm5Xc3JFWk1xcUJ4czNiTi1OaDhiU3FJX0hnazRUTFJTcDYwUXJxOFg3R0ktZmxBTUdfYzNvdktyTi00dkQySndBSUM5TDQ?oc=5",
+    "published": "2026-12-14T11:16:21.000Z",
+    "snippet": "\"새로운 시대의 베트남 은행: 현대화 가속화 및 미래 설계\" 세미나가 곧 개최될 예정입니다. Vietnam.vn"
+  }
+]
