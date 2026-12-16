@@ -1,0 +1,12 @@
+2026-12-16T21:51:45.655Z run 20261216215145 start (agent=smallbiz "소상공인 지원 브리핑", source=github, mode=send)
+2026-12-16T21:51:45.656Z collecting from 14 feeds...
+2026-12-16T21:52:05.679Z fetched 328, selected 60 (last 24h), feed errors: 5
+2026-12-16T21:52:05.680Z feed error: 경기도청 분야별 소식 (공식): fetch failed
+2026-12-16T21:52:05.680Z feed error: 경기도청 고시·공고 (공식): fetch failed
+2026-12-16T21:52:05.680Z feed error: 경기도청 경기도는 오늘 (공식): fetch failed
+2026-12-16T21:52:05.680Z feed error: 중소벤처기업부 사업공고 (공식): Request timed out after 20000ms
+2026-12-16T21:52:05.680Z feed error: 중소벤처기업부 보도자료 (공식): Request timed out after 20000ms
+2026-12-16T21:52:05.681Z summarizing with claude (opus)...
+2026-12-16T21:52:40.118Z html saved: /home/runner/work/sapinfoagent/sapinfoagent/output/smallbiz/2026-12-17_20261216215145.html
+2026-12-16T21:52:42.302Z mail sent: <59c1242f-9332-9197-22d7-91e0c47c423e@gmail.com>, <01ef2c4b-3f4e-1886-491a-ae1f4298f42e@gmail.com> -> upsan77@gmail.com,zheng0107@daum.net
+2026-12-16T21:52:42.303Z done
