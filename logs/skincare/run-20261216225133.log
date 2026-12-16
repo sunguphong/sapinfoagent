@@ -1,0 +1,8 @@
+2026-12-16T22:51:33.918Z run 20261216225133 start (agent=skincare "피부미용 트렌드 브리핑", source=github, mode=send)
+2026-12-16T22:51:33.919Z collecting from 5 feeds...
+2026-12-16T22:51:34.491Z fetched 311, selected 40 (last 24h), feed errors: 0
+2026-12-16T22:51:34.492Z summarizing with claude (opus)...
+2026-12-16T22:52:11.203Z 동탄2신도시 통계: 미입력
+2026-12-16T22:52:11.205Z html saved: /home/runner/work/sapinfoagent/sapinfoagent/output/skincare/2026-12-17_20261216225133.html
+2026-12-16T22:52:12.227Z mail sent: <b2ec52a7-ee4a-ef8b-caa7-25e20ac375f9@gmail.com> -> zheng0107@daum.net
+2026-12-16T22:52:12.228Z done
