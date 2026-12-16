@@ -1,0 +1,181 @@
+{
+  "overview": "오늘은 CES 2027 개막을 약 3주 앞둔 시점입니다. 국내 스타트업 행사가 개막 전날인 1월 5일로 잡혀 있어, 개막일은 1월 6일 무렵으로 보입니다(D-20 안팎). LG전자가 청록색(시안) LED를 더한 116인치 '쿼드컬러' 마이크로 RGB TV를 첫 공개한다고 밝혔고, LG디스플레이는 휴머노이드용 얼굴 디스플레이를 예고했습니다. 삼성전자 UFS 5.0과 LG의 차량용 솔루션, DGIST·루미엔 협업 성과가 혁신상을 받는 등 국내 수상 소식도 이어지고 있습니다. 해외에서는 젠슨 황 엔비디아 CEO의 참석설, AMD의 게이밍 신제품 예고, 모토로라 가로형 폴더블 공개 예고가 관심을 모읍니다.",
+  "categories": [
+    {
+      "name": "CES 주요 발표·일정",
+      "items": [
+        {
+          "index": 22,
+          "title_ko": "젠슨 황 엔비디아 CEO, 다음 달 CES 2027에 '특별 게스트'로 등장 전망",
+          "summary": "젠슨 황 엔비디아 CEO가 2027년 1월 열리는 CES 2027에 '특별 게스트(featured guest)' 자격으로 모습을 드러낼 것이라는 보도가 나왔습니다. 단독 기조연설이 아닌 게스트 형식이라는 점이 눈에 띕니다.",
+          "why": "엔비디아의 AI·로보틱스·PC용 GPU 로드맵 발언은 국내 반도체·메모리 기업의 수요 전망에 직접 영향을 줍니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Nvidia CEO Jensen Huang reportedly set to appear at CES 2027 next month as a \"featured guest\" - PC Guide",
+            "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdnlBU1BZU3A2S2w0OGVEOHdNUnZBQkJ1TDZEZUF3M1FtUHBtY0RGUDhYMVVHcnFnNk45aVNCNzVGdE43bnF1MHM1Z1FGczZ3TTJmMTBvbUxhbmVjQnU1UXlfbU1vRm5WSGZQN2ZZYnlUQUZNMEdTMEpYQ0lvTF9ESndBY3Q5dDBMejRGWGh3VWZMU0x0bTNybGxveGJyTklwc1piMGZBd21sZXBiLVJKNGNsQlNMeU44YmI4b1FiQjByLXR4b3dTXw?oc=5",
+            "published": "2026-12-16T16:22:03.000Z",
+            "snippet": "Nvidia CEO Jensen Huang reportedly set to appear at CES 2027 next month as a \"featured guest\" PC Guide"
+          }
+        },
+        {
+          "index": 20,
+          "title_ko": "AMD, CES 2027 '깜짝 발표' 예고…\"게이밍 더 많이\", 신규 기기 공개 약속",
+          "summary": "AMD가 CES 2027 발표에서 게이밍 비중을 늘리고 새로운 기기를 선보이겠다고 예고했습니다. 다만 별도 보도에 따르면 차세대 그래픽 아키텍처 RDNA 5는 이번 게이밍 발표에서 공개되지 않을 전망입니다.",
+          "why": "게이밍 PC·노트북 신제품 출시 시기와 가격 흐름을 가늠하려는 국내 소비자와 PC 제조·유통업계가 주목할 대목입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "AMD teases CES 2027 surprises, promises “more gaming” and new devices - VideoCardz.com",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdUs5YUFyQ0d0SEptckhYajJFSjZ4bnowX28zdF9NN3JKRzFtNlU5bnlGcC1LZ1V3ak9SLVNGUlJIUjNMVVlybDdDS2l1STB1cGR0QTJjTWg1UDRMQmE2ZWQ3RHA0ei1SR2ZDXy1YbG11NHBZX3FuMkg1UnY0T19rdjRROUNuUHhWZ3hvb3MzMF9Zd2NFQmJ0V3hR?oc=5",
+            "published": "2026-12-16T17:00:21.000Z",
+            "snippet": "AMD teases CES 2027 surprises, promises “more gaming” and new devices VideoCardz.com"
+          }
+        }
+      ]
+    },
+    {
+      "name": "국내 기업 동향",
+      "items": [
+        {
+          "index": 46,
+          "title_ko": "LG전자, CES 2027서 '4색 광원' 마이크로 RGB TV 첫 공개…청록색 더해 색 정확도 강화",
+          "summary": "LG전자가 기존 적·녹·청 LED에 청록색(시안) LED를 더한 '쿼드컬러' 광원의 116인치 플래그십 마이크로 RGB TV를 CES 2027에서 처음 공개합니다. 색 재현 정확도와 순도를 높인 것이 핵심이며, 국내외 여러 매체가 같은 소식을 다뤘습니다.",
+          "why": "차세대 프리미엄 TV 시장에서 RGB 백라이트 경쟁이 본격화하고 있어, 삼성·중국 업체와의 기술 경쟁 구도를 보여주는 신호입니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "LG전자, CES 2027서 '4색 광원' 마이크로 RGB TV 첫 공개...청록색 더해 정확한 색 표현 - 이코노뉴스",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0R0FRWEQzVmFicVI2M1lBZXBOX1J2ZGNFNDZncVJ4MGgtcHlPRDFMNHNCTEtWWDhYYmdnVkFja2JUZ2thZVlrSVg1TkxVWGY2YWRuNlVhWjJOdkRiTENkZHBXNExPSEhHUVIwZUFB?oc=5",
+            "published": "2026-12-16T10:20:00.000Z",
+            "snippet": "LG전자, CES 2027서 '4색 광원' 마이크로 RGB TV 첫 공개...청록색 더해 정확한 색 표현 이코노뉴스"
+          }
+        },
+        {
+          "index": 11,
+          "title_ko": "LG디스플레이, CES서 휴머노이드용 '리얼 페이스 디스플레이' 공개",
+          "summary": "LG디스플레이가 휴머노이드 로봇의 얼굴 부위에 적용할 수 있는 '리얼 페이스 디스플레이'를 CES에서 선보입니다. 로봇이 사람처럼 표정을 표현하도록 해 친근감을 높이는 것이 목표입니다.",
+          "why": "디스플레이 업계가 TV·스마트폰을 넘어 휴머노이드 로봇이라는 새 수요처를 개척하려는 시도로 볼 수 있습니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "LG디스플레이, CES서 휴머노이드용 ‘리얼 페이스 디스플레이’ 공개 - elec4",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VR3lWWjlNTEhPVmtkX3hxckNBeGpOQzRUM21IX2liRW12TzJHWEV5RllvMkFwOTFfYmpJeFJPbVdwemE4czFXSjVYaXlHRkM3Z1JCN0FvbGJWQk9lX2FHUDRReDgtTElnYXhrbjVB?oc=5",
+            "published": "2026-12-16T19:07:17.000Z",
+            "snippet": "LG디스플레이, CES서 휴머노이드용 ‘리얼 페이스 디스플레이’ 공개 elec4"
+          }
+        },
+        {
+          "index": 48,
+          "title_ko": "삼성·LG, CES서 AI 가전 맞대결…홈 생태계·제품 경쟁력 강화",
+          "summary": "삼성전자와 LG전자가 CES 2027에서 AI 가전을 앞세워 경쟁할 전망입니다. 두 회사 모두 개별 제품 성능과 함께 스마트홈 생태계 연결성을 강조할 것으로 보입니다.",
+          "why": "국내 소비자가 체감할 2027년 가전 신제품의 방향이 'AI 연동 홈 생태계'로 수렴하고 있음을 보여줍니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "삼성·LG, CES서 AI 가전 승부…홈 생태계·제품 경쟁력 강화 - 빅데이터뉴스",
+            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEVGxxbzgzaUZvdEJKNzBrVWpNdnBrTXNyQWczRFE4QTJYVTdnaHpJVlBBWnBpT2pUaC1LQmNXUmw5clhuVUhyeGpBcXhWM29ySTU2UEI2M3FLRWRrS1BjZkc3aFlYNDZ4V3RkMFZQajhkc2dQQmc5MWw0d3Q?oc=5",
+            "published": "2026-12-16T08:49:16.000Z",
+            "snippet": "삼성·LG, CES서 AI 가전 승부…홈 생태계·제품 경쟁력 강화 빅데이터뉴스"
+          }
+        }
+      ]
+    },
+    {
+      "name": "혁신상·스타트업",
+      "items": [
+        {
+          "index": 9,
+          "title_ko": "삼성전자 UFS 5.0 스토리지, CES 2027 혁신상 수상",
+          "summary": "삼성전자의 차세대 모바일 저장장치 규격인 UFS 5.0 제품이 CES 2027 혁신상을 받았습니다. 온디바이스 AI 확산에 따라 커지는 고속 저장장치 수요를 겨냥한 제품입니다.",
+          "why": "스마트폰·온디바이스 AI 기기의 성능 경쟁에서 국내 메모리 기술이 앞서 있음을 보여주는 사례입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Samsung’s UFS 5.0 storage earns CES 2027 honors, NPowerUser reports - Digg",
+            "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5GRUVZd2NGaGNSUFEyQzdsR01PajEwWFl0R0szRUF3dnBRUzFwUi1KUGhwdGkzaENrUnpwbTgxbVRtXzZp?oc=5",
+            "published": "2026-12-16T19:23:19.000Z",
+            "snippet": "Samsung’s UFS 5.0 storage earns CES 2027 honors, NPowerUser reports Digg"
+          }
+        },
+        {
+          "index": 0,
+          "title_ko": "LG, 신형 헤드업 디스플레이·스마트 텔레매틱스 솔루션으로 CES 2027 혁신상 수상",
+          "summary": "LG가 차량용 신형 헤드업 디스플레이(HUD)와 스마트 텔레매틱스 솔루션으로 CES 2027 혁신상을 받았습니다. 전장(차량 전자장비) 사업에서의 기술력을 인정받은 결과입니다.",
+          "why": "LG의 전장 사업이 미래 성장축으로 자리 잡고 있으며, 국내 자동차 부품 생태계에도 긍정적인 신호입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "LG wins CES 2027 Innovation Awards for its new heads up display and smart telematics solution - EFTM",
+            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWjNWby16VlRqZk1GWHdTT3VqdV9TWnZnbmw2WnBEem13WWxKeTA0QmNEOThfbEN0c1M2cWdEREgyTW1YY1hadWkxZGpBcWVTZkJHYmRXalYzWndqM3J1UHhVR1BBOXRLRkZrNThUUWJ4N1p0cTFVTlY3QVdzYzIzOVJnUEZhMDNLNWxXOTRLSFZ6MHVaOWlPOU9kVld3dl85b194X0FPNXVVb09WUmJoTlhHN1g0RG5uNHVoUnhaVE44Wk3SAcgBQVVfeXFMT0hJNDlwc192MUx1aW9hYVlTeDlnRzU4aXA4NmhScWNFMVhoUU5oNWRjaF9TTlFSWllHdlEzTkFYOXVIREQ0RFh2YTNjZDdqZUdTSW9XUF9aUi0yNThZazVkY1JNQk9xc3NKUGFDMksyU2FtdWpPMzM0ZDRKQkFySnhVUUdTY3k4bjVkSnQyOU9fTUlCbXZ0NmFta29qR0Y5bExIN2FKYmNoQmpvd0dzaWNKcnBaYjktdE9Pb3dvSmVzekpSZDZfa0w?oc=5",
+            "published": "2026-12-16T22:18:35.000Z",
+            "snippet": "LG wins CES 2027 Innovation Awards for its new heads up display and smart telematics solution EFTM"
+          }
+        },
+        {
+          "index": 36,
+          "title_ko": "DGIST·지역기업 루미엔, 산학협력으로 CES 2027 최고혁신상 수상",
+          "summary": "대구경북과학기술원(DGIST)과 지역 기업 루미엔이 산학협력으로 개발한 기술이 CES 2027 최고혁신상(Best of Innovation)을 받았습니다. 대학 연구 성과가 지역 중소기업의 사업화로 이어진 사례로 주목받고 있습니다.",
+          "why": "지역 대학과 중소기업의 협업이 세계 무대에서 최고 등급 평가를 받았다는 점에서 국내 산학협력 모델의 좋은 참고 사례가 됩니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "DGIST’s industry–academia collaboration bears fruit: DGIST and local company RUMIEN win Best of Innovation at CES 2027, the world’s largest IT exhibition - Asia Research News |",
+            "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOU5CeXl6SFhYRzY3NGdUekZfNGFUU2std0cyWkJlYzFrVk8zYmtwWTg3TWl6UWNIOHRaS2NsNHVucnAyUzNUT21GQ3VSRWk3Y2s2UnpnV2piVjlmMkFkdUZBeF9BdmwzbWpza0pPVVZJRDBXeGYtc0JnWUh4cEdZbmd4UklwaEItaXozX1hBbzFiTXc4bFg4c3kyeUYwM3JJTFBvU2VzTWFfU2NxTmt5TDgyX1ZnU2lyWEI5aXhaNVRtaUJHMEVaY0VqVmFQMXJEcFBXdXk0ZFZPMDVOalpCcWd3?oc=5",
+            "published": "2026-12-16T14:30:21.000Z",
+            "snippet": "DGIST’s industry–academia collaboration bears fruit: DGIST and local company RUMIEN win Best of Innovation at CES 2027, the world’s largest IT exhibition Asia Research News |"
+          }
+        },
+        {
+          "index": 47,
+          "title_ko": "CES 개막 전날 1월 5일 'K-Startup Night'…한국 스타트업 108곳, 미국 투자자와 만남",
+          "summary": "CES 개막 전날인 1월 5일, 라스베이거스 해러스 호텔에서 'K-Startup Night'가 열립니다. 한국 스타트업 108곳이 참여해 미국 투자자들과 교류할 예정입니다.",
+          "why": "CES를 계기로 국내 스타트업이 미국 투자 유치와 현지 진출 기회를 넓힐 수 있는 자리입니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "K-Startup Night 5일 해러스서 개최… CES 개막 전날 한국 스타트업 108곳·미국 투자자 만남 - K-EnterTech Hub",
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oRW9ZaVdVYTRiZkM0VDRZZ2JOckdEdHpkaHRzWkk4ZnI2Rmp6NjU1U0tVMWRDUWt1YkVFWnd0eHJNdzZFZzdCWEZRbDh5SDJ1?oc=5",
+            "published": "2026-12-16T08:58:05.000Z",
+            "snippet": "K-Startup Night 5일 해러스서 개최… CES 개막 전날 한국 스타트업 108곳·미국 투자자 만남 K-EnterTech Hub"
+          }
+        }
+      ]
+    },
+    {
+      "name": "해외 주요 기업·신제품",
+      "items": [
+        {
+          "index": 23,
+          "title_ko": "모토로라 '레이저 플렉스 27', 유럽서 먼저 사양 노출…여권형 가로 폴더블, CES 2027서 공식 공개",
+          "summary": "모토로라의 가로로 펼치는 여권형 폴더블폰 '레이저 플렉스 27'의 사양이 유럽에서 먼저 드러났습니다. 165Hz 화면과 5000mAh 배터리를 탑재했고, CES 2027에서 공식 공개될 예정입니다. 해외 매체들은 이 제품이 애플의 폴더블 아이폰과 비슷한 형태로 삼성 갤럭시 폴드 시리즈에 도전한다고 평가했습니다.",
+          "why": "삼성이 주도하는 대화면 폴더블 시장에 경쟁 제품이 늘면서 국내 제조사의 대응과 부품 공급망에 영향을 줄 수 있습니다.",
+          "article": {
+            "source": "Google News CES 혁신상·전시 (KR)",
+            "title": "유럽서 먼저 드러난 모토로라 레이저 플렉스 27 — 여권형 가로 폴더블에 165Hz·5000mAh 탑재, CES 2027서 공식 공개 - 얼리어답터뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE41OWhUZmJuS245NkRTY3BVcF90N0VHM2MzRFI5WjdMTjJSNk8zTHlUQlk3aGw5dW5XSHdJMjExbTlfb2ZERTZ5RURn?oc=5",
+            "published": "2026-12-16T16:15:48.000Z",
+            "snippet": "유럽서 먼저 드러난 모토로라 레이저 플렉스 27 — 여권형 가로 폴더블에 165Hz·5000mAh 탑재, CES 2027서 공식 공개 얼리어답터뉴스"
+          }
+        },
+        {
+          "index": 1,
+          "title_ko": "푸두 로보틱스, CES 2027서 휴머노이드 로봇 첫 공개",
+          "summary": "서비스 로봇 기업인 중국 푸두 로보틱스가 CES 2027에서 휴머노이드 로봇을 처음 공개합니다. 서빙·청소 로봇에서 휴머노이드로 제품군을 넓히려는 전략입니다.",
+          "why": "중국 업체들의 휴머노이드 상용화 속도가 빨라지면서 국내 로봇 기업과 부품 업계의 경쟁 압박이 커지고 있습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Pudu Robotics to debut humanoid robots at CES 2027 - Robotics & Automation News",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeFVBZm9UUFRLMTRyRWl2M2p4X0tLbkt2aHctYUJBcFgwcmhnalhsdDMzaURPZkVFYW9lcUI1M3JBbkFfUzJzY3BJM29QUFptUU9VWVZRdmJKUEhsSnZ4QTh3V2xieGpPZ0U5YjFlSnk3dHhfWkp6dnl4TTNPaU43a2tKZVhQcDY1OXp0a0tkZEZnRHVYdFhrbGVVOEUyX2c?oc=5",
+            "published": "2026-12-16T22:14:00.000Z",
+            "snippet": "Pudu Robotics to debut humanoid robots at CES 2027 Robotics & Automation News"
+          }
+        },
+        {
+          "index": 18,
+          "title_ko": "기가바이트, CES 2027 앞두고 인텔 코어 울트라 시리즈 4 탑재 초슬림 '어로스 마스터' 게이밍 노트북 예고",
+          "summary": "기가바이트가 인텔 차세대 '코어 울트라 시리즈 4' 프로세서를 탑재한 초슬림 어로스 마스터 게이밍 노트북을 미리 공개했습니다. 정식 공개는 CES 2027에서 이뤄질 예정입니다.",
+          "why": "인텔 차세대 칩을 탑재한 노트북이 CES를 기점으로 쏟아질 예정이어서, 상반기 국내 노트북 신제품 구매 시기를 정하는 데 참고가 됩니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Gigabyte Teases Ultra-Thin Aorus Master Gaming Laptop With Intel Core Ultra Series 4 Chips Ahead of CES 2027 - BigGo Finance",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rNTAzVXpEdW9aSjY5RU5NZW4zZnZYVmNuZk9zbFVUejdxLUM5WGVqTnhxV1VEWGpWbkJrUVk4bDZoZUlWZVhNX0NCWUFaOFlPR09wZmpEX2dSR29nNjFGbTRjLTVRUklQQjFJVlRXS2NJMUVzZVE?oc=5",
+            "published": "2026-12-16T18:25:00.000Z",
+            "snippet": "Gigabyte Teases Ultra-Thin Aorus Master Gaming Laptop With Intel Core Ultra Series 4 Chips Ahead of CES 2027 BigGo Finance"
+          }
+        }
+      ]
+    }
+  ]
+}
