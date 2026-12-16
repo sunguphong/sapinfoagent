@@ -1,0 +1,261 @@
+{
+  "overview": "오늘 새로 확인된 SAP MM 관련 공고는 3건입니다. 에이에스피엔(ASPN)의 SAP Public Cloud SD·CO·MM 컨설턴트, 파워에이치알을 통한 주요 SI 대기업의 FI·CO·SD·MM 모듈 구축 컨설턴트(경력 9~16년), 헌터스그룹을 통한 종로구 대기업의 구매·SRM 분야 ABAP 개발입니다. 신규 공고는 구축·클라우드 전환 프로젝트 비중이 높고, 요구 경력은 3년 이상부터 9~16년 시니어급까지 폭이 넓습니다. 기존 공고 중에는 석세스코리아컨설팅의 SM 운영(FI·CO·SD·PP·MM)이 '내일마감'으로 표시돼 있고, 링크앤스카우트 SCM(PS/PP/MM) 공고는 12/29에 마감되니 확인이 필요합니다. 동국 계열에서는 동국씨엠이 데이터센터·반도체용 삼원계 컬러강판 사업을 확대하고 이현식 아주스틸 대표를 사내이사 후보로 추천했으며, 아주스틸은 폴란드법인 정상화가 과제로 지적됐습니다.",
+  "categories": [
+    {
+      "name": "구축·S/4HANA 프로젝트",
+      "items": [
+        {
+          "index": 30,
+          "title_ko": "에이에스피엔(ASPN) · SAP Public Cloud SD·CO·MM 컨설턴트",
+          "summary": "에이에스피엔이 SAP Public Cloud 기반 SD·CO·MM 모듈 컨설턴트를 0명 단위로 채용합니다. 근무지는 서울 서초구이고 경력직 대상이며, 잡코리아에서 즉시 지원할 수 있습니다. 마감일은 공고에 표시되지 않았습니다.",
+          "why": "MM이 포함된 SAP 퍼블릭 클라우드 컨설팅 포지션으로 경력직 대상이며, 서울 서초구 근무에 즉시 지원이 가능합니다.",
+          "article": {
+            "source": "잡코리아",
+            "title": "[ASPN] SAP Public Cloud SD & CO & MM 컨설턴트 00명",
+            "company": "㈜에이에스피엔",
+            "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50549213",
+            "published": "2026-12-16T01:53:44.467Z",
+            "jkCompanyNo": "106459",
+            "snippet": "회사: ㈜에이에스피엔 / 서울 서초구 / 솔루션·SI·CRM·ERP, 컨설턴트 / 즉시 지원 / 경력 / 회사정보: 사원수 300명 / 매출액 - / 영업이익 -",
+            "companyInfo": {
+              "title": "㈜에이에스피엔",
+              "employees": "300명",
+              "revenue": "",
+              "operatingProfit": "",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/106459"
+            },
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%E3%88%9C%EC%97%90%EC%9D%B4%EC%97%90%EC%8A%A4%ED%94%BC%EC%97%94"
+            },
+            "isNew": true
+          }
+        },
+        {
+          "index": 42,
+          "title_ko": "파워에이치알(주요 SI 대기업) · SAP 모듈 구축 컨설턴트(FI·CO·SD·MM)",
+          "summary": "헤드헌팅사 파워에이치알이 주요 SI 대기업의 SAP 모듈 구축 컨설턴트(FI·CO·SD·MM)를 모집합니다. 근무지는 서울 강서구이고 경력 9~16년, 대졸 이상, 정규직이며 마감일은 12/31(목)입니다. 공고 분야에는 ABAP·PM(프로젝트매니저)·IT컨설팅이 함께 표시돼 있습니다.",
+          "why": "경력 9~16년 시니어급 정규직 구축 포지션으로, 서울 강서구 근무이며 12/31 마감입니다.",
+          "article": {
+            "source": "사람인",
+            "title": "[주요SI대기업] SAP 모듈 구축 컨설턴트(FI, CO, SD, MM)",
+            "company": "파워에이치알",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55854239",
+            "published": "2026-12-16T00:00:00.000Z",
+            "snippet": "회사: 파워에이치알 / 조건: 서울 강서구 경력 9~16년 대졸↑ 정규직 / 마감: ~ 12/31(목) / 분야: ABAP , SAP , PM(프로젝트매니저) , IT컨설팅 , IT컨설팅 외",
+            "jobHistory": {
+              "count": 4,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%ED%8C%8C%EC%9B%8C%EC%97%90%EC%9D%B4%EC%B9%98%EC%95%8C"
+            },
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "신규 공고",
+      "items": [
+        {
+          "index": 86,
+          "title_ko": "헌터스그룹(종로구 대기업) · SAP ABAP 개발",
+          "summary": "헤드헌팅사 헌터스그룹이 서울 종로구에 있는 대기업의 SAP ABAP 개발자를 모집합니다. 경력 3년 이상, 대졸 이상, 정규직이며 마감일은 12/30(수)입니다. 공고 분야에 ERP·SRM·SCM·구매가 함께 표시돼 있습니다.",
+          "why": "MM 컨설팅이 아니라 구매·SRM 영역의 ABAP 개발 포지션이며, 경력 3년 이상·정규직·종로구 근무에 12/30 마감입니다.",
+          "article": {
+            "source": "사람인",
+            "title": "(종로구소재)(대기업)SAP ABAP 개발",
+            "company": "헌터스그룹(주)",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843381",
+            "published": "2026-12-15T00:00:00.000Z",
+            "snippet": "회사: 헌터스그룹(주) / 조건: 서울 종로구 경력3년↑ 대졸↑ 정규직 / 마감: ~ 12/30(수) / 분야: SAP , ERP , SRM , SCM , 구매 외",
+            "jobHistory": {
+              "count": 5,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%ED%97%8C%ED%84%B0%EC%8A%A4%EA%B7%B8%EB%A3%B9(%EC%A3%BC)"
+            },
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "계속 모집 중",
+      "items": [
+        {
+          "index": 108,
+          "title_ko": "석세스코리아컨설팅 · SAP SM 모듈 운영(FI·CO·SD·PP·MM) 담당자",
+          "summary": "SAP 운영(SM) 담당자를 FI·CO·SD·PP·MM 모듈에 걸쳐 모집하는 공고입니다. 근무지는 서울 마포구이고 경력 3년 이상, 대졸 이상, 정규직입니다. 수집 시점 기준으로 '내일마감'으로 표시돼 있었습니다.",
+          "why": "MM이 포함된 운영 포지션으로 경력 3년 이상이면 지원할 수 있으나, 마감이 임박했거나 이미 지났을 수 있습니다.",
+          "article": {
+            "source": "사람인",
+            "title": "SAP SM 모듈 운영 (FI, CO, SD, PP, MM) 담당자",
+            "company": "주) 석세스코리아컨설팅",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55825240",
+            "published": "2026-12-12T00:00:00.000Z",
+            "snippet": "회사: 주) 석세스코리아컨설팅 / 조건: 서울 마포구 경력3년↑ 대졸↑ 정규직 / 마감: 내일마감 / 분야: SAP , SI·시스템통합 , ERP , CRM , SCM 외",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EC%A3%BC)%20%EC%84%9D%EC%84%B8%EC%8A%A4%EC%BD%94%EB%A6%AC%EC%95%84%EC%BB%A8%EC%84%A4%ED%8C%85"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 98,
+          "title_ko": "링크앤스카우트(주요 대기업) · SAP SCM 컨설턴트 PS/PP/MM(과장~차장)",
+          "summary": "헤드헌팅사 링크앤스카우트가 주요 대기업의 SAP SCM 컨설턴트(PS/PP/MM)를 과장~차장급으로 모집합니다. 근무지는 서울 종로구이고 경력 10~15년, 대졸 이상, 정규직이며 마감일은 12/29(화)입니다.",
+          "why": "경력 10~15년 과장~차장급 대기업 정규직이며, 서울 종로구 근무에 12/29 마감입니다.",
+          "article": {
+            "source": "사람인",
+            "title": "[주요 대기업] SAP SCM 컨설턴트 PS/PP/MM(과장~차장)",
+            "company": "(주)링크앤스카우트",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833313",
+            "published": "2026-12-14T00:00:00.000Z",
+            "snippet": "회사: (주)링크앤스카우트 / 조건: 서울 종로구 경력 10~15년 대졸↑ 정규직 / 마감: ~ 12/29(화) / 분야: IT컨설팅 , SCM , 서치펌",
+            "jobHistory": {
+              "count": 3,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=(%EC%A3%BC)%EB%A7%81%ED%81%AC%EC%95%A4%EC%8A%A4%EC%B9%B4%EC%9A%B0%ED%8A%B8"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 109,
+          "title_ko": "HR컨설팅(중견기업) · SAP ERP 운영 및 개발(SD/MM)",
+          "summary": "중견기업의 SAP SD/MM 운영 및 개발 담당자를 모집하는 공고입니다. 근무지는 서울 강남구이고 경력 5년 이상, 학력 무관, 정규직이며 마감일은 12/27(일)입니다. 공고 분야에 ABAP·ECC가 표시돼 있습니다.",
+          "why": "SD/MM 운영과 개발을 함께 맡는 경력 5년 이상 정규직이며, 학력 무관·서울 강남구 근무에 12/27 마감입니다.",
+          "article": {
+            "source": "사람인",
+            "title": "[중견기업] SAP ERP 운영 및 개발 (SD/MM)",
+            "company": "HR컨설팅(주)",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55824789",
+            "published": "2026-12-12T00:00:00.000Z",
+            "snippet": "회사: HR컨설팅(주) / 조건: 서울 강남구 경력5년↑ 학력무관 정규직 / 마감: ~ 12/27(일) / 분야: ABAP , SAP , ERP , ERP , ECC 외",
+            "jobHistory": {
+              "count": 5,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=HR%EC%BB%A8%EC%84%A4%ED%8C%85(%EC%A3%BC)"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 96,
+          "title_ko": "두산(디지털이노베이션) · SAP PS/PP/MM 컨설턴트(SCM)",
+          "summary": "두산그룹 디지털이노베이션 조직이 SAP ERP 분야별 경력채용으로 PS/PP/MM 컨설턴트(SCM)를 모집합니다. 근무지는 경기 성남시이고 경력직 대상이며, 두산 홈페이지에서 지원합니다. 마감일은 공고에 표시되지 않았습니다.",
+          "why": "그룹사 인하우스 컨설턴트 경력직으로 경기 성남시 근무이며, 홈페이지에서 지원합니다.",
+          "article": {
+            "source": "잡코리아",
+            "title": "[디지털이노베이션] SAP ERP 분야별 경력채용-SAP PS/PP/MM 컨설턴트 (SCM)",
+            "company": "두산",
+            "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50535160",
+            "published": "2026-12-14T04:11:07.540Z",
+            "jkCompanyNo": "29750582",
+            "snippet": "회사: 두산 / 두산그룹 / 경기 성남시 / 금속·재료·자재, IT컨설팅 / 홈페이지 지원 / 경력 / 회사정보: 사원수 1,859명 / 매출액 1조 7,675억원 (2025년) / 영업이익 3,282억 1백만원 (2025년)",
+            "companyInfo": {
+              "title": "(주)두산",
+              "employees": "1,859명",
+              "revenue": "1조 7,675억원 (2025년)",
+              "operatingProfit": "3,282억 1백만원 (2025년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/29750582"
+            },
+            "jobHistory": {
+              "count": 2,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EB%91%90%EC%82%B0"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 3,
+          "title_ko": "현대오토에버 · 솔루션 아키텍트 - SAP ERP 컨설팅/운영(SD·MM·PM)",
+          "summary": "현대오토에버 EnIT 조직이 SAP ERP 컨설팅·운영을 맡을 솔루션 아키텍트를 SD·MM·PM 모듈 대상으로 모집합니다. 경력 3~8년, 정규직이며 근무지와 마감일은 공고에 표시되지 않았습니다.",
+          "why": "경력 3~8년 정규직으로 MM 컨설팅·운영을 함께 수행하는 대기업 IT 계열사 포지션입니다.",
+          "article": {
+            "source": "원티드",
+            "title": "[EnIT] Solution Architect - SAP ERP 컨설팅/운영 (SD, MM, PM)",
+            "company": "현대오토에버",
+            "link": "https://www.wanted.co.kr/wd/385542",
+            "published": "2026-12-16T21:31:06.071Z",
+            "snippet": "회사: 현대오토에버 / 경력: 3~8년 / 정규직 / 회사정보: 사원수 6,444명 / 매출액 3조 2,500억원 (2025년) / 영업이익 2,155억 9천만원 (2025년)",
+            "companyInfo": {
+              "title": "현대오토에버㈜",
+              "employees": "6,444명",
+              "revenue": "3조 2,500억원 (2025년)",
+              "operatingProfit": "2,155억 9천만원 (2025년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/19481"
+            },
+            "jobHistory": {
+              "count": 8,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%ED%98%84%EB%8C%80%EC%98%A4%ED%86%A0%EC%97%90%EB%B2%84"
+            },
+            "isNew": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "동국제강·동국씨엠·동국시스템즈 소식",
+      "items": [
+        {
+          "index": 20,
+          "title_ko": "[동국씨엠] 삼원계 컬러강판 사업 확대…데이터센터·반도체 시장 정조준",
+          "summary": "동국씨엠이 삼원계 컬러강판 사업을 확대해 데이터센터와 반도체 관련 수요를 공략하겠다고 밝혔습니다. 고부가 컬러강판으로 신규 산업 시장을 넓히려는 행보입니다.",
+          "why": "건설 경기 부진 속에서 고부가 제품과 첨단산업 수요로 활로를 찾는 동국씨엠의 제품 전략을 보여줍니다.",
+          "article": {
+            "source": "Google News 동국씨엠",
+            "title": "동국씨엠, 삼원계 컬러강판 사업 확대…데이터센터·반도체 정조준 - 철강금속신문",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kSVRzYlUwVGRPZGtPem5XT0NnaVpOb3lUdGFqVldIY2cxbjU0dmVaSU1UdWhLTGtmeG8yVUpXbzZpTDd6anJ0cmNtWTdMeFNiUXNGanBlaU5TRmY5SzNUbW1YNklNTDFmQUE?oc=5",
+            "published": "2026-12-16T21:00:00.000Z",
+            "snippet": "동국씨엠, 삼원계 컬러강판 사업 확대…데이터센터·반도체 정조준 철강금속신문",
+            "isNew": true
+          }
+        },
+        {
+          "index": 93,
+          "title_ko": "[동국씨엠] 이현식 아주스틸 대표 사내이사 후보 추천…12월 29일 임시주총",
+          "summary": "동국씨엠이 이현식 아주스틸 대표를 사내이사 후보로 추천했으며, 12월 29일 임시주주총회에서 선임 안건을 다룰 예정입니다. 최근 그룹 정기 임원인사에 이은 경영진 재편 흐름입니다.",
+          "why": "동국씨엠과 자회사 아주스틸의 경영 연계가 강화되는 신호로 볼 수 있습니다.",
+          "article": {
+            "source": "Google News 동국씨엠",
+            "title": "동국씨엠, 이현식 아주스틸 대표 사내이사 후보 추천… 12월 29일 임시주총 - 파이낸스투데이",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mLWJTWlJwTWs1aFVBeEVpUmg2SmdGc2hvZUdTbTBuTVRSak5URWpIY2FHa3J2WGFaaWZkWnBiZW9VTjRtOHltd1Z3SGM4dzI0WU0wbEJhcGlCV1hmMkp4MHc4MzY1ZDZNWXlvVw?oc=5",
+            "published": "2026-12-14T08:03:34.000Z",
+            "snippet": "동국씨엠, 이현식 아주스틸 대표 사내이사 후보 추천… 12월 29일 임시주총 파이낸스투데이",
+            "isNew": true
+          }
+        },
+        {
+          "index": 21,
+          "title_ko": "[동국제강그룹] 순직·공상 경찰관 자녀에 장학금 1억원 전달",
+          "summary": "동국제강그룹이 순직·공상 경찰관 자녀 50여 명에게 장학금 1억 원을 전달했습니다. 3년째 이어온 지원으로 누적 지원 인원은 175명이며, 그룹은 1984년부터 제복공무원 예우 활동을 이어오고 있습니다. 여러 언론사가 같은 내용을 보도했습니다.",
+          "why": "직전 소방관 가족 후원에 이어 제복공무원 지원을 그룹의 대표 사회공헌으로 이어가고 있음을 보여줍니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "동국제강그룹, 순직·공상 경찰관 자녀에 장학금 1억원…제복공무원 예우 이어가 - 경북일보",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UdDlrUFhJTW5GNktoZ0VUS2M0OFRCb2FqcnpNX3NzVnZHTmE4SkJKNVV5emNpWUl5ajUteWM0VGowNnVHZXoyZVJSSzd5dTMxNzhsRVdTaGJTd1JEMkFtOFlLM3NfQXkyejBSSE9tcw?oc=5",
+            "published": "2026-12-16T10:18:24.000Z",
+            "snippet": "동국제강그룹, 순직·공상 경찰관 자녀에 장학금 1억원…제복공무원 예우 이어가 경북일보",
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "아주스틸 소식",
+      "items": [
+        {
+          "index": 92,
+          "title_ko": "[아주스틸] 폴란드법인 정상화 '먼길'…동국씨엠 지분 직접 매입 효과는",
+          "summary": "동국씨엠이 아주스틸 폴란드법인 지분을 직접 매입해 해외사업을 재편했지만, 법인 정상화까지는 시간이 걸릴 것이라는 분석입니다. 기사는 지분 매입이 실제로 어떤 효과를 낼지를 짚었습니다.",
+          "why": "아주스틸 해외법인의 부진이 인수 후 통합 과정의 주요 과제로 남아 있음을 보여줍니다.",
+          "article": {
+            "source": "Google News 동국씨엠",
+            "title": "동국씨엠, 아주스틸 폴란드법인 정상화 '먼길'…지분 직접 매입 효과는 - Daum",
+            "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5tX0dwUUJ2Wm13M0pvY0JzWlhNME9MUU5WYkNhdWhCM2ZQNVhMOU1Cb0huU1VpZkJoTkxxTzU0YmU2dVFDaGc?oc=5",
+            "published": "2026-12-14T09:52:48.000Z",
+            "snippet": "동국씨엠, 아주스틸 폴란드법인 정상화 '먼길'…지분 직접 매입 효과는 Daum",
+            "isNew": true
+          }
+        }
+      ]
+    }
+  ]
+}
