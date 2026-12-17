@@ -1,0 +1,181 @@
+{
+  "overview": "CES 2027 개막을 약 3주 앞둔 시점으로, 참가 기업들의 사전 공개와 티저 발표가 본격적으로 이어지고 있습니다. 오늘 소식은 TV·모니터 디스플레이 경쟁, 로봇과 피지컬 AI, 게이밍 하드웨어가 중심입니다. 국내에서는 삼성전자가 북미용 AI 주방가전을, LG전자가 차세대 울트라기어 OLED 모니터를 미리 공개했습니다. HL그룹은 4개 계열사 합동 참가를 확정했고, 서울시는 스타트업 71곳으로 '서울 원팀'을 꾸렸습니다. 해외에서는 하이센스가 RGB 미니LED에 청록(cyan) 광원을 더한 TV를 예고해, LG의 4색 TV와 맞붙을 것으로 보입니다.",
+  "categories": [
+    {
+      "name": "CES 주요 발표·일정",
+      "items": [
+        {
+          "index": 5,
+          "title_ko": "IDC의 CES 2027 전망: AI 에이전트와 피지컬 AI가 핵심",
+          "summary": "시장조사기관 IDC가 CES 2027의 주요 화두로 AI 에이전트와 피지컬 AI(로봇 등 물리 세계에서 작동하는 AI)를 꼽았습니다. 생성형 AI가 화면 속 비서를 넘어 실제 기기와 로봇으로 확산되는 흐름이 이번 전시의 중심이 될 것이라는 분석입니다.",
+          "why": "로봇·가전·반도체를 아우르는 국내 기업들의 CES 전시 방향과 직결되는 트렌드입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "CES 2027 Analyst Predictions: AI Agents, Physical AI - IDC | Trusted Tech Intelligence",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQjdnX1pCT2dMbFhkUng3aDZuZktVMFg1QWV3TGx4QkdTWVlrdnRTOXRTc3dyMjFDdHI5cEtjREJOUlV5X2FNaVhkaEljWm9zRlNqVE90cUdEWG1qNnpwVC13Qk9kUHNUUWhwQWExamhUcXFXa1lxeGVoSHo5QnNySHBvQ3QtQm1QcVFMYzhlcHhCUWFBa213cEJHQTVuTGx1ZzZ4TXpxSQ?oc=5",
+            "published": "2026-12-17T20:52:35.000Z",
+            "snippet": "CES 2027 Analyst Predictions: AI Agents, Physical AI IDC | Trusted Tech Intelligence"
+          }
+        },
+        {
+          "index": 33,
+          "title_ko": "CES 2027서 각국 정부 인사들이 기술 정책 논의",
+          "summary": "CES 2027 행사 기간에 정부 지도자들이 연사로 나서 기술 정책을 논의할 예정입니다. AI 규제, 통상, 기술 경쟁 등 산업 환경을 좌우할 정책 메시지가 나올 것으로 보입니다.",
+          "why": "미국 등 주요국의 기술·통상 정책 방향은 북미 시장에 수출하는 국내 전자 업계의 전략에 영향을 줍니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Government Leaders To Address Tech Policy At CES 2027 - CES | Twice",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTWpiM3lLb25rZjJBLXVqa2t1OTZhcmVZbk04b2JRX2RRTU5nTkszLUtlWEx3MmN2c0p0azBQSER4R3JZSzJQNnY1QnZPSFJDRVgzOUJvM3hyYlI5S1N6am5jVm82WGxwUHhhZ3ptaFVUSmhQeXVmUHdKLWw1X053dkdnSUZPN1N6UFZBemxELU9YQQ?oc=5",
+            "published": "2026-12-17T14:04:27.000Z",
+            "snippet": "Government Leaders To Address Tech Policy At CES 2027 CES | Twice"
+          }
+        }
+      ]
+    },
+    {
+      "name": "국내 기업 동향",
+      "items": [
+        {
+          "index": 48,
+          "title_ko": "삼성전자, CES 2027서 북미 시장 겨냥한 AI 주방가전 대거 공개",
+          "summary": "삼성전자가 CES 2027에 앞서 북미 소비자에 맞춘 AI 주방가전 라인업을 공개했습니다. 신형 인덕션 쿡탑에는 물이 끓으면 자동으로 화력을 낮추는 기능이 들어갔습니다.",
+          "why": "국내 가전 업체가 북미 프리미엄 주방가전 시장에서 AI 기능으로 차별화를 꾀하고 있음을 보여줍니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "삼성전자, CES 2027서 북미 시장 공략할 AI 주방가전 대거 공개 - 서남투데이",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XV0E2T3FpXzVOM2p3N09fbVpDU0ZGMlhjSy1MVkpyajFnQWpic3ZCaWRrWWxjOGdzU1Z4VkVkdmV4YWdXa2NVLUIxc1NCSUV5dlBrdnNUZGdzQQ?oc=5",
+            "published": "2026-12-17T12:57:16.000Z",
+            "snippet": "삼성전자, CES 2027서 북미 시장 공략할 AI 주방가전 대거 공개 서남투데이"
+          }
+        },
+        {
+          "index": 16,
+          "title_ko": "LG전자, CES 2027서 1,700니트 5K2K OLED 게이밍 모니터 '울트라기어 evo 45GX950C' 공개",
+          "summary": "LG전자가 CES 2027에서 최대 밝기 1,700니트, 5K2K 해상도의 45인치 OLED 게이밍 모니터 '울트라기어 evo 45GX950C'를 선보입니다. AI 보조 기능 'AIby ME'도 함께 소개할 예정입니다.",
+          "why": "고휘도·고해상도 OLED 모니터 경쟁에서 LG의 기술 주도권을 보여주는 제품으로, 국내 디스플레이 공급망에도 의미가 있습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "LG UltraGear evo 45GX950C: 1,700-Nit 5K2K OLED at CES 2027 - Hardware Busters",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSmNRSG5lakpiM3VrR1YxRkpvSWc3VUZkbnRrbXFzcGozaGVTSkR2LThTNDUzSnJxR0NRWVpDbHRxSWVIam5FVEl1Uk5iSG1ONmRrRDRGNk5fZ3BkeUpUS0xKc1huYTRRd2FycjF6TG8wZV8yNFdXWVBDQm5DWGd3Sg?oc=5",
+            "published": "2026-12-17T17:30:00.000Z",
+            "snippet": "LG UltraGear evo 45GX950C: 1,700-Nit 5K2K OLED at CES 2027 Hardware Busters"
+          }
+        },
+        {
+          "index": 25,
+          "title_ko": "HL그룹, CES 2027서 섀시 기술을 로봇·드론으로 확장해 공개",
+          "summary": "HL그룹이 HL만도를 비롯한 4개 계열사와 함께 CES 2027에 합동 참가합니다. 자동차 섀시 기술을 로봇과 드론으로 넓힌 성과를 소개합니다. HL만도는 자동차가 제자리에서 360도 회전하는 신기술도 시연합니다.",
+          "why": "국내 자동차 부품 기업이 모빌리티 기술을 로봇·드론 분야로 넓히며 사업 다각화에 나서고 있음을 보여줍니다.",
+          "article": {
+            "source": "Google News CES 혁신상·전시 (KR)",
+            "title": "HL그룹, CES 2027서 섀시 기술의 로봇·드론 확장 공개 - elec4",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XTDdpZ05aS2s2SUZTbHVVdHZrSjVRdGxQVEd6cENHc0VXUTdneEFHLW0wZm1wUDl2ZmNmVEN0ZjJtR2JOTHNWRFNhOHdMaGNHMjVyN1hMNnIzU0pfcVo4MV9RclIwRnEtTDJZWGZB?oc=5",
+            "published": "2026-12-17T15:56:57.000Z",
+            "snippet": "HL그룹, CES 2027서 섀시 기술의 로봇·드론 확장 공개 elec4"
+          }
+        }
+      ]
+    },
+    {
+      "name": "혁신상·스타트업",
+      "items": [
+        {
+          "index": 27,
+          "title_ko": "국가대표급 스타트업 71곳으로 꾸린 '서울 원팀', CES서 기술력 선보인다",
+          "summary": "서울시가 유망 스타트업 71곳으로 '서울 원팀'을 구성해 CES 2027에 참가합니다. 통합관 형태로 참가 기업들의 기술력을 알리고 해외 투자·협력 기회를 찾을 계획입니다.",
+          "why": "국내 스타트업이 CES를 발판으로 글로벌 시장과 투자 유치에 나설 기회가 넓어집니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "국대급 스타트업 71곳으로 꾸린 '서울 원팀'…CES서 기술력 뽐낸다 - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hSTRfRkR1eWZTbUJjN0lQTzlQbFRoMDVUNTNPX2dQZEFsNHpnTlVjUEMtbEFLN1pyLThhdDg4T1oxeHk3RFJINEJwczFDOEl2ZTlsNi1oX3dXZlQ1S1Fxdi1yODY5YXhOdHfSAW9BVV95cUxOTUhWSVhQWjl1QUctaFlVb0p2bkJfMVlRSG5yM3VQZXdJYmdhLW4wdXplQmM2bGJfdWJBOEpGUGtXOGxIcElWSzBPbTIwaUs0cUZfZy1BaXJlQklYZ1dxMHFsbnJYbVhxaFRVVDJQdTg?oc=5",
+            "published": "2026-12-17T15:19:33.000Z",
+            "snippet": "국대급 스타트업 71곳으로 꾸린 '서울 원팀'…CES서 기술력 뽐낸다 머니투데이"
+          }
+        },
+        {
+          "index": 4,
+          "title_ko": "\"목소리만으로 심부전 악화 감지\"…CES가 주목한 K-헬스케어",
+          "summary": "목소리 분석만으로 심부전 악화를 감지하는 기술 등 국내 헬스케어 기업들의 혁신 기술이 CES 2027에서 주목받고 있습니다. 비침습 방식의 AI 진단 기술이 디지털 헬스 분야의 경쟁력으로 평가됩니다.",
+          "why": "국내 디지털 헬스케어 기술이 글로벌 무대에서 인정받으며 해외 진출 가능성이 커지고 있습니다.",
+          "article": {
+            "source": "Google News CES 혁신상·전시 (KR)",
+            "title": "\"목소리만으로 심부전 악화 감지?\"…CES가 주목한 K-헬스케어 - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1UVhTaWlwRkFhWlMyX2wxWmZkYkRJZDBDYzQxQXVNQkdwaGZEQjZNcFFVYkExSF9oR19QNS16cjE1ZHRPSzh5WkpsN1dGbGF3ZkZoRjBaa1NXRU54Xzh6ZDM1X3BTdTlvUVHSAW9BVV95cUxNUUU4YUVBLTJETVhSaGhGd0tyUThyVkRBcWtxUFpuak1jTkp5OFhObV9qOVF4Ymc3b0ZKZGFaLVdSVkprOUJ5NWQzODRYcVpGMHBEaEhDaTRIemVjMFpRX1JLSXRyYzVuMzJtdS1sV2s?oc=5",
+            "published": "2026-12-17T21:00:00.000Z",
+            "snippet": "\"목소리만으로 심부전 악화 감지?\"…CES가 주목한 K-헬스케어 머니투데이"
+          }
+        },
+        {
+          "index": 32,
+          "title_ko": "루미엔의 다층 유리 인터포저, CES 2027 최고혁신상 수상",
+          "summary": "루미엔(Rumien)의 다층 유리 인터포저가 CES 2027 최고혁신상(Best of Innovation)을 받았습니다. 유리 기판 기반 인터포저는 AI 반도체의 고집적 패키징을 위한 차세대 기술로 꼽힙니다.",
+          "why": "유리 기판은 국내 반도체·소재 기업들도 적극 투자하는 분야여서 관련 기술 경쟁이 더 치열해질 전망입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Rumien’s Multi-Layer Glass Interposer Wins a CES 2027 Best of Innovation Award - Hardware Busters",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWVJQV0Nubm9iX1JEb3Jpdjk0a2hLYm01MV9aZUZBeE85Ykh1ZkYydUVuNUVRWDhQY3ZBNXBmS1dnOWd3SG54R3BwUnBSZ1VYWWtFcW5yZWJHQU9SS1I3LV92eEVlb0plQVpReUNqRkN1RDYtLWZVQjdBVVhMbGl2NGxNSGI0Ty1LREF1YkItYzVyT3MyZVE?oc=5",
+            "published": "2026-12-17T14:30:00.000Z",
+            "snippet": "Rumien’s Multi-Layer Glass Interposer Wins a CES 2027 Best of Innovation Award Hardware Busters"
+          }
+        }
+      ]
+    },
+    {
+      "name": "신제품·기술 트렌드",
+      "items": [
+        {
+          "index": 11,
+          "title_ko": "하이센스, CES 2027서 청록 백라이트 TV 예고…LG는 4색 경쟁작 준비",
+          "summary": "하이센스가 RGB 미니LED에 청록(cyan) 광원을 더한 다원색(멀티 프라이머리) TV를 CES 2027에서 공개하겠다고 예고했습니다. LG전자도 4색 방식의 경쟁 제품을 준비 중인 것으로 알려졌습니다.",
+          "why": "프리미엄 TV 시장에서 색 재현력을 둘러싼 한·중 업체 간 기술 경쟁이 한층 뜨거워질 전망입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Hisense Teases CES 2027 TV With Cyan Backlight as LG Readies 4-Color Rival - BigGo Finance",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56TTRQdzVGU1BvWnpsaWZhT0FCNWhFZEZlSGJ1YTMwMGFiQndLNnJzcC13NER4dTB3WGRZaEl5SFkwOHh5TENTWnVkeVZEd3lQbDVFcWxRT1VBbWRuQTRHZW5MMEV1eFNqNFNyaGEyOXZDV1MzQ0E?oc=5",
+            "published": "2026-12-17T18:25:00.000Z",
+            "snippet": "Hisense Teases CES 2027 TV With Cyan Backlight as LG Readies 4-Color Rival BigGo Finance"
+          }
+        },
+        {
+          "index": 24,
+          "title_ko": "레노버, 엔비디아 RTX Spark 탑재 '리전 7n' CES 2027 데뷔 전망",
+          "summary": "레노버가 엔비디아 RTX Spark를 게이밍 노트북 리전(Legion) 라인업에 적용한 '리전 7n'을 CES 2027에서 처음 공개할 것으로 보입니다. 공식 발표에 앞서 관련 제품 정보가 유출되기도 했습니다.",
+          "why": "새 게이밍 노트북 플랫폼의 등장은 국내 PC 시장과 메모리·디스플레이 부품 수요에도 영향을 줄 수 있습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Lenovo could bring Nvidia's RTX Spark to its Legion gaming lineup — Legion 7n to make CES 2027 debut - Tom's Hardware",
+            "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYVk1SzQtYTlBZVNKVmstSFpybDRYdzhEU3gzajlLRHJJd3dudjJJdDlFWEdmSk5ZWEZST3ROVERWQ1QyOFNZSVRHTURRNDJPMnRvOFdpUVJKT3RQdFg0UUFKbGw1UUVSVl81Q09jZzBnbmNpYU5waW54YkpKWTNhUlBfZEVyX0xfNnFycEpoNFNQNEFCZDE5RDVvRGQ0M1VIOVJiT1RGT2ZSbk1GTG91QkFJczRuQmNZZ0hqNjFyN1lnV3NDMlQ0WWZCZF9QRGgzeTlMZTlCMFBDMWpjbFlvMzFucw?oc=5",
+            "published": "2026-12-17T15:59:48.000Z",
+            "snippet": "Lenovo could bring Nvidia's RTX Spark to its Legion gaming lineup — Legion 7n to make CES 2027 debut Tom's Hardware"
+          }
+        },
+        {
+          "index": 0,
+          "title_ko": "푸두로보틱스, CES서 이족 보행 로봇 D9·양팔 로봇 D7 북미 첫 공개",
+          "summary": "중국 로봇 기업 푸두로보틱스가 CES 2027에 참가해 이족 보행 로봇 D9과 양팔 로봇 D7을 북미 시장에 처음 선보입니다. 서비스 로봇을 넘어 휴머노이드형 제품으로 영역을 넓히는 모습입니다.",
+          "why": "중국 로봇 기업의 빠른 휴머노이드 상용화 속도는 국내 로봇 기업들에 경쟁 압박이 될 수 있습니다.",
+          "article": {
+            "source": "Google News CES 혁신상·전시 (KR)",
+            "title": "이족 보행 D9과 양팔 로봇 D7, 북미 첫 공개…푸두로보틱스 CES 참가 - 뉴스탭",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtZ1V3ZU1Dd0Z5ZHRpckVXd1NwMlhwNFdkQVlBekRjVDN1S3NyRlM3cWFhUFFXR3FrUjFNYXEwNEVEY1BkdWdRamw0TkJVaWMwVldFakd1T08xbGdqSnBRSnE0QTJtRF9tajVBWg?oc=5",
+            "published": "2026-12-17T22:09:32.000Z",
+            "snippet": "이족 보행 D9과 양팔 로봇 D7, 북미 첫 공개…푸두로보틱스 CES 참가 뉴스탭"
+          }
+        },
+        {
+          "index": 6,
+          "title_ko": "아이로봇, CES서 계단 오르는 로봇청소기 티저 공개",
+          "summary": "아이로봇이 계단을 오를 수 있는 로봇청소기를 암시하는 CES 2027 티저를 공개해 관심을 모으고 있습니다. 실제 제품으로 나온다면 여러 층 주택에서의 활용도가 크게 높아질 것으로 기대됩니다.",
+          "why": "로봇청소기 시장에서 이동성 경쟁이 시작되면서 삼성·LG 등 국내 업체의 제품 전략에도 영향을 줄 수 있습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "iRobot stair-climbing robot vacuum: I’m hoping this CES teaser is the real deal - Gadget Flow",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tdmJpZmZ2Y2o4TWlWMjdZNzhyZnkzdFl4N29FVGtNSk9qRWExWG15ODRRelJBbUU0LWZoa253Z3oyNnVxbHJxNE9nWFY5R2F2OUtWQ014aDd3ZV9RSXVzMFNtNDFZTmVqeUhRTjJuc3RyUVBZ?oc=5",
+            "published": "2026-12-17T20:44:03.000Z",
+            "snippet": "iRobot stair-climbing robot vacuum: I’m hoping this CES teaser is the real deal Gadget Flow"
+          }
+        }
+      ]
+    }
+  ]
+}

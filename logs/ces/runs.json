@@ -1233,5 +1233,28 @@
     "mailTo": "upsan77@gmail.com",
     "mailSentAt": "2026-12-16T22:22:20.926Z",
     "finishedAt": "2026-12-16T22:22:20.926Z"
+  },
+  {
+    "id": "20261217222134",
+    "agent": "ces",
+    "startedAt": "2026-12-17T22:21:34.844Z",
+    "date": "2026-12-18",
+    "source": "github",
+    "mode": "send",
+    "status": "success",
+    "log": "run-20261217222134.log",
+    "base": "2026-12-18_20261217222134",
+    "fetched": 310,
+    "selected": 50,
+    "usedHours": 48,
+    "feedErrors": [
+      "Google News CES Las Vegas tech (EN): Status code 429"
+    ],
+    "picked": 12,
+    "html": "2026-12-18_20261217222134.html",
+    "mailId": "<a4c7d892-9ece-b592-bb80-ea28d52aa026@gmail.com>",
+    "mailTo": "upsan77@gmail.com",
+    "mailSentAt": "2026-12-17T22:22:21.005Z",
+    "finishedAt": "2026-12-17T22:22:21.005Z"
   }
 ]
