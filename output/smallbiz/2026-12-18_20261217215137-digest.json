@@ -1,0 +1,80 @@
+{
+  "overview": "■ 오늘 챙길 지원 혜택\n- 화성시: 새로 신청할 수 있는 지원은 없습니다\n- 경기도: 새로 신청할 수 있는 지원은 없습니다\n- 정부: 소상공인 경영안정 바우처 지원사업(마감일 공고에 없음 — 원문 확인, 12월 14일 수정 공고)\n■ 정책 흐름 내년 소상공인 예산이 8조5,871억 원으로 역대 최대입니다. 이 가운데 융자가 4조5,500억 원이고 재보증 규모는 두 배로 늘어, 정책자금과 보증 지원이 확대될 전망입니다. 서민금융진흥원·신용회복위원회·소상공인연합회가 경영위기 소상공인을 조기에 찾아 재기를 돕기로 손잡았고, 경기도는 시흥·광명 등 시·군의 상권 활성화 사례를 우수사례로 선정했습니다.",
+  "categories": [
+    {
+      "name": "신청 가능한 지원사업",
+      "items": [
+        {
+          "index": 58,
+          "title_ko": "[정부] 「소상공인 경영안정 바우처 지원사업」 시행 수정 공고",
+          "summary": "중소벤처기업부가 12월 14일 소상공인 경영안정 바우처 지원사업의 수정 공고를 냈습니다. 이 사업은 소상공인의 고정비 부담을 덜어 주는 바우처 지원입니다. 바뀐 지원 대상(매출 기준 등), 지원 금액, 신청 기간, 신청 사이트는 목록에 내용이 없어 확인되지 않습니다. 마감일 공고에 없음 — 중기부 누리집 공고 원문 확인.",
+          "why": "매출 요건을 충족하는 피부관리샵 개인사업자라면 대상이 될 가능성이 높지만 대상 여부 확인 필요 — 수정 공고에서 바뀐 매출 기준과 신청 기간을 중기부·소진공 누리집에서 오늘 확인하세요.",
+          "article": {
+            "source": "중소벤처기업부 사업공고 (공식)",
+            "title": "｢소상공인 경영안정 바우처 지원사업｣ 시행 수정 공고",
+            "link": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073327",
+            "published": "2026-12-14T18:44:11+09:00",
+            "snippet": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "소상공인 정책 동향",
+      "items": [
+        {
+          "index": 17,
+          "title_ko": "내년 소상공인 예산 8조5,871억 원…융자 4조5,500억 원, 재보증은 두 배",
+          "summary": "2027년 소상공인 예산이 8조5,871억 원으로 역대 최대 규모로 편성됐습니다. 이 중 정책자금 융자가 4조5,500억 원이고, 지역신용보증재단 보증을 뒷받침하는 재보증 규모는 두 배로 늘었습니다.",
+          "why": "내년 초 소진공 정책자금과 경기신보 보증 공고가 나오면 한도가 넉넉해질 수 있으니, 운영자금이나 장비 교체 계획이 있다면 1월 공고를 챙겨 보세요.",
+          "article": {
+            "source": "Google News 소상공인 정책자금·지원금 (KR)",
+            "title": "내년 소상공인 예산 8조5,871억…융자 4조5,500억에 재보증은 두 배 - CBC뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfOEU2SmV3OVlGMlhVTnN6THJNU3BqUzg0TV9BZFYyWENWME02UmU5TTRrNU9IcXNWcHJMOVlQdmtUUF9UTVM3bWI0YXlBNXR6NjJKdTUzOEltcUZjNVplT2dJYVRxbDVX?oc=5",
+            "published": "2026-12-17T10:37:19.000Z",
+            "snippet": "내년 소상공인 예산 8조5,871억…융자 4조5,500억에 재보증은 두 배 CBC뉴스"
+          }
+        },
+        {
+          "index": 11,
+          "title_ko": "서민금융진흥원·신용회복위원회·소상공인연합회, 경영위기 소상공인 재기 지원 협력",
+          "summary": "서민금융진흥원과 신용회복위원회가 소상공인연합회와 협력해 경영위기 소상공인을 조기에 찾아내고 금융상담과 채무조정 등 재기 지원을 연계하기로 했습니다.",
+          "why": "대출 상환이 부담된다면 누구나 신청 가능 — 서민금융콜센터(1397)나 신용회복위원회 상담으로 채무조정 가능 여부를 확인할 수 있습니다.",
+          "article": {
+            "source": "Google News 소상공인 정책자금·지원금 (KR)",
+            "title": ": 서민금융진흥원·신용회복위원회, 소상공인연합회와 경영위기 소상공인 재기 지원 나선다 - 내외통신",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IN0xJT0VPeTBEOE1fdkwtdXpfcEk1U2JkdjZ5Nm1LYXVLOE9vemVWbFpSV01EQ1B6eS13TVk3bmt1dGFtbklfV0lnQ1V0ZHd5QXhtbE90eVB6a2ZDOWVwYVhCTE1uSHZidnNJ?oc=5",
+            "published": "2026-12-17T12:18:12.000Z",
+            "snippet": ": 서민금융진흥원·신용회복위원회, 소상공인연합회와 경영위기 소상공인 재기 지원 나선다 내외통신"
+          }
+        },
+        {
+          "index": 50,
+          "title_ko": "경기도, 연말 소상공인 플리마켓 '경기 온(溫) 잇 마켓' 개최",
+          "summary": "경기도가 연말을 맞아 소상공인 40여 곳이 참여하는 플리마켓을 열어 판로를 지원합니다.",
+          "why": "참여 업체는 이미 선정된 행사라 지금 신청할 수는 없습니다 — 비슷한 판로 행사가 다시 열리면 홈케어 제품 판매 등에 활용할 수 있습니다.",
+          "article": {
+            "source": "Google News 화성시·동탄 소상공인 (KR)",
+            "title": "경기도, 연말 소상공인 플리마켓 ‘경기 온(溫) 잇 마켓’ 개최 - 경기탑뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pVGczX2RVTTVjZjhwUkJ2UHdKNGMzZURPSWEwaEYyaWxGSVpEY2c4QUNCYW5sQnR4eVZJTHN5dldfUVR3QXYxWlc5UFp1UW40X3gtRjhUeEp4YXFJWEdOQVBFTjlWQQ?oc=5",
+            "published": "2026-12-17T05:30:35.000Z",
+            "snippet": "경기도, 연말 소상공인 플리마켓 ‘경기 온(溫) 잇 마켓’ 개최 경기탑뉴스"
+          }
+        },
+        {
+          "index": 52,
+          "title_ko": "시흥시 '소상공인 원스톱 지원센터', 경기도 상권활성화 우수사례 선정",
+          "summary": "시흥시가 소상공인 지원사업 안내와 상담을 한곳에서 처리하는 원스톱 지원센터를 운영해 경기도 상권활성화 우수사례로 뽑혔습니다. 광명시의 골목상권 성장 모델도 함께 선정됐습니다.",
+          "why": "시흥시 전용 사업이라 대상은 아닙니다 — 화성시에도 소상공인 상담 창구가 있는지 화성시청 기업지원 부서에 문의해 볼 만합니다.",
+          "article": {
+            "source": "Google News 화성시·동탄 소상공인 (KR)",
+            "title": "시흥시 ‘소상공인원스톱지원센터’, 경기도 상권활성화 우수사례 선정 - 경기일보",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VeXdBbUt5R21Yb2UzQ2xfZ1JYNHZta1ZRX19BNHhZWF96SjhPYWhKR2tVT3ZGUzIxNFlQTXdNLWpmcndxY1pRQ3pFcHFYdEFGenZxelBLcENUQlU?oc=5",
+            "published": "2026-12-17T03:40:08.000Z",
+            "snippet": "시흥시 ‘소상공인원스톱지원센터’, 경기도 상권활성화 우수사례 선정 경기일보"
+          }
+        }
+      ]
+    }
+  ]
+}
