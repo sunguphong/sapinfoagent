@@ -1,0 +1,24 @@
+2026-12-17T21:51:28.724Z run 20261217215128 start (agent=sapmm-jobs "SAP MM 구인정보", source=github, mode=send)
+2026-12-17T21:51:28.725Z collecting from 9 feeds...
+2026-12-17T21:51:39.226Z fetched 202, selected 120 (last 336h), feed errors: 2
+2026-12-17T21:51:39.227Z feed error: 사람인: HTTP 404
+2026-12-17T21:51:39.227Z feed error: 잡코리아: fetch failed
+2026-12-17T21:53:45.149Z company info: 0 / 12 companies
+2026-12-17T21:53:45.149Z company info error: 비에스지파트너스: fetch failed
+2026-12-17T21:53:45.149Z company info error: 원티드_일본 현지 채용: fetch failed
+2026-12-17T21:53:45.149Z company info error: 현대오토에버: fetch failed
+2026-12-17T21:53:45.149Z company info error: 디케이테크인: fetch failed
+2026-12-17T21:53:45.149Z company info error: 코오롱베니트: fetch failed
+2026-12-17T21:53:45.149Z company info error: 기웅정보통신: fetch failed
+2026-12-17T21:53:45.149Z company info error: 딜로이트(Deloitte): fetch failed
+2026-12-17T21:53:45.149Z company info error: 에스에이피(SAP): fetch failed
+2026-12-17T21:53:45.149Z company info error: 에스케이그룹 (SK): fetch failed
+2026-12-17T21:53:45.149Z company info error: IBM: fetch failed
+2026-12-17T21:53:45.149Z company info error: SAP: fetch failed
+2026-12-17T21:53:45.149Z company info error: 한국아이비엠(주): fetch failed
+2026-12-17T21:53:45.152Z job history: 427 postings, 25 cards with repeat company
+2026-12-17T21:53:45.155Z new: 24 / 120
+2026-12-17T21:53:45.155Z summarizing with claude (opus)...
+2026-12-17T21:54:21.515Z html saved: /home/runner/work/sapinfoagent/sapinfoagent/output/sapmm-jobs/2026-12-18_20261217215128.html
+2026-12-17T21:54:22.360Z mail sent: <0404ab14-f5bc-cbe4-9728-dce89d7a22c8@gmail.com> -> upsan77@gmail.com
+2026-12-17T21:54:22.364Z done
