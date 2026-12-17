@@ -1,0 +1,313 @@
+{
+  "overview": "서울 아파트값이 3주 연속 하락하며 낙폭이 약 3년 8개월(44개월) 만에 최대를 기록했고, 송파구가 0.76% 내리며 하락을 주도했습니다. 반면 서울 전셋값은 97주 연속 올랐고 전국 아파트 평균 월세는 처음으로 100만원을 넘어서, 매매는 약세이고 임대료는 오르는 흐름이 뚜렷합니다. 부동산서비스업은 1년 새 사업체 약 7,300곳이 줄고 매출도 감소해 업계 체감 경기가 나빠졌으며, 해외에서는 미국 주택담보대출 금리가 7%대에 머물며 거래 부진이 이어지고 있습니다. 동탄에서는 강남발 하락세가 경기남부로 번지는 가운데 동탄 호가 흐름이 주목받고 있으며, 동탄트램이 2027년 하반기 착공을 확정했고 GTX-C 동탄역 연장 요구도 다시 나왔습니다.",
+  "categories": [
+    {
+      "name": "시장·시세",
+      "items": [
+        {
+          "index": 22,
+          "title_ko": "서울 아파트값 3주 연속 하락…낙폭 44개월 만에 최대",
+          "summary": "서울 아파트값이 3주째 떨어졌고, 주간 낙폭은 약 3년 8개월 만에 가장 컸습니다. 송파구가 0.76% 내리는 등 강남권 상급지가 하락을 이끌고 있습니다. 한국부동산원 통계 기준으로도 하락세가 이어지는 반면, 전세는 0.10% 올라 매매와 전세가 서로 다른 방향으로 움직이고 있습니다.",
+          "why": "상급지부터 가격이 조정되고 있어, 매수를 기다리던 실수요자에게는 가격 협상 여지가 커지는 신호입니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "서울 아파트값 3주 연속 떨어져… 낙폭도 44개월만에 최대 - 동아일보",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hTzlzOWQ5ZHVKZ0dTVTJoRDl0MzhnSVpWa3Z1YWtfVUpDcWl1Vy0za3o5NXdHQU05QVJNek9PRExmUW5Ca000UmFuNXRaeXphUVREcm1IanRLc0hjeS1wOGRxSWFXc3VZemFOWVFqc3d2czlvdXfSAWZBVV95cUxQVnd0d1dZMFBDZHB6M2p6QXM2c24xMlhxVC1aN1lwRFhsTjBielJkV1pZeTB0SnZBcmdnSFZiYk9zQlhmcWJWRzJMdXJQV1VrdjRrT3M5ZjQ4SWRydFdpZ3o0Mnptdmc?oc=5",
+            "published": "2026-12-17T15:30:00.000Z",
+            "snippet": "서울 아파트값 3주 연속 떨어져… 낙폭도 44개월만에 최대 동아일보"
+          }
+        },
+        {
+          "index": 12,
+          "title_ko": "\"집값은 꺾였는데 전셋값은 계속 오른다\"…서울 전세 97주 연속 상승",
+          "summary": "매매가가 하락세로 돌아섰지만 서울 아파트 전셋값은 97주 연속 상승을 이어가고 있습니다. 전세 매물 부족과 매수 관망세가 겹치면서 임차 수요가 전세로 몰리는 흐름입니다.",
+          "why": "전세 재계약이나 이사를 앞둔 세입자는 보증금 인상 부담에 미리 대비해야 합니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "\"집값 꺾였는데 전셋값은 계속 오르네\"…서울 전세, 97주 연속 상승 - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GdFFjRFVFaEdpRFg1U2RsWjVRMkk3MmRWR0ViTlR3aGNpWGRDeDhZdFpsS25KTmF2dW9aUlJKemVGNHR4Uk9fX3E1akIxeDdZRHRpM2UxYV9BZHo0b1g2bDFOb3ZkNEVzbkHSAW9BVV95cUxOY1h3OW9UTGd1cm1DQWlGVmZxSHptTTJZUDgzNmZzUjNySm9lU1otMDZuTnhMNUx4SV9sby1CSWJBa2FDZE9qOTlFXzB6eTZPa0FCTE05YVpvQk56Qm52c2NsaGF1ZHBNTWZTU3ZGaFE?oc=5",
+            "published": "2026-12-17T20:50:38.000Z",
+            "snippet": "\"집값 꺾였는데 전셋값은 계속 오르네\"…서울 전세, 97주 연속 상승 머니투데이"
+          }
+        },
+        {
+          "index": 14,
+          "title_ko": "월급 빼고 다 오른다…전국 아파트 평균 월세 처음 100만원 돌파",
+          "summary": "전국 아파트 평균 월세가 처음으로 100만원을 넘었습니다. 전세가 상승과 전세의 월세 전환이 겹치면서 임차인의 주거비 부담이 커지고 있습니다.",
+          "why": "월세 비중이 커지는 만큼, 매수와 임차 중 무엇이 유리한지 총 주거비를 기준으로 다시 따져볼 필요가 있습니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "월급 빼고 다 오른다…전국 아파트 월세 100만원 첫 돌파 - 뉴시스",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DOTZJNHFNUGdaZFNwM21fZEMxN1AyR0Fybi1ka2NxYlRBLXd6UVpuek4wV01BTGtmeGZHcW5CRkF4OVFGUkZHQ3dYOFY4QzFOeGtvWkZhQjNLcEJJeHdsaNIBeEFVX3lxTE9Ebk8xQW0zcm9BUXIwTHR3dk5PclVxbmdiVkxuUlFJdTdhbXB0RXkzOUpvS29GQWFWcmlaSGNLYm5wY3g1RzRnempEYnVHSnNUZTJjSFBjMW9mUks1YS1Pek1QUzBCazhqbVdZdXVzNG9SNGV0Tjdldw?oc=5",
+            "published": "2026-12-17T20:30:00.000Z",
+            "snippet": "월급 빼고 다 오른다…전국 아파트 월세 100만원 첫 돌파 뉴시스"
+          }
+        },
+        {
+          "index": 1,
+          "title_ko": "인천 전셋값 상승 이끌던 남동구, 홀로 3주째 하락…이유는?",
+          "summary": "인천 전셋값 상승을 주도하던 남동구가 다른 구와 달리 3주 연속 하락했습니다. 지역 안에서도 입주 물량과 수요에 따라 전세 시장 흐름이 엇갈리고 있습니다.",
+          "why": "같은 광역시 안에서도 구별로 전세 흐름이 다르므로, 계약 전에 해당 지역의 동향을 따로 확인하는 것이 중요합니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "인천 전셋값 상승 이끌던 남동구... 나홀로 3주째 하락 왜? - 인천in 시민의 손으로 만드는 인터넷신문",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NZ3IzTUJOUmJMRGpJZDAtejkxWlE3dVVYZHpwNkFmeUFPOUdIUWRwbEIyOHlfRDNrQzhXVXlzemV2WE1wYUswRktDTlJEcEM1NUdoUkFMVFNPSl9MWGpKMGg0WjAyQ1dCNl9z?oc=5",
+            "published": "2026-12-17T21:25:00.000Z",
+            "snippet": "인천 전셋값 상승 이끌던 남동구... 나홀로 3주째 하락 왜? 인천in 시민의 손으로 만드는 인터넷신문"
+          }
+        }
+      ]
+    },
+    {
+      "name": "시장 전망·수요",
+      "items": [
+        {
+          "index": 6,
+          "title_ko": "[시론] 흔들리는 '전세난이 매매가를 끌어올린다'는 공식",
+          "summary": "전셋값이 오르면 매매가도 따라 오른다는 기존 공식이 최근 시장에서 들어맞지 않고 있다는 분석입니다. 전세는 상승하는데 매매는 하락하는 현재의 엇갈린 흐름을 짚었습니다.",
+          "why": "전세가율 상승만 보고 집값 반등을 기대하는 판단은 신중해야 함을 보여줍니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "[시론] 흔들리는 ‘전세난의 매매가 견인’ 공식 - 이투데이",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kY1F1Mmo5a1hfUEhtREFWLUNoOHBlQmFpYlpHbWZoLTdDYjBkNXY3TTl1bnlEQWhIaHNHRXlNNm1JSWl1Mk5DdUJwNEk4bFBDSWQ4Tw?oc=5",
+            "published": "2026-12-17T21:00:00.000Z",
+            "snippet": "[시론] 흔들리는 ‘전세난의 매매가 견인’ 공식 이투데이"
+          }
+        },
+        {
+          "index": 23,
+          "title_ko": "\"이 금리에 집을 산다고?\"…신혼부부가 매수로 돌아선 이유",
+          "summary": "높은 금리에도 신혼부부 사이에서 매수로 전환하는 사례가 늘고 있습니다. 전월세 부담 증가와 정책 대출 활용 등이 배경으로 꼽힙니다.",
+          "why": "임대료가 오를수록 실수요 첫 집 마련 시점을 앞당기려는 수요가 생길 수 있다는 점을 보여줍니다.",
+          "article": {
+            "source": "Google News 대출·금리",
+            "title": "\"이 금리에 집을 산다고?\"…요즘 신혼부부가 매수로 돌아선 이유 - 뉴시스",
+            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9WNkswQUhuVGpmQmVCRWFKVnNuSjljVmhjSEhZS3NUT2FWb2N5c0RtV2toV0Z2VzNRamVVcUhrLURHX2E2aWEtSDI0UVNDa0dSNkx6VVF4OWh1aG5fcFFMdkhaelJudW1ucERCUC1WTW1FMEc1QzliWtIBeEFVX3lxTE9WNkswQUhuVGpmQmVCRWFKVnNuSjljVmhjSEhZS3NUT2FWb2N5c0RtV2toV0Z2VzNRamVVcUhrLURHX2E2aWEtSDI0UVNDa0dSNkx6VVF4OWh1aG5fcFFMdkhaelJudW1ucERCUC1WTW1FMEc1QzliWg?oc=5",
+            "published": "2026-12-17T15:20:00.000Z",
+            "snippet": "\"이 금리에 집을 산다고?\"…요즘 신혼부부가 매수로 돌아선 이유 뉴시스"
+          }
+        },
+        {
+          "index": 28,
+          "title_ko": "출퇴근 부담에 커지는 역세권 선호…청약·매매 시장서 가격 경쟁력 부각",
+          "summary": "출퇴근 부담이 커지면서 역세권 단지 선호가 청약과 매매 시장 모두에서 강해지고 있습니다. 교통 접근성이 좋은 단지가 상대적으로 가격 방어력을 보인다는 분석입니다.",
+          "why": "하락기에도 교통 입지가 가격을 지탱하는 핵심 요인이 될 수 있다는 점에서 단지 선택에 참고할 만합니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "출퇴근 부담에 커지는 역세권 선호…청약·매매시장서 가격 경쟁력 부각 - 비즈트리뷴",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KcDUxbmtkc1ZpWmY4YnEyZlE0XzZyMHhnaTE0ZWU0bk90RVNsS1VTa3plZGE1by1BQlFNTmxxRkh4bDllQXU1MkRhMTdNRXg3UXZLekViT2VyWUpTWDl2bkdOUThTcjdmUnk3dlpGNGI?oc=5",
+            "published": "2026-12-17T13:35:58.000Z",
+            "snippet": "출퇴근 부담에 커지는 역세권 선호…청약·매매시장서 가격 경쟁력 부각 비즈트리뷴"
+          }
+        }
+      ]
+    },
+    {
+      "name": "부동산 업계",
+      "items": [
+        {
+          "index": 5,
+          "title_ko": "부동산업체 1년 새 7,300곳 감소, 매출 1.3조원 줄어…10곳 중 4곳 \"경영 악화\"",
+          "summary": "지난해 부동산서비스업 매출은 약 212조원으로 1조3천억원가량 줄었고, 사업체 수는 2.6%(약 7,300곳) 감소했으며 종사자도 함께 줄었습니다. 업체의 약 43%는 경영 상황이 나빠졌다고 답했습니다.",
+          "why": "중개·관리 등 부동산 서비스 업계의 위축은 거래 부진이 오래 이어지고 있다는 체감 지표입니다.",
+          "article": {
+            "source": "Google News 정책·규제",
+            "title": "부동산업체 7300곳 줄고 매출 1.3조↓…10곳 중 4곳 \"경영 악화\" - 이데일리",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObW5zcDNDeUlkX1JCdGhmUnJCNmh6WkJUR2NUblZjUEJCRzhmMDlQUC1SZENHZDloTTdZZzZURlVrY0lWZ0YzRnFleG9lWFc2eTRzOE1aUmphRDVjOXU0S2FXbkNrMnZvbFl0NWVSc3VvRFFvZGQ1NDdhM2p5SjEzYQ?oc=5",
+            "published": "2026-12-17T21:00:05.000Z",
+            "snippet": "부동산업체 7300곳 줄고 매출 1.3조↓…10곳 중 4곳 \"경영 악화\" 이데일리"
+          }
+        }
+      ]
+    },
+    {
+      "name": "해외 시장",
+      "items": [
+        {
+          "index": 20,
+          "title_ko": "미국 계약 대기 주택 판매 사상 최저…주택담보대출 금리 7% 웃돌아",
+          "summary": "미국에서 계약 체결을 앞둔 주택 판매 지수가 사상 최저 수준으로 떨어졌습니다. 30년 만기 주택담보대출 금리는 7.15%로 소폭 내렸지만 여전히 7%를 웃돌아 주택 구입 부담이 큰 상황입니다.",
+          "why": "미국 고금리 장기화는 국내 대출 금리 인하 속도에도 영향을 줄 수 있습니다.",
+          "article": {
+            "source": "Google News 대출·금리",
+            "title": "미국 계약 체결 대기 주택 판매 사상 최저…주택담보대출 금리 7% 상회 - 뉴스 및 통계 - IndexBox",
+            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVTNISjRyUXRPcDl3UEhwcFcyUlRaRm9YZ3d5MHdrYS1NcTA4bG9OLTh0T0lsRVNKelNhZ0xOZXlOc2JXbm5xR2pna0NFV3FQRl9zTEdMZnR0WDN3MEx3SGRTd0VrekF5a3h2Skx2YlNEb0pGNE1PcU1mX3VYMDZGY2YtaWNJUjVBa0trdTF2RQ?oc=5",
+            "published": "2026-12-17T17:11:58.000Z",
+            "snippet": "미국 계약 체결 대기 주택 판매 사상 최저…주택담보대출 금리 7% 상회 - 뉴스 및 통계 IndexBox"
+          }
+        },
+        {
+          "index": 13,
+          "title_ko": "제로금리는 옛말…빌딩 팔고 사모대출 찾는 일본 기업들",
+          "summary": "일본의 금리 상승으로 일본 기업들이 보유 빌딩을 매각하고 사모대출 등 대체 자금 조달에 나서고 있습니다. 초저금리 시대가 끝나며 부동산 자산 운용 방식이 바뀌고 있습니다.",
+          "why": "금리 환경 변화가 부동산 보유 전략을 바꾸는 사례로, 국내 상업용 부동산 흐름을 읽는 데 참고가 됩니다.",
+          "article": {
+            "source": "Google News 대출·금리",
+            "title": "제로금리는 추억으로...빌딩 팔고 사모대출 찾는 일본 기업들 - 이데일리",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNHZNbUQ0LUVuU09yZ0NvN0lMS2JjZy00bEhIbG45LURyWFdNTkp3S2FkZmRIb2RlRmpYMlNaTWxOWlB1czhyZGlfckszM1VmU01CYzBFOXFQMXNHY0RqVEFUM3V6b3N6OWJkbG9sclpQNFQtVnh4YWRLbFRtQ1NjZg?oc=5",
+            "published": "2026-12-17T20:31:04.000Z",
+            "snippet": "제로금리는 추억으로...빌딩 팔고 사모대출 찾는 일본 기업들 이데일리"
+          }
+        },
+        {
+          "index": 29,
+          "title_ko": "호주 부동산 시장, 지난 12개월간 3,200억 달러 넘게 증발",
+          "summary": "호주 부동산 시장의 자산 가치가 최근 1년 동안 3,200억 달러 이상 감소한 것으로 나타났습니다. 금리 부담 등으로 주요국 주택 시장의 조정이 이어지고 있습니다.",
+          "why": "해외 주요 시장도 조정을 겪고 있다는 점에서 국내 시장의 흐름을 비교해볼 수 있습니다.",
+          "article": {
+            "source": "Google News 부동산 시장",
+            "title": "호주 부동산 시장은 지난 12개월 동안 3200억 달러 이상 '증발'했습니다. - Vietnam.vn",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbUNScklpQUYtZFVPbU1CUFNEejFSdFh3dUJpbUNXVy12eGpnb0hsdnJpM1pBRHVTckQ5RUs2RmludG9SRFlkelJkRkoxREc2MjJWRlA1MHlVcTdhaENsTUJ6V0ozLVB6UEFLTWl4QWVDdTVwR1lCbnQ5YVFDUkxlVG5qR0tnX1A2X09DdDhpcTVRdw?oc=5",
+            "published": "2026-12-17T13:30:54.000Z",
+            "snippet": "호주 부동산 시장은 지난 12개월 동안 3200억 달러 이상 '증발'했습니다. Vietnam.vn"
+          }
+        }
+      ]
+    },
+    {
+      "name": "동탄 소식",
+      "items": [
+        {
+          "index": 33,
+          "title_ko": "강남발 집값 하락, 서울 외곽·경기남부로 확산…과천·분당·동탄도 주춤",
+          "summary": "강남권에서 시작된 집값 하락세가 서울 외곽과 경기남부로 번지면서, 그동안 강세를 보이던 과천·분당·동탄도 상승세가 주춤하고 있다는 분석입니다.",
+          "why": "동탄 매수·매도를 고민한다면 서울 상급지 조정이 경기남부로 전이되는 속도를 주의 깊게 볼 필요가 있습니다.",
+          "article": {
+            "source": "Google News 동탄",
+            "title": "강남발 집값 하락, 서울 외곽·경기남부로…과천·분당·동탄도 주춤 - KPI뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNZUVWWG9Bd0FUNEV2RXFFRndteFNuN3BVR3JVMUhaenkyNmhuYXBhZkY5QnRrelhNYkdQQ3pTMGhjM3RvZkk5X3B0RWJtV3p3cEVPc2lxSdIBU0FVX3lxTFBwTDZ0anY1QlJpWkYtSG0tSXA5UGZ2WGZqQ3dzZW5ac25CSy1rTDIxZXZLMll1d0JERkFSLWF3dVdQXzdNbWRPUHJQOWpOX1V2d3pr?oc=5",
+            "published": "2026-12-17T09:17:31.000Z",
+            "snippet": "강남발 집값 하락, 서울 외곽·경기남부로…과천·분당·동탄도 주춤 KPI뉴스"
+          }
+        },
+        {
+          "index": 32,
+          "title_ko": "송파 아파트값 3주째 하락…동탄은 상승세 이어가",
+          "summary": "송파 아파트값이 3주 연속 떨어진 반면 동탄은 상승 흐름을 이어가고 있다는 보도입니다. 같은 시기에도 지역에 따라 엇갈린 흐름이 나타나고 있습니다.",
+          "why": "동탄이 아직 하락 전환하지 않았다는 신호지만, 보도마다 진단이 엇갈려 실거래가를 직접 확인하는 것이 좋습니다.",
+          "article": {
+            "source": "Google News 동탄",
+            "title": "송파 아파트값 3주째 하락…동탄은 상승세 이어가 - 재경일보",
+            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fSUt5SlVHcktMd2hfY21pQmtTOHhMcm1MZmNIWGVIUGt6cmFUbV84UERhU1JmbXFUbHRDUHBPR1hHVUZ3TkxreGpZVQ?oc=5",
+            "published": "2026-12-17T10:03:36.000Z",
+            "snippet": "송파 아파트값 3주째 하락…동탄은 상승세 이어가 재경일보"
+          }
+        },
+        {
+          "index": 19,
+          "title_ko": "송파·강동 급매 속출하는데…동탄 호가는 26억원 유지",
+          "summary": "서울 송파·강동에서 급매가 잇따르는 반면, 동탄 일부 단지의 호가는 26억원 선을 유지하고 있습니다. 다른 보도에서는 동탄 호가 흐름이 '오리무중'이라고 평가해 실거래 확인이 필요한 상황입니다.",
+          "why": "호가와 실거래가의 차이가 커질 수 있으므로, 동탄 매수 시에는 최근 실거래 기록을 기준으로 판단해야 합니다.",
+          "article": {
+            "source": "Google News 동탄",
+            "title": "송파·강동 아파트 급매 속출…동탄 호가는 26억원 유지 - 재경일보",
+            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81ODBGcE41VEF0OHJvUUl2cTBrZm9IcE1MOEM0Z3ZuLXJ1c2QtY19OR01XZDgtR3dmTmQ5TW9OYVNYdzFOYXk4c01QVQ?oc=5",
+            "published": "2026-12-17T17:51:00.000Z",
+            "snippet": "송파·강동 아파트 급매 속출…동탄 호가는 26억원 유지 재경일보"
+          }
+        },
+        {
+          "index": 36,
+          "title_ko": "김상균 화성특례시의원 \"주민 5만7천명·학교 10곳 동탄7동, 도서관 더 지어야\"",
+          "summary": "김상균 화성특례시의원이 주민 약 5만7천명, 학교 10곳이 있는 동탄7동에 도서관 등 생활 인프라를 확충해야 한다고 주장했습니다.",
+          "why": "인구에 비해 부족한 생활 인프라가 앞으로 얼마나 확충되는지는 동탄 거주 만족도와 정주 여건에 직결됩니다.",
+          "article": {
+            "source": "Google News 동탄",
+            "title": "화성특례시의회 김상균 의원 \"주민 5만7000명·학교 10곳 동탄7동, 도서관 더 지어야\" - 경기타임스 e",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PNUZqNjV2VmJodWNDMVFQNHdfTTdXSFZjejVkZ3phdmQyQnhrbGtYVzhsdXJSU2RmUUg1Z0p2NlhYUTFHSFpjLWNlSHdUaHNSbEo5Q0VKZVZmWFNoTWdyTjUyc2hMOURiZEpxNg?oc=5",
+            "published": "2026-12-17T08:34:04.000Z",
+            "snippet": "화성특례시의회 김상균 의원 \"주민 5만7000명·학교 10곳 동탄7동, 도서관 더 지어야\" 경기타임스 e"
+          }
+        }
+      ]
+    },
+    {
+      "name": "동탄 트램",
+      "items": [
+        {
+          "index": 40,
+          "title_ko": "6번 유찰 끝에…'동탄트램' 2027년 하반기 본공사 착수",
+          "summary": "여섯 차례 유찰을 겪은 동탄트램(동탄도시철도) 사업이 시공사 선정 문제를 넘어 2027년 하반기 본공사에 들어갈 예정입니다. 화성시는 수도권 최대 규모 트램인 1단계 구간의 첫 삽을 내년 하반기에 뜬다는 계획입니다.",
+          "why": "착공 일정이 구체화되면서 트램 노선 인근 단지의 교통 개선 기대가 현실화하는 단계에 들어섰습니다.",
+          "article": {
+            "source": "Google News 동탄 트램",
+            "title": "6번 유찰 끝에… ‘동탄트램’ 2027년 하반기 본공사 - 세계일보",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kYWhHQ2tCS3YzWDFULWsyWXZrczV4Vjc1SHltXzdCb2lsVGN3enhfUk9iOHFicFp5c0YxMHNza01sT0lveF9pSnI1X0NHRElmMnU3a2t1dWE?oc=5",
+            "published": "2026-12-16T21:00:00.000Z",
+            "snippet": "6번 유찰 끝에… ‘동탄트램’ 2027년 하반기 본공사 세계일보"
+          }
+        },
+        {
+          "index": 43,
+          "title_ko": "동탄트램, 17년 기다림 끝 내년 착공…기대효과와 남은 과제",
+          "summary": "계획 수립 후 17년 만에 착공을 앞둔 동탄트램의 기대효과와 남은 과제를 정리한 기사입니다. 동탄 내부 교통 개선 효과와 함께 공사비, 개통 일정 등 앞으로 넘어야 할 과제도 짚었습니다.",
+          "why": "착공 이후에도 일정 지연 가능성이 있으므로, 개통 시점을 전제로 한 거주·투자 판단은 보수적으로 하는 것이 좋습니다.",
+          "article": {
+            "source": "Google News 동탄 트램",
+            "title": "동탄트램, 17년 기다림 끝 내년 착공…기대효과와 남은 과제 - 수원화성신문",
+            "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9xVkpxR0Qza1pBVXhCSGo1VHlmc3AtWXZKeHRfVTBNUGc4QkstSFFoa29WWWs3dE1yVTBaSjJfMEhZOEU?oc=5",
+            "published": "2026-12-15T23:39:00.000Z",
+            "snippet": "동탄트램, 17년 기다림 끝 내년 착공…기대효과와 남은 과제 수원화성신문"
+          }
+        },
+        {
+          "index": 44,
+          "title_ko": "화성특례시, 동탄트램 1단계 실시설계 착수보고회서 추진 일정 점검",
+          "summary": "화성특례시가 동탄트램 1단계 실시설계 착수보고회를 열고 향후 추진 일정을 점검했습니다. 실시설계는 착공 전 마지막 단계의 설계 작업입니다.",
+          "why": "실시설계 진행 상황은 실제 착공과 개통 시점을 가늠하는 중요한 지표입니다.",
+          "article": {
+            "source": "Google News 동탄 트램",
+            "title": "화성특례시, 동탄트램 1단계 실시설계 착수보고회서 추진 일정 점검 - 매일일보",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GbE0zcXVZMl9DNlE4M0RWcVlBb3ZpUWt2dzNQRFJXdzlUdURNTUpoZGtIZEdncVJvMUV5UUw1RW5wazZvdFJhMVlGM3k3cGlkX2YxaXoyN2hDMlB1ejBleFNlMXU?oc=5",
+            "published": "2026-12-15T22:41:24.000Z",
+            "snippet": "화성특례시, 동탄트램 1단계 실시설계 착수보고회서 추진 일정 점검 매일일보"
+          }
+        }
+      ]
+    },
+    {
+      "name": "GTX-C",
+      "items": [
+        {
+          "index": 0,
+          "title_ko": "김기현 화성특례시의원, GTX-C 동탄역 연장 사전타당성조사 촉구",
+          "summary": "김기현 화성특례시의원이 GTX-C 노선을 동탄역까지 연장하기 위한 사전타당성조사를 촉구했습니다. 그는 GTX-C 노선이 동탄역에서 약 4km 거리에 있는데도 화성시가 연장을 검토조차 하지 않고 있다고 지적했습니다.",
+          "why": "GTX-C 동탄 연장 여부는 동탄역의 광역교통 위상과 인근 집값에 큰 영향을 줄 수 있는 변수입니다.",
+          "article": {
+            "source": "Google News 동탄",
+            "title": "화성특례시의회 김기현 의원, GTX-C 동탄역 연장 사전타당성조사 촉구 - 수도권지역뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94endBeVZyRnUzNlo5V1pyM01QNW84NzNKcGhnN2dlbEx0VEZlOU8wUzlTRHZaV3g2THBub3BubjhoY1NIY2o4Y3dPMzM3UlRVeVZrbmNpcVh2ZWZYemdudG54U1NBcFQ1?oc=5",
+            "published": "2026-12-17T21:40:36.000Z",
+            "snippet": "화성특례시의회 김기현 의원, GTX-C 동탄역 연장 사전타당성조사 촉구 수도권지역뉴스"
+          }
+        },
+        {
+          "index": 2,
+          "title_ko": "GTX-C 천안·아산 연장 '2천억 부담'…국민의힘 \"국가재정사업으로 전환하라\"",
+          "summary": "GTX-C 천안·아산 연장 구간에 지자체가 약 2천억원을 부담해야 하는 문제가 불거졌습니다. 국민의힘은 지방 재정 부담을 줄이기 위해 국가재정사업으로 전환해야 한다고 요구했습니다.",
+          "why": "연장 구간의 재원 분담 문제는 남부 연장 노선의 추진 속도에 영향을 줄 수 있어, 동탄 연장 논의에도 참고가 됩니다.",
+          "article": {
+            "source": "Google News GTX-C",
+            "title": "GTX-C 천안·아산 연장 '2천억 폭탄'…국힘 \"국가재정사업 전환하라\" - 백제뉴스",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VWDlobWVLOF9aTkFEWlE4bGdmYkExX1Z2TG56aW5nQm52ZkRZMG5tUnd3WEl3cWhJQ204RFJGdndiTlFEYzNGZ08xeUk3ejFsVFVReG1DckljZTlham9oRjRyT3pRdngzWG5XWg?oc=5",
+            "published": "2026-12-17T21:16:07.000Z",
+            "snippet": "GTX-C 천안·아산 연장 '2천억 폭탄'…국힘 \"국가재정사업 전환하라\" 백제뉴스"
+          }
+        },
+        {
+          "index": 34,
+          "title_ko": "동두천시의회, GTX-C 연장 국가철도망 계획 반영·국비 지원 촉구",
+          "summary": "동두천시의회가 GTX-C 동두천 연장이 국가철도망 구축계획에 반영되지 않은 데 반발하며, 계획 반영과 국비 지원을 촉구했습니다.",
+          "why": "북부 연장 요구까지 이어지면서 GTX-C 연장 구간을 둘러싼 지자체 간 경쟁과 재원 논쟁이 커지고 있습니다.",
+          "article": {
+            "source": "Google News GTX-C",
+            "title": "동두천시의회, GTX-C 연장 국가철도망 반영·국비 지원 촉구 - 경기일보",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qaGppX1JkaUwxeW9tOHBlN1dDU3YtY0hENHBLSGF0SWkzS1BreTVOVUYxZktDUEZ3YlFCaHpoM3J6d1RTYkNfZzY5cHFzVF9fNk1HcmFPeTdLMFk?oc=5",
+            "published": "2026-12-17T08:58:51.000Z",
+            "snippet": "동두천시의회, GTX-C 연장 국가철도망 반영·국비 지원 촉구 경기일보"
+          }
+        }
+      ]
+    }
+  ]
+}
