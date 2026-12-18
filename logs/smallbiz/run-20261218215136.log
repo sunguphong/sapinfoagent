@@ -1,0 +1,9 @@
+2026-12-18T21:51:36.744Z run 20261218215136 start (agent=smallbiz "소상공인 지원 브리핑", source=github, mode=send)
+2026-12-18T21:51:36.744Z collecting from 14 feeds...
+2026-12-18T21:51:56.769Z fetched 443, selected 60 (last 24h), feed errors: 2
+2026-12-18T21:51:56.769Z feed error: 중소벤처기업부 사업공고 (공식): Request timed out after 20000ms
+2026-12-18T21:51:56.769Z feed error: 중소벤처기업부 보도자료 (공식): Request timed out after 20000ms
+2026-12-18T21:51:56.770Z summarizing with claude (opus)...
+2026-12-18T21:52:27.779Z html saved: /home/runner/work/sapinfoagent/sapinfoagent/output/smallbiz/2026-12-19_20261218215136.html
+2026-12-18T21:52:30.291Z mail sent: <7339ace1-13a6-74f9-c0d6-2e13bfe7d20b@gmail.com>, <dd8f0583-99ef-2604-cf74-13e8403e3858@gmail.com> -> upsan77@gmail.com,zheng0107@daum.net
+2026-12-18T21:52:30.292Z done

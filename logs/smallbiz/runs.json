@@ -1242,5 +1242,29 @@
     "mailTo": "upsan77@gmail.com,zheng0107@daum.net",
     "mailSentAt": "2026-12-17T21:52:13.342Z",
     "finishedAt": "2026-12-17T21:52:13.342Z"
+  },
+  {
+    "id": "20261218215136",
+    "agent": "smallbiz",
+    "startedAt": "2026-12-18T21:51:36.719Z",
+    "date": "2026-12-19",
+    "source": "github",
+    "mode": "send",
+    "status": "success",
+    "log": "run-20261218215136.log",
+    "base": "2026-12-19_20261218215136",
+    "fetched": 443,
+    "selected": 60,
+    "usedHours": 24,
+    "feedErrors": [
+      "중소벤처기업부 사업공고 (공식): Request timed out after 20000ms",
+      "중소벤처기업부 보도자료 (공식): Request timed out after 20000ms"
+    ],
+    "picked": 8,
+    "html": "2026-12-19_20261218215136.html",
+    "mailId": "<7339ace1-13a6-74f9-c0d6-2e13bfe7d20b@gmail.com>, <dd8f0583-99ef-2604-cf74-13e8403e3858@gmail.com>",
+    "mailTo": "upsan77@gmail.com,zheng0107@daum.net",
+    "mailSentAt": "2026-12-18T21:52:30.291Z",
+    "finishedAt": "2026-12-18T21:52:30.291Z"
   }
 ]
