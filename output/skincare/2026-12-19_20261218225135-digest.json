@@ -1,0 +1,212 @@
+{
+  "overview": "한겨울 건조한 날씨와 실내 난방, 미세먼지가 겹치면서 피부 장벽 관리가 가장 중요한 시기입니다. 오늘은 30대를 앞두고 시작하면 좋은 피부과 전문의 추천 습관, 대기오염 속 스킨케어, 적색광(레드라이트) 치료의 실제 효과 검증 등 과학 기반 정보가 눈에 띕니다. 줄기세포·엑소좀 앰플, 홈케어 디바이스 같은 신제품도 잇따르고 있습니다. 다만 '여드름 완화', '지방 연소' 같은 화장품 허위·과대 광고에 대한 주의 당부도 나와 성분과 효능을 꼼꼼히 따져보는 소비 태도가 필요합니다.",
+  "categories": [
+    {
+      "name": "계절 피부 관리",
+      "items": [
+        {
+          "index": 26,
+          "title_ko": "대기오염 위험 속 스킨케어 방법",
+          "summary": "미세먼지 등 대기오염 물질이 피부 자극과 노화를 부를 수 있어 오염 환경에 맞춘 관리가 필요하다는 내용입니다. 꼼꼼한 세안과 보습, 피부 장벽 강화가 기본 관리법으로 꼽힙니다.",
+          "why": "겨울철 미세먼지가 잦은 시기에는 저자극 클렌징 후 바로 보습해 장벽을 지켜주는 것이 좋습니다.",
+          "article": {
+            "source": "Google News EN (Dermatology)",
+            "title": "Skincare in the face of air pollution risks - Vietnam.vn",
+            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZNzBNSVZGa1pnWlRWeklfazNwajhCbFNzZHJYLTVCWkhONTdOazh0WXNqNGpYVHJiUEN2TFdiNVFWS2R1Uk1BR1ZFXzFlaXVjd09HclVHSG0wRnJnRnIyU203OW1jOXoxYUl2YlFpdTFZbWZ6c1h5cA?oc=5",
+            "published": "2026-12-18T11:04:26.000Z",
+            "snippet": "Skincare in the face of air pollution risks Vietnam.vn"
+          }
+        },
+        {
+          "index": 2,
+          "title_ko": "30대를 한 달 앞두고 피부과 전문의가 권한 '지금 시작할' 스킨케어 습관",
+          "summary": "30세를 앞둔 기자가 피부과 전문의들에게 지금부터 들이면 좋은 피부 관리 습관을 물은 기사입니다. 자외선 차단과 보습 같은 기본기를 꾸준히 지키고 노화 예방 관리를 일찍 시작하는 것이 핵심입니다.",
+          "why": "겨울에도 자외선 차단제와 보습을 거르지 않는 습관이 장기적인 노화 예방의 출발점입니다.",
+          "article": {
+            "source": "Google News EN (Beauty Trends)",
+            "title": "I’m turning 30 in a month. Here are the skin care habits dermatologists said to start now - CNN",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUDJIU0MtTkFNdFVid3hGX09zM0NubTl3UFZmTmVWVVNkT2VHT2V0NHVKNUhRY1FNcTlYUVRnMTlydjhyOWlhdUZBbTZPbGVZTWF4THZYWlo4NW1FcUpTX1BUdWhmeFFJMDBpaG9TTnhWOXd1Wl9zYk9KN2NmdWNkUkY1TC0?oc=5",
+            "published": "2026-12-18T19:00:00.000Z",
+            "snippet": "I’m turning 30 in a month. Here are the skin care habits dermatologists said to start now CNN"
+          }
+        }
+      ]
+    },
+    {
+      "name": "피부 트렌드",
+      "items": [
+        {
+          "index": 33,
+          "title_ko": "피부 노화 막아준다는 '적색광 치료'…실제 효과는 어디까지 입증됐나",
+          "summary": "안티에이징 관리로 인기를 끄는 적색광(레드라이트) 치료의 과학적 근거를 점검한 기사입니다. 효과가 입증된 범위와 아직 근거가 부족한 부분을 구분해서 볼 필요가 있다고 짚습니다.",
+          "why": "LED 마스크나 광 관리를 고려한다면 기대 효과를 현실적으로 잡고 꾸준히 사용하는 것이 중요합니다.",
+          "article": {
+            "source": "Google News (뷰티 제품·성분)",
+            "title": "피부 노화 막아준다는 ‘적색광 치료’…실제 효과 어디까지 입증됐나 - 메디컬투데이",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yaG91R0VCZ3RPQ3dPa0kxdzRvUVNjVjBVU1BuREZOTEVPWkhqWDJFd2N2Z1A2ZTloU2NEYmktWldHNWR3M2ZGYzk0NFBycER6ZTU5blkwaWtXU3dRZ0Y3a0FGOUI3RjFETHVtdQ?oc=5",
+            "published": "2026-12-18T07:50:19.000Z",
+            "snippet": "피부 노화 막아준다는 ‘적색광 치료’…실제 효과 어디까지 입증됐나 메디컬투데이"
+          }
+        },
+        {
+          "index": 32,
+          "title_ko": "\"여드름 완화, 지방 연소 촉진\"…화장품 허위·과대 광고 유의하세요",
+          "summary": "화장품을 의약품처럼 효능이 있는 것으로 광고하는 허위·과대 광고 사례에 대한 주의 당부입니다. 화장품은 치료나 체지방 감소 효과를 표방할 수 없으므로 과장된 문구에 현혹되지 않아야 합니다.",
+          "why": "'치료', '연소' 같은 표현이 붙은 화장품은 한 번 더 의심하고 성분과 인증 여부를 확인하세요.",
+          "article": {
+            "source": "Google News (뷰티 제품·성분)",
+            "title": "[보도참고] \"여드름 완화, 지방 연소 촉진\"··· 화장품 허위·과대 광고 유의하세요 - 서울Pn",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9mSmVXZjU5LUFXSEJtR0o3QXNMVEQ1N3d5ZjJ5SkdxaUlBMmhKOXJlc1hiY1hMdGpSTzJRMVFRaFFnMDlSMWhkVkduVVNpdTUxWkhwM2xXZDhUQmxVZFVibF9mX01HUVVCU2hSOEVQU3N2dHNJQlRwSmR3aw?oc=5",
+            "published": "2026-12-18T07:50:31.000Z",
+            "snippet": "[보도참고] \"여드름 완화, 지방 연소 촉진\"··· 화장품 허위·과대 광고 유의하세요 서울Pn"
+          }
+        }
+      ]
+    },
+    {
+      "name": "스킨케어 성분·제품",
+      "items": [
+        {
+          "index": 11,
+          "title_ko": "에스트라, '코리아더마 2026'서 피부 장벽 연구 성과 공유",
+          "summary": "더마 화장품 브랜드 에스트라가 국내 피부과 학술 행사인 '코리아더마 2026'에서 피부 장벽 관련 연구 성과를 발표했습니다. 장벽 기능 회복이 민감·건조 피부 관리의 핵심이라는 흐름을 보여줍니다.",
+          "why": "건조함과 당김이 심한 겨울에는 세라마이드 등 장벽 강화 성분이 든 제품을 고르는 것이 도움이 됩니다.",
+          "article": {
+            "source": "Google News (피부·스킨케어)",
+            "title": "[뷰티 트렌드] 에스트라, ‘코리아더마 2026’서 피부 장벽 연구 성과 공유 外 - 베이비뉴스",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xUmFJdnRocEN5TTd1eFpaX2hRUzcyakVuT3pEY2ZoQ1oxNUI0T18tWTNjUDJqcFQ4eXdLaENfVXJJV3FHYkRXd2d2YnF1emVrRUpkZlVRbllXcnBzOE1mZDhvVVlqak4wRU5pTg?oc=5",
+            "published": "2026-12-18T15:33:16.000Z",
+            "snippet": "[뷰티 트렌드] 에스트라, ‘코리아더마 2026’서 피부 장벽 연구 성과 공유 外 베이비뉴스"
+          }
+        },
+        {
+          "index": 27,
+          "title_ko": "파나셀바이오텍, 줄기세포 연구를 화장품에 적용…엑소좀 앰플 '셀시그널' 출시",
+          "summary": "줄기세포 연구 기업 파나셀바이오텍이 연구 기반의 엑소좀 앰플 '셀시그널'을 선보이며 스킨케어 시장에 진출했습니다. 엑소좀은 최근 재생·안티에이징 분야에서 주목받는 성분입니다.",
+          "why": "엑소좀 성분은 관심이 높지만 아직 연구가 진행 중인 분야이므로 기대치를 조절하고 피부 반응을 확인하며 사용하는 것이 좋습니다.",
+          "article": {
+            "source": "Google News (피부·스킨케어)",
+            "title": "파나셀바이오텍, 줄기세포 연구 화장품에 적용…엑소좀 앰플 '셀시그널' 출시 - 뉴스웍스",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NMkZVSWlNZ1JOaGhubzl4SEp6b0dCZFg0OGFTb3dWRVM3OWJLSF8xVTYwLXZWXzlLRVJ5QVlwYlYweEhRTVRTOXhHclFvVFRDamVHOWJlZUlCdzUwazI2QWZkeW1JbXhUcmtIRGdmMNIBc0FVX3lxTE41YzdaY2h1ODVkaFNIa3BMYjMxUm1TYW9QQWpRVnpHLVpjZ2dXemVNSEkxYzRCRmVfSEVySFBhRlFxMGdteHpWdy1mREp2cnUxTDYtTmZWVE5PU2tfc3locVRES2p3bUF1N3ZmNnVBSTc2cTA?oc=5",
+            "published": "2026-12-18T11:01:22.000Z",
+            "snippet": "파나셀바이오텍, 줄기세포 연구 화장품에 적용…엑소좀 앰플 '셀시그널' 출시 뉴스웍스"
+          }
+        },
+        {
+          "index": 29,
+          "title_ko": "\"쇼핑 라이브서 3초에 1대 판매\"…쿠쿠 '메디킨 트리플 콤보' 멀티 스킨케어 디바이스 흥행",
+          "summary": "쿠쿠의 홈케어 기기 '메디킨 트리플 콤보 멀티 스킨케어 디바이스'가 쇼핑 라이브 방송에서 높은 판매량을 기록했습니다. 집에서 관리하려는 홈 뷰티 디바이스 수요가 꾸준하다는 점을 보여줍니다.",
+          "why": "홈케어 기기는 사용법과 빈도를 지키면서 전문 관리와 병행할 때 효과를 기대하기 좋습니다.",
+          "article": {
+            "source": "Google News (피부·스킨케어)",
+            "title": "“쇼핑 라이브서 3초에 1대 판매”…쿠쿠 메디킨 트리플 콤보, 흥행 성공 - 아시아투데이",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JcjN3YlE2MGdWc1dNS1FWa2Z1SUs3WHo2UXBrTnM3dmVwLWdSaHdTaENVMGdJTzVtN2tXMDVBcU54S3AzVVptQW4yTUJSdTBhVkp1Y2tiUHVmRGZRX2xZNExZUk5oVmFJdlVSS0RR?oc=5",
+            "published": "2026-12-18T08:56:00.000Z",
+            "snippet": "“쇼핑 라이브서 3초에 1대 판매”…쿠쿠 메디킨 트리플 콤보, 흥행 성공 아시아투데이"
+          }
+        },
+        {
+          "index": 37,
+          "title_ko": "배우 이정재, 스킨케어 브랜드 '스스로' 출시…틱톡서 개발 과정 공개",
+          "summary": "배우 이정재가 세럼·크림·미스트 3종으로 구성된 스킨케어 브랜드 '스스로'를 출시하고 틱톡을 통해 개발 과정을 소개했습니다. 셀럽 브랜드가 남성 스킨케어 관심을 키우는 흐름입니다.",
+          "why": "유명인 브랜드라도 내 피부 타입에 맞는 성분인지 먼저 확인하는 습관이 중요합니다.",
+          "article": {
+            "source": "Google News (피부·스킨케어)",
+            "title": "배우 이정재, 스킨케어 브랜드 '스스로' 출시…틱톡서 제품 개발 과정 공개 - 한국경제",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LWDBaZTZ5LU5Jd0xvbkt5RGRsY193NVE4SmNhZWpaNWlOdXpmNmt4MW9fSHQ0M1FlYkFrNUFuTHp6Y0NWQUkxcVFYZXpwNFFsd2YwOTRGWXBlZw?oc=5",
+            "published": "2026-12-18T07:10:45.000Z",
+            "snippet": "배우 이정재, 스킨케어 브랜드 '스스로' 출시…틱톡서 제품 개발 과정 공개 한국경제"
+          }
+        }
+      ]
+    },
+    {
+      "name": "전문가 팁",
+      "items": [
+        {
+          "index": 18,
+          "title_ko": "지루성 피부염의 새로운 비스테로이드 치료 옵션",
+          "summary": "스테로이드 장기 사용 부담을 줄일 수 있는 지루성 피부염의 비스테로이드 치료 선택지를 다룬 전문지 기사입니다. 재발이 잦은 질환인 만큼 장기 관리 전략이 중요하다고 강조합니다.",
+          "why": "겨울철 각질과 붉은 기가 반복된다면 지루성 피부염일 수 있으니 자가 관리보다 피부과 진료를 먼저 받는 것이 좋습니다.",
+          "article": {
+            "source": "Google News EN (Dermatology)",
+            "title": "Emerging Nonsteroidal Options for Seborrheic Dermatitis - Dermatology Times",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcF9mNGZnSkZkTGR5U0xVNEhURTQxcUVKR05McnhCcldPajJKVE9IUWhCUXkwLXUzYjhWMVRBSW5yMC1MUjlnM1BZUGwwQkEyLTNSdWlfXy1iS1kwTEgtUmNwNGk4bmhMWEJWQ202clNtTmljV2hPcEZFS0pWQzF1N0NrcGpUcHBDeTVPYkpyRjNULWxEeGtRcQ?oc=5",
+            "published": "2026-12-18T13:11:43.000Z",
+            "snippet": "Emerging Nonsteroidal Options for Seborrheic Dermatitis Dermatology Times"
+          }
+        },
+        {
+          "index": 8,
+          "title_ko": "청소년 만성 두드러기, 레미브루티닙 3상 임상서 증상 개선",
+          "summary": "원인 불명의 만성 자발성 두드러기(CSU)를 앓는 청소년 환자에게 경구 치료제 레미브루티닙이 3상 임상에서 증상 개선 효과를 보였다는 소식입니다. 기존 치료에 반응이 부족한 환자에게 새 선택지가 될 수 있습니다.",
+          "why": "6주 이상 반복되는 두드러기는 단순 피부 자극이 아닐 수 있어 전문의 상담이 필요합니다.",
+          "article": {
+            "source": "Google News EN (Dermatology)",
+            "title": "Adolescent CSU: Remibrutinib Improves Symptoms in Phase 3 Trial - Dermatology Times",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYXQ4bVlISS11dlhnT0JEak9WdHF4X0k0ekFrQ2ZnZW1Cak11eUdiV2lhU0k0QjUxeDcxTWgwUTBkUnFWeFZXTjdyUTFub0dJVXJEcVdRcm5jQzdOUUdYZDB5WnVXU1ZjZ3otWktlVURjVkpJanFOZmVLMHRFNTFFb1hWakxCSWNabjY4ekdxMUhjd3YwYmRoUWNMV29sUQ?oc=5",
+            "published": "2026-12-18T16:06:44.000Z",
+            "snippet": "Adolescent CSU: Remibrutinib Improves Symptoms in Phase 3 Trial Dermatology Times"
+          }
+        },
+        {
+          "index": 5,
+          "title_ko": "미국 피부과, 손 노화 개선을 위한 고급 리주버네이션 시술 제공",
+          "summary": "미국의 한 피부·레이저 클리닉이 손등의 주름, 볼륨 감소, 색소 등을 개선하는 손 리주버네이션 시술을 소개했습니다. 얼굴만큼 노화가 드러나는 손 관리에 대한 관심이 커지고 있습니다.",
+          "why": "건조한 겨울에는 손에도 핸드크림과 자외선 차단제를 꼼꼼히 발라 노화를 예방하세요.",
+          "article": {
+            "source": "Google News EN (Dermatology)",
+            "title": "Dr. Amir Bajoghli and Skin & Laser Dermatology Center Offer Advanced Hand Rejuvenation Treatments - TMX Newsfile",
+            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdUxxd1llSTNtTGwzMTB4NGJfMTBjNXIzU29tU0hUUVRpVjVPMHhnX2NOY3VqY0VLZGt0NWZjN180eUV1X1ZvVERmdnI0QUJoUHFsWDd5dS10QXhrNHpja3MteExoX25KMC0xeGdONEFxQUFVVkViVVBwcGdfU3VNVjh6WUI4Y1Vwa29IeGJkdF8zbG1WMFBNZ1QtY2VvaXpVS3ZZaVJRSmdJX2xBQUl5ZExEaF9sVGVCUVVJSW40enotQW1lS0pxRE9tUW9ueDcwVllxRGZn?oc=5",
+            "published": "2026-12-18T17:28:00.000Z",
+            "snippet": "Dr. Amir Bajoghli and Skin & Laser Dermatology Center Offer Advanced Hand Rejuvenation Treatments TMX Newsfile"
+          }
+        }
+      ]
+    },
+    {
+      "name": "뷰티 뉴스",
+      "items": [
+        {
+          "index": 0,
+          "title_ko": "캘리포니아 새 법으로 샴푸 등 뷰티 제품 대거 변화 예고",
+          "summary": "미국 캘리포니아주에서 새 법이 시행되면서 샴푸를 포함한 뷰티 제품 전반에 변화가 예고됐습니다. 화장품 성분 안전성에 대한 규제 강화 흐름을 보여주는 사례입니다.",
+          "why": "해외 규제 동향은 국내 제품의 성분 구성에도 영향을 줄 수 있어 전성분 표기를 확인하는 습관이 도움이 됩니다.",
+          "article": {
+            "source": "Google News EN (Beauty Trends)",
+            "title": "California beauty products to change forever under new law — including shampoo - New York Post",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR2pkQjdtR3FGY1NscDQ4blIxVEZaTFZ2YWE5UnMza0hvaU5jQVU0MG10eUxIbGdWbDhDV01xYUVpR3o1NVpkLUJXZm5hbEhfZ0t1TzVPcEJIWUhyWFVVNmg5LTJTdUdoU1N5Znp1X3RLRVRPSDUxbDlBd3IyNVA5UEtzUG4wQ0lrWmZvSmxCTFcxSWhQdldsWERBYjhFNHc?oc=5",
+            "published": "2026-12-18T21:39:00.000Z",
+            "snippet": "California beauty products to change forever under new law — including shampoo New York Post"
+          }
+        },
+        {
+          "index": 3,
+          "title_ko": "Skinoro·SW International, 인도 뭄바이에 K-뷰티 클리닉과 한국 화장품 매장 오픈",
+          "summary": "Skinoro와 SW International이 인도 뭄바이에 K-뷰티 클리닉과 한국 화장품 체험 매장을 함께 열었습니다. 한국식 피부 관리가 해외에서도 하나의 서비스 모델로 확산되고 있습니다.",
+          "why": "K-뷰티 관리법이 세계적으로 인정받는 만큼 국내 피부관리실의 체계적인 관리 경험은 큰 경쟁력입니다.",
+          "article": {
+            "source": "Google News EN (Beauty Trends)",
+            "title": "Skinoro and SW International Launch K-Beauty Clinic and Korean Cosmetics Retail Experience in Mumbai - ANI News",
+            "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZmdSVkhvbmFmNlNNQ1h3N0hBSXJnYzg3LTQ1emFwdlpuT2xVcUh6aVFLc1hNRUxqeVR0eUt1NlRUQlZQb0o0allYNmE1aUY0aHBKOWI5SkRwZ2lZOG1iSjgtZHh3MFZMVjJjZGV0d1AtVXVaTFRycG1yRDBWYzlUWUdtdzcxSUUtNUpBUmxEQlBkTDdEOFZGS3VfUjJtcWRibzlMeG5tTWJBcTNlamx6X2dxbGNLUFVzSmF2c0dQbUNzYzRPd3J0b3JfQlBvUkFhay1KUjhoVVNoeWlzek9KYmRXaVNWUlU?oc=5",
+            "published": "2026-12-18T18:44:08.000Z",
+            "snippet": "Skinoro and SW International Launch K-Beauty Clinic and Korean Cosmetics Retail Experience in Mumbai ANI News"
+          }
+        },
+        {
+          "index": 28,
+          "title_ko": "원텍 '벨라스타' 국내 누적 판매 100대 돌파…혈관·색소에서 안티에이징까지 적용 확대",
+          "summary": "의료기기 기업 원텍의 레이저 장비 '벨라스타'가 국내 누적 판매 100대를 넘어섰습니다. 혈관·색소 치료를 넘어 안티에이징 영역까지 적용 범위가 넓어지고 있습니다.",
+          "why": "레이저 시술은 의료기관에서 받아야 하며, 시술 후에는 보습과 자외선 차단으로 회복을 돕는 것이 중요합니다.",
+          "article": {
+            "source": "Google News (뷰티 제품·성분)",
+            "title": "김종원의 원텍, ‘벨라스타’ 국내 누적 판매 100대 돌파...혈관·색소부터 안티에이징까지 범위 확대 - 팍스경제TV",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14ZS0zTVNYZnlJQWlrRmZSZGRuOU9HM2l3T1pGbHlUbU9LRm9lVjIxbzJNZDdBWW9BekZYRndqTEI3LW1CTG1VTHI0WEdJZE5vc1hKeDk2ckFldFE0dkR5b0FMMTVoa0ZM?oc=5",
+            "published": "2026-12-18T09:15:27.000Z",
+            "snippet": "김종원의 원텍, ‘벨라스타’ 국내 누적 판매 100대 돌파...혈관·색소부터 안티에이징까지 범위 확대 팍스경제TV"
+          }
+        }
+      ]
+    }
+  ]
+}
