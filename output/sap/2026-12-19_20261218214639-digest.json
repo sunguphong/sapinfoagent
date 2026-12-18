@@ -1,0 +1,225 @@
+{
+  "overview": "SAP NetWeaver 취약점이 공개 몇 주 만에 실제 공격에 악용되었다는 보도가 나와 보안 패치 점검이 시급합니다. SAP는 실행 건당 과금하는 AI 에이전트를 출시했고, 킨드릴이 이를 사내에 도입해 평가하고 있습니다. 기술 측면에서는 SAP HANA Cloud 지식 그래프 엔진의 외부 SPARQL 연동, SAP Screen Personas 3.0 SP21 개선, SAP Reltio 기반 마스터 데이터 관리 전략이 소개되었습니다. 국내에서는 CJ프레시웨이의 리미니스트리트 선택과 SAP 고객 대상 연말정산 지원 소식이 눈에 띕니다.",
+  "categories": [
+    {
+      "name": "보안",
+      "items": [
+        {
+          "index": 2,
+          "title_ko": "공격자들, SAP NetWeaver 취약점을 공개 수주 만에 악용",
+          "summary": "Cybersecurity Dive는 최근 공개된 SAP NetWeaver 취약점이 공개 후 몇 주 만에 실제 공격에 쓰이고 있다고 보도했습니다. 취약점이 공개된 뒤 실제 악용까지 걸리는 시간이 점점 짧아지고 있다는 점을 보여줍니다.",
+          "why": "NetWeaver 기반 시스템을 운영하는 고객사라면 SAP 보안 노트 적용 현황과 외부 노출 서비스를 즉시 점검해야 합니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "Attackers exploit SAP NetWeaver vulnerability within weeks of disclosure - Cybersecurity Dive",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZlhRNVBUN2ZGOFU2ZlcxVFpsR3prUUdIaE1GQV9YdlJNY1FOLVZCdDFkNGkzR2ZlLXZCWldKYktXZ0Y5NlhGU0s4UjZlVENKVWxzUnFMRS1ESE5kTi1GR3JMZnRPX1g3dTlYMFFmNURuM2hQZ2kyOC1abjFUaXh3N3VxR2NCbHd2UWh0dHlOOTIxN1RMZkxEcHhOcXdtSnh1R3J0QWdJRWtabWt1WHc?oc=5",
+            "published": "2026-12-18T16:54:45.000Z",
+            "snippet": "Attackers exploit SAP NetWeaver vulnerability within weeks of disclosure Cybersecurity Dive"
+          }
+        },
+        {
+          "index": 1,
+          "title_ko": "비즈니스 핵심 과제: SAP/ERP 보안 사각지대를 머신 속도로 해소하기",
+          "summary": "eSecurity Planet은 SAP·ERP 환경의 보안 사각지대를 다루는 기획 기사를 연재하고 있습니다. 위협 탐지와 대응을 자동화된 속도로 수행해야 할 필요성을 강조했으며, 같은 시리즈의 다른 글은 새로운 SAP/ERP 환경에서 사이버 신뢰를 쌓는 방안을 다뤘습니다.",
+          "why": "ERP가 보안 모니터링 범위에서 빠지기 쉽다는 점을 다시 일깨우는 글로, 보안 거버넌스를 설계할 때 참고할 만합니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "Business-Critical Challenges: Closing SAP/ERP Blind Spots at Machine Speed - eSecurity Planet",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkZWJ2Z3JUeGdaRVRORDlfaERjWEZoeGpISUdWS1dUVkgwRUJuV0pnekctMGdzUm9xYzc5Zmc0WUVOaDFjd0xKSE1rcVNUYmJlOWhtdk1PdmRhWVpJZTZTSE0zbVp3MnVhdHdPc0RoVHNPSG0wVU56Y2RISQ?oc=5",
+            "published": "2026-12-18T17:25:09.000Z",
+            "snippet": "Business-Critical Challenges: Closing SAP/ERP Blind Spots at Machine Speed eSecurity Planet"
+          }
+        }
+      ]
+    },
+    {
+      "name": "AI·BTP",
+      "items": [
+        {
+          "index": 10,
+          "title_ko": "SAP, 실행 건당 과금 AI 에이전트 출시…킨드릴이 시범 도입",
+          "summary": "SAP가 AI 에이전트가 수행한 작업 건수에 따라 비용을 매기는 과금 모델을 선보였습니다. IT 서비스 기업 킨드릴은 SAP AI 에이전트를 사내에 도입해 실효성을 평가하고 있습니다.",
+          "why": "AI 에이전트의 과금 방식이 바뀌면 고객사의 비용 산정과 도입 비즈니스 케이스 작성 방식도 달라집니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "SAP Rolls Out Pay-Per-Action AI Agents as Kyndryl Tests the Waters - AD HOC NEWS",
+            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUFlfbzBVRFJBV0J5Rl9BeE1KeXBwUTh3YnZKLTBCVFNuVE5HNzZOQkRmMkV3aUF5cl92anZBY0l6R19sT1NyOHFNa2FrVXpmNk1LelJ6UU82eTdxUnUxcTQ2X3N1WjBjVVRuck5TWXRYbUJqamFkSkl6d25TaThveUxFa2ZldWRGNU5hMVAyRkx6UzBpSGxnS2hkdGRDU1dSbHp5dy1IN2JlTzhHcVB4YzB1MGZWdXV5UDM1VllxdU5zWHZlZGxDVXJ1bl9tbl9KeDB0Rw?oc=5",
+            "published": "2026-12-18T14:33:49.000Z",
+            "snippet": "SAP Rolls Out Pay-Per-Action AI Agents as Kyndryl Tests the Waters AD HOC NEWS"
+          }
+        },
+        {
+          "index": 7,
+          "title_ko": "SAP Business Data Cloud와 AI 에이전트: Techem의 도입 계획",
+          "summary": "Technology Magazine은 에너지·부동산 서비스 기업 Techem이 SAP Business Data Cloud와 AI 에이전트를 어떻게 활용할 계획인지 소개했습니다. 데이터 기반을 먼저 다진 뒤 AI를 적용하는 접근을 다룬 사례입니다.",
+          "why": "BDC를 실제 고객 사례에 적용한 예로, 데이터 플랫폼 제안을 준비할 때 참고할 수 있습니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "SAP Business Data Cloud & AI Agents: Inside Techem's Plan - Technology Magazine",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU1F5MUptZXUydmFRcVRRY3R3aGNUYkh6N1NZYU9YQmkzU0pRaF9zWTVYVURlQjBfRjI2eFpraHRRelFKSm1QSlNpTVI2TU5SbXM2NDVKZ2hZRTl3ODdOZTlqZ2Rjb3lkcERnUV85M2dGMHRkZG80dXBWdWVCRktwbkF6QUhBQTZtS3BVc1VtSDUwUGhSWExQRw?oc=5",
+            "published": "2026-12-18T15:37:32.000Z",
+            "snippet": "SAP Business Data Cloud & AI Agents: Inside Techem's Plan Technology Magazine"
+          }
+        },
+        {
+          "index": 11,
+          "title_ko": "Cortex Framework 업데이트: ERP·CRM·에지 데이터로 Gemini 에이전트를 더 빠르게 구축",
+          "summary": "Google Cloud가 Cortex Framework 업데이트를 발표했습니다. ERP·CRM·에지 데이터를 활용해 Gemini 기반 에이전트를 더 빠르게 만들 수 있도록 지원하는 것이 핵심입니다.",
+          "why": "SAP 데이터를 Google Cloud에서 분석하거나 AI에 활용하려는 고객에게 BDC의 대안 또는 보완 선택지가 될 수 있습니다.",
+          "article": {
+            "source": "Google News (KR)",
+            "title": "Cortex Framework의 새로운 소식: ERP, CRM, 에지 데이터를 활용하여 Gemini 에이전트를 더 빠르게 빌드 - Google Cloud",
+            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa25nNzd6UlE5MEhINkhVcHNraXphNVljMjd4blFGaXVwd1ZNeFNCZEFPX1A0cHJhLTVSeGdNenNPR1BWdFJsZkFiUlNFZE4zYlVvcFI5aVdIQ2hQSlBMUHdwN0xvM01sMmh2Vzd3eVFJUnR1Q0x4OVBGZ1dRdHNTZWc4UklIN1k3UkpraUIwazdodEF0M3Vna2ZuOUJTS09XV2NlOG1FaWNxMXY3MlNLczJKYkYzZEU?oc=5",
+            "published": "2026-12-18T12:29:56.000Z",
+            "snippet": "Cortex Framework의 새로운 소식: ERP, CRM, 에지 데이터를 활용하여 Gemini 에이전트를 더 빠르게 빌드 Google Cloud"
+          }
+        },
+        {
+          "index": 15,
+          "title_ko": "SAP Joule for Consultants(J4C) 파트너 카탈리스트 프로그램 성과 발표회 개최 보고",
+          "summary": "SAP 재팬은 2026년 10월 22일, 컨설턴트용 생성형 AI 어시스턴트 J4C의 활용을 확산할 '카탈리스트'를 양성하는 프로그램의 성과 발표회를 하이브리드 형식으로 열었습니다. 파트너 15개사 43명이 참여했으며, 이 중 12개사가 실무 검증 결과를 발표했습니다.",
+          "why": "J4C를 컨설팅 업무에 적용한 파트너들의 실제 사례를 확인할 수 있어, 국내 파트너사의 활용 전략 수립에 참고가 됩니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "J4C パートナーカタリストプログラム 成果発表会 開催報告",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/j4c-%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E3%82%AB%E3%82%BF%E3%83%AA%E3%82%B9%E3%83%88%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-%E6%88%90%E6%9E%9C%E7%99%BA%E8%A1%A8%E4%BC%9A-%E9%96%8B%E5%82%AC%E5%A0%B1%E5%91%8A/ba-p/14544156",
+            "published": "2026-12-18T08:19:22.000Z",
+            "snippet": "2026年10月22日（木）、「SAP Joule for Consultants（J4C）パートナーカタリストプログラム」の成果発表会を、SAPジャパン 大手町オフィスとオンラインのハイブリッド形式で開催しました。本プログラムは、SAPコンサルタント向けの生成AIアシスタント「J4C」の活用を、パートナー各社の社内外で推進する「カタリスト」を育成する取り組みです。全3回の集大成となる今回は、パートナー15社43名にご参加いただき、12社が実践検証の成果を発表しました。ご参加いただいた皆様に、この場を借りて御礼申し上げます。当日の会場の様子プログラムの概要回 開催日 形式 内容19月7日（月）オンラインブートキャンプ：J4Cの製品詳解、Expert Workspace、ユースケースワークショップ29月30日（水）オンラインDeep Dive：ユースケース創出のフレームワーク、中間発表、ピア"
+          }
+        }
+      ]
+    },
+    {
+      "name": "제품/기술",
+      "items": [
+        {
+          "index": 8,
+          "title_ko": "SAP HANA Cloud 지식 그래프 엔진, 외부 SPARQL 엔드포인트 페더레이션 지원",
+          "summary": "QRC4 2026부터 SAP HANA Cloud 지식 그래프 엔진이 인증이 필요한 외부 SPARQL 엔드포인트까지 페더레이션 쿼리를 지원합니다. AWS Neptune, Stardog, GraphDB, Virtuoso 같은 그래프 DB를 기존 SPARQL SERVICE 구문 그대로 조회할 수 있으며, 별도 커넥터나 데이터 이관이 필요 없습니다.",
+          "why": "외부 그래프 데이터를 HANA Cloud로 옮기지 않고도 연결할 수 있어, 지식 그래프 기반 AI 시나리오를 구현하기가 쉬워집니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "Introducing Federated SPARQL to Third-Party Endpoints in SAP HANA Cloud Knowledge Graph Engine",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/introducing-federated-sparql-to-third-party-endpoints-in-sap-hana-cloud/ba-p/14543657",
+            "published": "2026-12-18T15:21:17.000Z",
+            "snippet": "With QRC4 2026, we're extending the SAP HANA Cloud Knowledge Graph Engine's federation capabilities to authenticated, third-party SPARQL endpoints. That means enterprise graph databases like AWS Neptune, Stardog, GraphDB, and Virtuoso can now be queried directly from within SAP HANA Cloud -- using the same SPARQL SERVICE syntax you already know, with no custom connectors and no data migration."
+          }
+        },
+        {
+          "index": 13,
+          "title_ko": "SAP Screen Personas 3.0 SP21: 스크립팅·재사용성·UI 유연성을 높이는 5가지 개선",
+          "summary": "SAP Screen Personas 3.0 SP21에는 Flavor 스크립트 기능을 넓히는 스크립팅 개선 2건과 Flavor Builder·관리자의 제어 범위를 넓히는 UI 개선 2건 등 모두 5가지 개선이 포함되었습니다. Flavor 개발을 더 효율적으로 하고 사용자 경험을 일관되게 유지하는 데 초점을 맞췄습니다.",
+          "why": "SAP GUI 화면을 Personas로 개선 중인 프로젝트라면 업그레이드 검토 대상입니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "SAP Screen Personas3.0 SP21 : Five Enhancements to Boost Scripting, Reusability, and UI Flexibility",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/sap-screen-personas3-0-sp21-five-enhancements-to-boost-scripting/ba-p/14540807",
+            "published": "2026-12-18T09:18:19.000Z",
+            "snippet": "We are excited to introduce five focused enhancements in this release of SAP Screen Personas3.0 SP21, designed to make Flavor development more powerful, configuration more efficient, and user experiences more consistent.This release brings two scripting enhancements that extend the capabilities of Flavor scripts, two UI improvements that give Flavor Builders and Administrators greater control over"
+          }
+        },
+        {
+          "index": 16,
+          "title_ko": "SAP 마스터 데이터 관리 전략의 진화: SAP Reltio가 만드는 새로운 가치",
+          "summary": "SAP는 2026년 5월 MDM 전문 기업 Reltio 인수를 마무리했고, 10월에는 SAP Business Data Cloud에서 SAP Reltio를 정식 출시했습니다. 이 블로그는 기존 MDG와의 관계 등 고객과 파트너가 자주 묻는 질문을 중심으로 SAP의 마스터 데이터 관리 전략을 설명합니다.",
+          "why": "MDG와 Reltio 중 무엇을 쓸지, 어떻게 함께 쓸지는 앞으로 MDM 제안과 아키텍처 설계의 핵심 쟁점이 됩니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "SAPのマスタデータ管理戦略の進化 ; SAP Reltioが実現する新たな価値",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/sap%E3%81%AE%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%87%E3%83%BC%E3%82%BF%E7%AE%A1%E7%90%86%E6%88%A6%E7%95%A5%E3%81%AE%E9%80%B2%E5%8C%96-sap-reltio%E3%81%8C%E5%AE%9F%E7%8F%BE%E3%81%99%E3%82%8B%E6%96%B0%E3%81%9F%E3%81%AA%E4%BE%A1%E5%80%A4/ba-p/14544528",
+            "published": "2026-12-18T07:04:28.000Z",
+            "snippet": "※このブログは、こちらのブログの拙訳・最新情報へのアップデート版です。※この記事は SAP Advent Calendar 2026 の12月18日分の記事として執筆していますマスタデータは、信頼性の高いビジネスプロセス、データ分析によるインサイト、そしてAIのあらゆるユースケースを支える基盤です。SAPは2026年5月7日、マスタデータ管理（MDM）ソフトウェアのリーディングプロバイダーであるReltioの買収を完了しました。さらに、2026年10月には、SAP Business Data Cloud（BDC）におけるSAP Reltioの一般提供を開始しました。SAPとして、マスタデータのガバナンス、統合、品質管理、信頼性の確保に向けて、これまで以上に強力な製品をご提供できるようになりました。一方、Reltioの買収発表以降、お客様やパートナーの皆様から、繰り返しいただいている質問があ"
+          }
+        },
+        {
+          "index": 4,
+          "title_ko": "Ramp, 지출 관리 솔루션을 SAP S/4HANA Cloud Public Edition과 연동",
+          "summary": "지출 관리 기업 Ramp가 자사 솔루션을 SAP S/4HANA Cloud Public Edition과 연동한다고 발표했습니다. 경비·구매 지출 데이터를 ERP 회계 처리와 바로 연결할 수 있게 됩니다.",
+          "why": "Public Edition을 둘러싼 서드파티 생태계가 넓어지고 있음을 보여주는 사례로, 중견기업 대상 프로젝트에서 연동 선택지가 늘어납니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "Ramp Integrates Spend Management With SAP S/4HANA Cloud Public Edition - Small Business Trends",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOU9leEpDU2t6ZzR3SkYtdFpyQ0dfNGVETHU4R0JPMlVBSmVKaUJQYUtYUFRZQVN3OE9vOXdFdjcxby0zaU5YTE1XUHR3a21pNXFOVjFrOHliUG54SEVTUVlmQnFTTkd5VW42LXZtdEdDM2R3U3FJaHp1SHlxZVl3VG1TV2RHTVZiOWdHM1VDb3QwZ2h0REw5emNDOGFkZ1U?oc=5",
+            "published": "2026-12-18T16:07:00.000Z",
+            "snippet": "Ramp Integrates Spend Management With SAP S/4HANA Cloud Public Edition Small Business Trends"
+          }
+        },
+        {
+          "index": 3,
+          "title_ko": "S/4HANA 전환으로도 풀리지 않은 데이터 문제",
+          "summary": "IBM은 S/4HANA로 전환한 뒤에도 데이터 품질과 통합 문제가 여전히 남는 경우가 많다고 지적했습니다. 마이그레이션과 별도로 데이터 전략을 세워야 한다는 점을 강조했습니다.",
+          "why": "전환 프로젝트 범위에 데이터 정제와 거버넌스를 포함해야 하는 이유를 고객에게 설명할 때 활용할 수 있습니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "The Data Problem Your S/4HANA Migration Didn’t Solve - IBM",
+            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY0JTT3JoSl9fRGh2MFZpUUprUzQ1bkJUUEwxUTk4MFo4bHVOZ1NWSWhoRDFTc2xjMU9DNnRKQ1djUVNNdVpneE03bS1zb0h1NWpXdVppS1BYS0drWkhOVTJOZGpSLW9Fcjk2YjdtRHZPWW9wM1RCS2o3S2JRUjVqMHlKY0VLU1JEZ09BaWxqTQ?oc=5",
+            "published": "2026-12-18T16:32:04.000Z",
+            "snippet": "The Data Problem Your S/4HANA Migration Didn’t Solve IBM"
+          }
+        }
+      ]
+    },
+    {
+      "name": "비즈니스·시장",
+      "items": [
+        {
+          "index": 0,
+          "title_ko": "감사 결과, 호주 정부기관의 SAP CRM→Salesforce 전환이 기대에 못 미쳐",
+          "summary": "ERP Today에 따르면, 호주의 한 정부기관이 SAP CRM에서 Salesforce로 전환한 프로젝트가 감사에서 목표를 충분히 달성하지 못한 것으로 평가되었습니다.",
+          "why": "SAP CRM 지원 종료를 앞두고 다른 플랫폼으로 옮기려는 고객에게 전환 리스크를 보여주는 사례입니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "Audit Finds Australian Agency’s Move From SAP CRM to Salesforce Fell Short - ERP Today",
+            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNUstZlJkaWxNY3loTU9US1JSbXotWFdUSnloNEJyU3F0X3lhYkJ4SW8tNlBRcllnOHJRNllSNHNaMWQ0Q3pkQzduLS1aZHRxN29NcktucWVFRk51cVZTbWs1QWlVc2Z4dGlDR3dFU1h6alJKYThqRHRsTXYxTHB4VUFyMXZxWm9OQ2FTenR0TXZvQUVidk5V?oc=5",
+            "published": "2026-12-18T21:33:18.000Z",
+            "snippet": "Audit Finds Australian Agency’s Move From SAP CRM to Salesforce Fell Short ERP Today"
+          }
+        },
+        {
+          "index": 18,
+          "title_ko": "컴포트델그로, SAP 솔루션으로 재무·HR 프로세스 통합",
+          "summary": "싱가포르 운송 기업 컴포트델그로가 SAP 솔루션을 도입해 재무와 HR 프로세스를 통합했다고 iTnews Asia가 보도했습니다.",
+          "why": "아시아 대형 서비스 기업이 재무와 HR을 함께 통합한 사례로, 비슷한 업종의 제안에 참고할 수 있습니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "ComfortDelGro integrates finance, HR processes with SAP solutions - iTnews Asia",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZFNqa1V0akFLUEFSUzlZejg3SUJ3QVR4QnBzR2FSOE9lYUJibjY4NG5FSk1WVHNwdVlSMy12Y1NENWJ6WUxGSTcyczN2b3lTNVhmNkhWWmNyRmJMNWJVampIeFRsZ25nLUZGU0pwcVRFVmlxbEFPS3VySE1Ga2NFR2JWVkFGWUdzbUFsS2xVT0g1WGZGaTVBbk5IMXlvd1ZralE?oc=5",
+            "published": "2026-12-18T05:41:19.000Z",
+            "snippet": "ComfortDelGro integrates finance, HR processes with SAP solutions iTnews Asia"
+          }
+        }
+      ]
+    },
+    {
+      "name": "국내 동향",
+      "items": [
+        {
+          "index": 25,
+          "title_ko": "CJ프레시웨이, 디지털 공급망 혁신을 위해 리미니스트리트 선택",
+          "summary": "CJ프레시웨이가 디지털 공급망 혁신을 추진하기 위해 서드파티 지원 기업 리미니스트리트와 손잡았다고 Frontier Enterprise가 보도했습니다.",
+          "why": "국내 대기업 계열사가 서드파티 유지보수를 택한 사례로, S/4HANA 전환 시점과 유지보수 전략을 둘러싼 고객 논의에 영향을 줄 수 있습니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "CJ Freshway picks Rimini Street to rev up digital supply chain innovation - Frontier Enterprise",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN2ZqdXN0S3B1NTQyQkpuMUx3SmxtLXZRNm1ZaHZuTDg0ZnBCOVNTOG5YbkJoZE5ZeEVibnRjVUJjbDFKZm5iNEpFRkhHTDlLOGpDMVVSb01SR0g0UzllaDhYdGV3U2U4cWdkNEY5c0dtNEV1ZC14Mml5V2gxVlRMYWtKSWsyQnpjS29RTWpsQlhvZ1pxNmJYU3hodzRRLWlpUUM2eWtsU0ZiV0xDUm5N?oc=5",
+            "published": "2026-12-18T03:00:00.000Z",
+            "snippet": "CJ Freshway picks Rimini Street to rev up digital supply chain innovation Frontier Enterprise"
+          }
+        },
+        {
+          "index": 35,
+          "title_ko": "리미니스트리트, SAP 고객 연말정산 지원…개정 세법과 시스템 업데이트 안내",
+          "summary": "리미니스트리트가 SAP 고객을 대상으로 연말정산 세미나를 열고, 2026년 개정 세법 내용과 급여 시스템 업데이트 사항을 안내했습니다. 여러 국내 매체가 같은 소식을 전했습니다.",
+          "why": "연말정산 시즌을 앞두고 SAP HCM 급여 모듈의 법 개정 반영 여부를 점검해야 하는 실무자에게 필요한 정보입니다.",
+          "article": {
+            "source": "Google News 행사 (KR)",
+            "title": "리미니스트리트, SAP 고객 연말정산 지원…개정세법·시스템 업데이트 안내 - 디지털데일리",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE11TmtneHRiNUk5ZHNNM1MzZ19wdkxJV0kwRjVVYkRoTWRWVDNNY01iTWlmbzFuSU5YT2RYZ3BWUjIxV1hkZjhmWG5jbUdxVnBpWHItSHNwMllETlNTVHdVaEZB?oc=5",
+            "published": "2026-12-16T07:25:32.000Z",
+            "snippet": "리미니스트리트, SAP 고객 연말정산 지원…개정세법·시스템 업데이트 안내 디지털데일리"
+          }
+        }
+      ]
+    }
+  ]
+}
