@@ -1,0 +1,220 @@
+{
+  "overview": "■ 전날 미국 증시\n금요일(현지 18일) 뉴욕증시는 3대 지수가 사흘 연속 함께 올랐습니다. 다우지수는 1.23%(601포인트), S&P500은 1.5%, 나스닥은 1.92% 상승했고, 나스닥은 이번 주에만 5.5% 올라 주간·연간 기준 상승세로 돌아섰습니다. 마이크론이 매출 전망 부진으로 6.19% 하락하며 장 초반 선물을 끌어내렸습니다. 그러나 미·중 반도체 수출 기대로 AMD·브로드컴 등 AI 칩주가 반등했고, 테슬라·마이크로소프트 등 대형주와 AI 해킹 우려로 급등한 사이버보안주가 지수를 밀어 올렸습니다. 소비심리 개선도 힘을 보탰습니다. 다만 연준이 기준금리를 0.25%p 올리고 내년 두 차례 추가 인상을 시사했으며, 일본은행(BoJ)도 금리를 인상했습니다. 금값은 매파적 연준 기조 속에 2주 연속 하락했습니다. 국채금리·달러·유가의 구체적 수치는 이번 기사 목록에서 확인되지 않았습니다.\n\n■ 다음 주(월요일) 국내 증시 전망\n월요일 코스피는 미국 증시 3일 연속 상승과 AI 칩주 반등을 반영해 상승 우세 출발 가능성이 있습니다. 다만 상단은 제한적일 수 있습니다. 코스피는 외국인이 11거래일 연속 순매도(누적 약 5조5000억원)했는데도 5150~5160선을 지키며 주간 1.7% 올랐고, 코스닥은 주간 5.5% 급등했습니다. 외국인 매도세가 멈추는지가 가장 큰 변수이며, 연준·일본은행의 잇단 긴축과 엔화 강세 흐름이 원·달러 환율과 외국인 수급에 어떤 영향을 줄지 주말 동안 지켜봐야 합니다. 야간선물 수치는 기사에서 확인되지 않았습니다. 업종별로는 마이크론 실적 전망 부진에 따른 메모리 반도체(삼성전자·SK하이닉스)의 변동성 확대 가능성에 유의해야 합니다. AMD·브로드컴 강세와 연결된 AI·비메모리 관련주, 테슬라 강세에 따른 2차전지주는 상대적 강세가 기대됩니다. 다음 주는 크리스마스(25일 금요일) 휴장으로 거래일이 짧고 연말 수급 공백이 생길 수 있어, 거래량 감소 속 변동성 확대 가능성도 염두에 둘 필요가 있습니다.",
+  "categories": [
+    {
+      "name": "미국 증시 마감",
+      "items": [
+        {
+          "index": 5,
+          "title_ko": "오늘 증시가 오른 이유: 다우 601포인트 급등, S&P500 1.5% 상승…반도체 반등 지속",
+          "summary": "뉴욕증시는 반도체주 반등이 이어지며 다우지수가 601포인트(1.23%), S&P500이 1.5% 올랐습니다. 나스닥도 1.92% 오르며 3대 지수가 사흘 연속 함께 상승 마감했습니다.",
+          "why": "미국 기술주 위험선호가 살아나 월요일 코스피·코스닥의 상승 출발 가능성을 높이는 요인입니다.",
+          "article": {
+            "source": "Google News Wall Street close (EN)",
+            "title": "Why the Stock Market Rose Today: Dow Jumps 601 Points, S&P 500 Gains 1.5% as the Chip Rebound Continues - Around Prague",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQclNFLURIT0t1a1BUaG5QcEx1WkFnZ3Q3dFhSZnVnenVsb2IwSzM0QkJmcUtQLVRQMnlzU01DZ1BrYUxzUUNIRjBlTUpyUjVlWU9MVXcxZTR6LUo4b3RTak43T0p5M1pWZGttN0RhS1NrTGpFbDluMzVqdXNjQ2F0RTdkVVVvb0xrcVpQSm03ZndNQTFaOXZvMUNwLUNyYWtWSlYwS3pLc1ZyLTByS1BXaXNn?oc=5",
+            "published": "2026-12-18T21:33:40.000Z",
+            "snippet": "Why the Stock Market Rose Today: Dow Jumps 601 Points, S&P 500 Gains 1.5% as the Chip Rebound Continues Around Prague"
+          }
+        },
+        {
+          "index": 6,
+          "title_ko": "나스닥 1.9% 오르며 주간 5.5% 상승…Anthropic은 지수 편입 앞두고 13% 급등",
+          "summary": "나스닥은 금요일 1.9% 올라 이번 주 상승률이 5.5%에 이르렀습니다. 지수 편입을 앞둔 Anthropic 주가가 13% 급등하는 등 AI 관련 대형 성장주에 매수세가 몰렸습니다.",
+          "why": "AI 테마 투자심리 회복은 국내 AI·소프트웨어·반도체 관련주의 투자심리 개선으로 이어질 수 있습니다.",
+          "article": {
+            "source": "Google News Wall Street close (EN)",
+            "title": "Nasdaq gains 1.9% for a 5.5% week as Anthropic jumps 13% before index entry - MLQ.ai",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPamRDMkJzSzVUWm1tdzlQN1hyZVNNN2gwcnpMbmdMN1N4d0M0dGx3UHh5Si1KUzJyc2lmMDNnWkM2Z2I1US1NZm9fWDd4VllUYnVaYU1SWG9sQ2YzanAwbEhya2RmN0dtTEJ0YVo4aTVLNWNTQ0VNWVBpT2VndkdPRVh2QWdkaGlVREtKTWdqcDdJRXA1R3c?oc=5",
+            "published": "2026-12-18T21:32:22.000Z",
+            "snippet": "Nasdaq gains 1.9% for a 5.5% week as Anthropic jumps 13% before index entry MLQ.ai"
+          }
+        },
+        {
+          "index": 14,
+          "title_ko": "[뉴욕증시 마감] 미국 소비심리 개선 속 3대 지수 사흘째 상승…보안주 강세",
+          "summary": "미국 소비심리 지표가 개선되면서 경기 우려가 줄었고, 3대 지수가 사흘 연속 올랐습니다. AI를 이용한 해킹 우려가 부각되며 사이버보안주가 급등했습니다.",
+          "why": "미국 소비 회복 신호는 국내 수출주(자동차·IT)에 긍정적이며, 국내 보안 소프트웨어주의 테마 강세 가능성도 있습니다.",
+          "article": {
+            "source": "Google News 뉴욕증시 마감 (KR)",
+            "title": "[뉴욕증시 마감] 미 소비심리 개선 속 3대 지수 사흘째 상승…보안주 강세 - 블록미디어",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82c2hrUkJNeFlrTFNfektIRXB5UWhBRU9WVWlLRFY3bEZtN1c5bEVkNXBaSi1MNU5EczFTLVhwMnlmVjBteHNXR0ZSbUUwV2pSSGpCSnNoWjk?oc=5",
+            "published": "2026-12-18T21:11:33.000Z",
+            "snippet": "[뉴욕증시 마감] 미 소비심리 개선 속 3대 지수 사흘째 상승…보안주 강세 블록미디어"
+          }
+        }
+      ]
+    },
+    {
+      "name": "매크로·금리·환율",
+      "items": [
+        {
+          "index": 27,
+          "title_ko": "미 연준, 기준금리 0.25%p 인상…2027년 두 차례 추가 인상 시사",
+          "summary": "연준이 기준금리를 0.25%p 올리고, 내년에 두 차례 더 인상할 수 있다는 신호를 보냈습니다. 신흥국 증시에는 자금 유출 부담이 커질 수 있다는 분석이 나옵니다.",
+          "why": "긴축 장기화는 원·달러 환율 상승 압력과 외국인 순매도 지속 요인이 될 수 있어 코스피 상단을 제한할 가능성이 있습니다.",
+          "article": {
+            "source": "Google News Fed·macro (EN)",
+            "title": "US Fed Raises Interest Rates by 25 Basis Points, Signals Two More Hikes in 2027: Impact on Indian Markets - LiveChennai",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE84VFBRcnc1SFBJaE5HSHpuWEtycWRiZzlWek52M1FQQk00N3NBZE1FSkoxc3ZQM0t0WkM4YlNSMHRoVTBhV0RzeDZmSlJ6LXBxRlVIam02TF94M3M2TjduZzVGUVAydS1tWUxOdHlRRWl1UQ?oc=5",
+            "published": "2026-12-18T18:57:07.000Z",
+            "snippet": "US Fed Raises Interest Rates by 25 Basis Points, Signals Two More Hikes in 2027: Impact on Indian Markets LiveChennai"
+          }
+        },
+        {
+          "index": 21,
+          "title_ko": "윌리엄스 뉴욕연은 총재 \"AI가 부추긴 인플레이션, 금리 추가 인상 필요할 듯\"",
+          "summary": "존 윌리엄스 뉴욕연방준비은행 총재는 CNBC 인터뷰에서 AI가 경제 전반에 수요를 만들어 물가를 끌어올리고 있다고 진단했습니다. 이 때문에 금리를 더 올려야 할 가능성이 크다고 밝혔습니다.",
+          "why": "AI 투자 붐이 오히려 금리 인상 근거가 될 수 있다는 점은 국내 반도체·성장주의 밸류에이션 부담 요인입니다.",
+          "article": {
+            "source": "CNBC Markets",
+            "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+            "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+            "published": "2026-12-18T19:54:20.000Z",
+            "snippet": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices."
+          }
+        },
+        {
+          "index": 40,
+          "title_ko": "주요 주가지수 1% 넘게 상승…일본은행 금리 인상에 엔화 일시 강세",
+          "summary": "일본은행이 금리를 인상하자 엔화가 일시적으로 강세를 보였습니다. 그래도 미국 등 주요 주가지수는 1% 넘게 올랐습니다.",
+          "why": "엔화 강세는 국내 자동차·조선 등 일본과 경쟁하는 수출주에 상대적으로 유리할 수 있지만, 엔 캐리 트레이드 청산 우려는 변동성 요인입니다.",
+          "article": {
+            "source": "Google News chips·big tech (EN)",
+            "title": "Stock indexes up more than 1%; yen briefly strengthens after BoJ hike - Reuters",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSW1rQW01YVFydjN3WE9fZHBiNGhCSE5qbXRLbDEtU0trYjFNU0pFM2xmSWY2U2xPQ1Iwd2N0Uk5qNWdnaHdkNzlXcmxuU2JTYUpuM1JsdklEbC1UcUVwUWhocGp4Nmc5am1uUG1vbVhvQW5ER0x0UWRIbmw0ZENqNzI4RQ?oc=5",
+            "published": "2026-12-18T17:55:52.000Z",
+            "snippet": "Stock indexes up more than 1%; yen briefly strengthens after BoJ hike Reuters"
+          }
+        }
+      ]
+    },
+    {
+      "name": "다음 주 국내 증시 전망",
+      "items": [
+        {
+          "index": 29,
+          "title_ko": "코스피, 외국인 11일째 순매도에도 5150선 지켜…이번 주 1.7%, 코스닥은 5.5% 상승",
+          "summary": "코스피는 외국인이 11거래일 연속 순매도했는데도 5150선을 지키며 이번 주 1.7% 올랐습니다. 코스닥은 주간 5.5% 급등해 코스피보다 강했습니다. 다음 주에는 외국인 매도세 진정 여부와 미국 기술주 강세의 연장 여부가 방향을 결정할 전망입니다.",
+          "why": "개인·기관 매수로 지수가 버티고 있어, 외국인 수급이 돌아서면 코스피 상승 탄력이 커질 수 있습니다.",
+          "article": {
+            "source": "Google News 외국인 수급·환율 (KR)",
+            "title": "코스피, 외국인 11일째 순매도에도 5150선 지켜…이번 주 1.7%, 코스닥은 5.5% 상승 - 마켓잉크",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Rd0RQLTk2TlFxMU9JVnFDQVpsamstVnZYS0diN0hpUE0wbnVwSGFVeXh1QThpUjlzeEdCeE5BdEJYTW1iOF9zSTloVk81WUhSUUpzdjBpczNXalJFSUdrS1dReVVRbXpEMUF5X3dsVQ?oc=5",
+            "published": "2026-12-18T18:48:34.000Z",
+            "snippet": "코스피, 외국인 11일째 순매도에도 5150선 지켜…이번 주 1.7%, 코스닥은 5.5% 상승 마켓잉크"
+          }
+        },
+        {
+          "index": 47,
+          "title_ko": "외국인 5조5000억원 순매도, 마이크론 실적 전망 부진에 코스피 주춤",
+          "summary": "외국인 누적 순매도가 약 5조5000억원에 이르렀습니다. 마이크론의 실적 전망 부진까지 겹쳐 코스피 상승세가 주춤했습니다. 메모리 업황에 대한 우려가 외국인 매도의 주요 배경으로 꼽힙니다.",
+          "why": "외국인 매도가 반도체 대형주에 집중되면 삼성전자·SK하이닉스 중심으로 지수 상단이 제한될 가능성이 있습니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "5조5000억 외국인 순매도, 마이크론 실적 전망 부진에 코스피 주춤 - 주간동아",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TdnJiVTlVY3VQU0cyWXJFN1hQcmFKTEFJSjQ2bTVqM2tXZGRBVXYxQnpDeGtUS3dVU3JVc002NXM5MS1BZ0RaTlF0eWIxUDBWOEk0TEhVajhMU0dhQXNGNlEyZVdzc2d2?oc=5",
+            "published": "2026-12-18T08:25:15.000Z",
+            "snippet": "5조5000억 외국인 순매도, 마이크론 실적 전망 부진에 코스피 주춤 주간동아"
+          }
+        },
+        {
+          "index": 45,
+          "title_ko": "2027년 1월 증시 전망, 코스피 5000~5300선 사이에서 주목할 변수",
+          "summary": "코스피가 내년 1월에 5000~5300선 사이에서 등락할 것이라는 전망이 나왔습니다. 주요 변수로는 미국 금리 경로, 외국인 수급, 반도체 업황이 거론됩니다.",
+          "why": "단기적으로 5300선 돌파보다는 박스권 등락 가능성에 무게가 실려 있어 추격 매수보다 변동성 관리가 필요한 구간입니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "2027년 1월 증시 전망, 코스피 5000선과 5300선 사이에서 주목할 변수 - 미디어원",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUVV9jZnVEdi1CdUlXRTNNdUl5ekVlZlVTUW5udkV0ai1rOS11ejhqODRVOWxRWDNUOHZwLWhvdjJ5SmgxWll2dkdhNUd3NFRZQUF3WFkzRWRWSEFwNEdReUlvdGs0Z3dMd0VkQlExYVo?oc=5",
+            "published": "2026-12-18T13:03:29.000Z",
+            "snippet": "2027년 1월 증시 전망, 코스피 5000선과 5300선 사이에서 주목할 변수 미디어원"
+          }
+        },
+        {
+          "index": 49,
+          "title_ko": "'1만피' 외치던 증권가, 한 달 만에 눈높이 낮췄다…엇갈리는 내년 코스피 전망",
+          "summary": "한 달 전 코스피 1만 포인트까지 거론하던 증권가가 내년 전망치를 잇달아 낮추고 있습니다. 증권사별 전망 편차도 커졌습니다.",
+          "why": "전망치 하향 흐름은 연말·연초 투자심리를 위축시킬 수 있어 지수 반등 폭이 제한적일 가능성을 시사합니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "1만피 외치던 증권가, 한 달 만에 눈높이 낮췄다···엇갈리는 내년 코스피 전망 - 스마트비즈",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ueFVyNHhodkUyMjRKblZsWll4cURjVzVQdHhqb2N4Ql9uYWw0RUFMODd0SG84UkN2cWFvY2d6Zl83MHVHUWliRmJWNWpmSmhodkNlMVlERlhMbUVuak4xQ3NCbm5WMEVGclk5cA?oc=5",
+            "published": "2026-12-18T06:16:05.000Z",
+            "snippet": "1만피 외치던 증권가, 한 달 만에 눈높이 낮췄다···엇갈리는 내년 코스피 전망 스마트비즈"
+          }
+        },
+        {
+          "index": 46,
+          "title_ko": "고금리에 집값 약보합…전문가 90% \"코스피 7000선 회복 어려워\"",
+          "summary": "고금리 기조로 집값이 약보합을 보이는 가운데, 전문가 10명 중 9명은 코스피가 7000선을 회복하기 어렵다고 내다봤습니다.",
+          "why": "금리 부담이 이어지는 동안 국내 증시는 대세 상승보다는 업종별 순환매 장세가 이어질 가능성이 큽니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "고금리에 집값 약보합…전문가 90% “코스피 7000선 회복 어려워” - 서울경제",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TU1RjTWdyNU42cFdadTQzdE45SmQ0ZVd4TW5mN2ktNURFY2JOdDZza19SSEZKNXRhekp6OGZJWktSV1daMktuam9PMnU2ZWFfTHc?oc=5",
+            "published": "2026-12-18T08:33:47.000Z",
+            "snippet": "고금리에 집값 약보합…전문가 90% “코스피 7000선 회복 어려워” 서울경제"
+          }
+        }
+      ]
+    },
+    {
+      "name": "반도체·주요 업종",
+      "items": [
+        {
+          "index": 12,
+          "title_ko": "마이크론 6.19% 하락에도 뉴욕증시 사흘째 상승 마감",
+          "summary": "마이크론은 매출 전망이 AI 수요 둔화 우려를 키우며 장중 10% 넘게 빠졌다가 6.19% 하락으로 마감했습니다. 그래도 다른 대형주 강세 덕에 지수는 올랐습니다.",
+          "why": "마이크론 약세는 같은 메모리 업종인 SK하이닉스·삼성전자 주가에 부담 요인으로 작용할 가능성이 있습니다.",
+          "article": {
+            "source": "Google News 뉴욕증시 마감 (KR)",
+            "title": "마이크론 6.19% 하락에도 뉴욕증시 사흘째 상승 마감 - 국제뉴스",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjd0JvMVNyS2E4SnhySXF5RnNWTlV4Zjd3ZWhSN0NrRUhzSGhhTlJJNGQzMXdaR3JmSjZjZDJLcVNDOU1taktteThSWXJKVE94NGhHclh6Q2kzdGVrc0QwR21yM3Q3dERoWkphUXJB?oc=5",
+            "published": "2026-12-18T21:22:28.000Z",
+            "snippet": "마이크론 6.19% 하락에도 뉴욕증시 사흘째 상승 마감 국제뉴스"
+          }
+        },
+        {
+          "index": 23,
+          "title_ko": "AMD·브로드컴 급등, 미·중 반도체 수출 기대에 AI 칩주 강세",
+          "summary": "미국의 대중국 반도체 수출 규제가 완화될 수 있다는 기대에 AMD와 브로드컴 등 AI 칩주가 급등했습니다. 메모리 약세와 달리 비메모리·AI 칩 쪽으로 매수세가 몰렸습니다.",
+          "why": "미·중 반도체 교역 기대는 삼성전자 파운드리와 국내 반도체 장비·소부장주에 긍정적인 신호가 될 수 있습니다.",
+          "article": {
+            "source": "Google News 반도체·대형주 (KR)",
+            "title": "AMD·브로드컴 급등, 미·중 반도체 수출 기대에 AI 칩주 강세 - AMEET MEDIA",
+            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqRFRob1E3NnlhUHpTN0NZVWJISzJvb1RnSFE0RlZENnpOb3JzTXZYQ0RpS0NpdHFidm5iYnR4YWRQaWZKRnFUd1EzTUZveDg2TkY1d0lZZXEtRW56blVTb0REV1U3aWVtVU5BMW55bzNGVFJaTGRj?oc=5",
+            "published": "2026-12-18T19:22:00.000Z",
+            "snippet": "AMD·브로드컴 급등, 미·중 반도체 수출 기대에 AI 칩주 강세 AMEET MEDIA"
+          }
+        },
+        {
+          "index": 3,
+          "title_ko": "엔비디아, 젠슨 황 CEO 복귀 관련 일부 내용 공개…추가 의문은 여전",
+          "summary": "엔비디아가 젠슨 황의 CEO 복귀와 관련한 일부 세부 내용을 공개했지만, 경영 공백과 지배구조를 둘러싼 의문이 계속 나오고 있습니다. 엔비디아 주가는 최근 52주 최저치까지 밀리는 등 불확실성이 이어지고 있습니다.",
+          "why": "엔비디아의 경영 불확실성은 HBM을 공급하는 SK하이닉스·삼성전자의 투자심리에 변동성 요인으로 작용할 수 있습니다.",
+          "article": {
+            "source": "Google News chips·big tech (EN)",
+            "title": "Nvidia shares some details and faces more questions on Jensen Huang’s reinstatement as CEO - WTOP News",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNREhyZnlMbE1wcHpjMldidjA5cXRIbnNlRm5iUk41cm1TSF9hZ2RVNWYwZGhsWmJBVG1lMEZMTjRvRnVUdHJGQ0VZcHJ5TkxaQkgyc1FPWDV5eXRKVUVmTEVzYmNaNWVTQnNyRFdHNDcxLUdCQkctY2tlNzFOeGlyTm55TTMyZWpUUEJOeEVfeUZfODIzSW44V2xPQ1JnanJNS0pOMDUtRTMxY2cxSkRlM0VZc0xfSFRQR3lSQmhYNXhMZw?oc=5",
+            "published": "2026-12-18T21:35:51.000Z",
+            "snippet": "Nvidia shares some details and faces more questions on Jensen Huang’s reinstatement as CEO WTOP News"
+          }
+        },
+        {
+          "index": 36,
+          "title_ko": "테슬라, 시포트의 목표가 483달러 상향에 2.82% 상승",
+          "summary": "증권사 시포트가 테슬라 목표주가를 483달러로 올렸고, 주가는 2.82% 상승했습니다. 테슬라는 이날 마이크로소프트와 함께 지수 상승을 이끈 대형주로 꼽혔습니다.",
+          "why": "테슬라 강세는 LG에너지솔루션 등 국내 2차전지와 전기차 부품주의 투자심리 개선에 우호적인 요인입니다.",
+          "article": {
+            "source": "Google News chips·big tech (EN)",
+            "title": "Tesla Stocks Rise 2.82% as Seaport Lifts Its Target to $483 - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOT2pHemlsbF9UenN0ZHZzR0lUSTl6TkJUSVpGeHc2dmtWcUYtajBxQkVrQkh1RDZPSi1jdjlXd0pqOTNOMW9paXpyZENyb2lLcDNlY1RZQVNnY1VIR1JnN0ROWlQzakpDQUFLeDFPc2xZeTItTmF1Ty12Vkk1X0NtcEFCYWc1cEtzSjJDQnJYU2VURDR4RHRldGY5OHVEYzlFbEM5cDhnMzRwcXRXRnY5dzkxZzB4TzNz?oc=5",
+            "published": "2026-12-18T18:15:55.000Z",
+            "snippet": "Tesla Stocks Rise 2.82% as Seaport Lifts Its Target to $483 TradingView"
+          }
+        }
+      ]
+    }
+  ]
+}
