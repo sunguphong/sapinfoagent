@@ -1,0 +1,181 @@
+{
+  "overview": "CES 2027 개막을 3주가량 앞둔 시점으로, 참가 기업들의 사전 공개와 전시 계획 발표가 쏟아지고 있습니다. 중국 로봇청소기 업체 드리미가 갑작스럽게 전시를 취소해 화제가 됐고, 하이센스·LG·삼성 등은 RGB 기반 차세대 TV 기술 경쟁을 예고했습니다. 국내에서는 4대 그룹 총수가 이번 CES에 불참하는 가운데, 한국 스타트업이 CES 2027 혁신상의 58%를 차지하고 서울시가 71개 스타트업으로 '서울 원팀'을 꾸리는 등 스타트업 중심의 존재감이 두드러집니다. 반도체 쪽에서는 AMD가 이번 CES에서 RDNA 5를 공개하지 않을 것이라는 관측과 함께 엔비디아 젠슨 황의 기조연설에 대한 시장의 시선이 쏠리고 있습니다.",
+  "categories": [
+    {
+      "name": "CES 주요 발표·일정",
+      "items": [
+        {
+          "index": 21,
+          "title_ko": "드리미, CES 2027 전시 전격 철회…전시장에 큰 공백",
+          "summary": "중국 로봇청소기·가전 업체 드리미(Dreame)가 CES 2027 전시를 취소했습니다. 최근 CES에서 대규모 부스를 운영해 온 업체인 만큼 전시장에 큰 공백이 생길 것으로 보이며, 여러 해외 매체가 철회 배경에 주목하고 있습니다.",
+          "why": "로봇청소기 시장에서 경쟁하는 삼성·LG에는 이번 CES에서 중국 경쟁사의 공세가 일부 줄어드는 셈이라 홍보 여건이 달라질 수 있습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Dreame Pulls Out of CES 2027, Leaving a Huge Hole on the Show Floor - CNET",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ITThrcm1oc3pFUWtUcGZFbEFkMG01LWJXMFlGLTdhcEhPX0pPQWlqNmx6bjk4R1FNMUx5WkxMOUtRVWFRYTFkVVh0QXlRWEwtaUlCVGJ5blE3aEU2aGpleW1HRUVIQQ?oc=5",
+            "published": "2026-12-18T15:54:00.000Z",
+            "snippet": "Dreame Pulls Out of CES 2027, Leaving a Huge Hole on the Show Floor CNET"
+          }
+        },
+        {
+          "index": 20,
+          "title_ko": "댄 아이브스 \"엔비디아 '젠슨 스캔들' 끝나지 않아\"…CES 2027이 젠슨 황의 시험대",
+          "summary": "웨드부시의 댄 아이브스는 엔비디아를 둘러싼 논란이 아직 마무리되지 않았다고 평가했습니다. 그는 젠슨 황 CEO가 CES 2027 무대에서 시장 신뢰를 회복할 수 있을지가 중요한 시험대가 될 것이라고 짚었습니다.",
+          "why": "엔비디아의 CES 발표 내용과 시장 반응은 HBM 등을 공급하는 SK하이닉스·삼성전자의 주가와 업황 전망에도 직결됩니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Dan Ives Says Nvidia's 'Jensen Scandal' Isn't Over. Huang Faces A Crucial CES 2027 Test - Benzinga",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQnZQVGl2Wml4MGhOWmpmcUpOeV9aQXFSS005ZEl6RVhuSE5aSE5rbDJBd04tOTVVLU9rN1M0blpmYkFKcS0xaTk2eXA1eTZTcHBtWUdQQ0tKTUt1SDRWcEZzRXZIWXg4UHZQMnVCTlRmSEpOc3hORERlNG4wRDIteVNCQ2dmS0lhd01BaHpUVmdVWHRJeklCMzBLWQ?oc=5",
+            "published": "2026-12-18T15:59:00.000Z",
+            "snippet": "Dan Ives Says Nvidia's 'Jensen Scandal' Isn't Over. Huang Faces A Crucial CES 2027 Test Benzinga"
+          }
+        }
+      ]
+    },
+    {
+      "name": "국내 기업 동향",
+      "items": [
+        {
+          "index": 2,
+          "title_ko": "4대 그룹 총수 빠지는 CES…국내외 CEO 누가 뛰나",
+          "summary": "이번 CES 2027에는 국내 4대 그룹 총수가 현장에 참석하지 않을 전망입니다. 이에 따라 각 그룹 계열사 CEO와 경영진이 현장 행보를 이끌게 되며, 국내외 주요 CEO들의 참가 동향이 관심을 모으고 있습니다.",
+          "why": "총수 불참으로 전문경영인 중심의 기술·사업 메시지가 이번 CES에서 국내 기업 행보의 핵심이 될 것으로 보입니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "4대 그룹 총수 빠지는 CES…국내외 CEO 누가 뛰나 - IT조선",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVTmR4MGFzQ1hHY0JESlpHeURWYWFfeXM5cE5XanJhOWZ6M3l6SHhYRVByX1NpMkNvRFZVN2ZsdzVZNllvX29UNFJZOU5uY1M5SHhGaUdLcjc3YXQxT2J2V0FZdF8zQlN5WDJ6aVZDeETSAXRBVV95cUxOVk50eV9MckpTU3JwaEtmNVZwd0J0enpHaVNPOW91WFl6alBxdW9UeDZTY1d2UURwVWhQdGxWZjBkOVhnc2JndXVGYmxXY2dOOWIzUmVTS0ZKSDJBcW5HeXhTN0JjczlUbl9IMjB1S3FmMU1uSA?oc=5",
+            "published": "2026-12-18T21:00:00.000Z",
+            "snippet": "4대 그룹 총수 빠지는 CES…국내외 CEO 누가 뛰나 IT조선"
+          }
+        },
+        {
+          "index": 49,
+          "title_ko": "북미 주방 겨냥한 삼성전자…CES 신제품 공개·현지 공급망 확대",
+          "summary": "삼성전자가 CES에서 북미 주방가전 시장을 겨냥한 신제품을 선보입니다. 이와 함께 현지 공급망도 확대해 북미 빌트인·주방가전 공략을 강화할 계획입니다.",
+          "why": "관세·현지화 압박 속에서 북미 생산·공급 기반을 넓히는 전략이어서, 국내 가전 업계의 미국 시장 대응 방향을 보여 줍니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "북미 주방 겨냥한 삼성전자…CES 신제품·현지 공급망 확대 - 아시아타임즈",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uNG9kMEFQZENRVnAzUm1HN3B6T2NfVUdrVU1fTXJ0bWtyTVc3MnVGenA1T3N4WV9vaHUxc1pJS2MwSXFhcEFTd1BFOFR2QkhQZkRVcEUyVXBXSnUyb0E?oc=5",
+            "published": "2026-12-18T07:00:00.000Z",
+            "snippet": "북미 주방 겨냥한 삼성전자…CES 신제품·현지 공급망 확대 아시아타임즈"
+          }
+        },
+        {
+          "index": 23,
+          "title_ko": "[유출] 삼성 2027년 OLED TV 라인업, 7시리즈 신설·8시리즈 무광 패널 적용",
+          "summary": "삼성전자의 2027년 OLED TV 라인업 정보가 유출됐습니다. 새로운 7시리즈가 추가되고 8시리즈에는 무광(매트) 디스플레이가 적용되는 것으로 알려졌으며, CES 2027에서 공식 공개될 가능성이 큽니다.",
+          "why": "보급형 OLED 라인업이 넓어지면 국내 소비자의 OLED TV 선택지가 늘고 LG전자와의 가격 경쟁도 한층 치열해질 수 있습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Leak: Samsung's 2027 OLED TV lineup brings new 7-series, matte 8-series - FlatpanelsHD",
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xWlNNOFBGekQwVWltc0lwR0hPdlNIaUhGZ3pJMmZvOUV2NXUwbGRiN0VidlV5eVRHdmVpZzRNVGRTa1FfbE5uTm42RHVkLXdzYmJTV2J2aVN6TXdoT2ZvNHZwZ2lBSUZjOHRsXzRNcXdxX3c4aE9xM0Vn?oc=5",
+            "published": "2026-12-18T15:35:17.000Z",
+            "snippet": "Leak: Samsung's 2027 OLED TV lineup brings new 7-series, matte 8-series FlatpanelsHD"
+          }
+        },
+        {
+          "index": 12,
+          "title_ko": "LG전자, BT.2020 색역 130% 구현한 116인치 마이크로 RGB AI TV 공개",
+          "summary": "LG전자가 116인치 초대형 마이크로 RGB AI TV를 선보였습니다. 이 제품은 BT.2020 색역 기준 130%를 구현했으며, CES를 앞두고 프리미엄 TV 기술 경쟁에 나선 것으로 풀이됩니다.",
+          "why": "OLED와 함께 RGB 백라이트 기술이 프리미엄 TV의 새 축으로 떠오르면서 삼성·하이센스 등과의 화질 경쟁이 본격화되고 있습니다.",
+          "article": {
+            "source": "Google News CES Las Vegas tech (EN)",
+            "title": "LG Introduces 116-Inch Micro RGB AI TV With 130% BT.2020 Color Gamut Coverage - AndroidGuys",
+            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPc3VHOVNzN1FXQk13b0tOSDhRSjFYVDRsWUpxZktFZnhVdUNvS1A2dUpSRER1aUtCbHNWR2dTdjRNWE9TWTdDN2dNRHpUT2JyaDRLWTg4YmF1MllhTGlsbmFWOVd4X2pMWUJCbl9zUmZoZ2FrcDBjNXZlVnNQc1ljLU1YUGtaSFJTMDA2RXRoREtWOXM?oc=5",
+            "published": "2026-12-18T17:01:40.000Z",
+            "snippet": "LG Introduces 116-Inch Micro RGB AI TV With 130% BT.2020 Color Gamut Coverage AndroidGuys"
+          }
+        },
+        {
+          "index": 46,
+          "title_ko": "딥엑스, CES 2027서 AWS·에릭슨·가와사키와 피지컬 AI 미래 논의",
+          "summary": "국내 AI 반도체 기업 딥엑스가 CES 2027에서 AWS·에릭슨·가와사키 관계자들과 함께 패널 토론을 엽니다. 토론에서는 피지컬 AI의 미래와 상용화 방안을 다룹니다.",
+          "why": "글로벌 빅테크·제조사와 나란히 무대에 서는 만큼, 국산 온디바이스 AI 칩의 해외 협력 기회가 넓어질 수 있습니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "딥엑스, CES 2027서 AWS·에릭슨·가와사키와 피지컬 AI 미래 논의 - 스타트업엔(StartupN)",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hSGVkZW1sSFJ2cGp5SC1oSVpaTlJQUjhBdTZIT0R1XzRGZzA4X0UtQ2dSOEpfcFlvTWRMemJtbGlwSW11Q001V3NNam5kSXYzT0Q1ekFNN2wycFdVTjh4UUduMFdtT0Zu0gFsQVVfeXFMTkZLUlRnQzlDemJmZ1ZOS2ttdmZTaG41RlVsbFVXTGtsUVdXdGdsajlnVGhlb0ZRVFlQWXRfelY3bmtvNUEwMEpINXhCdUM4TWtOcjIwTTZKOWVQeDdfSmhDNDdzMjl6N25wdVl5?oc=5",
+            "published": "2026-12-18T09:01:27.000Z",
+            "snippet": "딥엑스, CES 2027서 AWS·에릭슨·가와사키와 피지컬 AI 미래 논의 스타트업엔(StartupN)"
+          }
+        }
+      ]
+    },
+    {
+      "name": "혁신상·스타트업",
+      "items": [
+        {
+          "index": 48,
+          "title_ko": "CES 2027 혁신상 58% 휩쓴 K-스타트업…AI로 생활·산업 현장 정조준",
+          "summary": "한국 스타트업이 CES 2027 혁신상 수상의 58%를 차지한 것으로 집계됐습니다. 수상작은 주로 AI를 일상생활과 산업 현장에 적용한 기술들입니다.",
+          "why": "국내 스타트업의 기술 경쟁력이 글로벌 무대에서 인정받으며 해외 투자 유치와 판로 개척에 유리한 발판이 마련됐습니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "CES 2027 혁신상 58% 휩쓴 K-스타트업…AI로 생활·산업 현장 정조준 - 위런치",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2U2ZaZWViWWRHNjVSOTZOQlhxZlVQTkJabnRkckxndUdZUnpjMktGbTZxbDZYTFhESkhhSXJIQk1CQWNBc3VTV1ZlbzJsTGdrYU1DVDJkQ2lnMEhtTkdVOVBEZmU?oc=5",
+            "published": "2026-12-18T07:16:15.000Z",
+            "snippet": "CES 2027 혁신상 58% 휩쓴 K-스타트업…AI로 생활·산업 현장 정조준 위런치"
+          }
+        },
+        {
+          "index": 29,
+          "title_ko": "국가대표급 스타트업 71곳 '서울 원팀'…CES서 기술력 뽐낸다",
+          "summary": "서울시가 유망 스타트업 71곳으로 '서울 원팀'을 꾸려 CES 2027에 참가합니다. 통합관 형태로 참가 기업들의 기술력을 알리고 해외 투자·협력 기회를 모색할 예정입니다.",
+          "why": "지자체 차원의 대규모 공동관은 개별 참가가 어려운 초기 스타트업의 글로벌 진출 문턱을 낮춰 줍니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "국대급 스타트업 71곳으로 꾸린 '서울 원팀'…CES서 기술력 뽐낸다 - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hSTRfRkR1eWZTbUJjN0lQTzlQbFRoMDVUNTNPX2dQZEFsNHpnTlVjUEMtbEFLN1pyLThhdDg4T1oxeHk3RFJINEJwczFDOEl2ZTlsNi1oX3dXZlQ1S1Fxdi1yODY5YXhOdHfSAW9BVV95cUxOTUhWSVhQWjl1QUctaFlVb0p2bkJfMVlRSG5yM3VQZXdJYmdhLW4wdXplQmM2bGJfdWJBOEpGUGtXOGxIcElWSzBPbTIwaUs0cUZfZy1BaXJlQklYZ1dxMHFsbnJYbVhxaFRVVDJQdTg?oc=5",
+            "published": "2026-12-18T14:08:42.000Z",
+            "snippet": "국대급 스타트업 71곳으로 꾸린 '서울 원팀'…CES서 기술력 뽐낸다 머니투데이"
+          }
+        }
+      ]
+    },
+    {
+      "name": "신제품·기술 트렌드",
+      "items": [
+        {
+          "index": 42,
+          "title_ko": "하이센스, CES 2027서 세계 최초 다원색 RGB MiniLED TV 공개",
+          "summary": "하이센스가 기존 RGB 3원색에 색을 더한 4원색 방식의 다원색 RGB MiniLED TV를 CES 2027에서 공개합니다. 회사 측은 이 제품이 세계 최초라고 강조했으며, 색 재현력을 끌어올린 것이 핵심입니다.",
+          "why": "중국 업체가 RGB 백라이트 기술에서 앞서 나가면서 삼성·LG의 프리미엄 TV 시장 방어 부담이 커지고 있습니다.",
+          "article": {
+            "source": "Google News CES 혁신상·전시 (KR)",
+            "title": "하이센스, CES 2027에서 세계 최초 다원색 RGB MiniLED TV 공개 - 뉴시스",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBramVjc0JjdS1hbGtoVjhrcXctZjZDQkFNZ2ppSktDc3k4YmFKeVNBR1pLTWpCUHhCUUU2UG95cEhod19EMUJFQXROT2twaUkyRGlWeEhYYTBTd1BJY3BNMA?oc=5",
+            "published": "2026-12-18T09:51:08.000Z",
+            "snippet": "하이센스, CES 2027에서 세계 최초 다원색 RGB MiniLED TV 공개 뉴시스"
+          }
+        },
+        {
+          "index": 35,
+          "title_ko": "\"AMD, CES서 RDNA 5 공개 안 한다\"…유출 정보",
+          "summary": "유명 유출자에 따르면 AMD는 CES 2027에서 차세대 라데온 GPU 아키텍처 RDNA 5를 공개하지 않을 예정입니다. AMD가 내놓은 CES 티저 역시 그래픽카드 팬들의 기대와는 거리가 있을 수 있다는 분석이 나왔습니다.",
+          "why": "차세대 GPU 출시 시점이 늦춰지면 GDDR7 등 그래픽 메모리를 공급하는 국내 메모리 업체의 수요 전망에도 영향을 줄 수 있습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "AMD won’t unveil RDNA 5 at CES – Leaker claims - OC3D",
+            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObmJnYWwyMVprTTM4QUZZa04tZDBvbnplejUxRXphTUdieGhfYVdHVjk1Tzg5U1ktYk43NzhacEJ2X2pFR0ZrazNqNHVrc0RSSTVNN296THNVWnF3V3Y2N2RIRUg1Q09kX3UzaERralU0dkltSTgzcHM0b2ExX2xZb1NrQWpsSnJCMmdwaTBocw?oc=5",
+            "published": "2026-12-18T12:13:49.000Z",
+            "snippet": "AMD won’t unveil RDNA 5 at CES – Leaker claims OC3D"
+          }
+        },
+        {
+          "index": 25,
+          "title_ko": "BMW 첫 전기 M3, CES 2027 데뷔 앞두고 티저 공개",
+          "summary": "BMW가 고성능 M3의 첫 순수 전기차 모델을 CES 2027에서 공개한다며 티저를 선보였습니다. CES가 자동차 업계의 주요 신차 발표 무대로 자리 잡았음을 보여 주는 사례입니다.",
+          "why": "고성능 전기차 경쟁이 거세지면서 배터리·전장 부품을 공급하는 국내 기업과 현대차 N 브랜드에도 자극이 될 전망입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "First-ever Electric BMW M3 teased ahead of CES 2027 debut - The Supercar Blog",
+            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTF9Ra0kxdG53aXNnVFVhemxzbXNhbW4tWlMtRDBlekJsa21qakpVTDd1UWVubkR6Y1M2a0oxZm1HT2tzMXN1MGVxdW5DWTdtdF80OGdORS1lWUduTkhGcmVVekRvelc2WW43WWY2cFpmaTNEQmZzbThWdjZ3VlJLYUlFTzVNX2JwRDFVX2pYLW9BQkZp?oc=5",
+            "published": "2026-12-18T14:44:25.000Z",
+            "snippet": "First-ever Electric BMW M3 teased ahead of CES 2027 debut The Supercar Blog"
+          }
+        }
+      ]
+    }
+  ]
+}
