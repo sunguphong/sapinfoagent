@@ -1,0 +1,14 @@
+2026-12-19T22:51:36.245Z run 20261219225136 start (agent=supervisor "총괄 에이전트", source=github, mode=send)
+2026-12-19T22:51:36.246Z waiting 504s until 08:00
+2026-12-19T23:00:01.668Z sap: sent - 수집 경고 2건: Google News 행사 (KR): Status code 429 / Google News 행사 (EN): Status code 429
+2026-12-19T23:00:01.668Z realestate: sent
+2026-12-19T23:00:01.668Z stock: off
+2026-12-19T23:00:01.668Z skincare: sent
+2026-12-19T23:00:01.668Z sapmm-jobs: sent
+2026-12-19T23:00:01.668Z ces: sent
+2026-12-19T23:00:01.668Z smallbiz: sent
+2026-12-19T23:00:01.668Z pc: SAP MM 구인정보 · 원티드 PC 수집본: ok 06:31 수집 · 25건
+2026-12-19T23:00:01.668Z pc: 관리 웹 공개 주소: ok 응답 정상
+2026-12-19T23:00:01.670Z html saved: /home/runner/work/sapinfoagent/sapinfoagent/output/supervisor/2026-12-20_20261219225136.html
+2026-12-19T23:00:02.934Z mail sent: <627c64af-7348-2e79-efd4-2bf6db74ba65@gmail.com> -> upsan77@gmail.com
+2026-12-19T23:00:02.935Z done
