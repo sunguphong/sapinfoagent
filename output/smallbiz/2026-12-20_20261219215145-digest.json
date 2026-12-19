@@ -1,0 +1,106 @@
+{
+  "overview": "■ 오늘 챙길 지원 혜택: 화성시·경기도에서 새로 신청할 수 있는 지원은 없습니다. 정부 지원으로는 소상공인 경영안정 바우처(마감일 공고 원문 확인)와 방통위 소상공인 방송광고 제작·송출비 지원(마감일 원문 확인)이 있습니다.\n■ 정책 흐름: 여야가 2027년 예산 825조 원에 합의해 내년 소상공인 지원 예산의 윤곽이 잡혔습니다. 다만 연말 골목상권 폐업이 늘고 있다는 보도가 이어지고 있습니다. 소공연·신용회복위원회·서민금융진흥원이 손잡고 위기 소상공인 재기 지원에 나서는 등 채무조정과 재기 지원이 강화되는 흐름입니다.",
+  "categories": [
+    {
+      "name": "신청 가능한 지원사업",
+      "items": [
+        {
+          "index": 58,
+          "title_ko": "[정부] 「소상공인 경영안정 바우처 지원사업」 시행 수정 공고 (중소벤처기업부)",
+          "summary": "중소벤처기업부가 소상공인의 경영 부담을 덜기 위한 경영안정 바우처 지원사업 공고를 12월 14일에 수정해 다시 냈습니다. 지원 대상, 바우처 금액, 사용처는 목록에 내용이 없으므로 공고 원문을 확인해야 합니다. 마감일도 공고 원문에서 확인해야 하며, 중기부 누리집 사업공고나 소상공인24에서 볼 수 있습니다.",
+          "why": "업종 제한이 없는 소상공인 대상 사업이면 동탄 피부관리샵 사장님도 대상일 가능성이 큽니다. 대상 여부 확인이 필요하니, 수정 공고에서 매출 기준과 신청 기간을 확인한 뒤 바로 신청하세요.",
+          "article": {
+            "source": "중소벤처기업부 사업공고 (공식)",
+            "title": "｢소상공인 경영안정 바우처 지원사업｣ 시행 수정 공고",
+            "link": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073327",
+            "published": "2026-12-14T18:44:11+09:00",
+            "snippet": ""
+          }
+        },
+        {
+          "index": 46,
+          "title_ko": "[정부] 방통위, 소상공인 방송광고 제작·송출비 지원사업 공모",
+          "summary": "방송통신위원회가 소상공인의 방송광고 제작비와 송출비를 지원하는 사업 참여자를 공모합니다. 지원 금액과 선정 규모는 기사 목록에 나와 있지 않습니다. 마감일도 공고에 없으므로 방통위 또는 한국방송광고진흥공사(코바코) 공고 원문을 확인해야 합니다.",
+          "why": "소상공인이면 업종과 관계없이 신청할 수 있는 사업으로 보이지만 대상 여부 확인이 필요합니다. 연초 신규 고객 모집을 위해 지역 방송·IPTV 광고를 고려한다면 공고 원문에서 자격과 마감일을 확인하세요.",
+          "article": {
+            "source": "Google News 소상공인 지원사업 신청·공고 (KR)",
+            "title": "방통위, 소상공인 방송광고 제작·송출비 지원사업 공모 - 서울Pn",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9hZ2xEZTZfQUdDZHlhcTdHWUlMYVBtOXZpeXlBRzduZ05iamU5N0RMWFN2aDFVbUFUd1NGdThjQ1M1aW9pc2VfR1pxUUJIOHZ1V2xkNVRPaGI2WEhpMFZZdmxma25FeGF3NG1ON3hHUzJ2MmVTZTA1VWJpcw?oc=5",
+            "published": "2026-12-18T13:23:12.000Z",
+            "snippet": "방통위, 소상공인 방송광고 제작·송출비 지원사업 공모 서울Pn"
+          }
+        }
+      ]
+    },
+    {
+      "name": "소상공인 정책 동향",
+      "items": [
+        {
+          "index": 40,
+          "title_ko": "소공연·신용회복위원회·서민금융진흥원 업무협약…위기 소상공인 재기 지원",
+          "summary": "소상공인연합회, 신용회복위원회, 서민금융진흥원이 협약을 맺고 빚 부담 등으로 위기에 놓인 소상공인의 채무조정과 재기를 함께 지원하기로 했습니다. 구체적인 신청 창구와 지원 내용은 앞으로 안내될 예정입니다.",
+          "why": "대출 상환이 부담된다면 신용회복위원회(국번 없이 1600-5500)와 서민금융진흥원(1397) 상담을 미리 받아 두면 도움이 됩니다.",
+          "article": {
+            "source": "Google News 소상공인 지원사업 신청·공고 (KR)",
+            "title": "소공연·신복위·서금원 맞손…위기 소상공인 재기 지원 - 재경일보",
+            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB6M0ZFckpXb3JOLU85SVpFWEZvSzJ4QWJkcFlWYUNtQVNJbGcyYXAzTWZDUExCS25oMXcwM3dvYTdnc0E2djdKeG5aSQ?oc=5",
+            "published": "2026-12-19T02:41:48.000Z",
+            "snippet": "소공연·신복위·서금원 맞손…위기 소상공인 재기 지원 재경일보"
+          }
+        },
+        {
+          "index": 17,
+          "title_ko": "'미래대응기금' 쟁점 넘어 2027년 예산 825조 원 여야 합의",
+          "summary": "여야가 쟁점이던 미래대응기금 문제를 극적으로 정리하고 2027년도 예산 825조 원에 합의했습니다. 예산이 확정되면 내년 초부터 소상공인 지원사업 공고가 잇따라 나올 전망입니다.",
+          "why": "지금 바로 신청할 사업은 아니지만, 1~2월 정책자금과 바우처 공고에 대비해 사업자등록증과 부가세 과세표준증명 등 서류를 미리 준비해 두면 좋습니다.",
+          "article": {
+            "source": "Google News 자영업자 대책 (KR)",
+            "title": "‘미래대응기금’ 벽 넘어 극적으로…‘예산 825조’ 여야 합의 - JTBC",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PNkZMX0JHbXVCVE5mWGVaUzEzZWVkMExfamJFNW0zT3dZZkotYWdlZGJFVjF3WVpJUkZsc09iUkNoVXgtbElCWTRtQno1VFhRd1AzTk9MeU0xbk41czBTU1Q2czhJUEVpdWc?oc=5",
+            "published": "2026-12-19T12:59:12.000Z",
+            "snippet": "‘미래대응기금’ 벽 넘어 극적으로…‘예산 825조’ 여야 합의 JTBC"
+          }
+        },
+        {
+          "index": 1,
+          "title_ko": "수출은 1조 달러 돌파, 골목상권은 폐업 한파",
+          "summary": "수출은 사상 처음 1조 달러를 넘겼지만 내수 부진으로 골목상권 자영업자의 폐업이 늘고 있다는 보도입니다. 수출 호조와 체감 경기 사이의 격차가 커지고 있습니다.",
+          "why": "폐업을 고민 중이라면 소진공의 '희망리턴패키지'(폐업·재기 지원)가 내년 공고되는지 확인해 두세요.",
+          "article": {
+            "source": "Google News 소상공인 정책자금·지원금 (KR)",
+            "title": "수출은 1조 달러, 골목은 폐업 한파 - 충청투데이",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tZWhydklwYm56RkxHcXItbHUtWlVSaEJiYzVlaGJpcndKc3JFOWhBQ2FmQUFJVDZGTDRuU3BPQ2N0cS1aakJCVW5JVER2Mzd6OGJqOHBpZ0FKZ01DZFJTQmctR2hBcDg4TmsyWXhB?oc=5",
+            "published": "2026-12-19T21:00:00.000Z",
+            "snippet": "수출은 1조 달러, 골목은 폐업 한파 충청투데이"
+          }
+        },
+        {
+          "index": 54,
+          "title_ko": "경기도, 연말 소상공인 플리마켓 '경기 온(溫) 잇 마켓' 개최…40여 곳 판로 지원",
+          "summary": "경기도가 연말을 맞아 도내 소상공인 40여 곳이 참여하는 플리마켓 '경기 온(溫) 잇 마켓'을 열어 판로를 지원했습니다. 참여 업체는 이미 선정된 상태입니다.",
+          "why": "이번 행사는 신청이 끝났지만, 홈케어 화장품 등 판매 상품이 있다면 내년 경기도 판로 지원 행사 공고를 눈여겨볼 만합니다.",
+          "article": {
+            "source": "Google News 경기도·경기신보 소상공인 (KR)",
+            "title": "경기도, 연말 플리마켓 개최… 소상공인 40여곳 판로 지원 - 천지일보",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52d3VUYk9GYzQtUmxhbG1YYVFHTXA1X2daQU1veEtGRjRIcEtaQlVIZ3JOdjdKc2NGNXlqYzJVR0dLTWNMR0lTbU5jNnA3QnNFMnpWd3B1aWYyalhoWW5sRUlmU2NzclAtdVE?oc=5",
+            "published": "2026-12-17T14:10:33.000Z",
+            "snippet": "경기도, 연말 플리마켓 개최… 소상공인 40여곳 판로 지원 천지일보"
+          }
+        },
+        {
+          "index": 47,
+          "title_ko": "특허청, 소상공인 상표 집중 지원 위해 조직 보강",
+          "summary": "특허청이 소상공인의 상표 출원과 보호를 집중 지원하기 위해 담당 조직을 보강했습니다. 내년에 관련 지원사업이 확대될 가능성이 있습니다.",
+          "why": "샵 이름이나 자체 브랜드를 상표로 등록하지 않았다면 내년 특허청 소상공인 상표 지원사업 공고를 챙겨 보세요.",
+          "article": {
+            "source": "Google News 소상공인 지원사업 신청·공고 (KR)",
+            "title": "특허청, 소상공인 상표 집중 지원을 위한 조직 보강 - 서울Pn",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4YzdQM1o0MG45MjJVaG1LOW1QaDVRZHJRM1NqNjUtaWRSeFJFU2VUb3lDdWxua21FU2dxSExqYlF2VXhoVllrODB6SnpSVlVNaU92WmgwR1lzQ0NUbHA1dHRHaFBsVmx6aGxqWHFBTjA4bWJqQkFuY19qYw?oc=5",
+            "published": "2026-12-18T13:19:41.000Z",
+            "snippet": "특허청, 소상공인 상표 집중 지원을 위한 조직 보강 서울Pn"
+          }
+        }
+      ]
+    }
+  ]
+}
