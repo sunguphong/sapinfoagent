@@ -1,0 +1,176 @@
+{
+  "overview": "CES 2027 개막(2027년 1월 6일, 라스베이거스) D-17로, 참가 기업들의 사전 공개와 혁신상 수상 소식이 쏟아지는 막바지 준비 단계입니다. 삼성·LG는 CES 본행사에 앞서 단독 무대를 열고 로봇·AI 가전을 전면에 내세울 예정이며, LG전자는 45인치 5K2K 올레드 게이밍 모니터와 116인치 Micro RGB TV, 표정을 바꾸는 로봇 얼굴 등 신제품을 잇달아 예고했습니다. 디스플레이 분야에서는 하이센스가 4색 RGB MiniLED TV로 LG에 맞불을 놓으며 차세대 TV 화질 경쟁이 달아오르고 있습니다. 반면 소니가 1967년 이후 처음으로 CES에 불참하고 드리미도 전시를 취소했으며, 국내 4대 그룹 총수도 현장에 나서지 않을 것으로 알려졌습니다. 자동차 부품사들의 로봇 사업 전환, 국내 스타트업의 혁신상 수상과 피지컬 AI 논의 등 '로봇·AI'가 이번 CES의 핵심 키워드로 자리 잡고 있습니다.",
+  "categories": [
+    {
+      "name": "국내 기업 동향",
+      "items": [
+        {
+          "index": 0,
+          "title_ko": "주인공은 로봇·AI 가전…CES 앞두고 단독 무대 여는 삼성·LG",
+          "summary": "삼성전자와 LG전자가 CES 2027 본행사에 앞서 각자 단독 행사를 열고 신제품과 전략을 공개합니다. 두 회사 모두 로봇과 AI 가전을 핵심 주제로 내세울 것으로 전망됩니다.",
+          "why": "국내 양대 가전사가 CES에서 무엇을 주력으로 내세우는지에 따라 내년 가전 시장의 AI·로봇 경쟁 구도를 가늠할 수 있습니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "주연은 로봇·AI 가전…CES 앞서 단독 무대 여는 삼성·LG - IT조선",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2eTlsaEJQZ2x2Yklmdzk3SlpsYm54NmV3T0JEME0wdDhjOWlGNG5tTzg3aWo1QjNqLXpxa3NzaXctZjFoTWZ5MFBMMWZSbE5SenFKWEpTV3JOU1RZdHBoN3p2bjBrcHNqb1RJa0ZmZG7SAXRBVV95cUxPSHI5YzJ5c2JXUWhwWXNJX0l1ajliS1pqLU5BWUZnUXFUc2RHTlhqc1N2UVdJMjZ0MjFLbDlybFFhU0Y4OEpTSkN6NC1HaW1zajlvX01iNE50LWJRWlRNSVJXVU00Nk94TEFRTWpHSVE2TzQwdQ?oc=5",
+            "published": "2026-12-19T22:00:00.000Z",
+            "snippet": "주연은 로봇·AI 가전…CES 앞서 단독 무대 여는 삼성·LG IT조선"
+          }
+        },
+        {
+          "index": 39,
+          "title_ko": "4대 그룹 총수 빠지는 CES…국내외 CEO 중 누가 뛰나",
+          "summary": "이번 CES 2027에는 삼성·SK·현대차·LG 등 국내 4대 그룹 총수가 참석하지 않을 것으로 알려졌습니다. 대신 각 계열사 CEO와 해외 주요 기업 경영진이 현장에서 사업 협력과 전략 발표를 이끌 전망입니다.",
+          "why": "총수 대신 전문경영인 중심으로 CES를 치르면서, 현장에서 나오는 협력·투자 발표의 무게감과 형태가 달라질 수 있습니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "4대 그룹 총수 빠지는 CES…국내외 CEO 누가 뛰나 - IT조선",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVTmR4MGFzQ1hHY0JESlpHeURWYWFfeXM5cE5XanJhOWZ6M3l6SHhYRVByX1NpMkNvRFZVN2ZsdzVZNllvX29UNFJZOU5uY1M5SHhGaUdLcjc3YXQxT2J2V0FZdF8zQlN5WDJ6aVZDeETSAXRBVV95cUxOVk50eV9MckpTU3JwaEtmNVZwd0J0enpHaVNPOW91WFl6alBxdW9UeDZTY1d2UURwVWhQdGxWZjBkOVhnc2JndXVGYmxXY2dOOWIzUmVTS0ZKSDJBcW5HeXhTN0JjczlUbl9IMjB1S3FmMU1uSA?oc=5",
+            "published": "2026-12-18T21:00:00.000Z",
+            "snippet": "4대 그룹 총수 빠지는 CES…국내외 CEO 누가 뛰나 IT조선"
+          }
+        },
+        {
+          "index": 4,
+          "title_ko": "LG 울트라기어 evo GX9(45GX950C): 1,700니트 45인치 5K2K 올레드 모니터와 'AIbyME' 공개",
+          "summary": "LG전자가 CES 2027에서 선보일 45인치 5K2K 해상도의 올레드 게이밍 모니터 '울트라기어 evo GX9(45GX950C)'를 공개했습니다. 최대 밝기 1,700니트를 지원하며, 화면을 이해하는 AI 기능 'AIbyME'를 탑재한 것이 특징입니다.",
+          "why": "올레드의 약점으로 꼽혀온 밝기를 크게 끌어올린 제품으로, 프리미엄 게이밍 모니터 시장에서 LG의 주도권 강화가 기대됩니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "LG UltraGear evo GX9 45GX950C: 1,700-Nit 45-Inch 5K2K OLED, AIbyME and CES 2027 Details - stupidDOPE",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTm41LUVhMEh5TnhuNTRWTWtUYXFIX3dxREpDQ3ZPSHptZ1hFc29GYWQ1OXlCV211bjJkVWQ0U2xMbzRiNGFYWlhyQkZ4dDJ4WU4zVWkwT2pDcXBtdWR1S1hSem9PbkJtSG9wYXNndEhfZGRwUE5Nenp4S2xrZlR1N0lhZ0pPQnJFcnhrNmd1eFhaQQ?oc=5",
+            "published": "2026-12-19T19:07:49.000Z",
+            "snippet": "LG UltraGear evo GX9 45GX950C: 1,700-Nit 45-Inch 5K2K OLED, AIbyME and CES 2027 Details stupidDOPE"
+          }
+        },
+        {
+          "index": 42,
+          "title_ko": "LG, CES 2027 앞두고 '쿼드 컬러' 기술 적용한 116인치 Micro RGB AI TV 'MRGB99' 공개",
+          "summary": "LG전자가 CES 2027을 앞두고 116인치 초대형 Micro RGB AI TV 'MRGB99'를 공개했습니다. 네 가지 색을 활용하는 '쿼드 컬러' 기술로 색 재현력을 높였습니다.",
+          "why": "올레드에 이어 Micro RGB까지 프리미엄 TV 라인업을 넓히면서, 중국 업체와의 초대형·고화질 TV 경쟁이 한층 치열해질 전망입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "LG Unveils 116-Inch MRGB99 Micro RGB AI TV with Quad Color Technology Ahead of CES 2027 - eCoustics",
+            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzbjJHZHpvaG5OM0pta0VuTGh0QlRubHppNGp4bGN4VGJBbjNBUndYTzRkOEhEQWdjeVU1VjlSeDNLNWlMVnE4LTd0dmVuVERGZjFuTm9MVjNDSEhtVGdQbE5aVV9ZanF1LUlfWDU3VTFQcFM1NXdRLUMzZTM?oc=5",
+            "published": "2026-12-18T20:12:54.000Z",
+            "snippet": "LG Unveils 116-Inch MRGB99 Micro RGB AI TV with Quad Color Technology Ahead of CES 2027 eCoustics"
+          }
+        },
+        {
+          "index": 18,
+          "title_ko": "사람과 눈 맞추고 표정까지 바꾼다…LG가 CES 2027에서 공개할 '로봇의 얼굴'",
+          "summary": "LG전자가 CES 2027에서 사람과 눈을 맞추고 표정을 바꿀 수 있는 로봇의 얼굴 기술을 공개할 예정입니다. 사용자와의 감성적 상호작용을 강화하는 데 초점을 맞춘 것으로 보입니다.",
+          "why": "가정용 로봇이 기능을 넘어 '교감'의 영역으로 진화하고 있음을 보여주며, 국내 홈로봇 시장의 방향성을 엿볼 수 있습니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "사람과 눈 맞추고 표정까지 바꾼다…LG가 CES 2027에서 공개할 ‘로봇의 얼굴’ - 뉴스인스페이스",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOUFdRbVV3Q0pWdVVzYUt5WXA5SHFHQ2pUWUFnV2ZuUnN0ck5vUVdud0xDN09VS3pYSVVrQ3M2bHJjUUVLdDIyb1FnM1hSVHVTd01pWG5sZzlVSkdPVzZjX1F0cTVBMExHTUhV?oc=5",
+            "published": "2026-12-19T08:40:24.000Z",
+            "snippet": "사람과 눈 맞추고 표정까지 바꾼다…LG가 CES 2027에서 공개할 ‘로봇의 얼굴’ 뉴스인스페이스"
+          }
+        },
+        {
+          "index": 34,
+          "title_ko": "자동차 부품사의 변신…CES에서 로봇으로 새 먹거리 찾는다",
+          "summary": "국내 자동차 부품사들이 CES 2027을 무대로 로봇 사업을 새 성장동력으로 내세우고 있습니다. HL그룹도 이번 CES에서 모빌리티·로봇·AI 기술을 함께 공개할 계획입니다.",
+          "why": "완성차 수요 둔화 속에 부품사들이 모터·센서·제어 기술을 로봇으로 확장하면서 국내 로봇 산업 생태계가 넓어질 것으로 보입니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "자동차 부품사의 변신은 무죄…CES서 로봇으로 새 먹거리 찾는다 [여車저車] - 헤럴드경제",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NbFlPQXJOQjVjM2JVM3R1NjhlN0xwV2IxTS11amdrcW0zVGZCaXozVnZLellMMGg1SzFEcHR4Ym1CSG9zUzZvcG9RVGZsYTZubV9PY0R3?oc=5",
+            "published": "2026-12-18T23:00:00.000Z",
+            "snippet": "자동차 부품사의 변신은 무죄…CES서 로봇으로 새 먹거리 찾는다 [여車저車] 헤럴드경제"
+          }
+        }
+      ]
+    },
+    {
+      "name": "혁신상·스타트업",
+      "items": [
+        {
+          "index": 15,
+          "title_ko": "서지너스 웨어러블 체온계 'TEMA', CES 2027 혁신상 선정",
+          "summary": "국내 기업 서지너스의 웨어러블 체온계 'TEMA'가 CES 2027 혁신상을 받았습니다. 몸에 착용해 체온을 지속적으로 측정하는 디지털 헬스케어 제품입니다.",
+          "why": "국내 디지털 헬스케어 스타트업이 글로벌 무대에서 기술력을 인정받아 해외 판로 확대의 발판을 마련했습니다.",
+          "article": {
+            "source": "Google News CES 혁신상·전시 (KR)",
+            "title": "서지너스 웨어러블 체온계 ‘TEMA’, CES 2027 혁신상 선정 - 청년의사",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzbmRjSlZYTDkxZTlpT01kTGF2MnBkWU5iUzV2RlF6X2hfVG5RNzVrRUprdHdVbVowQWVXRTBZOWtyNHNiZmtwLWVJMWRjQXQ2VkpjaEpHeElUUnhfY1hmVGJabkF4aG5ISFVXVXJXZlnSAXRBVV95cUxQMWl4RHc1R1RGVThyekdJUHZISFcyQUs0TFhfWW80aWhwQlY4TXZfaXlmNXExempDbVk0SFludVBaMEtDQ2ZTQzFSajZ4RW1Ydm11U1NDV2hxbHRmX3ZPLUtCV2RqRHp1aG81d29GUnY2X0djcQ?oc=5",
+            "published": "2026-12-19T10:44:39.000Z",
+            "snippet": "서지너스 웨어러블 체온계 ‘TEMA’, CES 2027 혁신상 선정 청년의사"
+          }
+        },
+        {
+          "index": 8,
+          "title_ko": "AWS·에릭슨 한자리에 모은 딥엑스, CES 2027 '피지컬 AI 풀스택' 논의 주도",
+          "summary": "국내 AI 반도체 기업 딥엑스가 CES 2027에서 AWS·에릭슨 등 글로벌 기업과 함께 '피지컬 AI 풀스택'을 주제로 한 논의를 이끕니다. 칩부터 클라우드·통신까지 아우르는 협력 생태계를 부각하려는 행보입니다.",
+          "why": "국내 팹리스 스타트업이 글로벌 빅테크와 손잡고 피지컬 AI 생태계에서 존재감을 키우고 있다는 신호입니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "AWS·에릭슨 한자리에 모은 딥엑스, CES 2027 '피지컬 AI 풀스택' 논의 주도 - IT타임스",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vNmRJUFpYbWxHeUZFRmhCaGNWeTJSMi1ZVmxuRXdkMkZGRl9iU0hZQ1JIeXNjS3lNVi11V1d0SXJmdHBGSHVGcGJVOThKejhuejkycU1ERk5vUU9OTDNqa2tvVEduWHU5?oc=5",
+            "published": "2026-12-19T15:28:10.000Z",
+            "snippet": "AWS·에릭슨 한자리에 모은 딥엑스, CES 2027 '피지컬 AI 풀스택' 논의 주도 IT타임스"
+          }
+        }
+      ]
+    },
+    {
+      "name": "해외 주요 기업",
+      "items": [
+        {
+          "index": 23,
+          "title_ko": "소니, 1967년 이후 처음으로 CES 불참…예견된 결과",
+          "summary": "소니가 CES 첫 개최 이래 처음으로 CES 2027에 참가하지 않습니다. 기사는 최근 소니의 사업 방향 변화를 고려할 때 이미 예상됐던 결정이라고 평가했습니다.",
+          "why": "전통 가전 강자의 이탈로 CES 내 TV·AV 분야에서 삼성·LG와 중국 업체 간 경쟁 구도가 더욱 선명해질 전망입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Sony is skipping CES for the first time since 1967, and honestly, we saw this coming - Poc Network // Tech",
+            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVngyekhrZ05wV3ZPR2RSZU5QSnpxcnJZdlczclo4ZFBhNEhoQ1AwNU15Rm5hMjctTUpZLVZ4OGtTZTZNQVVzZ1hNMkw2d3JLOUc3M0VtVUpza2FXT0l4Z0xSV3hkemoxNVZLMDFDVktPTjJYUGxIZlFrTDB5c0NQd1g4cmszM25PRnBDc2YtNXhZR0lRdVpSdmFmaGZwVmRYMDljSGZqdHk5dWhTX3NwWUFQajNud0RQSVNGVTJIQnBrRS1n?oc=5",
+            "published": "2026-12-19T05:05:58.000Z",
+            "snippet": "Sony is skipping CES for the first time since 1967, and honestly, we saw this coming Poc Network // Tech"
+          }
+        },
+        {
+          "index": 36,
+          "title_ko": "드리미, CES 2027 전시 취소",
+          "summary": "중국 로봇청소기 업체 드리미(Dreame)가 CES 2027 전시 계획을 취소했습니다. 그동안 CES에서 신형 로봇청소기를 적극적으로 선보여 온 업체라 눈길을 끕니다.",
+          "why": "삼성·LG가 공들이는 로봇청소기 시장에서 주요 중국 경쟁사의 CES 공백이 국내 업체의 홍보 기회로 작용할 수 있습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Dreame Cancels Its CES 2027 Exhibit - Vacuum Wars",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zajlFSHl0VUlTV0VPdFl5dWl5RGVibVFBV3hWYUxtUGtHYzNWNGE5MHFzLVdBNGhUeW5TaVZnTldPenB0X0lPbVRxejdzeU9mUHVMV0hJLTB0VXBqM2FUaFZLalVWdw?oc=5",
+            "published": "2026-12-18T21:50:11.000Z",
+            "snippet": "Dreame Cancels Its CES 2027 Exhibit Vacuum Wars"
+          }
+        },
+        {
+          "index": 31,
+          "title_ko": "하이센스, 4색 MiniLED TV로 LG의 CES 2027 TV 겨냥",
+          "summary": "하이센스가 CES 2027에서 네 가지 원색을 활용한 세계 최초의 멀티 프라이머리 RGB MiniLED TV를 공개할 예정입니다. LG가 선보일 쿼드 컬러 TV와 정면으로 맞붙는 구도입니다.",
+          "why": "중국 업체가 차세대 색 재현 기술에서도 한국 업체를 바짝 추격하고 있어 프리미엄 TV 시장의 기술 경쟁이 한층 치열해질 것으로 보입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Hisense takes aim at LG’s CES 2027 TV with a four-color MiniLED screen - Digital Trends",
+            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZFNncTMwZ3ViNzZmT0xlT21XUk9iak44T1pwSmUwQkRVdE9uR1REUV9VQ2NEZGFPQW5Da3R5LWlDVWl2T2FVd3F5SzBPOU1ncXFxRHZRNWFPX0xMQzNCNnpNelM4OTJNVTc5V2xnb1RzcDlIU2hwazgySFFOX1B3blJraWZlb2lHVnJFdkpvSnl4WHN2d3AyeEZFTkNtdF9ibzM1UUtkN3hrR0s1SGUtSGU2dw?oc=5",
+            "published": "2026-12-19T01:42:35.000Z",
+            "snippet": "Hisense takes aim at LG’s CES 2027 TV with a four-color MiniLED screen Digital Trends"
+          }
+        },
+        {
+          "index": 2,
+          "title_ko": "HP, CES 2027에서 공개될 인텔·AMD 차세대 노트북 업그레이드 미리 보기",
+          "summary": "HP가 CES 2027에서 선보일 인텔·AMD 차세대 칩 기반 노트북을 미리 공개했습니다. 이번 CES에서 주요 PC 프로세서 업그레이드가 대거 발표될 것임을 시사합니다.",
+          "why": "새 PC 플랫폼이 나오면 메모리·저장장치 수요도 함께 늘어나는 만큼 국내 반도체·PC 업계에도 영향을 줄 수 있습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "HP gives us a sneak peek at Intel and AMD’s next big laptop upgrades for CES 2027 - Digital Trends",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZk5USjhqbEthWVFMMXcyZTNQXzk4ZFhvektKMWk4Q1FmVFRqTll6THNDaHdvb2piWEZyQ1dJa2hqTWxtZkVYSjZ6LXBVLTNZdkFpNzdlejAzM1lDS2JFd2phbmZmSVMxOXRCN2pnVTJHdlZCaUlEUklDTGVBZHpSdS1VNTJEM3VhZEtqLWhwMGxSdUQyWmVBbnFoRUdoZ3REdmVuTmlCaFBjZWFsZ0tN?oc=5",
+            "published": "2026-12-19T21:03:30.000Z",
+            "snippet": "HP gives us a sneak peek at Intel and AMD’s next big laptop upgrades for CES 2027 Digital Trends"
+          }
+        }
+      ]
+    }
+  ]
+}
