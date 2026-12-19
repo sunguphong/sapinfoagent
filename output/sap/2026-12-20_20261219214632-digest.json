@@ -1,0 +1,137 @@
+{
+  "overview": "SAP는 Joule 에이전트 확장 프레임워크를 소개하고, 파트너사들이 Joule용 AI 에이전트 개발에 속속 참여하는 등 에이전틱 AI 생태계 확장에 속도를 내고 있습니다. 미국 CISA가 SAP NetWeaver 취약점을 주목 대상으로 지정해 보안 패치 점검이 시급해졌습니다. Techem의 전략 파트너 합류, Microsoft Fabric 연계 확대 등 협력 소식도 이어졌습니다. FPT·Azercell 등 글로벌 파트너와 고객의 SAP 관련 성과 소식도 전해졌습니다.",
+  "categories": [
+    {
+      "name": "AI·BTP",
+      "items": [
+        {
+          "index": 1,
+          "title_ko": "SAP 표준 Joule 에이전트 확장하기: 에이전트 확장성 프레임워크 소개",
+          "summary": "SAP 커뮤니티 기술 블로그에서 SAP의 에이전트 확장성(Agent Extensibility) 프레임워크를 소개했습니다. 어떤 표준 Joule 에이전트가 확장을 지원하는지, 런타임에서 확장이 어떻게 동작하는지를 설명합니다.",
+          "why": "표준 Joule 에이전트를 고객 업무에 맞게 확장하려는 컨설턴트에게 설계 방식과 적용 범위를 파악하는 출발점이 됩니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "Extending SAP-Standard Joule Agents: An Introduction to Agent Extensibility",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/extending-sap-standard-joule-agents-an-introduction-to-agent-extensibility/ba-p/14545167",
+            "published": "2026-12-19T18:35:33.000Z",
+            "snippet": "Here we discuss SAP's agent extensibility framework, which agents support it, and how it works at runtime."
+          }
+        },
+        {
+          "index": 5,
+          "title_ko": "SAP Joule Studio 들여다보기: 에이전틱 AI, Joule Work Agents, n8n 워크플로가 바꾸는 엔터프라이즈 자동화(영상 포함)",
+          "summary": "SAP Joule Studio를 중심으로 에이전틱 AI와 Joule Work Agents, n8n 워크플로가 엔터프라이즈 자동화를 어떻게 바꾸고 있는지 다룬 영상 포함 기사입니다.",
+          "why": "Joule Studio와 외부 워크플로 도구를 결합한 자동화 시나리오를 구상하는 데 참고할 수 있습니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "Inside SAP Joule Studio: How Agentic AI, Joule Work Agents, and n8n Workflows Are Reshaping Enterprise Automation + Video - Howl.link",
+            "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BRmJZVXQ4aGU1WUc1VzR1MU00RHVyNllqNlhCRWR1M19rNTkycmVma3BBa2lRXzlmaHZV?oc=5",
+            "published": "2026-12-19T12:37:23.000Z",
+            "snippet": "Inside SAP Joule Studio: How Agentic AI, Joule Work Agents, and n8n Workflows Are Reshaping Enterprise Automation + Video Howl.link"
+          }
+        },
+        {
+          "index": 3,
+          "title_ko": "Fujitsu, Joule용 AI 에이전트 개발… Techem은 SAP 전략 파트너로 합류",
+          "summary": "Fujitsu가 SAP Joule용 AI 에이전트를 개발하고, Techem이 SAP의 전략 파트너로 계약했다는 소식입니다. 같은 날 SAP 주가는 2.3% 상승했습니다.",
+          "why": "대형 SI의 Joule 에이전트 개발 참여는 파트너 기반 에이전트 생태계가 본격화되고 있음을 보여줍니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "SAP Shares Climb 2.3% as Fujitsu Builds AI Agents for Joule and Techem Signs On as Strategic Partner - AD HOC NEWS",
+            "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPcmNZV1A0eUtjaGhQaTdKY2p6aHZfTS03bVdmQXU4SVJVbEZBUV8wNWk4YjNHdWpYWE9Ca2ZyUE1kR0Nyekh0Y25Mam85WFU3aHdmYlRsV1lHMHIwTmZUQm85c3hYVmJ1WUVBWXJnLUVMTk44UVF5OUtVeEdBbm9xLTMyNTlONHhmQk1IQmNqM24zUm5zNkhXcDNab3FoU2xXeHozTG5KOUdwaDRycTJzbVh3OUtJc1d6R2VNTWEtT3N4YTlNNjBfekRyM3d0eDZzWWM1amVGLWNIVzVDZzRDS2d3c0NPdDVvU0VTQ3BNMGh2TWFmemNiUG9zQzQzdkFT?oc=5",
+            "published": "2026-12-19T13:52:49.000Z",
+            "snippet": "SAP Shares Climb 2.3% as Fujitsu Builds AI Agents for Joule and Techem Signs On as Strategic Partner AD HOC NEWS"
+          }
+        }
+      ]
+    },
+    {
+      "name": "제품/기술",
+      "items": [
+        {
+          "index": 6,
+          "title_ko": "미국 CISA, SAP NetWeaver 취약점 경고",
+          "summary": "미국 사이버보안·인프라보안청(CISA)이 SAP NetWeaver 취약점을 주목 대상으로 지정했으며, 관련 조치 기한도 다가온 것으로 보도됐습니다. 같은 기사에서는 SAP 자사주 매입이 1,200만 주를 넘어섰다는 소식도 함께 전했습니다.",
+          "why": "NetWeaver 기반 시스템을 운영하는 고객사는 SAP 보안 노트 적용 여부를 즉시 점검해야 합니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "SAP Shares Gain 2.3% as Buyback Rolls On, Techem Signs AI Deal and CISA Flags NetWeaver Flaw - AD HOC NEWS",
+            "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNRzVYMzJna3huWkIwbXotQ0ZTb2pLWHkyMFMwemFLT3BjSnVmdGRYbUw3cndlSTRiWi1pbm4tV0RINFd0QldZdUJIRzdWZVg1X1pQRkw1Um5kT1p2SmpmWEJhaTZBRjFUYkhZQjFMcUJiVTlTZkhHQzFCdGtVLWZsOENUSk5rSUl6dWpsSjFDZ2lGckV2WnNuNFZRSEttUVh4bjVmTnAxLUk4T1hueDVYT1ZXSzM1S0hIYVdwUGRLZlJncDQ3WHl1R25PMWRmVUtzeFhQeWw4YUZYZUItNWtWc243aThROUtVMkdZYUFKV2N3QXg2b0NVX1AxWkg1NE0?oc=5",
+            "published": "2026-12-19T12:22:45.000Z",
+            "snippet": "SAP Shares Gain 2.3% as Buyback Rolls On, Techem Signs AI Deal and CISA Flags NetWeaver Flaw AD HOC NEWS"
+          }
+        },
+        {
+          "index": 7,
+          "title_ko": "SAP, Microsoft Fabric 연계 확대",
+          "summary": "SAP와 Microsoft Fabric 간 연계가 확대됐다는 소식으로, Techem의 AI 관련 계약 소식과 함께 보도됐습니다.",
+          "why": "SAP 데이터를 Microsoft 분석 플랫폼과 통합하려는 고객에게 아키텍처 선택지가 넓어집니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "SAP Climbs 2.3% as Techem Signs On for AI and Microsoft Fabric Link Widens - AD HOC NEWS",
+            "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOb3dSU1JzNEhqSnFIOUZvTUMtVGR2cEk5dEVfQWF1d1B1YWZVOVI1MmhRcWx4Zk9NUmhTeTFrWF9mMUlocnBzLXlhbWFZV21STEYya29GRHVHcWItM3RFaEozR1l5cEJ3bzBrLVk3T2VQWHFJUVY2T0puallTMW9pMndBMEpyWWNxWTVwb3BGZE9tVU5nbjRzRkx5Z3VXVnNzdGhIWTFJOVN5aG1LakgzMnhBWW9IVGpZelltN2VoSHpNZUVkdEVfWEhQSGpwemRKaFlmcXV5UHlJSUlWeUNlLWxLVUxrV2hL?oc=5",
+            "published": "2026-12-19T09:43:20.000Z",
+            "snippet": "SAP Climbs 2.3% as Techem Signs On for AI and Microsoft Fabric Link Widens AD HOC NEWS"
+          }
+        },
+        {
+          "index": 10,
+          "title_ko": "비즈니스 핵심 과제: 기계 속도로 SAP/ERP 보안 사각지대 해소하기",
+          "summary": "eSecurity Planet이 SAP 및 ERP 환경의 보안 사각지대 문제와 이를 빠르게 탐지·대응하는 방안을 다뤘습니다.",
+          "why": "NetWeaver 취약점 경고와 맞물려 SAP 시스템 보안 모니터링 체계를 재점검할 계기가 됩니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "Business-Critical Challenges: Closing SAP/ERP Blind Spots at Machine Speed - eSecurity Planet",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkZWJ2Z3JUeGdaRVRORDlfaERjWEZoeGpISUdWS1dUVkgwRUJuV0pnekctMGdzUm9xYzc5Zmc0WUVOaDFjd0xKSE1rcVNUYmJlOWhtdk1PdmRhWVpJZTZTSE0zbVp3MnVhdHdPc0RoVHNPSG0wVU56Y2RISQ?oc=5",
+            "published": "2026-12-18T23:06:45.000Z",
+            "snippet": "Business-Critical Challenges: Closing SAP/ERP Blind Spots at Machine Speed eSecurity Planet"
+          }
+        }
+      ]
+    },
+    {
+      "name": "비즈니스·시장",
+      "items": [
+        {
+          "index": 0,
+          "title_ko": "FPT, Microsoft와 AI 협력 확대하고 SAP 실버 파트너 등급 획득",
+          "summary": "베트남 IT 기업 FPT가 Microsoft와의 AI 협력을 확대하는 한편 SAP 파트너 실버 등급을 획득했습니다.",
+          "why": "아시아 지역 SAP 구축·운영 파트너 시장의 경쟁 구도 변화를 보여줍니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "FPT expands AI collaboration with Microsoft, achieves SAP Silver status - scanx.trade",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbk4xNWI1RDNWbTZPanp4Y1c1WGl0aGx3dTBZV1RPbEJLcTdrY0huWFhaUE9NZGN6elhCUWZHREVwWGZoT1lBRGhPVXYzd0R3SWoyWWJxV0FhSjNEa3RZZDFRd1FzeUd1bXRrYXI4YWFvaFY2M3k0VTRrWXpTZlE2QUFqS0xiOWpFa19udllscHVpRkFxN2hUZlJvR3hOYWpZN1lMeDIxTEVPTDhKMzNmcTdnSnh3U3IwbHlZdUh3?oc=5",
+            "published": "2026-12-19T18:59:07.000Z",
+            "snippet": "FPT expands AI collaboration with Microsoft, achieves SAP Silver status scanx.trade"
+          }
+        },
+        {
+          "index": 4,
+          "title_ko": "Azercell, 디지털 전환·전략적 파트너십 부문 SAP 어워드 2관왕",
+          "summary": "아제르바이잔 통신사 Azercell이 디지털 전환과 전략적 파트너십 부문에서 SAP 어워드 두 개를 수상했습니다.",
+          "why": "통신 업종의 SAP 기반 디지털 전환 사례로 참고할 만합니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "Azercell Receives Two SAP Awards For Digital Transformation And Strategic Partnership - Mena FN",
+            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYVdfYnM0OEJ6WTBmVHJQdmV3XzVrVlh5UkY1V094VWlRbHlyNTV3dmtSY0t6YUx2cG9lUHFhaDFDWXVBQ05YaTFicEFqMndFakdYNXFwVThHbjYzMWRYc0t4UGtCNHdiVWpDYVRmYXVZVGk1THUxdDJTVmlUQVRfZ1VwZWhmMVRmSnk4TmQyemR1QnNVQ2d3dm41N3lMOS1XTldaQkYwbTZCTkFQZVhaR3lyRXppQQ?oc=5",
+            "published": "2026-12-19T13:34:02.000Z",
+            "snippet": "Azercell Receives Two SAP Awards For Digital Transformation And Strategic Partnership Mena FN"
+          }
+        },
+        {
+          "index": 8,
+          "title_ko": "Warner Bros. Discovery, 직원들이 송장 처리 AI 추천의 95%를 승인",
+          "summary": "Warner Bros. Discovery는 송장 처리 AI가 내놓은 추천 가운데 95%를 직원들이 승인했다고 밝혔습니다.",
+          "why": "AP(매입채무) 업무에서 AI 추천의 실제 수용률을 보여주는 사례로, 재무 자동화 제안 시 근거 자료로 활용할 수 있습니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "Warner Bros. Discovery says employees approved 95% of its invoice AI’s recommendations - Superpower Daily",
+            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZEdvSHB2bnluaEhGa2JRbmhIMktYSy1jQ0VVbjlUMGpMamQ1Tjk3VVdLQkV5b3B6WjFfTHJTd0xocjhDaHRTdEo2bklHaWFsMVRWWlg3SkZJMXRGRnczSDhVTlFhajhXczNKeU9iSGRqYU5fZXNGa18wVXp6Szloem9sREpCZDhOdzNsV0pINkMzMW1WSFFhWDdpYjctSGJRZE53ZXZCMzNsX0dpc1ZuaXVZMXZObzk4QkE?oc=5",
+            "published": "2026-12-19T02:23:00.000Z",
+            "snippet": "Warner Bros. Discovery says employees approved 95% of its invoice AI’s recommendations Superpower Daily"
+          }
+        }
+      ]
+    }
+  ]
+}

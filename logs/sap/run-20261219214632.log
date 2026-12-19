@@ -1,0 +1,9 @@
+2026-12-19T21:46:32.347Z run 20261219214632 start (agent=sap "SAP 브리핑", source=github, mode=send)
+2026-12-19T21:46:32.348Z collecting from 7 feeds...
+2026-12-19T21:46:33.460Z fetched 99, selected 11 (last 24h), feed errors: 2
+2026-12-19T21:46:33.460Z feed error: Google News 행사 (KR): Status code 429
+2026-12-19T21:46:33.460Z feed error: Google News 행사 (EN): Status code 429
+2026-12-19T21:46:33.461Z summarizing with claude (opus)...
+2026-12-19T21:46:57.106Z html saved: /home/runner/work/sapinfoagent/sapinfoagent/output/sap/2026-12-20_20261219214632.html
+2026-12-19T21:46:58.733Z mail sent: <7e6551d3-77be-3e11-47b8-47e76b11fb11@gmail.com> -> upsan77@gmail.com
+2026-12-19T21:46:58.770Z done

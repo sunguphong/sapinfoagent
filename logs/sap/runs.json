@@ -1317,5 +1317,29 @@
     "mailTo": "upsan77@gmail.com",
     "mailSentAt": "2026-12-18T21:47:25.174Z",
     "finishedAt": "2026-12-18T21:47:25.174Z"
+  },
+  {
+    "id": "20261219214632",
+    "agent": "sap",
+    "startedAt": "2026-12-19T21:46:32.312Z",
+    "date": "2026-12-20",
+    "source": "github",
+    "mode": "send",
+    "status": "success",
+    "log": "run-20261219214632.log",
+    "base": "2026-12-20_20261219214632",
+    "fetched": 99,
+    "selected": 11,
+    "usedHours": 24,
+    "feedErrors": [
+      "Google News 행사 (KR): Status code 429",
+      "Google News 행사 (EN): Status code 429"
+    ],
+    "picked": 9,
+    "html": "2026-12-20_20261219214632.html",
+    "mailId": "<7e6551d3-77be-3e11-47b8-47e76b11fb11@gmail.com>",
+    "mailTo": "upsan77@gmail.com",
+    "mailSentAt": "2026-12-19T21:46:58.734Z",
+    "finishedAt": "2026-12-19T21:46:58.734Z"
   }
 ]
