@@ -1,0 +1,186 @@
+{
+  "overview": "CES 2027 개막(2027년 1월 6일, 미국 라스베이거스)을 약 보름 앞둔 D-16 시점으로, 참가 기업들의 사전 공개와 혁신상 수상 소식이 쏟아지고 있습니다. 가장 두드러진 흐름은 '피지컬 AI'와 로봇입니다. 로봇 분야 참가사만 674곳에 이르고, LG전자의 이족보행 클로이드와 LG이노텍의 로봇 손·센싱 솔루션, 해외 업체의 차세대 휴머노이드가 잇따라 예고됐습니다. 국내 기업 중에서는 삼성전자가 비스포크 AI 콤보 신모델을 공개하고 메모리 제품으로 혁신상을 받았으며, LG전자는 990g 16형 그램 프로를 선보입니다. 하이센스의 멀티 프라이머리 RGB 미니LED TV, 초고주사율 OLED 모니터 경쟁, 드리미의 참가 철회 보도도 함께 주목할 만합니다.",
+  "categories": [
+    {
+      "name": "CES 주요 발표·일정",
+      "items": [
+        {
+          "index": 49,
+          "title_ko": "젠슨 황 엔비디아 CEO, CES 2027 참석 전망…공식 복귀 여부 주목",
+          "summary": "젠슨 황 엔비디아 CEO가 CES 2027에 참석할 것으로 예상됩니다. 업계는 그가 공식 무대로 복귀할지에 관심을 두고 있습니다.",
+          "why": "엔비디아의 AI 반도체·로보틱스 전략 발표는 HBM 등 메모리를 공급하는 삼성전자·SK하이닉스의 사업 방향에도 직접 영향을 줍니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Nvidia CEO Jensen Huang Expected to Attend CES 2027; Focus on Official Return - 재경일보",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yX25pWUVxRVhiRHh1dkkyTVhJMUI3WU5OdThzVWNydEdPMXhmY1E2dEl3VV9hSVhRdGNNY3JhOGtVREppejk3ZjcyQlRsbTlITU5LRGZKaXFManhWeGRNeEJ3?oc=5",
+            "published": "2026-12-20T06:45:04.000Z",
+            "snippet": "Nvidia CEO Jensen Huang Expected to Attend CES 2027; Focus on Official Return 재경일보"
+          }
+        },
+        {
+          "index": 33,
+          "title_ko": "CES 2027 로봇 참가사 674곳…휴머노이드·로보택시 '실전 경쟁' 본격화",
+          "summary": "CES 2027 로봇 분야 참가 기업이 674곳에 달합니다. 휴머노이드와 로보택시가 시연 수준을 넘어 실제 상용화를 겨루는 단계로 들어서고 있다는 분석입니다.",
+          "why": "로봇이 이번 CES의 핵심 전장으로 떠오르면서, 부품·센서·AI 칩을 공급하는 국내 기업에도 새로운 수주 기회가 열릴 수 있습니다.",
+          "article": {
+            "source": "Google News CES 혁신상·전시 (KR)",
+            "title": "CES 2027 로봇 참가사 674곳…휴머노이드·로보택시 '실전 경쟁' 막 오른다 - 마켓잉크",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ieGowMGY3LUprUXhOWXliN0FfZzMtNEVidEJMdGNuU2RiQUUzbVdBbDlOdHVNck14QUdaX1dYcTJWeXNJQWE4SU8xLUpFRXZnZlhqQzVYZVh1YzVEc3J3MGJSMkY0Y29jZUhlMDR1UQ?oc=5",
+            "published": "2026-12-20T09:44:08.000Z",
+            "snippet": "CES 2027 로봇 참가사 674곳…휴머노이드·로보택시 '실전 경쟁' 막 오른다 마켓잉크"
+          }
+        }
+      ]
+    },
+    {
+      "name": "국내 기업 동향",
+      "items": [
+        {
+          "index": 3,
+          "title_ko": "LG전자, 이족보행 '클로이드' 2027년 1월 5일 CES서 세계 최초 공개",
+          "summary": "LG전자가 두 발로 걷는 로봇 '클로이드(CLOiD)'를 CES 개막 전날인 2027년 1월 5일 세계 최초로 공개합니다. 가정용 로봇 경쟁에서 하드웨어 완성도를 끌어올린 모델로 주목받고 있습니다.",
+          "why": "국내 가전 업체가 휴머노이드 폼팩터로 본격 진입한다는 신호로, 가정용 로봇 시장 선점 경쟁이 빨라질 전망입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "LG CLOiD Bipedal Reveal: January 5 2027 World Premiere at CES - stupidDOPE",
+            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pUlpPdXgwQy1LWDdsRVNPMTNIRVlXTUxwSE9yN3B1YkdSM1M4ZWlfY21aYjU0WUZvWktUSXJ4SUxHUE5BZzFLR1hOTVo5d0hYdGpKTGhwQjE4Q1A2UGljSzFKYmxBMkNZRVV5NW4tTk9zUnZCTVc2V1ZFcGs?oc=5",
+            "published": "2026-12-20T19:12:53.000Z",
+            "snippet": "LG CLOiD Bipedal Reveal: January 5 2027 World Premiere at CES stupidDOPE"
+          }
+        },
+        {
+          "index": 15,
+          "title_ko": "LG이노텍, CES 2027서 로봇·자율주행 피지컬 AI 솔루션 40여 종 공개",
+          "summary": "LG이노텍이 CES 2027에서 로봇·자율주행용 피지컬 AI 솔루션 40여 종을 전시합니다. 휴머노이드 손바닥에 들어가는 카메라, 지능형 로봇 손, 카메라와 센서를 하나로 묶은 통합 모듈 등을 처음 선보입니다.",
+          "why": "카메라 모듈 중심이던 LG이노텍이 로봇 '눈과 손' 부품으로 사업을 넓히며, 휴머노이드 부품 공급망에서 국내 기업의 입지를 키울 수 있습니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "LG이노텍, CES 2027서 로봇·자율주행 솔루션 40여 종 공개 - 뉴스락",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjZWlSZnQ0TzRxa3ZHc0t5MGpBWFNENjhZWFpyWkNMWXhvaUZKRmFOaWN6bWpHSmRLRlU3TG1oZnpLN2kzR19HWTh6SW53N0hCZ0VTWDRuNHQyYVJIMzIyb3hfWlBkY3hZT1BGMA?oc=5",
+            "published": "2026-12-20T13:09:53.000Z",
+            "snippet": "LG이노텍, CES 2027서 로봇·자율주행 솔루션 40여 종 공개 뉴스락"
+          }
+        },
+        {
+          "index": 39,
+          "title_ko": "삼성전자, CES 2027서 '비스포크 AI 콤보' 신모델 공개…고급·기능성 의류도 집에서 관리",
+          "summary": "삼성전자가 CES 2027에서 세탁건조기 '비스포크 AI 콤보' 신모델을 공개합니다. 고급 의류와 기능성 의류까지 집에서 관리할 수 있도록 기능을 넓힌 것이 특징입니다. 같은 행사에서 AI 식기세척기 등 주방 가전 라인업도 함께 선보일 예정입니다.",
+          "why": "세탁소 이용을 줄여 주는 올인원 가전으로, 국내 프리미엄 세탁건조기 시장에서 삼성과 LG의 경쟁이 한층 치열해질 전망입니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "삼성전자, CES 2027서 비스포크 AI 콤보 신모델 공개…고급·기능성 의류 집에서 관리 - IT타임스",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KVUZSN21BV1dOMUxEVlV0ZkVWSGlPTTNqTktxU3dEVGZ6WlB0anFxc1FvT0ZOMWF4Z05YdFdFQk5GR1lpNGdpVzU2UnF6eUVHZS1peU1jdTAzckY3ZlBNS2xucWhON09x?oc=5",
+            "published": "2026-12-20T09:09:50.000Z",
+            "snippet": "삼성전자, CES 2027서 비스포크 AI 콤보 신모델 공개…고급·기능성 의류 집에서 관리 IT타임스"
+          }
+        },
+        {
+          "index": 31,
+          "title_ko": "LG전자, CES서 990g 16형 노트북 '그램 프로' 공개…'엑사원 3.5' 온디바이스 AI 탑재",
+          "summary": "LG전자가 16형 대화면이면서도 무게를 990g으로 줄인 '2027년형 LG 그램 프로'를 CES 2027에서 공개합니다. 자체 AI 모델 '엑사원 3.5' 기반의 온디바이스 AI도 들어갑니다.",
+          "why": "16형 노트북의 '1kg 벽'을 깬 제품으로, 휴대성과 AI PC 기능을 함께 원하는 국내 직장인·학생 수요를 겨냥합니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "LG전자, CES서 990g 16형 노트북 공개...'엑사원 3.5' 기반 온디바이스 AI도 탑재 - 이코노뉴스",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBST0F6dEsyQmpPRG5uOFZaZ1RGM0p5bk1xcERKb1lfWVV0WmZNZThUd3FBdTNCdjBqamk2aGNybEs3S1lfQ2RNcmhhU3F3eW1mSTdtcG95X2ppR3ZxTUxOYnNaQnhYLVNWcnFaYWFjbw?oc=5",
+            "published": "2026-12-20T10:20:00.000Z",
+            "snippet": "LG전자, CES서 990g 16형 노트북 공개...'엑사원 3.5' 기반 온디바이스 AI도 탑재 이코노뉴스"
+          }
+        }
+      ]
+    },
+    {
+      "name": "혁신상·스타트업",
+      "items": [
+        {
+          "index": 23,
+          "title_ko": "삼성전자 512GB DDR5 RDIMM·SOCAMM2·UFS 5.0, CES 2027 혁신상 수상",
+          "summary": "삼성전자의 512GB DDR5 RDIMM 서버 메모리, 저전력 메모리 모듈 SOCAMM2, 차세대 모바일 저장장치 UFS 5.0이 CES 2027 혁신상을 받았습니다. AI 서버와 온디바이스 AI를 겨냥한 메모리 기술력을 인정받았다는 평가입니다.",
+          "why": "AI 메모리 시장에서 삼성전자의 차세대 제품 경쟁력을 보여 주는 사례로, 국내 반도체 업계 전반의 기술 위상을 높입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Samsung’s 512GB DDR5 RDIMM, SOCAMM2 and UFS 5.0 Win CES 2027 Innovation Awards - Hardware Busters",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV181X2FFX0hZN1RLN0JWZnVaUVg2VFUtb0lGU1pfWVhueEwyMTlNWHRWbk04SElGUnpBX0YwQXRBcUwxM2YtWWNkTFY3WmhaSEYtRDFja3o5SG9KMkNNWFNhSGlUUFNqUkxlWlJkMEx5YVB6YTJJUGM3eG8tbzk1dk5WYw?oc=5",
+            "published": "2026-12-20T11:30:00.000Z",
+            "snippet": "Samsung’s 512GB DDR5 RDIMM, SOCAMM2 and UFS 5.0 Win CES 2027 Innovation Awards Hardware Busters"
+          }
+        }
+      ]
+    },
+    {
+      "name": "신제품·기술 트렌드",
+      "items": [
+        {
+          "index": 16,
+          "title_ko": "하이센스, 세계 최초 멀티 프라이머리 RGB 미니LED TV로 LG에 도전",
+          "summary": "하이센스가 CES 2027에서 기본 3원색 외에 원색을 더 쓰는 세계 최초의 '멀티 프라이머리 RGB 미니LED TV'를 공개합니다. 색 재현력을 앞세워 LG 등 프리미엄 TV 업체와 정면으로 경쟁하겠다는 전략입니다.",
+          "why": "중국 업체가 RGB 미니LED로 프리미엄 TV 시장을 공략하면서, OLED를 앞세운 삼성·LG가 더 큰 기술·가격 압박을 받게 됩니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Hisense Takes On LG With World’s First Multi-Primary RGB MiniLED TV - Yahoo News Singapore",
+            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GNmdaNzhNTE9PanBXRnZqdzd6OUx3ODNmcldUWVZSUGI3Q0tjU0hRcW00WEMyWDJ4eVpmU182cXZHM1poaHlwUmdWOXd5SkQ2ZXhURVk2WUx3eEkyeXdEeDE2ZllwblI5dWloclEwS29KZUNvV1dGcA?oc=5",
+            "published": "2026-12-20T12:38:44.000Z",
+            "snippet": "Hisense Takes On LG With World’s First Multi-Primary RGB MiniLED TV Yahoo News Singapore"
+          }
+        },
+        {
+          "index": 5,
+          "title_ko": "에이수스 CES 2027 OLED 모니터 라인업 유출…4K 360Hz·QHD 750Hz 트리플 모드 탑재",
+          "summary": "에이수스가 CES 2027에서 공개할 OLED 게이밍 모니터 라인업이 유출됐습니다. 4K 360Hz 모델과 QHD 750Hz까지 지원하는 트리플 모드 모델이 포함됐습니다. MSI도 트리플 모드 QD-OLED 모니터를 예고하는 등 초고주사율 경쟁이 거세지고 있습니다.",
+          "why": "게이밍 모니터용 OLED·QD-OLED 패널 수요가 늘면 패널을 공급하는 삼성디스플레이·LG디스플레이에 호재가 됩니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "ASUS CES 2027 OLED monitor lineup leaks, includes 4K 360Hz and QHD 750Hz triple-mode models - VideoCardz.com",
+            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ3QtcUhXcm9QSTc3Y29KVXRoVXVkZklKNVNrdFVfeW9SU3VldmF5b2ZCZ1BfdDBEZ3JIQWZfeTh3OVpLWjB3Z2kwcVRndkhmQXljd09sM05kLUlvcWxWYjd1bzAxdVFvdnhwcDFtcy00VVpGQlMyQ0o3R3Q4aGxydnY0RGpVdjNvd2NoZC1lUS0wallLVHk3ZVB3NXVXNHBTMnpMSDQxUlhiSGI3T3F1LVdqWG5BQzY3VUE?oc=5",
+            "published": "2026-12-20T16:47:46.000Z",
+            "snippet": "ASUS CES 2027 OLED monitor lineup leaks, includes 4K 360Hz and QHD 750Hz triple-mode models VideoCardz.com"
+          }
+        },
+        {
+          "index": 4,
+          "title_ko": "850마력 전기 BMW M3, CES 2027서 데뷔",
+          "summary": "BMW가 최고출력 850마력의 전기 M3를 CES 2027에서 공개합니다. 고성능 브랜드 M의 전동화를 상징하는 모델로 주목받고 있습니다.",
+          "why": "고성능 전기차 경쟁이 본격화하면서 배터리를 공급하는 국내 업체와 현대차 N 브랜드의 전동화 전략에도 자극이 될 전망입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Electric BMW M3 Debuts at CES 2027 With 850 hp - TechnoSports Media Group",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nVjAxVW1UMjdNWXExbkNrQmM1T1FqZ1FVSElGYllMQUkxQ3JFMllmb1JNV1l2M3BzeWcwVzRwT1ppV25IQkhxd3dOSENabTRONi1YRTY0MkZYclJzR0FuRGl3?oc=5",
+            "published": "2026-12-20T17:46:02.000Z",
+            "snippet": "Electric BMW M3 Debuts at CES 2027 With 850 hp TechnoSports Media Group"
+          }
+        },
+        {
+          "index": 6,
+          "title_ko": "어질리티 로보틱스, CES서 차세대 휴머노이드 '디짓' 시연",
+          "summary": "물류용 휴머노이드로 잘 알려진 어질리티 로보틱스가 CES에서 차세대 '디짓(Digit)'을 시연합니다. 아스트리봇도 케이블 구동 방식의 T1·S1 휴머노이드를 선보일 예정이어서 해외 휴머노이드 경쟁이 뜨겁습니다.",
+          "why": "실제 산업 현장에 투입되는 휴머노이드의 진화 수준을 보여 줘, 국내 제조·물류 기업의 로봇 도입 판단에 참고가 됩니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Agility Robotics to demonstrate next-generation Digit humanoid at CES - Robotics & Automation News",
+            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUFB2RjJaVnNrUU5GWW11bG9aY2dPMjBrY3pzTm9jb01veXh2R1dlaWhVbjRsRU5sMktjU0s1b3NwS3hVazR3Y1lNZnJmMWNhVzV4Vko5ZjhMN3J6TVpJNU9BVnhUTnZTNGMzS3djek1EMHUxOHI1VDJXN09wemN0WW5vYUM3ejZSYUk4MUFLSjdERjhUdW5OSUdKbTF1ZVVscXhrbXdlLWllZF9Dem9UNkFSMmlXS216S2RvVXQ1TXlBTndu?oc=5",
+            "published": "2026-12-20T16:06:12.000Z",
+            "snippet": "Agility Robotics to demonstrate next-generation Digit humanoid at CES Robotics & Automation News"
+          }
+        }
+      ]
+    },
+    {
+      "name": "해외 주요 기업",
+      "items": [
+        {
+          "index": 26,
+          "title_ko": "로봇청소기 업체 드리미, CES 참가 철회 보도 속 의혹 제기돼",
+          "summary": "중국 로봇청소기 업체 드리미(Dreame)가 개막을 몇 주 앞두고 CES 2027 참가를 철회했다는 보도가 나왔습니다. 공급업체 관련 보도가 이어지면서 회사를 향한 의혹의 시선도 커지고 있습니다.",
+          "why": "국내 로봇청소기 시장에서 중국 업체 비중이 큰 만큼, 드리미의 상황은 삼성·LG의 점유율 경쟁과 소비자 신뢰에 영향을 줄 수 있습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Robot vacuum maker Dreame faces scrutiny amid reports of CES withdrawal - South China Morning Post",
+            "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRVVkaFdmQWRFYklQNUxUQTJub19Nc0x2MGFoamZhMXhzcHhNazVBMjBFdUw1RFhQU0tRSDVyNUM5dGpBNHBZTC1tT0gtT04xd1FPSFB0dlM3ZFUyOWFCS3NrVmFxVXV0cEpKb01OY19KT3dTTGhGaDhFeC1yN2d4OHlfM042Sm9ackpySmZBZjhNY1cyZm1hNzFlVE5oNy1TNEVLUVRoN3U2em82MHlmZkxod3BjNUFSMGRnMm1UaHBxalZyeFYzTHRpVnJRTmtkTjc3VndBNNIB1wFBVV95cUxOaHF6Y1dWbWc2OWRZOVowUTNNbDMtRkZ3WVdTT3ZWNjgxTUhXTmVEaTluM2M3UW12X3dNVDFnV2JTQVhhdTNYQmRjZlVYcTRQM2N1ZVpZdC1pVks0ZElHcWc3ZmZRX3haRXp0QnVQV0hNVHRVdGxQUlFpR1ViSVJMVjJkQ1dxVnhGdUwtSV9CYWNKZWxyUTVTZ2FfeGRqa2lLb0FWa1JMckRkTDdIOGpFdEk2a0VKUGRQb2diTDY0cUdvaHByT01EV0JlS3Y0cllnU3ZMLXZtYw?oc=5",
+            "published": "2026-12-20T11:04:24.000Z",
+            "snippet": "Robot vacuum maker Dreame faces scrutiny amid reports of CES withdrawal South China Morning Post"
+          }
+        }
+      ]
+    }
+  ]
+}
