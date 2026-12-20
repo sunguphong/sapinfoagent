@@ -1287,5 +1287,28 @@
     "mailTo": "upsan77@gmail.com,zheng0107@daum.net",
     "mailSentAt": "2026-12-19T21:52:24.749Z",
     "finishedAt": "2026-12-19T21:52:24.750Z"
+  },
+  {
+    "id": "20261220215130",
+    "agent": "smallbiz",
+    "startedAt": "2026-12-20T21:51:30.653Z",
+    "date": "2026-12-21",
+    "source": "github",
+    "mode": "send",
+    "status": "success",
+    "log": "run-20261220215130.log",
+    "base": "2026-12-21_20261220215130",
+    "fetched": 318,
+    "selected": 60,
+    "usedHours": 24,
+    "feedErrors": [
+      "Google News 소상공인 지원사업 신청·공고 (KR): Status code 429"
+    ],
+    "picked": 7,
+    "html": "2026-12-21_20261220215130.html",
+    "mailId": "<394a0f8c-5d9a-dd67-b7af-2fa881aa41f4@gmail.com>, <8ca88d4c-0058-2f7b-bae0-f77cfcea0f86@gmail.com>",
+    "mailTo": "upsan77@gmail.com,zheng0107@daum.net",
+    "mailSentAt": "2026-12-20T21:52:05.786Z",
+    "finishedAt": "2026-12-20T21:52:05.786Z"
   }
 ]
