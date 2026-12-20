@@ -1,0 +1,143 @@
+{
+  "overview": "오늘 새로 올라온 SAP MM 관련 공고는 1건입니다. IT 대기업 SCM 영역의 SAP PS/PP/MM 컨설턴트 자리로, 경력 10년 이상의 시니어를 찾습니다. 계속 모집 중인 공고는 FI·CO·SD·PP·MM 통합 운영(SM), 뷰티·헬스케어 기업 SD/MM 운영·기획처럼 운영 중심 포지션이 많습니다. 구축이나 S/4HANA 전환을 명시한 신규 MM 공고는 없었습니다. 동국 계열사 소식으로는 장세욱 동국홀딩스 부회장의 나눔 활동 기사와, 동국제강 인천공장이 있는 인천 제물포구의 산업위기 선제대응지역 지정 소식이 새로 나왔습니다.",
+  "categories": [
+    {
+      "name": "신규 공고",
+      "items": [
+        {
+          "index": 27,
+          "title_ko": "코리아휴먼리소시스 · SAP PS/PP/MM 컨설턴트 (SCM, IT대기업)",
+          "summary": "헤드헌팅사 코리아휴먼리소시스가 IT 대기업의 SAP PS/PP/MM 컨설턴트(SCM 분야)를 모집합니다. 근무지는 경기 성남시 분당구, 경력 10년 이상, 대졸 이상, 정규직이며 마감은 12/29(화)입니다.",
+          "why": "MM을 포함해 PS·PP까지 다루는 10년 이상 시니어 정규직이며, 마감(12/29)이 1주일 남짓 남아 빠른 지원이 필요합니다.",
+          "article": {
+            "source": "사람인",
+            "title": "SAP PS/PP/MM 컨설턴트 (SCM) 10년이상 [IT대기업]",
+            "company": "(주)코리아휴먼리소시스",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55886765",
+            "published": "2026-12-19T00:00:00.000Z",
+            "snippet": "회사: (주)코리아휴먼리소시스 / 조건: 경기 성남시 분당구 경력10년↑ 대졸↑ 정규직 / 마감: ~ 12/29(화) / 분야: SAP , SCM , SI·시스템통합",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=(%EC%A3%BC)%EC%BD%94%EB%A6%AC%EC%95%84%ED%9C%B4%EB%A8%BC%EB%A6%AC%EC%86%8C%EC%8B%9C%EC%8A%A4"
+            },
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "계속 모집 중",
+      "items": [
+        {
+          "index": 31,
+          "title_ko": "석세스코리아컨설팅 · SAP SM 모듈 운영 담당자 (FI, CO, SD, PP, MM)",
+          "summary": "FI·CO·SD·PP·MM 모듈 운영(SM) 담당자를 뽑는 공고입니다. 근무지는 서울 마포구, 경력 3년 이상, 대졸 이상, 정규직이며 마감은 12/25(금)입니다.",
+          "why": "경력 3년 이상부터 지원할 수 있는 MM 포함 운영 정규직으로, 마감이 12/25로 임박했습니다.",
+          "article": {
+            "source": "사람인",
+            "title": "SAP SM 모듈 운영 (FI, CO, SD, PP, MM) 담당자",
+            "company": "주) 석세스코리아컨설팅",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55885564",
+            "published": "2026-12-19T00:00:00.000Z",
+            "snippet": "회사: 주) 석세스코리아컨설팅 / 조건: 서울 마포구 경력3년↑ 대졸↑ 정규직 / 마감: ~ 12/25(금) / 분야: SAP , SI·시스템통합 , ERP , CRM , SCM 외",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EC%A3%BC)%20%EC%84%9D%EC%84%B8%EC%8A%A4%EC%BD%94%EB%A6%AC%EC%95%84%EC%BB%A8%EC%84%A4%ED%8C%85"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 54,
+          "title_ko": "IBM · SAP HANA SCM MM 패키지 컨설턴트",
+          "summary": "IBM이 SAP HANA 기반 SCM 영역의 MM 패키지 컨설턴트를 모집합니다. 근무지는 서울이며, 경력·마감일 정보는 공고 목록에 나와 있지 않습니다.",
+          "why": "글로벌 컨설팅사의 MM 전담 포지션으로, 서울 근무 외 경력 요건과 마감일은 원문에서 확인해야 합니다.",
+          "article": {
+            "source": "LinkedIn",
+            "title": "Package Consultant-SAP HANA SCM MM",
+            "company": "IBM",
+            "link": "https://kr.linkedin.com/jobs/view/package-consultant-sap-hana-scm-mm-at-ibm-4501682231",
+            "published": "2026-12-17T00:00:00.000Z",
+            "snippet": "회사: IBM / 지역: 서울",
+            "jobHistory": {
+              "count": 10,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=IBM"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 32,
+          "title_ko": "에스크후 · 글로벌 뷰티·헬스케어 기업 ERP팀 SAP SD/MM 운영·기획",
+          "summary": "글로벌 뷰티·헬스케어 기업 ERP팀에서 SAP SD/MM 운영과 기획을 맡을 인력을 찾습니다. 근무지는 서울 강남구, 경력 5~13년, 대졸 이상, 정규직이며 채용 시 마감됩니다.",
+          "why": "인하우스 ERP팀의 SD/MM 운영·기획 정규직이고, 채용 시 마감이라 조기 지원이 유리합니다.",
+          "article": {
+            "source": "사람인",
+            "title": "글로벌 뷰티·헬스케어 기업 ERP팀 SAP SD/MM 운영·기획",
+            "company": "에스크후",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55884556",
+            "published": "2026-12-19T00:00:00.000Z",
+            "snippet": "회사: 에스크후 / 조건: 서울 강남구 경력 5~13년 대졸↑ 정규직 / 마감: 채용시 / 분야: SAP , 경영혁신(PI) , IT컨설팅 , 유지보수 , ERP 외",
+            "jobHistory": {
+              "count": 2,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EC%97%90%EC%8A%A4%ED%81%AC%ED%9B%84"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 6,
+          "title_ko": "현대오토에버 · [EnIT] 솔루션 아키텍트 - SAP ERP 컨설팅/운영 (SD, MM, PM)",
+          "summary": "현대오토에버 EnIT 조직에서 SD·MM·PM 모듈의 SAP ERP 컨설팅과 운영을 맡을 솔루션 아키텍트를 모집합니다. 경력 3~8년, 정규직이며 근무지와 마감일은 공고 목록에 나와 있지 않습니다.",
+          "why": "MM을 포함한 대기업 계열 정규직으로, 경력 3~8년 중간 연차가 대상입니다.",
+          "article": {
+            "source": "원티드",
+            "title": "[EnIT] Solution Architect - SAP ERP 컨설팅/운영 (SD, MM, PM)",
+            "company": "현대오토에버",
+            "link": "https://www.wanted.co.kr/wd/385542",
+            "published": "2026-12-20T21:31:07.181Z",
+            "snippet": "회사: 현대오토에버 / 경력: 3~8년 / 정규직",
+            "jobHistory": {
+              "count": 8,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%ED%98%84%EB%8C%80%EC%98%A4%ED%86%A0%EC%97%90%EB%B2%84"
+            },
+            "isNew": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "동국제강·동국씨엠·동국시스템즈 소식",
+      "items": [
+        {
+          "index": 24,
+          "title_ko": "[동국홀딩스] 장세욱 부회장, 밥 한 끼부터 상실의 쉼터까지 '끝까지 가는' 나눔",
+          "summary": "아시아투데이가 장세욱 동국홀딩스 부회장의 나눔 활동을 조명했습니다. 식사 지원부터 유가족을 위한 쉼터까지 지원을 끝까지 이어가는 방식이 기사의 핵심입니다.",
+          "why": "최근 이어진 순직 소방관·경찰관 가족 후원과 함께, 그룹이 제복공무원 예우를 중심으로 사회공헌 이미지를 꾸준히 쌓고 있음을 보여줍니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "동국홀딩스 장세욱, 밥 한 끼서 상실의 쉼터까지…‘끝까지 가는’ 나눔 - 아시아투데이",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhSFlvRWRxZWU1a1RLdXlUa19IUnRMQ0x0LWFLZDJmSVhTbTBDUGxzVEZpODJSUUM0dVBHSkVXa282VFJxbk5fYk55YlY3WjA2d2s5empUV3BYNk4tUzhmRFVJaGJvNkVJN1ZXZGJn?oc=5",
+            "published": "2026-12-20T21:00:00.000Z",
+            "snippet": "동국홀딩스 장세욱, 밥 한 끼서 상실의 쉼터까지…‘끝까지 가는’ 나눔 아시아투데이",
+            "isNew": true
+          }
+        },
+        {
+          "index": 37,
+          "title_ko": "[동국제강] 철강기업 밀집한 인천 제물포구, 산업위기 선제대응지역 지정",
+          "summary": "철강기업이 모여 있는 인천 제물포구가 산업위기 선제대응지역으로 지정됐습니다. 동국제강 인천공장을 비롯한 지역 철강업계가 정부 지원 대상 권역에 들어가게 됐습니다.",
+          "why": "철강 업황 부진이 지역 산업위기 수준으로 인식되고 있다는 뜻이며, 동국제강 인천 사업장도 지원 정책의 영향을 받을 수 있습니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "철강기업 밀집한 인천 제물포구, 산업위기 선제대응지역 지정 - 매일경제 마켓",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41SjlVdGhUOEVOeWh1OXBGOExVUGdxVVFjVEJkQ3FsOHZreFkxWUVuRWFlSTdYLWZzbldkVkREWWVPRUtwcUNhaXdrYzROa3liZHc?oc=5",
+            "published": "2026-12-18T07:39:29.000Z",
+            "snippet": "철강기업 밀집한 인천 제물포구, 산업위기 선제대응지역 지정 매일경제 마켓",
+            "isNew": true
+          }
+        }
+      ]
+    }
+  ]
+}

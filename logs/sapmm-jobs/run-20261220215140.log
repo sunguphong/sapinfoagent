@@ -1,0 +1,29 @@
+2026-12-20T21:51:40.509Z run 20261220215140 start (agent=sapmm-jobs "SAP MM 구인정보", source=github, mode=send)
+2026-12-20T21:51:40.510Z collecting from 9 feeds...
+2026-12-20T21:51:52.786Z fetched 232, selected 120 (last 336h), feed errors: 1
+2026-12-20T21:51:52.787Z feed error: 잡코리아: fetch failed
+2026-12-20T21:55:01.670Z company info: 0 / 18 companies
+2026-12-20T21:55:01.670Z company info error: 디케이테크인: fetch failed
+2026-12-20T21:55:01.670Z company info error: 비에스지파트너스: fetch failed
+2026-12-20T21:55:01.670Z company info error: 원티드_일본 현지 채용: fetch failed
+2026-12-20T21:55:01.671Z company info error: 현대오토에버: fetch failed
+2026-12-20T21:55:01.671Z company info error: 코오롱베니트: fetch failed
+2026-12-20T21:55:01.671Z company info error: 기웅정보통신: fetch failed
+2026-12-20T21:55:01.671Z company info error: 딜로이트(Deloitte): fetch failed
+2026-12-20T21:55:01.671Z company info error: 에스에이피(SAP): fetch failed
+2026-12-20T21:55:01.671Z company info error: (주)코리아휴먼리소시스: fetch failed
+2026-12-20T21:55:01.671Z company info error: 한스컨설팅: fetch failed
+2026-12-20T21:55:01.671Z company info error: 주식회사시미바에치알: fetch failed
+2026-12-20T21:55:01.671Z company info error: 주) 석세스코리아컨설팅: fetch failed
+2026-12-20T21:55:01.671Z company info error: 에스크후: fetch failed
+2026-12-20T21:55:01.671Z company info error: 에이치알포유(주): fetch failed
+2026-12-20T21:55:01.671Z company info error: 프로페셔날핸즈인핸즈코리아(주): fetch failed
+2026-12-20T21:55:01.671Z company info error: IBM: fetch failed
+2026-12-20T21:55:01.671Z company info error: SAP: fetch failed
+2026-12-20T21:55:01.671Z company info error: (주)비전파트너스: fetch failed
+2026-12-20T21:55:01.677Z job history: 444 postings, 38 cards with repeat company
+2026-12-20T21:55:01.681Z new: 4 / 120
+2026-12-20T21:55:01.681Z summarizing with claude (opus)...
+2026-12-20T21:55:32.433Z html saved: /home/runner/work/sapinfoagent/sapinfoagent/output/sapmm-jobs/2026-12-21_20261220215140.html
+2026-12-20T21:55:33.699Z mail sent: <b6c621fc-68f2-a36a-6cf8-953d342476a5@gmail.com> -> upsan77@gmail.com
+2026-12-20T21:55:33.709Z done
