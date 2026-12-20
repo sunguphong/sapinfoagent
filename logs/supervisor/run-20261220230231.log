@@ -1,0 +1,14 @@
+2026-12-20T23:02:31.945Z run 20261220230231 start (agent=supervisor "총괄 에이전트", source=github, mode=send)
+2026-12-20T23:02:33.203Z waiting for: skincare
+2026-12-20T23:03:34.818Z sap: sent
+2026-12-20T23:03:34.819Z realestate: sent
+2026-12-20T23:03:34.819Z stock: sent - 수집 경고 1건: Yahoo Finance: Status code 404
+2026-12-20T23:03:34.819Z skincare: sent
+2026-12-20T23:03:34.819Z sapmm-jobs: sent - 수집 경고 1건: 잡코리아: fetch failed
+2026-12-20T23:03:34.819Z ces: sent
+2026-12-20T23:03:34.819Z smallbiz: sent - 수집 경고 1건: Google News 소상공인 지원사업 신청·공고 (KR): Status code 429
+2026-12-20T23:03:34.819Z pc: SAP MM 구인정보 · 원티드 PC 수집본: ok 06:31 수집 · 25건
+2026-12-20T23:03:34.819Z pc: 관리 웹 공개 주소: ok 응답 정상
+2026-12-20T23:03:34.822Z html saved: /home/runner/work/sapinfoagent/sapinfoagent/output/supervisor/2026-12-21_20261220230231.html
+2026-12-20T23:03:36.005Z mail sent: <561a89f8-26f4-ed2a-dc29-f4962bf2e757@gmail.com> -> upsan77@gmail.com
+2026-12-20T23:03:36.005Z done
