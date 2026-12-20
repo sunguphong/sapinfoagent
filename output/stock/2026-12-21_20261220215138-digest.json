@@ -1,0 +1,225 @@
+{
+  "overview": "■ 전날 미국 증시\n지난 금요일(현지) 뉴욕증시는 AI 관련 우려가 누그러지며 3거래일 연속 상승했습니다. 다우지수는 약 600포인트 올라 49,500선에서 마감했고, 나스닥은 1.9% 오른 24,420.18을 기록했습니다. S&P500 선물은 1.53% 오른 7,372를 나타냈지만, S&P500 지수 자체는 200일 이동평균선 아래에서 마감해 추세 회복은 아직 확인되지 않았습니다. 엔비디아가 11.75% 급등하며 필라델피아 반도체지수를 8.65% 끌어올렸고, 반도체가 상승을 주도했습니다. 반면 마이크론은 6.2% 하락해 메모리 업종 안에서는 종목별로 흐름이 엇갈렸습니다. 국채금리와 달러의 구체적인 수치는 기사에서 확인되지 않습니다. 다만 주말 사이 호르무즈 해협에서 유조선 화재가 발생해 유가 상방 위험이 커졌고, 이번 주에는 PCE 물가 발표와 나스닥100 지수 정기 변경이 핵심 변수입니다.\n\n■ 오늘 국내 증시 전망\n오늘 코스피·코스닥은 미국 반도체 급등의 영향으로 상승 출발이 우세할 가능성이 있습니다. 다만 외국인 매도세가 이어지고 있어 상승 폭은 제한될 수 있습니다. 엔비디아와 반도체지수의 강세는 삼성전자·SK하이닉스 등 반도체 대형주에 긍정적입니다. 하지만 마이크론 약세와 엔비디아의 대중국 수출 의혹이 부담 요인으로 함께 작용할 수 있습니다. 환율과 야간선물의 구체적인 수치는 기사에서 확인되지 않습니다. 호르무즈 해협 리스크가 유가와 원화 약세로 번질지가 장 초반 외국인 수급의 관건입니다. 주목할 업종은 반도체와 AI 인프라 관련주입니다. 리스크 요인으로는 중동발 유가 급등, 이번 주 미국 PCE 물가 결과, 연말 배당 기준일 전후의 수급 변동을 꼽을 수 있습니다.",
+  "categories": [
+    {
+      "name": "미국 증시 마감",
+      "items": [
+        {
+          "index": 28,
+          "title_ko": "다우 600포인트 급등하며 3일 연속 상승…AI 우려 진정, 마이크론 급락은 부담",
+          "summary": "AI 거품에 대한 불안이 누그러지면서 다우지수가 약 600포인트 올라 3거래일 연속 상승했습니다. 나스닥도 1.9% 올라 24,420선에서 마감했습니다. 반면 마이크론은 6.2% 급락해 지수 상승 폭을 일부 깎아냈습니다.",
+          "why": "미국 증시의 위험선호 회복은 코스피 상승 출발에 우호적입니다. 다만 마이크론 약세는 SK하이닉스 등 메모리주의 상승 탄력을 제한할 수 있습니다.",
+          "article": {
+            "source": "Google News Wall Street close (EN)",
+            "title": "Dow Jumps 600 Points, Extends 3-Day Rally as AI Jitters Fade; Micron Plunge Weighs - BigGo Finance",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00RHVRa241Z2RoeVdPMjRDMWdrQlNxTi1vQ3M0WndPV0JNRndycTAxYW5WMk5wOHN0WUtTdExKR3dXOGczXzllLVdFaGpPS1dhQmdTdGdEejRuMzNOemZyd05GM002VGRqVW82YjRjbkM3Rk9iTXc?oc=5",
+            "published": "2026-12-20T18:35:32.000Z",
+            "snippet": "Dow Jumps 600 Points, Extends 3-Day Rally as AI Jitters Fade; Micron Plunge Weighs BigGo Finance"
+          }
+        },
+        {
+          "index": 22,
+          "title_ko": "뉴욕증시, 엔비디아 11.75%·반도체지수 8.65% 폭등…국내 증시 훈풍 예고",
+          "summary": "엔비디아가 11.75% 급등하며 필라델피아 반도체지수를 8.65% 끌어올렸습니다. 반도체 업종 전반이 강한 반등세를 보였습니다.",
+          "why": "엔비디아에 HBM을 공급하는 SK하이닉스와 삼성전자 등 국내 반도체 대형주에 직접적인 매수 심리 개선 요인이 될 가능성이 높습니다.",
+          "article": {
+            "source": "Google News 뉴욕증시 마감 (KR)",
+            "title": "뉴욕증시, 엔비디아 11.75%·반도체 8.65% 폭등···국내증시 훈풍 예고 - 글로벌E",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPNERxbHZmNmszMVk5aFF1LWliWkUwTFJ0Wk9wbUM1LXo5d0J6RFhodGVJbnBCaE5FYXlIdW1XRERobUlhcmdkcFloai1SangwUDlROHZLeW9UUl9senRCN3BqSFdYM2xlbkUw0gFvQVVfeXFMUDFLS3FCTXA3ZHZwRzFPaGEzYkVDSUNXLTRzZ0liWFpKWE5kQ1pKTUxZVU81RTk3WjR1VTFUTmdlTXNfeFptYUFLVjJpZ1h5WW5qYkVtZFgtX1lPTlR3MFBERHlIVzFaOXZHelVJRl9z?oc=5",
+            "published": "2026-12-20T19:11:46.000Z",
+            "snippet": "뉴욕증시, 엔비디아 11.75%·반도체 8.65% 폭등···국내증시 훈풍 예고 글로벌E"
+          }
+        },
+        {
+          "index": 6,
+          "title_ko": "S&P500, 200일선 아래서 마감…로버츠는 '이중 바닥' 형성 분석",
+          "summary": "S&P500은 반등했지만 여전히 200일 이동평균선 아래에서 마감했습니다. 일부 기술적 분석가는 이를 이중 바닥 형성 과정으로 해석하며, 추세 전환 여부를 확인해야 한다고 봤습니다.",
+          "why": "미국 증시의 추세 회복이 확인되지 않은 만큼, 국내 증시의 반등도 단기 기술적 반등에 그칠 가능성을 열어 둘 필요가 있습니다.",
+          "article": {
+            "source": "Google News 뉴욕증시 마감 (KR)",
+            "title": "S&P500, 200일선 밑 마감…로버츠는 ‘이중 바닥’ 분석 - 토큰포스트",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kcjd3dmc4VnJTbGxLMjVYamxYNllSaUx3UmpoMmoyNHBDWERlRkV1dzljRlpVNXVNR0NrVnBtNlNJekJNZlpybXJLcVVFSlVQVGxOSjNB0gFbQVVfeXFMUHNuTldVeG1pbVdUVUtBVGxreG13eHdPNnlVOVBQTVkyb3JuWVl5dnRzdFh4Sl9ob190RHFpZks0a1pLMFhIX0owVG1RMkY2cXQtUGhfX3ozMTRDMA?oc=5",
+            "published": "2026-12-20T21:12:15.000Z",
+            "snippet": "S&P500, 200일선 밑 마감…로버츠는 ‘이중 바닥’ 분석 토큰포스트"
+          }
+        }
+      ]
+    },
+    {
+      "name": "매크로·금리·환율",
+      "items": [
+        {
+          "index": 20,
+          "title_ko": "다우 49,575…호르무즈 해협 유조선 화재 이후 선물 거래 재개",
+          "summary": "주말 사이 호르무즈 해협에서 유조선 화재가 발생한 가운데 미국 주가지수 선물 거래가 다시 시작됐습니다. 다우지수는 49,575 수준을 기록했습니다. 중동 지정학 리스크가 유가와 위험자산 심리에 변수로 떠올랐습니다.",
+          "why": "유가가 급등하면 원화 약세와 외국인 매도를 자극할 수 있습니다. 정유·해운은 수혜를, 항공·화학은 부담을 받을 가능성이 있습니다.",
+          "article": {
+            "source": "Google News Wall Street close (EN)",
+            "title": "Dow Jones 49,575: Futures Reopen After Hormuz Tanker Fires - FinanceFeeds",
+            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ2ZqOVJQNHdpOG8zcWV5UW5TbjlSU0JTWUR1ZjYyaWRrbXFCTFQ2VWRWNjNGUWhXNmotel9MZmlPdjRoTWp3STNOaF9xZ29KOVJEdGZfNUQwRUpfS1U3YzBQdXR1enFrdkhqMjZlcEx1WFZoOXVIYmN2ZWJ0MFRibDVxclFfV2xWTkc4RWN4djhWWDB2aTRNeDZYT0JyQ3U5d1RTaFZGelF5Y1NPblVtYjdaR3Y1V042WWV3MENZXzMtUms?oc=5",
+            "published": "2026-12-20T19:18:07.000Z",
+            "snippet": "Dow Jones 49,575: Futures Reopen After Hormuz Tanker Fires FinanceFeeds"
+          }
+        },
+        {
+          "index": 36,
+          "title_ko": "젠슨 황 복귀 후 의혹에 휩싸인 엔비디아…미국, 대중국 반도체 밀수 단속 강화",
+          "summary": "미국 정부가 중국으로의 반도체 밀수 단속에 나섰습니다. 의회에서도 엔비디아의 대중국 수출을 둘러싼 조사가 이어지고 있습니다. 러트닉 상무장관의 증언으로 추가 의혹이 제기되는 등 규제 리스크가 커지고 있습니다.",
+          "why": "대중국 수출 규제가 강화되면 엔비디아 공급망에 속한 SK하이닉스·삼성전자의 중장기 수요 전망에 불확실성으로 작용할 수 있습니다.",
+          "article": {
+            "source": "Google News chips·big tech (EN)",
+            "title": "US targets chip smuggling to China after Huang's return to scandal-hit Nvidia - AFP.com",
+            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1kS1NFbHRXcmlmeVJnZzNpMFZmWmlFN2FlM0JlX3l6N19pT21jTzFjQ2UxLWFyczhWajc5V2tfcmcxaXJJVV9udXBpYw?oc=5",
+            "published": "2026-12-20T17:58:47.000Z",
+            "snippet": "US targets chip smuggling to China after Huang's return to scandal-hit Nvidia AFP.com"
+          }
+        }
+      ]
+    },
+    {
+      "name": "국내 증시 전망",
+      "items": [
+        {
+          "index": 49,
+          "title_ko": "코스피 '산타랠리' 이어갈까…뉴욕증시 훈풍에도 외국인 매도·반도체가 변수",
+          "summary": "뉴욕증시의 반도체 급등으로 코스피도 상승 출발이 예상됩니다. 다만 외국인의 매도 흐름이 이어지고 있고 마이크론 급락 등 반도체 내부 변수가 있어 상승 지속 여부는 불확실하다는 분석입니다. 지난 18일 코스피는 2.62% 오른 5,098.82, 코스닥은 2.29% 오른 664.93으로 출발한 바 있습니다.",
+          "why": "코스피는 5,000선 안착을 시도하는 상승 우세 흐름이 예상되지만, 외국인 수급에 따라 상승 폭은 제한될 가능성이 있습니다.",
+          "article": {
+            "source": "Google News 뉴욕증시 마감 (KR)",
+            "title": "코스피 '산타랠리' 이어갈까…뉴욕증시 훈풍에도 외국인 매도·반도체 변수 - 전남일보|진일보",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2TkxJYzRfcjA3TUdzYjRRNXlyay1Fdm9wVlkybkdwZVF2NS03VHBGdk9sSlR6c2VsODd1MUUzMVhVMGlGSnNnUkU1VENUdGlDZ2txMWs5a0diZjlYVTZsMlNKWVp0WkQ2THk1cTd5QQ?oc=5",
+            "published": "2026-12-20T17:00:00.000Z",
+            "snippet": "코스피 '산타랠리' 이어갈까…뉴욕증시 훈풍에도 외국인 매도·반도체 변수 전남일보|진일보"
+          }
+        },
+        {
+          "index": 1,
+          "title_ko": "코스피, 외국인 매도세에 반등 제한…미국 물가·연말 수급이 변수",
+          "summary": "외국인 매도세가 코스피 반등의 발목을 잡고 있습니다. 이번 주 미국 PCE 물가 발표와 연말 배당·북클로징 수급이 방향을 가를 변수로 꼽혔습니다.",
+          "why": "외국인 매도가 지속되면 반도체 대형주의 상승 탄력이 둔화될 수 있습니다. 이 경우 코스피는 보합권 등락 가능성도 있습니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "코스피, 외국인 매도세에 반등 제한…美 물가·연말 수급이 변수 - 산경투데이",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxc19DWGl4NE02VmxqN0lOMXhadmFRZ3JmeW0zUzhaUHFSUGJ2REJQMlRPWTJfLXpmNEp5WHVwalFyTUQzN3dNcE8wN1RYVnhaR1BXSllaeDdYNmt2Q1Z2azQ0YUE3Z1IzWVV6M2pXRjTSAXRBVV95cUxNWFZpcnBsZVNvRGNMR0JOWlRaUF8wMUg0cndCUUo2UENSRGI4NmFwZVFVV255eG81MVI3V3UyMFJ2ZGNlUFY4Y0lYWEJFNUMtdEEyblctZ0E2aTdUM3plcWFXdU13Wkp5OC1HbWJsdG90ZWVMTw?oc=5",
+            "published": "2026-12-20T21:30:28.000Z",
+            "snippet": "코스피, 외국인 매도세에 반등 제한…美 물가·연말 수급이 변수 산경투데이"
+          }
+        },
+        {
+          "index": 19,
+          "title_ko": "코스피 반등 불씨 살릴까…수출·미국 물가·외국인 수급이 '변수'",
+          "summary": "이번 주 국내 증시는 12월 수출 지표, 미국 물가 지표, 외국인 수급에 따라 반등 지속 여부가 결정될 전망입니다. 특히 반도체 수출 흐름이 지수 방향에 중요할 것이라는 분석입니다.",
+          "why": "반도체 수출 지표가 견조하게 나오면 삼성전자·SK하이닉스 중심의 코스피 반등을 뒷받침할 가능성이 있습니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "코스피 반등 불씨 살릴까…수출·美 물가·외국인 수급 '변수' - 뉴스투데이",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ObV85SkwzNk5IaVpHRDRUb2JfQjhBS190eEV0RU5vbERqejFhWVJkM2pTSWFpZUM3Q2hndk00U1NEOGMzT04zYWlNelRpOUg1V0JuQVZQaE5Hdm02akE?oc=5",
+            "published": "2026-12-20T19:22:19.000Z",
+            "snippet": "코스피 반등 불씨 살릴까…수출·美 물가·외국인 수급 '변수' 뉴스투데이"
+          }
+        },
+        {
+          "index": 8,
+          "title_ko": "삼성전자·SK하이닉스 PER 2배까지 추락…코스피 바닥론 힘 받을까",
+          "summary": "삼성전자와 SK하이닉스의 주가수익비율(PER)이 2배 수준까지 떨어져 밸류에이션 매력이 부각되고 있습니다. 이를 근거로 코스피 바닥론이 제기되고 있습니다.",
+          "why": "반도체 대형주의 낮은 밸류에이션은 미국 반도체 반등과 맞물려 저가 매수세 유입 가능성을 높이는 요인입니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "삼전·SK하닉 PER 2배까지 추락…코스피 바닥론 힘 받을까 - 이투데이",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TcURoWlN1bFpoU0NmRnVSbHlCNTdic1JTeHNnUUcwX1A1dVlsZmlfaWlQMGYzWExTZnpFeEplbW1QekNEdDdBM1JTNFBZcUxHRi1Jeg?oc=5",
+            "published": "2026-12-20T21:00:00.000Z",
+            "snippet": "삼전·SK하닉 PER 2배까지 추락…코스피 바닥론 힘 받을까 이투데이"
+          }
+        },
+        {
+          "index": 7,
+          "title_ko": "자사주 매입으로 버틴 코스피…내년 반등은 외국인에게 달렸다",
+          "summary": "올해 코스피는 기업들의 자사주 매입에 힘입어 하단을 지켜왔습니다. 내년 본격적인 반등은 외국인 자금이 돌아오느냐에 달렸다는 분석입니다.",
+          "why": "외국인 순매수 전환 여부가 연말·연초 코스피 방향을 가를 핵심 신호가 될 가능성이 높습니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "자사주 매입으로 버틴 코스피…내년 반등은 외국인에 달렸다 - 뉴스1",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mNzZpNVBXQmpSMVpUYmlkVVEyOXdvZFZBdjNoWHpCSFNDd1V3aVhqTUVjQUtVTUM2RUVLSWhKckZVc0dEVEJzcktzdjAtZXNyWkdGcDBVbFYyWUE?oc=5",
+            "published": "2026-12-20T21:00:00.000Z",
+            "snippet": "자사주 매입으로 버틴 코스피…내년 반등은 외국인에 달렸다 뉴스1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "반도체·주요 업종",
+      "items": [
+        {
+          "index": 34,
+          "title_ko": "[기획] 메모리 호황의 수명을 묻다 ① 최대 이익 낸 SK하이닉스, 주가는 고점 대비 58% 하락…월가는 2028년을 본다",
+          "summary": "SK하이닉스는 사상 최대 이익을 냈지만 주가는 고점 대비 58% 하락했습니다. 월가는 메모리 호황이 언제까지 이어질지, 특히 2028년 이후 업황을 주목하고 있습니다.",
+          "why": "메모리 사이클 정점 논란이 이어지는 만큼, 마이크론 주가 흐름이 SK하이닉스·삼성전자 투자심리에 계속 영향을 줄 가능성이 있습니다.",
+          "article": {
+            "source": "Google News 반도체·대형주 (KR)",
+            "title": "[기획 연재] 메모리 호황의 수명을 묻다 ① 최대 이익 낸 SK하이닉스, 주가는 고점서 58% 하락…월가가 보는 건 2028년 - 글로벌이코노믹",
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMGMyeEVkSElNWTJMdFg3Yk9qeW1vTmJ3Mnl6bm5jcnJka0FHQlA5THVqQXVOenVZQTZrRkd5T19JMXlUWEZ1Mk5vTUc0MTlkN3hxMFIzc0dvdU1ONklqTnVPc0paVjAzWEZ3dTlSMlBxNkIxMm52ODN3WVRFN3g2Smln?oc=5",
+            "published": "2026-12-20T18:05:00.000Z",
+            "snippet": "[기획 연재] 메모리 호황의 수명을 묻다 ① 최대 이익 낸 SK하이닉스, 주가는 고점서 58% 하락…월가가 보는 건 2028년 글로벌이코노믹"
+          }
+        },
+        {
+          "index": 32,
+          "title_ko": "애플-마이크론 계약에 AI 종목 강세…네비우스, 베어드의 '보유' 하향에도 7% 넘게 급등",
+          "summary": "애플과 마이크론의 계약 소식에 AI 관련 종목이 동반 강세를 보였습니다. 네비우스는 베어드가 투자의견을 '보유'로 낮췄는데도 주가가 7% 이상 올랐습니다.",
+          "why": "애플의 메모리 조달 확대는 메모리 수요 개선 신호입니다. 삼성전자·SK하이닉스와 애플 부품 공급망 관련주에 긍정적일 수 있습니다.",
+          "article": {
+            "source": "Google News chips·big tech (EN)",
+            "title": "Nebius Shares Jump Over 7% as Apple-Micron Deal Lifts AI Names, Even After Baird Cuts to Hold - BigGo Finance",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92dmoxUExtbTFlZlNqUkd1TEgxM1I3dmFoMjljZ19qZDM1QThYUG92VHBDZk8xM0owYnBxMElZZWdSVXRseTRpVFZLaDFpVFhJMGp5ZnZqRUFlQ28wejh2UUp6OHd0LXJXdXhFWkpJWUN6THk4d0E?oc=5",
+            "published": "2026-12-20T18:09:34.000Z",
+            "snippet": "Nebius Shares Jump Over 7% as Apple-Micron Deal Lifts AI Names, Even After Baird Cuts to Hold BigGo Finance"
+          }
+        },
+        {
+          "index": 3,
+          "title_ko": "올해 34% 급락한 현대차, 저가 매수 기회일까…CES에서 따져볼 체크포인트",
+          "summary": "현대차 주가가 올해 34% 하락하면서 저평가 논란이 일고 있습니다. 내년 1월 CES에서 공개될 로보틱스·자율주행 전략이 주가 재평가의 계기가 될지 주목됩니다.",
+          "why": "CES를 앞두고 현대차·기아 등 자동차 업종에 기대감이 형성될 수 있습니다. 다만 관세와 수요 둔화 우려가 상승을 제한할 가능성이 있습니다.",
+          "article": {
+            "source": "Google News 반도체·대형주 (KR)",
+            "title": "올해 34% 급락한 현대차 저가 매수 기회일까 … CES에서 따져볼 체크 포인트 - 매일경제",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4a0x0VU9CTEdGWlN6ZUpwUXdYTkdNc05fNmwzaDNDekNrZlZCdEFDZDgtNkZ6ZWxtUTVxMW1qdXM5Mno4LVNFSzdRRGdZcjI2RGc?oc=5",
+            "published": "2026-12-20T21:30:00.000Z",
+            "snippet": "올해 34% 급락한 현대차 저가 매수 기회일까 … CES에서 따져볼 체크 포인트 매일경제"
+          }
+        }
+      ]
+    },
+    {
+      "name": "오늘의 일정·이벤트",
+      "items": [
+        {
+          "index": 40,
+          "title_ko": "나스닥100 27,827…연례 종목 재편, 월요일부터 적용",
+          "summary": "나스닥100 지수의 연례 구성 종목 변경이 현지시간 월요일(한국 시각 22일 새벽)부터 적용됩니다. 앤트로픽이 새로 편입되면서 QQQ 등 추종 자금의 리밸런싱이 예상됩니다.",
+          "why": "지수 편출입에 따른 대규모 리밸런싱으로 미국 기술주 변동성이 커지면 국내 반도체·AI 관련주 수급에도 영향을 줄 수 있습니다.",
+          "article": {
+            "source": "Google News Wall Street close (EN)",
+            "title": "Nasdaq 100 at 27,827: Annual Reshuffle Takes Effect Monday - FinanceFeeds",
+            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYjc3bndSc2JpcTd4dXk1SGpxODlqZWpWLUk5V1JTamVjRmk3U2JyTWVGY240ZDRiZmZoTEM3N1VtR3BZWkNnd1NROGVsNWhSR1VoTzVMS3ZNWU9Wd0NUc2JZQ0xaRWdvWVZCZ056akZQNUpLV1ZVSmR1X2ozcDlhSzFTN3g4STNvQUJkc1EtaVZiVVNlcVJ3TnIwdmI3R2VPZDBMUWxQdGFkb0tTWTBEVkU4cw?oc=5",
+            "published": "2026-12-20T17:35:28.000Z",
+            "snippet": "Nasdaq 100 at 27,827: Annual Reshuffle Takes Effect Monday FinanceFeeds"
+          }
+        },
+        {
+          "index": 31,
+          "title_ko": "이번 주 전망: 증시 반등 뒤 PCE 물가 시험대",
+          "summary": "크리스마스 주간인 이번 주 미국에서는 연준이 중시하는 물가 지표인 PCE 발표가 예정돼 있습니다. 최근 증시 반등이 이어질지를 가를 시험대가 될 전망입니다. 연휴로 거래일이 짧아 변동성이 커질 수 있다는 지적도 나옵니다.",
+          "why": "PCE가 예상보다 높게 나오면 금리 상승과 달러 강세로 국내 성장주와 외국인 수급에 부담이 될 가능성이 있습니다.",
+          "article": {
+            "source": "Google News Wall Street close (EN)",
+            "title": "The Week Ahead: PCE Inflation Test Follows Stock Market Rebound - FXEmpire",
+            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkg2QmdSdkxOR3N3Tm5FLTRsT1FpdUd2dlgtQU85U3BQSXdLMXpLOVlPSUdvTVdsWGF2aFBFRUg4T19jWmtEZ3g3SXllYk5hNGhIREVaY2VGb1phdlU2Qm9hU3l3MnNKdi1seVVzSnQ0Y1psWDdsTW4xRlpKTk5sVUVwNkl5d1hwSHBDYVBpcVFnanJRQkxsSzBCOE9SWmVkbVluMlFnV3JZZks3Q3NCSGpVSQ?oc=5",
+            "published": "2026-12-20T18:23:30.000Z",
+            "snippet": "The Week Ahead: PCE Inflation Test Follows Stock Market Rebound FXEmpire"
+          }
+        }
+      ]
+    }
+  ]
+}

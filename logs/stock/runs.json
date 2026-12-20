@@ -1190,5 +1190,28 @@
     "mailTo": "upsan77@gmail.com,zheng0107@daum.net",
     "mailSentAt": "2026-12-18T21:52:34.735Z",
     "finishedAt": "2026-12-18T21:52:34.735Z"
+  },
+  {
+    "id": "20261220215138",
+    "agent": "stock",
+    "startedAt": "2026-12-20T21:51:38.111Z",
+    "date": "2026-12-21",
+    "source": "github",
+    "mode": "send",
+    "status": "success",
+    "log": "run-20261220215138.log",
+    "base": "2026-12-21_20261220215138",
+    "fetched": 380,
+    "selected": 50,
+    "usedHours": 24,
+    "feedErrors": [
+      "Yahoo Finance: Status code 404"
+    ],
+    "picked": 15,
+    "html": "2026-12-21_20261220215138.html",
+    "mailId": "<00fcbaa7-bffa-c859-6b6a-1d9af896674c@gmail.com>, <3f27ad49-22c1-4c0b-ab94-906be58da6bb@gmail.com>",
+    "mailTo": "upsan77@gmail.com,zheng0107@daum.net",
+    "mailSentAt": "2026-12-20T21:52:44.285Z",
+    "finishedAt": "2026-12-20T21:52:44.286Z"
   }
 ]
