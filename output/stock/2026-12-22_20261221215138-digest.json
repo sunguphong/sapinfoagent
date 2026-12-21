@@ -1,0 +1,225 @@
+{
+  "overview": "■ 전날 미국 증시\n21일(현지시간) 뉴욕증시는 다우 +0.45%, S&P500 +0.66%, 나스닥 +0.52%로 나흘 연속 동반 상승했고, 나스닥은 2만5000선을 회복했습니다. 빅테크가 상승을 이끌며 산타랠리 기대가 커졌지만, 반도체는 주춤했고 AI 관련주도 희비가 엇갈렸습니다. 미국 10년물 국채금리가 5%를 돌파하고 1월 금리 인상 확률이 85%로 거론되는 등 금리 부담은 오히려 커졌습니다. 나스닥100에 편입된 Anthropic이 장중 11% 급락하는 등 AI 투자에 대한 불안도 남아 있으며, 시장은 미국 물가 지표를 기다리고 있습니다. 달러와 유가의 구체적인 수치는 제공된 기사에서 확인되지 않았습니다.\n\n■ 오늘 국내 증시 전망\n오늘 코스피는 보합권 속 소폭 상승 우세, 코스닥은 보합에서 강보합 흐름의 가능성이 있습니다. 미국 증시의 4거래일 연속 상승은 투자심리에 우호적이지만, 코스피가 전날 이미 2.72% 급등해 5290.34로 마감한 만큼 차익실현 매물로 상승 폭은 제한적일 수 있습니다. 미국 10년물 금리 5% 돌파는 외국인 수급과 원/달러 환율에 부담이 될 수 있고, 야간선물과 환율 수치는 기사에서 확인되지 않아 개장 전 점검이 필요합니다. 주목할 업종은 반도체와 전력기기, 로보틱스 기대가 거론되는 자동차입니다. 다만 미국 반도체주 부진과 AI 투자 불안, 물가 지표 경계감은 장중 변동성을 키울 수 있는 리스크입니다.",
+  "categories": [
+    {
+      "name": "미국 증시 마감",
+      "items": [
+        {
+          "index": 1,
+          "title_ko": "[뉴욕증시] 빅테크 중심 강세에 상승 마감…美 10년물 5% 돌파",
+          "summary": "뉴욕증시는 빅테크 강세에 힘입어 다우 +0.45%, S&P500 +0.66%, 나스닥 +0.52%로 일제히 상승 마감했습니다. 같은 날 미국 10년물 국채금리는 5%를 넘어섰습니다.",
+          "why": "지수 상승은 국내 투자심리에 긍정적이지만, 5%대 장기금리는 성장주 평가가치와 외국인 수급에 부담이 될 가능성이 있습니다.",
+          "article": {
+            "source": "Google News 뉴욕증시 마감 (KR)",
+            "title": "[뉴욕증시]빅테크 중심 강세에 상승 마감…美 10년물 5% 돌파 - 아시아경제",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0cHpfUXBaZmF1LTZ3bUE2bWdxWk9aTnM5YmlvZGgtS3dmREREVUcxMGlDdnZ1ODdjNEZtSW13clJENGlaNVF2bThLMV92NUtVQkd0TXFwUWNIOXJGM3V4Sg?oc=5",
+            "published": "2026-12-21T21:47:12.000Z",
+            "snippet": "[뉴욕증시]빅테크 중심 강세에 상승 마감…美 10년물 5% 돌파 아시아경제"
+          }
+        },
+        {
+          "index": 5,
+          "title_ko": "빅테크 오르고 반도체 주춤…나스닥 2만5000선 회복",
+          "summary": "나스닥이 빅테크 상승에 힘입어 2만5000선을 회복했습니다. 반면 반도체주는 주춤해 기술주 안에서도 흐름이 갈렸습니다.",
+          "why": "미국 반도체주의 부진으로 전날 급등한 삼성전자 등 국내 반도체주의 추가 상승 탄력은 제한적일 수 있습니다.",
+          "article": {
+            "source": "Google News 뉴욕증시 마감 (KR)",
+            "title": "빅테크 오르고 반도체 주춤…나스닥 2만5000선 회복 - 디지털데일리",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9aT3J0cDhLaENLN2t3bmI4VkJybW9lcjVTamNGMmF3dGlOOXd5RGsxNnR0N1BtWFM1LVFpSENYNk9fdXNwd3VxM21zZkJYWVRueHR0NjBhcGlfSzZRYWVYNW1B?oc=5",
+            "published": "2026-12-21T21:35:55.000Z",
+            "snippet": "빅테크 오르고 반도체 주춤…나스닥 2만5000선 회복 디지털데일리"
+          }
+        },
+        {
+          "index": 6,
+          "title_ko": "[뉴욕마감] 나흘 연속 상승…S&P500 1년 8개월 만에 최대폭 반등",
+          "summary": "뉴욕증시가 4거래일 연속 상승하며 S&P500이 1년 8개월 만에 최대폭 반등을 기록했습니다. 별도 보도에 따르면 S&P500은 10월 사상 최고치에서 12% 가까이 하락한 뒤 반등했습니다.",
+          "why": "위험자산 선호 회복은 코스피·코스닥에 우호적이지만, 단기 반등 폭이 컸던 만큼 차익실현 가능성도 함께 살펴야 합니다.",
+          "article": {
+            "source": "Google News 뉴욕증시 마감 (KR)",
+            "title": "[뉴욕마감]나흘 연속 상승…S&P500 1년8개월 만에 최대폭 반등 - 뉴스1",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KaDM5SFZiMzFMVm9PbjV3V0Y0b0M2dVVCaHRtOGpCbVJZckRLT0JzcU5SdnlHUHRKOHNQb1NFNWFJOGtWT1hHVjd0ZXZacWJ3VVByVW9mdjZnUjI1b1h3Qi0yNHJGTzA?oc=5",
+            "published": "2026-12-21T21:35:03.000Z",
+            "snippet": "[뉴욕마감]나흘 연속 상승…S&P500 1년8개월 만에 최대폭 반등 뉴스1"
+          }
+        },
+        {
+          "index": 32,
+          "title_ko": "Anthropic 주가, 나스닥100 편입 후 11% 급락",
+          "summary": "Anthropic 주가가 나스닥100 지수 편입 이후 장중 11% 급락했습니다. 블룸버그는 상장 이후 최대 낙폭에 근접했으며 6거래일 연속 상승세도 끊겼다고 전했습니다.",
+          "why": "AI 대표주의 급락은 AI 투자 지속성에 대한 우려를 자극해 국내 반도체·전력기기 등 AI 관련주의 변동성을 키울 수 있습니다.",
+          "article": {
+            "source": "Google News Wall Street close (EN)",
+            "title": "Anthropic shares plunge 11% after stock joins Nasdaq 100 index - New York Post",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNzQ1Um9rMGtjZVlTSnVjYUNQa2dObktBdGVnNkstTlh5TFhrcUUtdGhjRHluR2RXcEk2MG1rTmlsTmE2X1FwOVZnWWN2MlNxZ0tSUFpoWHkwdVZ2Z1VFTXFIMnlEV1VYaWxWanB2X2xTZnpLSXJpV3g3WWhiVnlhVDlxRjFmM1JxRnBkMEM3UUtmb3BaXzltMTY5amp1NXZRMWRV?oc=5",
+            "published": "2026-12-21T20:05:29.000Z",
+            "snippet": "Anthropic shares plunge 11% after stock joins Nasdaq 100 index New York Post"
+          }
+        }
+      ]
+    },
+    {
+      "name": "매크로·금리·환율",
+      "items": [
+        {
+          "index": 20,
+          "title_ko": "[뉴욕증시 마감] 1월 금리 인상 확률 85% 속 기술주 강세…다우 225포인트 상승",
+          "summary": "시장에서 1월 미국 기준금리 인상 확률이 85%로 거론되는 가운데 기술주가 강세를 보였습니다. 다우지수는 225포인트 올랐습니다.",
+          "why": "미국 금리 인상 기대는 원화 약세와 외국인 매도 압력으로 이어질 수 있어 2차전지·바이오 등 금리에 민감한 성장주에 부담이 될 가능성이 있습니다.",
+          "article": {
+            "source": "Google News 뉴욕증시 마감 (KR)",
+            "title": "[뉴욕증시 마감] 1월 금리 인상 확률 85% 속 기술주 강세…다우 225p↑ - 블록미디어",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUVXZrV1Z1TG1wTHlNZC1xckl6SnFad1RGdEtVX2tEQVNiS092WmVFcEk4elVFSmJuZjdKWXVWcFBpd1FINDVJVVlEU0VGNTRXclVldjYyYTM?oc=5",
+            "published": "2026-12-21T21:11:16.000Z",
+            "snippet": "[뉴욕증시 마감] 1월 금리 인상 확률 85% 속 기술주 강세…다우 225p↑ 블록미디어"
+          }
+        }
+      ]
+    },
+    {
+      "name": "국내 증시 전망",
+      "items": [
+        {
+          "index": 15,
+          "title_ko": "뉴욕증시 산타랠리 이어졌다…국내 반도체·전력기기주에 온기 퍼지나",
+          "summary": "뉴욕증시의 연말 상승세가 국내 반도체와 전력기기주로 확산될지 주목된다는 내용입니다. S&P500 +0.66%, 나스닥 +0.52% 상승은 우호적이지만, 미국 반도체주가 주춤했고 10년물 금리가 5%를 넘어 상승 폭은 제한적일 수 있습니다.",
+          "why": "개장 초 반도체·전력기기 업종에 매수세가 유입될 가능성이 있으나, 상승세가 이어질지는 외국인 수급에 달려 있습니다.",
+          "article": {
+            "source": "Google News 뉴욕증시 마감 (KR)",
+            "title": "뉴욕증시 산타랠리 이어졌다…국내 반도체·전력기기주에 온기 퍼지나 - 핀포인트뉴스",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SUXJJR3lGNlJrUUUtZEFkdGZGZGVEaTdDRE9DNjV1SC1PLU4zNjJONlJNN0JCZ3pfcERvUTFmVDlscXJNdmhIWnRydGlxaE9ORGJvUmhBRTdVTEd2WEtXb3gwdkduaGc3MUQzaTNUTVFMSGvSAXdBVV95cUxPckhUeUhGT2ZBeTZRMFJXS1JXMEZycVZBU1dYdlg2dU5vSU80eG5PM0VBb0hnV2JlLXl1UW5rcmdNMVJkT2JNVndTM2RwUlBiNEp5VHllZjZ0VXp5TW53d1p0VUNYcElNTDRHR0ZDZ1F4cTd4bGV4Yw?oc=5",
+            "published": "2026-12-21T21:25:15.000Z",
+            "snippet": "뉴욕증시 산타랠리 이어졌다…국내 반도체·전력기기주에 온기 퍼지나 핀포인트뉴스"
+          }
+        },
+        {
+          "index": 47,
+          "title_ko": "삼성전자, 내년 HBM 출하량 '1위' 전망에 4% 급등…코스피 2%대 상승 마감",
+          "summary": "전날 코스피는 2.72% 오른 5290.34로 마감했습니다. 삼성전자가 내년 고대역폭메모리(HBM) 출하량 1위에 오를 것이라는 전망에 4% 급등했습니다.",
+          "why": "HBM 기대는 반도체 업종의 하단을 받칠 수 있지만, 전날 급등에 따른 차익실현으로 오늘 지수 상승 폭은 제한적일 수 있습니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "삼성전자, 내년 HBM 출하량 '1위' 전망에 4% 급등‥코스피 2%대 상승 마감 - MBC 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3MVhCQnpZd05KZHRpcWM4SzZ0Y2prSEhzN1hKRmxFOC14VkVSMVpGV1pOQlNwd2FvRm4td3JoM0RwOEpzY2l3b0dfNjRkaXUySFVvM2V2X0pEYzJZeG5mTk9ZVlNoVTU4UzlYcGJuallRV1NKRUHSAXZBVV95cUxQZFFuTHVCdUd4bnVCeGhYUmd3b01nQkVpUUV5Y1VhWUdIRFlfWWhoTUxyZ1VVN1g4U2NjLXNiWVBsSDRwemdPUU9RcHl6WnNobHRCblY2Rm9CakpzbldwSktyRmFHWWdyRE04SWNVVEt1QUR1STJR?oc=5",
+            "published": "2026-12-21T07:02:16.000Z",
+            "snippet": "삼성전자, 내년 HBM 출하량 '1위' 전망에 4% 급등‥코스피 2%대 상승 마감 MBC 뉴스"
+          }
+        },
+        {
+          "index": 49,
+          "title_ko": "하나증권 \"코스닥, 연말연초 상대적 강세 전망…산타랠리 낙관은 어려워\"",
+          "summary": "하나증권은 연말연초에 코스닥이 상대적으로 강세를 보일 것으로 전망했습니다. 다만 산타랠리를 낙관하기는 어렵다고 진단했습니다.",
+          "why": "바이오·2차전지 등 코스닥 비중이 큰 업종이 상대적으로 유리할 수 있으나, 미국 금리 상승이 변수입니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "하나증권 \"코스닥, 연말연초 상대적 강세 전망…산타랠리 낙관은 어려워\" - 블루밍비트",
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10MU9qRHZkbllTWDI2azg1aURMRU8zYWVXRGFlMGVzWVpyd1VmRFhJYjBRQ1Z4dWUwZzNwTm9aX24xTHQyNDZnX2hrWWtjUGRj?oc=5",
+            "published": "2026-12-21T02:49:03.000Z",
+            "snippet": "하나증권 \"코스닥, 연말연초 상대적 강세 전망…산타랠리 낙관은 어려워\" 블루밍비트"
+          }
+        },
+        {
+          "index": 46,
+          "title_ko": "[주식시장 전망] 증권가 2027년 코스피 전망…하단은 좁혀지고 상단은 벌어진 까닭",
+          "summary": "증권사들의 2027년 코스피 전망에서 하단은 서로 비슷해진 반면 상단은 크게 벌어졌습니다. 상승 여력을 두고 증권가의 시각차가 크다는 의미로 풀이됩니다.",
+          "why": "오늘 지수에 미치는 직접적 영향은 제한적이지만, 연말 자산배분 과정에서 업종별 차별화가 나타날 가능성이 있습니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "[주식시장 전망] 증권가 2027년 코스피 전망…하단은 좁혀지고 상단은 벌어진 까닭 - 폴리뉴스 Polinews",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5nSGY2OGtiVzBmb3oxRWdiT05OQmR4MDljbGZoQzV6RTd5R2xYM0pDRkRGX0pBMEJnZFdFWlpEcHc5aXZNbHhabUxybzhaeU5BRnE3WDBKdFRyYUJuN21FSHIyVklWWDBqTnJsaFN3?oc=5",
+            "published": "2026-12-21T08:59:56.000Z",
+            "snippet": "[주식시장 전망] 증권가 2027년 코스피 전망…하단은 좁혀지고 상단은 벌어진 까닭 폴리뉴스 Polinews"
+          }
+        },
+        {
+          "index": 10,
+          "title_ko": "\"코스피 내년 4200까지 밀릴 수도…주식 늘릴 시점은 '이때'\" [2027 증시를 묻다]",
+          "summary": "내년 코스피가 4200까지 밀릴 수 있다는 신중론을 담은 기사입니다. 전날 종가 5290.34와 비교하면 약 21% 낮은 수준입니다.",
+          "why": "단기 재료는 아니지만, 전날 급등 이후 추격 매수 심리를 누그러뜨리는 요인이 될 수 있습니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "\"코스피 내년 4200까지 밀릴 수도…주식 늘릴 시점은 '이때'\" [2027 증시를 묻다] - 한국경제",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UMGZCYlhIYnZDM192dUJ3TVpobHpqdzFVamx0WlJpZG0yaTJ5NWtrOGg2ZjFGUHFrbF9JMmo5bldTRkpWZ0ZibzhVaEhjT1dLdnFTYU1jd2lYUQ?oc=5",
+            "published": "2026-12-21T21:30:02.000Z",
+            "snippet": "\"코스피 내년 4200까지 밀릴 수도…주식 늘릴 시점은 '이때'\" [2027 증시를 묻다] 한국경제"
+          }
+        }
+      ]
+    },
+    {
+      "name": "반도체·주요 업종",
+      "items": [
+        {
+          "index": 9,
+          "title_ko": "삼성전자·SK하이닉스 이익 전망 꺾였지만…\"주가에 이미 반영됐다\" [분석+]",
+          "summary": "삼성전자와 SK하이닉스의 이익 전망이 꺾였지만, 이는 주가에 이미 반영됐다는 분석이 나왔습니다. 실적 눈높이 하향과 주가 선반영론이 맞서는 상황입니다.",
+          "why": "선반영 인식은 반도체 대형주의 하락 압력을 덜 수 있지만, 이익 전망이 추가로 낮아지면 코스피에도 부담이 될 가능성이 있습니다.",
+          "article": {
+            "source": "Google News 반도체·대형주 (KR)",
+            "title": "삼전닉스 이익 전망 꺾였지만…\"주가에 이미 반영됐다\" [분석+] - 한국경제",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwSHo4Tl9IRkxJcmpneVlUNnJKOUl4VGFMRjFoRU1laTBLMXh5ZUtqOGdnckhET2p6dFhPZWkxUWhkSjhwdjYzd24yMjRCZldWSm5TRGxNdFFuZw?oc=5",
+            "published": "2026-12-21T21:30:05.000Z",
+            "snippet": "삼전닉스 이익 전망 꺾였지만…\"주가에 이미 반영됐다\" [분석+] 한국경제"
+          }
+        },
+        {
+          "index": 39,
+          "title_ko": "AMD, 중국 반도체 규제에 2.4% 하락…중국 GPU 매출은 '중요하지 않은 수준'",
+          "summary": "AMD 주가가 중국 관련 반도체 규제 소식에 장중 2.4% 하락했습니다. 중국 GPU 매출 비중이 크지 않다는 점에도 투자심리는 위축됐습니다.",
+          "why": "미·중 반도체 규제 우려는 AI 가속기용 메모리를 공급하는 삼성전자·SK하이닉스와 국내 장비주의 투자심리에 부담이 될 수 있습니다.",
+          "article": {
+            "source": "Google News chips·big tech (EN)",
+            "title": "AMD Stock Falls 2.4% on China Chip Curbs Despite 'Not Material' China GPU Sales - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNelJwY0FqeVp3enNrdW1JUGZMcHc5N0xkTkp1N1NGcHpYS0twUGFrM0k0a0E1R1oyd25IRV9Jb3RpeHdfTWp4TzlESm1jaEs0MW1SNUg2aDBSYkFaSnFIamlkclAzVG1KWER2MzZ1RzNiV2FCV1BhUmVyWjFOLVNlem9BaUlLVDdYaW1XZ1hfck00YnNSZmVNNDJGTzNHelRTc0hzTUNfcXgtWm8yTnB5VWhSR3pLVWxLcTdITmtCVGFNZGJya25UbnJ3c2E5ZDE0SlE?oc=5",
+            "published": "2026-12-21T19:25:39.000Z",
+            "snippet": "AMD Stock Falls 2.4% on China Chip Curbs Despite 'Not Material' China GPU Sales TradingView"
+          }
+        },
+        {
+          "index": 34,
+          "title_ko": "[김대호 진단] 현대차 주가 급등과 보스턴다이나믹스 중복 상장",
+          "summary": "현대차 주가 급등과 로봇 자회사 보스턴다이나믹스의 중복 상장 문제를 다룬 분석입니다. 로보틱스 기대가 커지는 한편 중복 상장이 쟁점으로 떠올랐습니다.",
+          "why": "로보틱스 기대는 현대차그룹주와 로봇 관련주에 관심을 모을 수 있으나, 중복 상장 논란은 변동성 요인이 될 가능성이 있습니다.",
+          "article": {
+            "source": "Google News 반도체·대형주 (KR)",
+            "title": "[김대호 진단] 현대차 주가 폭발과 보스턴다이나믹스 중복 상장 - 글로벌이코노믹",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM0Z2OTZ1QVJmM2NsdTZaaHRka1N4d0UzRVVNN1p5QVJncXZHM3VkVTA5RWpybTlnQTMxQ25kaGN6QzM4Zzg5Y1B0Q3JtSm1TVV9tamNHSHFZUFBBcUEyTmVkb3ZEQXVQUWcyOWNFVzlvVjljSlVpOGpDNFdUdHIwbFlPcXo?oc=5",
+            "published": "2026-12-21T19:45:00.000Z",
+            "snippet": "[김대호 진단] 현대차 주가 폭발과 보스턴다이나믹스 중복 상장 글로벌이코노믹"
+          }
+        }
+      ]
+    },
+    {
+      "name": "오늘의 일정·이벤트",
+      "items": [
+        {
+          "index": 4,
+          "title_ko": "월가 나흘째 상승…시장의 시선은 미국 물가 지표로",
+          "summary": "뉴욕증시가 4거래일 연속 오른 가운데 투자자들은 미국 물가 지표 발표를 기다리고 있습니다. 정확한 발표 시각은 기사에 나와 있지 않아 별도 확인이 필요합니다.",
+          "why": "물가가 예상보다 높으면 금리 인상 우려가 커져 환율과 외국인 수급에 부담이 될 수 있어, 발표 전 관망세가 나타날 가능성이 있습니다.",
+          "article": {
+            "source": "Google News Fed·macro (EN)",
+            "title": "Fourth-day rally for Wall Street. Markets eye U.S. inflation - Ticker News",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wSmJXRUpCV3JDdk5GYXFScEMxVkI3TWFib2hZSHJFdkhPS05MOTQzMzFDLVpEb3hSN2xvdmFxOElQemcyUjRHQVJVTWFwZWx6UDhDMkwzTU1Zc0c3OC01V2dZNkV4R0RVVEticjhrWmZBODQwN0E?oc=5",
+            "published": "2026-12-21T21:42:10.000Z",
+            "snippet": "Fourth-day rally for Wall Street. Markets eye U.S. inflation Ticker News"
+          }
+        },
+        {
+          "index": 44,
+          "title_ko": "미국 증시, 크리스마스이브 조기 마감·성탄절 휴장",
+          "summary": "미국 증시는 24일(현지시간) 크리스마스이브에 조기 마감하고 25일 성탄절에는 휴장합니다. 거래와 결제 일정도 연휴의 영향을 받을 수 있습니다.",
+          "why": "연휴를 앞두고 외국인 거래가 줄면 국내 증시에서도 적은 수급에 지수와 대형주의 변동성이 커질 수 있습니다.",
+          "article": {
+            "source": "Google News Wall Street close (EN)",
+            "title": "Stocks close early on Christmas eve and stay shut on Christmas day. What happens to trades, transfers and - The Economic Times",
+            "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQUHY1REhYMFFBRTlUaEpTVkhpa2FIaF9uaW9XaWR2NWF3OEZLZXpQVXQ5MkRQSzBoelRzYklwaFdGNkJ5MGxuc0NKTDlOM01LMEh4LWxQSlhLNVBPWTE2YjU1X004U1dqX2IwNUx1SklsSGRBbzg5T3FwMmRod2FRdDEwV0tQSHFMRTNaZm5HUXk5SFVvUncta1RJbXM0bVF6TEl1RFFQSFlhZWhhaHFGQVZjaDh3VTkzMGI1cUw0VzVKLTlaWkFHYXVQcnR5T1A2T1J5NUV4VDhYS2N4T0xlMF9VeEdtWUMwVTF0Z2JINHlCSnBsTU5NSnpFOTNkRzZQMnRoQm56NUI2QnBjRGx3YzgwSzFpdTJqelZZVjEycmdpcXhWQ0JV0gGsAkFVX3lxTE1zbzNmZElzQ3oyNmxaemFteFJseFRzQ1M0cDVaUWk4R1NBbG9kS19oNDJfMWQ2QkZEc0dyU1pyTWFoLTJLZFpURmFXMVhfY3MzN3BfZlJpMkhzTzBHd1VMd3RJd2lCMWs0Wi03dFB5dXBucFk2RDRRQ2t0TWlQZElNbkVrUjZWclJBOEtuZmFvUzc4S09EX1lXaThvZzJnemFmcFRKSW5EeGhXR2dLY2F2Z01vZlA4ZERSRklxNFVxRVVkZG10YWVBSFAtOUNVbXdlZ0VvWmpoSTl4UXY2SENGVzRtdVI3QjJ3NkFBOUdzcUNIamxCOWZuYUY5SVFpSjZEa0EyR0tsNVNGWmpJaUMxZFN0eWNDajRkb3NTcnlDRnpUOC1QcWg1eERlNw?oc=5",
+            "published": "2026-12-21T19:19:18.000Z",
+            "snippet": "Stocks close early on Christmas eve and stay shut on Christmas day. What happens to trades, transfers and The Economic Times"
+          }
+        }
+      ]
+    }
+  ]
+}
