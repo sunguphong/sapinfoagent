@@ -1,0 +1,194 @@
+{
+  "overview": "오늘은 SAP Cloud ALM의 활용 범위를 다룬 실무 글이 눈에 띕니다. Solution Manager 7.2와의 테스트 관리 기능 비교, ServiceNow와 SAP 지원 체계 간 연동 방안이 함께 소개됐습니다. AI 영역에서는 SAP가 2026년 고객경험(CX) 혁신을 '자율형 CX'로 정리했고, 에이전트형 AI의 기반으로 HANA Cloud 실시간 이벤트 연계가 제시됐습니다. 국내에서는 메가존클라우드와 비즈니스온커뮤니케이션이 SAP Cloud ERP 기반 협력에 나섰고, 리미니스트리트의 SAP 고객 대상 연말정산 세미나 소식도 전해졌습니다.",
+  "categories": [
+    {
+      "name": "제품/기술",
+      "items": [
+        {
+          "index": 5,
+          "title_ko": "수동 기능 테스트 관점에서 본 Cloud ALM과 Solution Manager 7.2 비교",
+          "summary": "Solution Manager 7.2의 테스트 스위트와 2026년 12월 현재 Cloud ALM의 테스트 관리 기능 간 주요 차이를 정리한 글입니다. 수동 기능 테스트를 중심으로 두 도구를 비교합니다.",
+          "why": "Solution Manager에서 Cloud ALM으로 전환을 검토하는 팀이 테스트 관리 기능의 차이를 파악하는 데 참고할 수 있습니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "Comparing the Cloud ALM & Solution Manager 7.2 for manual, functional testing",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/comparing-the-cloud-alm-amp-solution-manager-7-2-for-manual-functional/ba-p/14545732",
+            "published": "2026-12-21T16:42:34.000Z",
+            "snippet": "This short article attempts to outline the key differences between Solution Manager 7.2's Test suite and current test management capabilities of CLoud ALM in December 2026."
+          }
+        },
+        {
+          "index": 8,
+          "title_ko": "Cloud ALM ITSM API와 Integration Suite를 활용한 ServiceNow-SAP 지원 체계 연동",
+          "summary": "고객 IT 조직은 ServiceNow를, SAP 지원 조직은 자체 백본을 사용해 인시던트 재입력, 상태 불일치, 감사 추적 단절이 발생하는 문제를 다룹니다. SAP Cloud ALM의 공개 ITSM API와 SAP Integration Suite를 미들웨어로 사용해 두 시스템을 연결하는 방법을 소개합니다.",
+          "why": "ServiceNow를 쓰는 고객사의 SAP 운영팀이 인시던트 이중 관리를 줄이는 연동 구조를 설계할 때 참고할 수 있습니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "ServiceNow-SAP Support Backbone Integration via Cloud ALM ITSM API and Integration Suite Middleware",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/servicenow-sap-support-backbone-integration-via-cloud-alm-itsm-api-and/ba-p/14545775",
+            "published": "2026-12-21T14:37:04.000Z",
+            "snippet": "In most enterprise landscapes, the customer's IT team lives in ServiceNow while SAP support runs on its own backbone, leaving incidents stranded across an organizational divide with manual re-entry, inconsistent statuses, and no shared audit trail. This blog shows how SAP Integration Suite, powered by the public SAP Cloud ALM ITSM APIs, closes that gap, turning two isolated systems into a single, "
+          }
+        },
+        {
+          "index": 4,
+          "title_ko": "SAP Master Data Governance 클라우드 에디션, 2027년 유지보수 및 메이저 업그레이드 일정 안내",
+          "summary": "SAP Master Data Governance 클라우드 에디션의 2027년 월별 유지보수 시간대와 메이저 업그레이드 시간대를 안내하는 글입니다. 구체적인 날짜는 원문에서 확인해야 합니다.",
+          "why": "MDG 클라우드 에디션 운영 담당자는 2027년 배포·테스트 계획을 세울 때 이 일정을 미리 반영해야 합니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "SAP Master Data Governance, cloud edition – Maintenance Windows and Major Upgrade Windows in 2027",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/sap-master-data-governance-cloud-edition-maintenance-windows-and-major/ba-p/14543357",
+            "published": "2026-12-21T18:00:00.000Z",
+            "snippet": "Major Upgrade WindowsMonthly Maintenance Windows"
+          }
+        },
+        {
+          "index": 10,
+          "title_ko": "IBM \"S/4HANA 마이그레이션이 해결하지 못한 데이터 문제\"",
+          "summary": "IBM이 S/4HANA 마이그레이션 이후에도 남는 데이터 문제를 주제로 게시한 글입니다. 수집된 정보에는 제목만 있어 세부 내용은 원문 확인이 필요합니다.",
+          "why": "S/4HANA 전환 프로젝트에서 시스템 이관과 별도로 데이터 과제를 점검해야 한다는 점을 환기합니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "The Data Problem Your S/4HANA Migration Didn’t Solve - IBM",
+            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY0JTT3JoSl9fRGh2MFZpUUprUzQ1bkJUUEwxUTk4MFo4bHVOZ1NWSWhoRDFTc2xjMU9DNnRKQ1djUVNNdVpneE03bS1zb0h1NWpXdVppS1BYS0drWkhOVTJOZGpSLW9Fcjk2YjdtRHZPWW9wM1RCS2o3S2JRUjVqMHlKY0VLU1JEZ09BaWxqTQ?oc=5",
+            "published": "2026-12-21T13:08:10.000Z",
+            "snippet": "The Data Problem Your S/4HANA Migration Didn’t Solve IBM"
+          }
+        }
+      ]
+    },
+    {
+      "name": "AI·BTP",
+      "items": [
+        {
+          "index": 7,
+          "title_ko": "SAP Advanced Event Mesh와 마이크로 통합으로 HANA Cloud 변경 사항 실시간 연계하기",
+          "summary": "신뢰할 수 있는 에이전트형 AI의 기반으로 실시간 데이터를 강조한 기술 글입니다. API를 주기적으로 조회하거나 배치를 기다리는 기존 방식의 한계를 지적하고, SAP Advanced Event Mesh의 마이크로 통합으로 HANA Cloud의 변경 사항을 실시간으로 다루는 방식을 소개합니다.",
+          "why": "AI 에이전트나 이벤트 기반 통합을 설계하는 BTP 담당자가 폴링·배치 방식의 대안을 검토하는 데 도움이 됩니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "Real-Time HANA Cloud Changes with SAP Advanced Event Mesh, Micro-Integrations",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/real-time-hana-cloud-changes-with-sap-advanced-event-mesh-micro/ba-p/14542785",
+            "published": "2026-12-21T14:52:17.000Z",
+            "snippet": "Real time Data as the Foundation for Trustworthy Agentic AIMost agentic AI conversations focus on the agent itself - the model, the prompt, the tools. What gets often overlooked is how does the agent get its information?Today, most agentic architectures are built on a familiar pattern: poll an API, wait for a timer, check if something changed. By the time a batch job runs, the exception has alread"
+          }
+        },
+        {
+          "index": 12,
+          "title_ko": "SAP 고객경험(CX) 2026년 결산: 자율형 CX가 도래한 해",
+          "summary": "SAP가 2026년 CX 부문의 혁신을 돌아보며 '자율형 CX'가 본격화된 해로 평가했습니다. 신뢰할 수 있는 AI, 기업 데이터, 비즈니스 프로세스의 결합이 올해 혁신을 이끌었다고 설명합니다.",
+          "why": "SAP CX 솔루션의 방향성을 파악해 고객사의 로드맵 논의에 활용할 수 있습니다.",
+          "article": {
+            "source": "SAP News Center",
+            "title": "SAP Customer Experience 2026: The Year Autonomous CX Arrived",
+            "link": "https://news.sap.com/2026/12/sap-customer-experience-2026-year-autonomous-cx-arrived/",
+            "published": "2026-12-21T11:15:00.000Z",
+            "snippet": "Bringing together trusted AI, enterprise data, and business processes shaped SAP CX innovation in 2026."
+          }
+        },
+        {
+          "index": 30,
+          "title_ko": "AI가 이끄는 영업 성과 관리의 미래",
+          "summary": "SAP 뉴스센터가 AI를 기반으로 한 영업 성과 관리(SPM)의 미래를 주제로 게시한 글입니다. 수집된 정보에는 제목만 있어 구체적인 기능과 사례는 원문에서 확인해야 합니다.",
+          "why": "영업 성과·인센티브 관리 영역을 담당하는 컨설턴트가 SAP의 AI 적용 방향을 살펴볼 수 있는 자료입니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "The AI-Powered Future of Sales Performance Management - SAP News Center",
+            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdXFiaEZ5Uy1TQkhjQkY1Y3RybFZjWFU3RjBOTDhzeHU1NS1fYUZqNlJ6N2FDVXFwc2hoMWRXRjZPaWZXd0ZpSEpqZk1VbktPWmVOaFEyZy04S25TcjBOZWdITV9KNUpzZ1A2S0RndXJuMGpIbHN3czdNSGVYeWQydE5YZG9mZw?oc=5",
+            "published": "2026-12-18T12:19:34.000Z",
+            "snippet": "The AI-Powered Future of Sales Performance Management SAP News Center"
+          }
+        },
+        {
+          "index": 0,
+          "title_ko": "Neev Data, 콘텐츠 제품군의 생성형 AI 통합으로 SAP 인증 획득",
+          "summary": "Neev Data가 자사 콘텐츠 제품군(Content Suite)의 생성형 AI 통합과 관련해 SAP 인증을 획득했습니다. 인증의 세부 범위는 수집된 정보에서 확인되지 않습니다.",
+          "why": "SAP 환경에 연계할 콘텐츠 관리 솔루션을 검토할 때 후보군과 인증 여부를 확인하는 데 참고할 수 있습니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "Neev Data Achieves SAP Certification for Generative AI Integration in Content Suite - The Detroit News",
+            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ0NqZVEzeFNsX0ZveTYyT3lZQ19GdTAwcHR3cC1uV0k1NW56bVhhbGRMckFqaFd5OWV1NDhyeDJCWXdXMzRIZ1J2SnBPQUFpVFVaVmdVcS15SFZTaUtGMmtjaHR4UzIyRzRCOVVEOU1QWVRQbUlFbG02QzVmdjVFQTJQbDFKMG9XdU1aT1VlQ2VZVWpkVzBsNVFuclp2czFyZ1JNWVliUVdSbzFTRVhTTkVQS1VXTjRxN2d6d3VzSXg4SU43WG1qWVFlc3h0R2h6NDV1Nm9n?oc=5",
+            "published": "2026-12-21T19:02:12.000Z",
+            "snippet": "Neev Data Achieves SAP Certification for Generative AI Integration in Content Suite The Detroit News"
+          }
+        }
+      ]
+    },
+    {
+      "name": "비즈니스·시장",
+      "items": [
+        {
+          "index": 6,
+          "title_ko": "필립스의 명목상 캐시 풀링과 SAP S/4HANA 활용 사례",
+          "summary": "J.P. Morgan이 필립스의 명목상 캐시 풀링(Notional Cash Pooling)과 SAP S/4HANA를 주제로 소개한 사례입니다. 구체적인 구성과 성과는 원문에서 확인해야 합니다.",
+          "why": "글로벌 기업의 자금 관리와 S/4HANA를 함께 다룬 사례로, 재무·트레저리 컨설턴트가 참고할 만합니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "Notional Cash Pooling and SAP S/4HANA at Philips - J.P. Morgan",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN09oMEktMWtoc3BwUGRfUldvc2wzelBFcFVrTXBLMVQ3NE1ZTkZ1YTVudFFlRUNON2tvdU9rNXpyemlpeGN6TXpSY1RYc3dNWEl6Q3EwclJnaVhaNTBlV1dzOFZqdHc3Nnc3WjJvNTlGZkxNTkZYOURjR0Z0VDFZOXJnelRzQ1JsampqOEd2ZGdXMUZYeEdKd2YzWGcwNUx0dXY2RXRR?oc=5",
+            "published": "2026-12-21T16:26:20.000Z",
+            "snippet": "Notional Cash Pooling and SAP S/4HANA at Philips J.P. Morgan"
+          }
+        },
+        {
+          "index": 9,
+          "title_ko": "SAP, 클라우드 ERP 견조한 성장과 운영 효율 개선…기존 소프트웨어 사업은 부담",
+          "summary": "투자 분석 매체 Kalkine이 SAP의 클라우드 ERP 성장세와 운영 효율 개선을 긍정적으로 평가했습니다. 반면 기존 소프트웨어 사업은 역풍 요인으로 짚었습니다.",
+          "why": "SAP 사업의 무게중심이 클라우드로 옮겨가는 흐름은 고객사의 라이선스·전환 전략 논의와 맞닿아 있습니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "SAP SE: Robust Cloud ERP Growth and Improving Operating Efficiency Amid Legacy Software Headwinds - Kalkine",
+            "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMlo1ZnQ0UllTa1pkcG54NHZ4QUtlMnQ1UTNRYl9XVGdvMnh3WkFNTUdmWTJTYUpQeWVIeXNpRHkwb0owU3VvdEVJdGxPQmQ2bnoySG5pOVRGSkRKSWF2aEZBemtCeW9qV0VCOU0zX0IzbWNmSHBoRldDUk9WVXVGSV90ZmNMZjh2QXhYOTgwNnhBYWVrV0lRYXpyaFhWZ01SV3YtRWMzaEdFQ190NUpHbHJLbjhMM2hpekdGeDNsWmVuMncwSzJYN3VPWC1vQS03?oc=5",
+            "published": "2026-12-21T14:14:06.000Z",
+            "snippet": "SAP SE: Robust Cloud ERP Growth and Improving Operating Efficiency Amid Legacy Software Headwinds Kalkine"
+          }
+        }
+      ]
+    },
+    {
+      "name": "국내 동향",
+      "items": [
+        {
+          "index": 20,
+          "title_ko": "메가존클라우드-비즈니스온커뮤니케이션, SAP Cloud ERP 기반 통합 비즈니스 협력",
+          "summary": "메가존클라우드와 비즈니스온커뮤니케이션이 14일 서울 역삼동에서 SAP Cloud ERP 기반 통합 비즈니스 협력식을 가졌습니다. 염동훈 메가존클라우드 대표와 노태완 비즈니스온커뮤니케이션 대표가 참석했습니다.",
+          "why": "국내 SAP Cloud ERP 시장의 파트너 구도 변화를 살펴볼 수 있는 소식입니다.",
+          "article": {
+            "source": "Google News (KR)",
+            "title": "14일 서울 강남구 역삼동 메가존클라우드 연락사무소에서 가진 '메가존클라우드-비즈니스온커뮤니케이션, SAP Cloud ERP 기반 통합 비즈니스 협력식'에서 염동훈 메가존클라우드 대표(왼쪽)와 노태완 비즈니스온커뮤니케이션 대표가 기념촬영을 하고 있다. - 전자신문",
+            "link": "https://news.google.com/rss/articles/CBMi-g5BVV95cUxNb2pOdTFUeV9OazlhY0UtV2M5OXYtaGZsYm5jUGN0SlJQOW5uNVA5VDZyQWsxVTNVeU95YnV6cERLb0xyUTJlc3Jod3VMYmFfUV9MVk9SVWNmMFRtT2dRRG1kSVVsMzRvLWhDMFJlSzRwMHV3OGJSM3oyOFhiZFZJcWtnNDlVd0V1OUxGR1pvU0xyVkk2VUFMTE9vckMwaDAxdkRZakQ0TzZjZ3l6Y1pReWFIWERCM2VBYzc5Y2lmRlBLZ3dwcm9OeVRoWHkxd1I3M0h0TmdTMlpwdTBWRTJnZWcwd01FOHd3ZXhwWHdvaXJCTHBXS2N5aUN4dGl1UFB4LS1LWEZsRkpKa1RvM2dva29qa29JY2lyX2plT3BNcXBlNFN4ZkRPWjNfdkxPd0hJbXRjNmtteUowWVQyZmJsX3FWMjAyOUxGMW41SlVaRDYyR0pIdUEwRGJTY0ZSOGlCTFY1UTRHX0Jfb0pIaVA5ZU1iNWh1T2s1U2t1OWFfREU1anVrQzdRMlMwaVJhMlVQdEE2dUlfNkVnV1hVNW1TTHhBTC1qZ3ZiRHFOVFVBSEdJelB1aWkxSjItMHU2RHhoN2NQZ2ZMZVVheUUyT3RiaG1jZG5GUkJmNnVsb21ZdjljRDZ2LTJPWU1JSjRyQTE4M0pYdVp6b2VjelZfYmtlWUFzN1NCb25xSjA1ZzhoT3NGaWxHNzNGd0RrRjk4TVZWZWtuX1BaZlV1M2dJdkpsQW1zNEluNklQU05VV2RSbG91Uy1pSndqYjhzdDFoZFNtUFFvalNqbFJQN1ZmTktIUGt3dHBXWnZIZ1lhWThTamZmN3VacWFuQnJVUzhMbU1wdU5vajVQT08wNmlIcUY0TEVWNEhFdGxPZGZMT1ZNbjhMT1BSQ05EZjdOR0hGZUVzaEUta1dpYVRJQU9LV0d6VTFCYlZvUUdwNWkxR2NOVTFIaXZ4Z01Va3NfSFU0T2VyckpKM1lBM1V6RC0yVmlYSmlJbmh2ck52UUh3ZW15LUZjS3ZnV0RqVFJPcGRYX2JfajNwNUFLZDMwOURzOE1kWnZuX0ZwWVVNMG9xQV9FOElrdkszOW5HbEE0R1F4MHcyNXRZdjA2UjQtR2FaZjdTQVJjTVA4dkhlTXJ5T2doYmExNTJhYVE5Z1BxRzItbnUxZ0w0OXV5Zl9KN1JjX21BNHo1aTcyeTY5ZXdzYnVxbVU2aHJHeWN0TjJiZGZEU0JONmxNemRSdEZxalFKWncyWjlpcnp5N2Zfam1QbGYwb2ZrbnFkWFMtbVJxaGp1bFZ0WGk2Zm95dHJqa240X3ZXUWpnQTFKVFZZY2ZNQVE3cnVLTE1UU0w1NlByTDZvNUNOQklNUzlWVmlRQmhmMExJeEJTTmVtb0E1ZXVkbW1abVNmZk5VWk92UFh2eERhSktLTU9RRjdxeG5pS3k0T3lheC1HWFU0R1RYUmZsQmxCVmhHYmY4YVBhdWhLOEQ5ZFFDalMybm15cDlVMWY3Q0NUV096Wjg0TE05NFdadnQ5QzNEVkFubTIwY1RFemhMenZURHFTWWlpa3FwTkpIMTZWMldxdUdtYWFVVGZLaEpKNk9Bbkp0T2JJUThiV19aSEdCWHlVTmFucE1ydkI3RUZZZzJOMm5ZQWNSMkVNYmdGcWh6MGd3YnVXUXRyTVJSR3k5LVBOYktpNnR2UGN5OWdEYkJKSWJhWlZheUxZbGhzVi1ORVU1NTRsc0p4OW1wdnZIVmFhZ0NzZlhDYUVxUkdUTENZcmpWUVJhbHZpYmctX1hEYU5vN0JqcEs5U0Rvbm5lUXpQbEIzX0lrdUVSOWxJNFVXN3B1UDdCNmRCdEhEQmc5X1N0WnVOWExTekZLd2xoNDE1U3N6U09XMl9DclZteUQ5UEQ3Rm9jSEtVem80OGE4dUpGNDZZQ0lJNDBtTnk2SW13WE9JazZMYUpCd25YdjY2eVNYbk1xdmRVakdvRUw3YWtyMXgxbTFTS0xqdTVGNUc0dFVHbm9fZ3pYNmkxYzYtUkdXUlFQa0l0TlNVZGdLTGU0Y1RGczhndFRHSGhWcC14alZNektqX0FGWkx4c1pEcTBzb0FMTjJPY2JvV2NzRVJ3eU5ZWGlraGl5OTJUTnJERHRLWjNVN1llX3haRFBKSWpCdm5Eck8xZGhDLTBkNnRiQjRJTmpoMzJWeW9kRDBSeVAtemNqV1VvX1pLWC1uN2ZxSG5YZVhnWDhzRWFGaktIUlp4Rzh0Rk5oLUNNdjFyeTdFM3lkNm9QNjJ6a3oyMFA2b2UtNXM4WTUtb0t5b3BpUndEc3RjQXRUWk5ZNnFVdGs0QnR2NzhVdFc4cjd5U3dEcDlfckxKaThVRDJsamFmal9yZmgtbzEzemdCbmtRVFZ3clE3OXFtNGNtNHRyN2hBRmNJVVEtRWNDWHRJYlRvWGkzMk5SVUhRUDlJaXpPRUJJUXpWaHl2cWFOVzZiUVMyUkc5dUN1N1h2Mk1SYlN6U2tsSTM0U0c3LVViT1dSSlYyVDJSandlTnZGemhFX3BneXFFV1E?oc=5",
+            "published": "2026-12-20T22:01:39.000Z",
+            "snippet": "14일 서울 강남구 역삼동 메가존클라우드 연락사무소에서 가진 '메가존클라우드-비즈니스온커뮤니케이션, SAP Cloud ERP 기반 통합 비즈니스 협력식'에서 염동훈 메가존클라우드 대표(왼쪽)와 노태완 비즈니스온커뮤니케이션 대표가 기념촬영을 하고 있다. 전자신문"
+          }
+        },
+        {
+          "index": 39,
+          "title_ko": "리미니스트리트, SAP 고객 대상 '2026년 연말정산 세미나' 개최",
+          "summary": "리미니스트리트가 SAP 고객을 대상으로 2026년 연말정산 세미나를 개최한다는 소식이 12월 16일 전후로 보도됐습니다. 관련 보도에 따르면 급여 시스템 업데이트 안내가 포함됩니다. 행사 일시와 추가 참가 가능 여부는 수집된 정보에서 확인되지 않습니다.",
+          "why": "연말정산을 앞둔 SAP HR·급여 담당자는 급여 시스템 업데이트 적용 계획을 점검할 시점입니다.",
+          "article": {
+            "source": "Google News 행사 (KR)",
+            "title": "리미니스트리트, SAP 고객 대상 ‘2026년 연말정산 세미나’ 개최 - BI KOREA",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nWVNxby1FZm1RYkp3ekV0U2ZrN2x0dTdfSC1MVEtXVkNpNm9iS2RZeWJMb0pnOU9BVVZKMVZ0cDJoQzhYS2NCVmhKWWpoZFA2WnVFQjZpb2RvVlpiVUl1OHpuZ0p6UQ?oc=5",
+            "published": "2026-12-15T23:56:11.000Z",
+            "snippet": "리미니스트리트, SAP 고객 대상 ‘2026년 연말정산 세미나’ 개최 BI KOREA"
+          }
+        },
+        {
+          "index": 14,
+          "title_ko": "카이랩 \"소스 공개형 AI ERP로 기업 라이선스비 부담 낮출 것\"",
+          "summary": "카이랩이 소스 공개형 AI ERP를 통해 기업의 라이선스 비용 부담을 낮추겠다는 구상을 밝혔습니다. SAP와 직접 관련된 소식은 아니지만 국내 ERP 시장의 새로운 움직임입니다.",
+          "why": "고객사가 ERP 비용과 대안을 비교할 때 나올 수 있는 질문에 대비하는 데 참고할 수 있습니다.",
+          "article": {
+            "source": "Google News (KR)",
+            "title": "카이랩, \"소스 공개형 AI ERP로 기업 라이선스비 부담 낮출 것\" - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2UFI0bWRMTldKSV9DTkF5cUZ3d0I5Nm0ydVNXbVpFVndHQUtEbjRpUEQxTmpJZG5WOTFZZGhHNkFBQnhJU2VzbFdWeVh5TkZ3YU52MEYwcnRWNjRFRmtuN1JDMkIyejZRQmpuNtIBckFVX3lxTFBwaG5zd2FPSER0bERrS1ZzWGVHUUw3aWNBZGFwQjl6Q2dJYm9CYWZGZzZlMEtrRXU4aHdZVjA5UVZKTXprV0NudlNwd1lQMlpGVXFkQjYxVUdTTDVTTXZNY2hSNUM1Smt5RVZMMnJ6OUNFQQ?oc=5",
+            "published": "2026-12-21T07:54:52.000Z",
+            "snippet": "카이랩, \"소스 공개형 AI ERP로 기업 라이선스비 부담 낮출 것\" 머니투데이"
+          }
+        }
+      ]
+    }
+  ]
+}
