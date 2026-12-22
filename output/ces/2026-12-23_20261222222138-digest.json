@@ -1,0 +1,181 @@
+{
+  "overview": "CES 2027 개막(현지시간 1월 6일)을 정확히 2주 앞둔 D-14 시점으로, 주요 기업의 사전 공개가 본격화됐습니다. 삼성디스플레이의 5,200니트 QD-OLED와 LG디스플레이의 97인치 OLED 패널, 에이수스의 750Hz OLED 모니터가 잇따라 예고되며 디스플레이 밝기·주사율 경쟁이 두드러집니다. 국내에서는 삼성전자가 신형 사운드바를, 기아가 PBV·로보틱스 비전을 내세우고, 위로보틱스와 퓨트로닉은 휴머노이드 관련 신제품을 선보입니다. 반면 스텔란티스는 참가를 철회하고 CEO 기조연설도 취소해 모빌리티 분야의 변수로 떠올랐습니다. 이번 브리핑은 기사 제목과 짧은 발췌문을 바탕으로 정리했으므로 세부 사양은 원문 확인이 필요합니다.",
+  "categories": [
+    {
+      "name": "CES 주요 발표·일정",
+      "items": [
+        {
+          "index": 9,
+          "title_ko": "스텔란티스, CES 2027 불참…필로사 CEO 기조연설도 취소",
+          "summary": "스텔란티스가 CES 2027 참가를 철회했습니다. 이에 따라 예정됐던 안토니오 필로사 CEO의 기조연설도 취소됐으며, 회사는 '자원 재집중'을 이유로 들었습니다.",
+          "why": "완성차 대기업의 기조연설이 빠지면서 기아 등 참가를 이어가는 국내 모빌리티 기업에 관심이 더 쏠릴 수 있습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Stellantis Pulls Out of CES 2027, CEO Antonio Filosa’s Keynote Cancelled to “Refocus Resources” - ACKO Drive",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcWJZU2kwYUxhZzM0VWYtN3hDV3Q4UFRKRUNXOE5pbTZBRGwzeTU3b3pkMUM4a3RkRG5tbUFmY05Vbk1tQUU1dkRWaUZxWWltX1MyVk03WTkxVHBGU1lTcU5pbWMxbnpacVdEMlVtUVFkVjZwN0ZUZnY5R0lfZmI3SHRUa1lidTNIUjhVc3RqQWVLbG0zRGJ3MUhkV3ZyRENBWkZHTm0zZ2xubklpMzJXWmthYVJzRm16Q014eQ?oc=5",
+            "published": "2026-12-22T19:41:15.000Z",
+            "snippet": "Stellantis Pulls Out of CES 2027, CEO Antonio Filosa’s Keynote Cancelled to “Refocus Resources” ACKO Drive"
+          }
+        },
+        {
+          "index": 40,
+          "title_ko": "CES 2027 연사진에 미국 정부 인사 추가 합류",
+          "summary": "CES 주최 측이 미국 정부 고위 인사들이 CES 2027 연사로 추가 합류한다고 밝혔습니다. 기존에 발표된 정부 측 연사진이 한층 확대됐습니다.",
+          "why": "미국의 기술 정책 방향을 현장에서 들을 수 있어 대미 사업을 하는 국내 기업이 챙겨볼 만합니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "More U.S. Government Leaders Join the CES 2027 Speaker Lineup - CES 2027",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcTJsMEVKM1A0cUZYc1h4Ni03cTdGdW1qRmdwUTBRV2ZoYzdFWUdfdGxvM0tPdFh0ZG5DTWZNa1RtbG9BYmd6eVhmcFdjM2Vsa0Y1UElxZWlNdUI5dlBkV1FPNS1FUklRb3B4SFZSNlNaS1F5TWdpV1p3M2ZLazZEaTZMSmVHR1dXTUNFZGlVLXBoMFlDZER4T2hvcw?oc=5",
+            "published": "2026-12-22T15:43:35.000Z",
+            "snippet": "More U.S. Government Leaders Join the CES 2027 Speaker Lineup CES 2027"
+          }
+        }
+      ]
+    },
+    {
+      "name": "국내 기업 동향",
+      "items": [
+        {
+          "index": 4,
+          "title_ko": "삼성디스플레이, CES 2027서 5,200니트 TV용 QD-OLED 공개",
+          "summary": "삼성디스플레이가 CES 2027에서 밝기 5,200니트의 TV용 QD-OLED 패널을 공개한다고 자사 뉴스룸을 통해 밝혔습니다. 높은 밝기를 전면에 내세운 차세대 TV 패널입니다.",
+          "why": "OLED의 약점으로 꼽혀온 밝기가 개선되면 프리미엄 TV 시장의 화질 경쟁이 한층 치열해질 전망입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Samsung Display to Unveil 5,200-Nit QD-OLED for TVs at CES 2027 - Samsung Display Newsroom",
+            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfSlFEUXJGZW5NaDRXNUNqRWtZMVByX0tHM21xNThTdDN1TVowWjFuT1JENXduUDg4UXRiRUV3amhod2Z0Nl9vRG0xM2hHbW51OFczc2lXWU5hYVJ6R1p4RGVhYkVwV0pHNFFVYU93V2lqcm56Vi1v?oc=5",
+            "published": "2026-12-22T20:34:39.000Z",
+            "snippet": "Samsung Display to Unveil 5,200-Nit QD-OLED for TVs at CES 2027 Samsung Display Newsroom"
+          }
+        },
+        {
+          "index": 41,
+          "title_ko": "LG디스플레이, 세계 최대 97인치 OLED TV 패널 신제품 공개",
+          "summary": "LG디스플레이가 CES 2027에서 세계 최대 크기인 97인치 OLED TV 패널 신제품을 공개합니다. 관련 보도들은 초대형 패널의 밝기가 크게 향상된 점을 핵심 변화로 꼽았습니다.",
+          "why": "초대형 TV 시장에서 국내 OLED 진영의 프리미엄 경쟁력을 높일 수 있는 제품입니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "LG디스플레이, CES 2027서 세계 최대 97인치 OLED TV 패널 신제품 공개 - IT타임스",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03M1h5ck42NzlOa0lXd1JZYjRjN1BqN0ZUWlFybVl2Y1pTaVNYeUQyemFvVTNXbFlLaU92SWJMX0VMRGVNdXhqdVE1dkcyMXhRc2w1eFpPRVY5MV8tNnctX3N3ZW5ublNP?oc=5",
+            "published": "2026-12-22T15:36:02.000Z",
+            "snippet": "LG디스플레이, CES 2027서 세계 최대 97인치 OLED TV 패널 신제품 공개 IT타임스"
+          }
+        },
+        {
+          "index": 48,
+          "title_ko": "삼성전자, 3단 입체음향 사운드바 'HW-Q1000J' 공개",
+          "summary": "삼성전자가 CES 2027에서 사운드바 신제품 'HW-Q1000J'를 선보입니다. 발밑에서 나는 소리까지 살린 '3단 입체음향'이 특징으로 소개됐습니다.",
+          "why": "TV와 함께 사운드바 교체를 고려하는 소비자라면 신제품의 국내 출시 시기와 가격을 확인해볼 만합니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "노태문의 삼성전자, CES 2027서 3단 입체음향 사운드바 'HW-Q1000J' 공개 - 팍스경제TV",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10NV9ScU5YLTZKZlFocWpNcHhxa0tXcDk5bWR1cnZjRGI3aGpzSl9PNTZtYjNJd0FTSjdKLV9pV0J6OGx0MzFfZ1BCZ1JGdTF2ekptSUxVcEc4Z3FfRDY1WFB0N0JnR19l?oc=5",
+            "published": "2026-12-22T14:20:48.000Z",
+            "snippet": "노태문의 삼성전자, CES 2027서 3단 입체음향 사운드바 'HW-Q1000J' 공개 팍스경제TV"
+          }
+        },
+        {
+          "index": 30,
+          "title_ko": "노태문 삼성전자 대표, 2027년형 TV에 '조용한' 에이전틱 AI 예고",
+          "summary": "포브스에 따르면 노태문 삼성전자 대표가 CES를 앞두고 2027년형 TV에 '조용한' 에이전틱 AI를 적용하겠다고 약속했습니다. 에이전틱 AI는 사용자를 대신해 스스로 작업을 수행하는 AI를 뜻합니다.",
+          "why": "TV 경쟁의 축이 화질에서 AI 사용 경험으로 넓어지고 있음을 보여줍니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Samsung CEO TM Roh Promises ‘Quiet’ Agentic AI For 2027 TVs Ahead Of CES - Forbes",
+            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQczNrTTloSmZmeWNXbHJTZU5ydUZ5ci04bVZ1RW12NDN3YzRrbHBhdVAxTE1QYXV0eGd6M3l3UEQ4ckZFN1l5eHNaeUFjZzFwalRLOVNtWlk3WWUxekxfSzRrcDNQTkJwNm1FamlLN2p5eDBBRVd2QWRJOFloTDROUks5M1N3dk9qbVZOT2lpU0NPaUFGUmk2T294aVZuTzRTbFF0UTBKb2lfblppMWpuTGhTMk52NWxPci00UVRGdmU?oc=5",
+            "published": "2026-12-22T16:30:01.000Z",
+            "snippet": "Samsung CEO TM Roh Promises ‘Quiet’ Agentic AI For 2027 TVs Ahead Of CES Forbes"
+          }
+        },
+        {
+          "index": 22,
+          "title_ko": "기아, CES 2027서 차체 교체형 전기차 중심의 PBV 비전 제시",
+          "summary": "기아의 CES 2027 발표는 전기차 차체를 바꿔 끼우는 '핫스왑' 개념을 중심으로 진행될 예정입니다. 다른 보도에 따르면 목적기반차량(PBV)과 로보틱스를 결합한 비전도 함께 공개합니다.",
+          "why": "차량 한 대를 여러 용도로 활용하는 방식이 구체화되면 물류·상용차 업계에 새로운 사업 기회가 될 수 있습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Kia's 2027 CES Presentation Will Revolve Around Hot-Swapping EV Bodies - AOL.com",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM1FYSVJPNWkyQ3VwQ195UHgzcVBmSUYtUFRKcFo4R0tISkhTS3ZmNEVMVEhmaUJSQm8wM3hiclgwMFBxcnV6eWJPZ2Q1RnVMMjJvMTYzNDR0ZHU4N3ZaeXRrU0x0M2Jabi0zSjlwRmlUUmFILWlQR3l3LUpZZkJBbGowM1o?oc=5",
+            "published": "2026-12-22T17:39:03.000Z",
+            "snippet": "Kia's 2027 CES Presentation Will Revolve Around Hot-Swapping EV Bodies AOL.com"
+          }
+        },
+        {
+          "index": 11,
+          "title_ko": "LG전자, 인텔 팬서레이크 탑재 2027년형 그램 프로 발표",
+          "summary": "LG전자가 CES 2027에 앞서 2027년형 노트북 'LG 그램 프로'를 발표했습니다. 신제품에는 인텔의 팬서레이크 프로세서가 탑재됩니다.",
+          "why": "새 학기를 앞두고 노트북 구매를 계획하는 국내 소비자가 비교 대상에 올릴 만한 제품입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "LG Gram Pro 2027 Laptop Announced Ahead of CES 2027 With Intel Panther Lake CPUs - TechPowerUp",
+            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUV8wZVRlV2V6V0NBWlp1REtJN09ZeEcxVnprSkJKUk5VWmVIb2R1dExrTmFQRDZ3MWc0bENGeFpDV05UMjg3aDZ0cGE1Vkk5NmdqZmY3Yjg0Qi0tLVRLenU3XzloVmYtRktNcVozOUFxMGlVZ2FPRG9BZHoxYmdQTFdRd2JFdE15REtKR0FGN2dJdjZlNENzMkF0V3BWdFFFcy1mamFSVFRWa05vUjI2QnEyV1ZjUdIBuwFBVV95cUxQVU5hSXNWX0YxOGlqajU1eHM1M0pZcEN2Y3dsQkg1RXo1VVVjbFRRTGxnenZzSi1qbXl4Qk9EOTRKeWYxUV83SEpfTG5Ib3JYaTJiaUpWLVBodWNZWnZwUWV1by1GMUd3Zkt1bGw1WlJlNE96dDBvdHdtOUJlYmNXNWNNZHhmelEwS2hEeWl0WC1OWlZ4U29QT1NPdFoxUm53a1lCOWoxemQ1aXpJYVVQUjc4Nnp3ZGcyUFZz?oc=5",
+            "published": "2026-12-22T19:21:05.000Z",
+            "snippet": "LG Gram Pro 2027 Laptop Announced Ahead of CES 2027 With Intel Panther Lake CPUs TechPowerUp"
+          }
+        }
+      ]
+    },
+    {
+      "name": "혁신상·스타트업",
+      "items": [
+        {
+          "index": 35,
+          "title_ko": "서울경제진흥원, 스타트업 71곳과 CES 2027 서울관 운영",
+          "summary": "서울경제진흥원(SBA)이 CES 2027에서 서울관을 운영합니다. 스타트업 71개사와 지원기관 18곳이 함께 참여합니다.",
+          "why": "국내 스타트업이 해외 투자자와 고객사를 만날 수 있는 대규모 공동 진출 창구입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Seoul Business Agency Launches Seoul Pavilion for CES 2027 With 71 Startups and 18 Support Institutions - PR Newswire",
+            "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWVc1blhFaE5CbExhNklIOEVocUVTdkNTa1c4RGR1NmlsRkRmMjhOa1VZaTZOQm03YTJMWF82czZCRDF3U0FYdlRnaDdRZ3pYWVM1N2Q2Yi03d0owY2hnc0pNR3FjTThuUUQxd1hES3Q5Mi1vUTBKd0M4bzJtZXJXNmpiUFhxZmt4eFhHV0VBZDhkNXJxcFhsdnJRaXVmYUFuVkswUjFoNHFKQ2NCUnZheHJyeVktNGlGVlBfSmFkTlh6cnFzQVZNS29GbVBSX3JOSC1oVXpLZGxZbnhnU2ZWSGh4R3NzWHhfYlE5MlR1SFY?oc=5",
+            "published": "2026-12-22T16:00:00.000Z",
+            "snippet": "Seoul Business Agency Launches Seoul Pavilion for CES 2027 With 71 Startups and 18 Support Institutions PR Newswire"
+          }
+        },
+        {
+          "index": 1,
+          "title_ko": "위로보틱스, 15자유도 손 갖춘 휴머노이드 'ALLEX-02' 출품",
+          "summary": "국내 로봇 기업 위로보틱스가 CES 2027에서 바퀴형 휴머노이드 'ALLEX-02'를 선보입니다. 15자유도(DoF)로 움직이는 손을 갖춘 것이 특징입니다.",
+          "why": "정교한 손동작은 휴머노이드 실용화의 핵심 과제로, 국내 기업의 기술력을 가늠할 기회입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "WIRobotics Will Bring ALLEX-02, a Wheeled Humanoid With 15-DoF Hands, to CES 2027 - Hardware Busters",
+            "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9XMVFjWkY1SDRDLVBDejFQeFVvR1BzZ1RQTTFnODY2Z2Z4N0JEN0s5MFVSTFBneE4xYV9UX3FSelhvd2RMdHk0dnNTMjJiWUFqY25xUEwxVnZsMXBQS1RtX0VndlB5aS1neW9CcWc3bFRSWVVRX2dqTWZlX3BrUQ?oc=5",
+            "published": "2026-12-22T21:30:00.000Z",
+            "snippet": "WIRobotics Will Bring ALLEX-02, a Wheeled Humanoid With 15-DoF Hands, to CES 2027 Hardware Busters"
+          }
+        },
+        {
+          "index": 44,
+          "title_ko": "퓨트로닉, 휴머노이드 로봇용 액추에이터 최초 공개",
+          "summary": "퓨트로닉이 CES 2027에서 휴머노이드 로봇용 액추에이터를 처음 공개합니다. 액추에이터는 로봇 관절을 움직이는 핵심 구동 부품입니다.",
+          "why": "휴머노이드 시장이 커지면서 국내 부품 업계에도 새로운 공급 기회가 열리고 있음을 보여줍니다.",
+          "article": {
+            "source": "Google News CES 혁신상·전시 (KR)",
+            "title": "퓨트로닉, CES 2027서 휴머노이드 로봇용 액추에이터 최초 공개 - IT타임스",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzMjVLZWM3d29vX2hFRkh5OEU5cXlCZTN3czVaNi1XMkxMaHd2YmNRQ2ZYUTVvR0xtUDVKTjE0VzBGYWNwVHdvVlRReG00YmRFTHNCdF9tUUg4cVF0V1NGRm9hYnNjbElo?oc=5",
+            "published": "2026-12-22T15:27:58.000Z",
+            "snippet": "퓨트로닉, CES 2027서 휴머노이드 로봇용 액추에이터 최초 공개 IT타임스"
+          }
+        }
+      ]
+    },
+    {
+      "name": "해외 주요 기업",
+      "items": [
+        {
+          "index": 25,
+          "title_ko": "에이수스, 최대 1,800니트 탠덤 OLED 게이밍 모니터 5종 공개",
+          "summary": "에이수스가 CES 2027을 앞두고 ROG 브랜드의 탠덤 OLED 게이밍 모니터 5종을 공개했습니다. 최대 밝기는 1,800니트이며, 다른 보도에 따르면 HD 해상도에서 최대 750Hz 주사율을 지원합니다.",
+          "why": "게이밍 모니터의 고휘도·고주사율 경쟁이 빨라지면서 OLED 패널을 공급하는 국내 업계도 주목할 만합니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Asus unveils five Tandem OLED gaming monitors with up to 1,800 nits - Notebookcheck",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSi1BbmZnZE5USGRPcVB0NGk4Nmk0N2FNV0pMYmRaUTJwdEZxUjJJTWZFbGM2U2RiSXZxcm1yc2hNOXl3cE1mLUdZWE5RR0lkbkIyV29oaUJSZ3RUZFRqTzVTemtYdHNuenNPOVh0Qm9GdmNWMG4xeG5JSzZKbElTY1p6UEdBVHdHWHo2RnR0Z3FxZkVZZWg5elNTTHdrck1hOVA0ZDNaSG9kT1huUVNBYjZR?oc=5",
+            "published": "2026-12-22T17:12:00.000Z",
+            "snippet": "Asus unveils five Tandem OLED gaming monitors with up to 1,800 nits Notebookcheck"
+          }
+        }
+      ]
+    }
+  ]
+}
