@@ -1,0 +1,199 @@
+{
+  "overview": "■ 전날 미국 증시: 3대 지수가 일제히 하락하며 나흘간의 상승 랠리를 끝냈습니다. 다우는 0.04%, S&P500은 0.4%, 나스닥은 1.08% 내려 기술주 중심으로 낙폭이 컸습니다. 대중 반도체 수출통제 법안에 대한 우려와 S&P의 엔비디아 신용등급 강등이 겹치면서 엔비디아가 4.6%가량 급락했고, Anthropic도 7% 하락하는 등 AI 관련주가 부진했습니다. 에너지 가격발 인플레이션 우려로 국채금리가 오르고 금값은 3주여 만의 최저치로 밀렸으며, 미국 소비자신뢰지수도 하락했습니다. 시장은 연준이 주목하는 PCE 물가 발표를 앞두고 경계하는 분위기이며, 달러와 유가의 구체적인 수치는 제공된 기사에서 확인되지 않습니다.\n\n■ 오늘 국내 증시 전망: 코스피와 코스닥 모두 하락 우세로 출발할 가능성이 있습니다. 미국 반도체주 급락이 지수 비중이 큰 삼성전자와 SK하이닉스의 투자심리에 부담을 줄 수 있고, 외국인이 SK하이닉스를 삼성전자의 2배 넘게 순매도했다는 보도도 수급 면에서 부정적입니다. 다만 다우가 보합권에 머물러 매도세가 반도체와 AI에 집중된 만큼, 비반도체 업종의 낙폭은 상대적으로 제한적일 수 있습니다. 야간선물과 원/달러 환율 수치는 제공된 기사에 없으므로 개장 전 별도 확인이 필요합니다. 주목할 변수는 반도체 수출통제 법안의 후속 절차, 미국 금리 상승, PCE 물가이며, 규제 우려가 완화되면 낙폭이 줄어들 가능성도 있습니다.",
+  "categories": [
+    {
+      "name": "미국 증시 마감",
+      "items": [
+        {
+          "index": 10,
+          "title_ko": "[뉴욕마감] 나스닥 1.08% 하락…반도체 수출 규제·엔비디아 강등에 나흘 랠리 종료",
+          "summary": "뉴욕증시가 대중 반도체 수출 규제 우려와 엔비디아 신용등급 강등 여파로 하락 마감하며 나흘간의 상승세를 끝냈습니다. 나스닥은 1.08% 내렸고, 다우는 0.04% 하락에 그쳐 매도세가 기술주에 집중됐습니다.",
+          "why": "기술주 중심의 하락이어서 국내에서도 반도체 대형주와 코스닥 성장주의 약세 압력이 상대적으로 클 가능성이 있습니다.",
+          "article": {
+            "source": "Google News 뉴욕증시 마감 (KR)",
+            "title": "[뉴욕마감]나스닥 1.08%↓…반도체 수출 규제·엔비디아 강등에 나흘 랠리 종료 - 뉴스1",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MdHA1S3NaaHZGWDBFTF9Kbm1JNXBNSTRPNlc0VzE4OElub1ROUVRJRWZHR1RwUVptemdPQlYybTU0T2Y4VHhjX2ZES2h6RmhTaVRQNlh3RUtjaGxoMUxmWV9MUnN1a0U?oc=5",
+            "published": "2026-12-22T21:35:12.000Z",
+            "snippet": "[뉴욕마감]나스닥 1.08%↓…반도체 수출 규제·엔비디아 강등에 나흘 랠리 종료 뉴스1"
+          }
+        },
+        {
+          "index": 8,
+          "title_ko": "S&P500 0.4% 하락…반도체주 약세 속 Anthropic 7% 급락",
+          "summary": "S&P500 지수가 반도체주 약세의 영향으로 0.4% 하락했습니다. AI 기업 Anthropic도 7% 떨어져 매도세가 반도체를 넘어 AI 관련주 전반으로 번졌습니다.",
+          "why": "AI 투자심리가 위축되면 HBM 등 AI 메모리 기대가 반영된 SK하이닉스와 삼성전자, 반도체 장비주에 부담이 될 수 있습니다.",
+          "article": {
+            "source": "Google News Wall Street close (EN)",
+            "title": "S&P 500 falls 0.4% as chip stocks slide and Anthropic drops 7% - MLQ.ai",
+            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYzg5VFBFb29vd0pzb0xfdHljUDhHVmN0eUlkSEhxbzN0OFZCdjNPY1JpYmZtLXZVdm9IVVBycWdvdFk0QXF1WXQ5SVRSektkeE5WdWRxalNwaDMtOW94UjhWbVNNYmlpel9meVBtWmJIczZHNHhSMkJnNzltNUdwWUJvdUJldw?oc=5",
+            "published": "2026-12-22T21:36:05.000Z",
+            "snippet": "S&P 500 falls 0.4% as chip stocks slide and Anthropic drops 7% MLQ.ai"
+          }
+        }
+      ]
+    },
+    {
+      "name": "매크로·금리·환율",
+      "items": [
+        {
+          "index": 39,
+          "title_ko": "금값 3주여 만에 최저…에너지발 인플레이션 우려에 국채금리 상승",
+          "summary": "에너지 가격 상승에 따른 인플레이션 우려가 국채금리를 끌어올리면서 금값이 3주여 만의 최저 수준으로 하락했습니다. 금리 상승은 이자가 없는 자산인 금의 매력을 낮추는 요인입니다.",
+          "why": "미국 금리 상승은 외국인 수급과 원화에 부담이 될 수 있고, 특히 바이오·2차전지 등 성장주의 밸류에이션에 불리하게 작용할 가능성이 있습니다.",
+          "article": {
+            "source": "Google News Fed·macro (EN)",
+            "title": "Gold hits more than three-week low as energy-driven inflation fears lift yields - Reuters",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+            "published": "2026-12-22T19:42:37.000Z",
+            "snippet": "Gold hits more than three-week low as energy-driven inflation fears lift yields Reuters"
+          }
+        },
+        {
+          "index": 44,
+          "title_ko": "SMBC 라보냐 \"주식시장, 4~5차례 총 100~125bp 금리 인상 반영 중\"",
+          "summary": "SMBC의 조 라보냐는 현재 주식시장이 4~5차례, 총 100~125bp의 금리 인상을 가격에 반영하고 있다고 평가했습니다. 이는 개별 전문가의 해석으로, 연준의 공식 전망과는 구분해서 볼 필요가 있습니다.",
+          "why": "긴축 우려가 커지면 국내 성장주와 외국인 자금 흐름에 부담이 될 수 있으며, PCE 결과에 따라 우려의 강도가 달라질 가능성이 있습니다.",
+          "article": {
+            "source": "Google News Fed·macro (EN)",
+            "title": "Stock market is pricing 4-5 interest rate hikes, totaling 100-125 bps – SMBC’s Joe Lavorgna - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNW5iZXlMWEtheUN6d1BTQmw4QV9yQi0teHhPQ2lLU3BCeGlNWDVOQjFqdTJlS1NaVkVwLUpVaEZVbFhzVXRJUC1qQmxfMUtiS2p3MDBTR2JNRHNYcjRzbXhlT2gwN1VyT2d4MHBEcVBQNDh6YVJ5bGx3a1UyRFFaTldUVkE5aXE0NW04U3VQbDZfOF9WRl8xOXFmQVNEZU1Fb3ZDY2t1YXNISkg5MDdnSFpva3hTY3ZLTEdsTFEwV1lIUWtNR25GOVZGQTllYS0wUldkeVgyWmxrd21EUmFNaWtwQTRQUQ?oc=5",
+            "published": "2026-12-22T19:00:08.000Z",
+            "snippet": "Stock market is pricing 4-5 interest rate hikes, totaling 100-125 bps – SMBC’s Joe Lavorgna TradingView"
+          }
+        },
+        {
+          "index": 32,
+          "title_ko": "미국 소비자신뢰지수 하락…고용·물가 우려 지속",
+          "summary": "고용시장과 인플레이션에 대한 우려가 이어지면서 미국 소비자신뢰지수가 하락했습니다. 물가 부담 속에 소비 심리까지 약해졌다는 점에서 경기에 대한 경계감을 높이는 지표입니다.",
+          "why": "미국 소비 둔화 우려는 자동차·가전 등 대미 수출 비중이 큰 업종의 투자심리에 다소 부정적일 수 있습니다.",
+          "article": {
+            "source": "Google News Fed·macro (EN)",
+            "title": "US consumer confidence falls as concerns over job market, inflation persist - KUTV",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR01heUJXRHU0Z1Zlb3h3RU9ZTEtBeHlMS3RNUVAwSXctVjZwRXJCOTN0Qy1RSGlGczdhSDZqT1o4QVE5T2ZqUTZ1SDZuaWdwT3ZTQVgtblktdVAtbk13NEVsM3Y4a0hhQ1IxbVJqUi1KSTNxNmNtMG1TbTZNV1FkVEpCSlZCZ3hNdk5TSlFvRkpxaW9fWWpFdU11UDFnMDFNbU1qeE9ITERQUkszRTRHcHVDMFo?oc=5",
+            "published": "2026-12-22T20:21:05.000Z",
+            "snippet": "US consumer confidence falls as concerns over job market, inflation persist KUTV"
+          }
+        }
+      ]
+    },
+    {
+      "name": "국내 증시 전망",
+      "items": [
+        {
+          "index": 46,
+          "title_ko": "외국인 SK하이닉스 순매도, 삼성전자의 2배 넘어…내년 코스피 반등 관건은",
+          "summary": "외국인의 SK하이닉스 매도 규모가 삼성전자의 2배를 넘은 것으로 나타났습니다. 기사는 내년 코스피가 반등하기 위한 조건도 함께 짚었습니다.",
+          "why": "미국 반도체주 급락으로 외국인 매도가 이어질 경우 SK하이닉스를 중심으로 코스피 하락 압력이 커질 가능성이 있습니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "외국인이 팔아치운 SK하이닉스, 삼성전자의 2배 넘어…내년 코스피 반등 관건은 - 뉴시스",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmeU9qZk1qSGhzTDFKN3Z4X1l6WVFCQ3J6UnpDQVhCZjlnTkIzb0xxWUZtdnFvRWNLWWtrYTJ5aVZzbGdzdnFYN0RKcFpsbncyd3dWR1AwaER0cjZCa25ORdIBeEFVX3lxTE4yWW1JVjFCZEdiTm5BNTNsTTRnalZFUmRITnFFOXk4WElTVFAzai1aUG1mMXk4OC1ZNWc3TmhRaGVLUHg2UUFZV2ttcGRlODJVZ2lHcEQyWmFRaUFMVHZ1Y283cHJWbUNPRk9Vd2lBaUdEVEh5NTY3NA?oc=5",
+            "published": "2026-12-22T15:00:00.000Z",
+            "snippet": "외국인이 팔아치운 SK하이닉스, 삼성전자의 2배 넘어…내년 코스피 반등 관건은 뉴시스"
+          }
+        },
+        {
+          "index": 49,
+          "title_ko": "코스피 5200·코스닥 760 공방…미국 훈풍에 상승 출발",
+          "summary": "직전 미국 증시 강세에 힘입어 코스피는 5,200선, 코스닥은 760선 안팎에서 상승 출발했습니다. 관련 보도에 따르면 코스피는 62.46포인트(1.21%) 오른 5,212.94에 개장했으며, 이는 마감이 아닌 장 초반 수치입니다.",
+          "why": "상승 출발의 배경이던 미국 증시 랠리가 끝난 만큼, 오늘은 코스피 5,200선 부근에서 약세 압력이 나타날 가능성이 있습니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "코스피 5200·코스닥 760 공방…美 훈풍에 상승출발 - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRUmY5ZXRYb3RWRy1WMFdmVHJsNmt0Y3ZFblY1eGlJZDFZcEtMU1ZYV0hpc2xQRVFib1dGamZPVV8zSTJXb0p2TDh0SE1SbWxETzJMb0FGTWpGUWNYaVNXVmpoOTJ1X3pk0gFuQVVfeXFMTkdBTDhrNFZVOGhyTjZPZ040aDdfdDJCb0w1LXc2RDNfX0x3aGxfNXo5ZEk2UXJhbUxWU2g3ZGFLU2I2ZXVQWHVmazQyWXBFdHVJeUdwdnJVY3FvRWZuNW1SWXhZU21pU0ZGWFFXQnc?oc=5",
+            "published": "2026-12-22T08:39:30.000Z",
+            "snippet": "코스피 5200·코스닥 760 공방…美 훈풍에 상승출발 머니투데이"
+          }
+        },
+        {
+          "index": 45,
+          "title_ko": "[속보] 코스피 2.2% 하락해 5,173 마감…코스닥도 2.0% 하락",
+          "summary": "코스피가 2.2% 내린 5,173, 코스닥이 2.0% 하락으로 마감했다는 속보입니다. 다만 등락률로 역산한 전일 종가가 5,212.94 상승 출발 보도와 맞지 않아 같은 날의 시황이 아닐 수 있으므로, 정확한 전일 종가는 개장 전에 확인하는 것이 좋습니다.",
+          "why": "최근 국내 지수의 하루 변동폭이 컸음을 보여주며, 미국 반도체주 급락이 더해져 오늘도 변동성이 확대될 가능성이 있습니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "[속보] 코스피, 2.2% 하락해 5,173 마감…코스닥도 2.0%↓ - 라디오코리아",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Sa2Z5MzRwWFh1SElpa1BXeDlObmZ3Rlh2cV9iS3N3VnJCd2Z4OGt3Qzl6Sk1abjlVMHMtc3k1VTlNYVNLczJCZ1pEN0hrTUZYUHBmMnVWQk9Kd3VOcGFB?oc=5",
+            "published": "2026-12-22T17:41:14.000Z",
+            "snippet": "[속보] 코스피, 2.2% 하락해 5,173 마감…코스닥도 2.0%↓ 라디오코리아"
+          }
+        },
+        {
+          "index": 24,
+          "title_ko": "내년 증시 전망은…증권사들, 코스피 상단 7,500~9,000 제시",
+          "summary": "국내 증권사들이 내년 코스피 상단을 7,500~9,000으로 제시했습니다. 현재 5,000선 초반대인 지수와 비교하면 낙관적인 전망이지만, 연간 전망인 만큼 단기 방향과는 구분해서 볼 필요가 있습니다.",
+          "why": "중장기 기대는 투자심리를 일부 지지할 수 있으나, 오늘 개장에는 미국 반도체주 급락의 영향이 더 클 가능성이 있습니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "내년 증시 전망은…증권사들, 코스피 상단 '7,500∼9,000' 제시 - 연합뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NeGpKT2o4WThwVGJXSDdObEdkWVFNcEpJSmVtNnZ0ZzVnbS1qT0lFVXpXWkRUSWJWLUN1REJwcUI3cUtJemVveDNsZjlRcDVzdmdNSDdOVlNMQ0k?oc=5",
+            "published": "2026-12-22T21:00:05.000Z",
+            "snippet": "내년 증시 전망은…증권사들, 코스피 상단 '7,500∼9,000' 제시 연합뉴스"
+          }
+        }
+      ]
+    },
+    {
+      "name": "반도체·주요 업종",
+      "items": [
+        {
+          "index": 20,
+          "title_ko": "S&P, 엔비디아 신용등급 강등…주가 4%대 급락",
+          "summary": "신용평가사 S&P가 엔비디아의 신용등급을 낮추면서 주가가 4%대 하락했습니다. 대중 수출통제 우려와 겹치며 반도체주 전반의 매도세를 키웠습니다.",
+          "why": "엔비디아 공급망과 연결된 SK하이닉스와 삼성전자, HBM 관련 장비·소재주의 투자심리가 위축될 가능성이 있습니다.",
+          "article": {
+            "source": "Google News chips·big tech (EN)",
+            "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXVidVdkY1ZVVE9GWFhOVjRJSEhuSVg5WkdNTG80bnZlX2k5ekdNWmpOanhOQUh0WXo5dFdvcUg0SEt0UzNUMzM3ZHJmR3RDdXNqcTdEeWtZczRxQ3hQNjZPR0drTWxMbXlfcUtibWF6MHh1V2c5WXhTT1Q3RzgwN2t1c3Jla2syRkREdlh5WEpTUTE0NnRyLVp6WkJNdkw5a00zUGZNZUV3TUZJNXJmRm9GT2NRQzhLRzl0X1Nn?oc=5",
+            "published": "2026-12-22T21:07:46.000Z",
+            "snippet": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating Yahoo Finance"
+          }
+        },
+        {
+          "index": 4,
+          "title_ko": "나스닥 1.08% 하락…반도체 수출 관련 표결 여파",
+          "summary": "미국의 반도체 수출통제 관련 표결 이후 나스닥이 1.08% 하락했습니다. 대중 반도체 수출 규제가 강화될 수 있다는 우려가 기술주 매도로 이어졌습니다.",
+          "why": "규제의 범위와 후속 절차에 따라 중국에 생산시설을 둔 삼성전자와 SK하이닉스, 국내 장비주의 불확실성이 커질 수 있습니다.",
+          "article": {
+            "source": "Google News Wall Street close (EN)",
+            "title": "Stock Market: Nasdaq falls 1.08% after chip export vote - JournalArta",
+            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOa3F4dmxiR0dfTVJOTzFYZXF2S3h0NkVoekRTVkdqMjhiQVNmN0ZFalNheXluV0kwZkNmUlRSWGcxZWVGOXlveTRGbDRoMVo0WWdZdG9iVkNOenNpN1NpRk9jai0wUVh3TDBiYUN2VVA5MmdMTk1BUWMxOUktYjBrRUJSdnMySWluX0xuRFNNdjlMUlJieEFjMUdMV2c5bllrSmlJdnVPSHgxQ2p4YXhhMUo1clotbkNTUmg4?oc=5",
+            "published": "2026-12-22T21:42:29.000Z",
+            "snippet": "Stock Market: Nasdaq falls 1.08% after chip export vote JournalArta"
+          }
+        },
+        {
+          "index": 37,
+          "title_ko": "마이크론, 또 사상 최대 분기 실적…월가의 시선은 실적 너머로",
+          "summary": "마이크론이 또 한 번 사상 최대 분기 실적을 기록했지만, 월가는 실적 수치 이후의 흐름에 더 주목하고 있습니다. 투자의견은 매수를 유지하면서도 목표주가를 낮춘 증권사가 나오는 등 메모리 업황의 지속성을 둘러싼 신중론도 있습니다.",
+          "why": "메모리 업황 호조는 삼성전자와 SK하이닉스의 실적 기대를 지지하지만, 업황 정점 우려가 부각되면 주가 반응은 제한적일 수 있습니다.",
+          "article": {
+            "source": "Google News chips·big tech (EN)",
+            "title": "Micron Just Delivered Another Record Quarter. But Wall Street Is Looking Beyond the Numbers. - Nasdaq",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZTFGVHVyelA4dm15dEFiY3lLUzBZUk9KU2ZjcEZtcGJvelp5VldfT0NyS3pad2NGR19pcE5HNy0yM2dVQkc5VXZPZ2lWM0pmQkV2TV9tcDFsSy1oX0hQQjFSN1hqMlVZMTE3eGlZQ1k1NXQ4YjdsdE9naHBTOUxKOGs1bXA0T0hHQklUMHFta0NyeU1DQTJZSjBIZ2ZtdnVuRGNIdVJCVWdEQ0NrdzZiRQ?oc=5",
+            "published": "2026-12-22T19:50:00.000Z",
+            "snippet": "Micron Just Delivered Another Record Quarter. But Wall Street Is Looking Beyond the Numbers. Nasdaq"
+          }
+        }
+      ]
+    },
+    {
+      "name": "오늘의 일정·이벤트",
+      "items": [
+        {
+          "index": 15,
+          "title_ko": "[뉴욕증시 마감] 미국 PCE 발표 앞두고 반도체 수출 규제 부담…나스닥 1.08% 하락",
+          "summary": "연준이 중시하는 물가 지표인 미국 PCE 발표를 앞두고 경계심이 커진 가운데 나스닥이 1.08% 하락했습니다. 정확한 발표 시각은 제공된 기사에서 확인되지 않아 별도 확인이 필요합니다.",
+          "why": "PCE 발표 전까지 관망세가 짙어질 수 있고, 결과가 예상보다 높으면 금리 상승을 통해 국내 성장주와 외국인 수급에 부담이 될 가능성이 있습니다.",
+          "article": {
+            "source": "Google News 뉴욕증시 마감 (KR)",
+            "title": "[뉴욕증시 마감] 미 PCE 앞두고 칩 수출 규제 부담…나스닥 1.08%↓ - 블록미디어",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PU1FOSlJlRXEwT3RVaURSSlpfdklGRjVBX0pubnZnZnhPbzA1TEN5OThRbG1wcUJ2M21yNE42N0RnYk5adGJNUUNieGRBMnQybmZOa21LbTI?oc=5",
+            "published": "2026-12-22T21:13:17.000Z",
+            "snippet": "[뉴욕증시 마감] 미 PCE 앞두고 칩 수출 규제 부담…나스닥 1.08%↓ 블록미디어"
+          }
+        }
+      ]
+    }
+  ]
+}
