@@ -1331,5 +1331,32 @@
     "mailTo": "upsan77@gmail.com,zheng0107@daum.net",
     "mailSentAt": "2026-12-21T21:52:10.318Z",
     "finishedAt": "2026-12-21T21:52:10.319Z"
+  },
+  {
+    "id": "20261222215139",
+    "agent": "smallbiz",
+    "startedAt": "2026-12-22T21:51:39.727Z",
+    "date": "2026-12-23",
+    "source": "github",
+    "mode": "send",
+    "status": "success",
+    "log": "run-20261222215139.log",
+    "base": "2026-12-23_20261222215139",
+    "fetched": 354,
+    "selected": 60,
+    "usedHours": 24,
+    "feedErrors": [
+      "경기도청 분야별 소식 (공식): fetch failed",
+      "경기도청 고시·공고 (공식): fetch failed",
+      "경기도청 경기도는 오늘 (공식): fetch failed",
+      "중소벤처기업부 사업공고 (공식): Request timed out after 20000ms",
+      "중소벤처기업부 보도자료 (공식): Request timed out after 20000ms"
+    ],
+    "picked": 10,
+    "html": "2026-12-23_20261222215139.html",
+    "mailId": "<5b12963e-ca47-79e3-92a3-3dade6905acc@gmail.com>, <986507b9-00c7-6972-8fcb-3a8edce5c898@gmail.com>",
+    "mailTo": "upsan77@gmail.com,zheng0107@daum.net",
+    "mailSentAt": "2026-12-22T21:52:33.102Z",
+    "finishedAt": "2026-12-22T21:52:33.102Z"
   }
 ]
