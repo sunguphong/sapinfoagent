@@ -1403,5 +1403,26 @@
     "mailTo": "upsan77@gmail.com,zheng0107@daum.net",
     "mailSentAt": "2026-12-22T21:52:24.842Z",
     "finishedAt": "2026-12-22T21:52:24.842Z"
+  },
+  {
+    "id": "20261223215142",
+    "agent": "realestate",
+    "startedAt": "2026-12-23T21:51:42.121Z",
+    "date": "2026-12-24",
+    "source": "github",
+    "mode": "send",
+    "status": "success",
+    "log": "run-20261223215142.log",
+    "base": "2026-12-24_20261223215142",
+    "fetched": 519,
+    "selected": 45,
+    "usedHours": 24,
+    "feedErrors": [],
+    "picked": 22,
+    "html": "2026-12-24_20261223215142.html",
+    "mailId": "<d4b11a16-da53-5aa5-cda7-b19180f5409a@gmail.com>, <c2840072-b5ce-8b31-56e8-ade8a3a308fc@gmail.com>",
+    "mailTo": "upsan77@gmail.com,zheng0107@daum.net",
+    "mailSentAt": "2026-12-23T21:52:31.604Z",
+    "finishedAt": "2026-12-23T21:52:31.604Z"
   }
 ]
