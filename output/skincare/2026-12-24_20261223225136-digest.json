@@ -1,0 +1,212 @@
+{
+  "overview": "오늘은 아토피와 피부장벽 관련 소식이 눈에 띕니다. 프랑스 연구에서 보습제 사용 후 아토피 증상점수가 77% 줄었다는 보도와, 피부장벽이 약한 어린이가 담배 잔류물질에 취약하다는 분석이 함께 나왔습니다. 춥고 건조한 12월 말에는 미지근한 물로 짧게 씻고, 물기가 마르기 전에 보습제를 바르며, 실내 습도를 적절히 유지하는 것이 기본입니다. 제품 쪽에서는 PDRN과 홈케어 기기의 결합, 약국용 기미 앰플, 연말 '유리알 피부' 관심이 이어지고 있습니다. 오늘 목록에 동탄 지역 소식은 없었으며, 요약은 기사 제목과 짧은 발췌문을 바탕으로 작성해 세부 내용은 원문 확인이 필요합니다.",
+  "categories": [
+    {
+      "name": "계절 피부 관리",
+      "items": [
+        {
+          "index": 34,
+          "title_ko": "프랑스 연구에서 아토피 보습제 발라보니…증상점수 77% 줄었다",
+          "summary": "프랑스 연구에서 아토피 피부에 보습제를 사용한 뒤 증상점수가 77% 감소했다는 소식입니다. 대상자 수, 사용 기간, 비교군 여부에 따라 해석이 달라질 수 있어 수치는 원문과 함께 보는 것이 좋습니다.",
+          "why": "건조한 겨울에는 세안이나 샤워 직후 보습제를 충분히 바르되, 가려움이나 진물이 심하면 보습에만 의존하지 말고 피부과 진료를 받으세요.",
+          "article": {
+            "source": "Google News (뷰티 제품·성분)",
+            "title": "[Cosmetic Science Brief] 프랑스 연구에서 아토피 보습제 발라보니…증상점수 77% 줄었다 - 헬스경향",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwUzJDLVNaalBMbDl0cTA3V182WTdMUkQzN1VxM2s1aWR0NDFGaUlPR09lalEzdXRlZjJhbUtxbzNpek9McDNRNjE5YWl0SkhQalZ4VDV0N2wtWXlpNnRJRkdrQVJwYzJ1UHRR?oc=5",
+            "published": "2026-12-23T07:23:14.000Z",
+            "snippet": "[Cosmetic Science Brief] 프랑스 연구에서 아토피 보습제 발라보니…증상점수 77% 줄었다 헬스경향"
+          }
+        },
+        {
+          "index": 36,
+          "title_ko": "담배 연기 속 유해물질, 피부로도 흡수될까? 아토피 어린이 607명 분석",
+          "summary": "아토피가 있는 어린이 607명을 분석해 담배 유해물질과 피부 흡수의 관련성을 살펴본 연구 소식입니다. 같은 날 다른 매체도 피부장벽이 약한 어린이가 담배 잔류물질에 취약하다고 전했습니다.",
+          "why": "환기가 줄어드는 겨울에는 실내 금연을 지키고, 흡연 후에는 손을 씻고 겉옷을 갈아입은 뒤 아이와 접촉하는 것이 좋습니다.",
+          "article": {
+            "source": "Google News (뷰티 제품·성분)",
+            "title": "담배 연기 속 유해물질, 피부로도 흡수될까?⋯아토피 어린이 607명 분석했더니 - 코메디닷컴",
+            "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1xVERCQU0xMlhOYTBCYzVFZ1VzSWtGSmI5ZkRXZDNGY0FuYWhUNEVVSnZhRmtlSTNQbmlGZ0hlckc0UQ?oc=5",
+            "published": "2026-12-23T06:59:00.000Z",
+            "snippet": "담배 연기 속 유해물질, 피부로도 흡수될까?⋯아토피 어린이 607명 분석했더니 코메디닷컴"
+          }
+        },
+        {
+          "index": 11,
+          "title_ko": "올 크리스마스에 바라는 것은 오직 '유리알 피부'",
+          "summary": "해외 매체 HELLO!가 연말을 맞아 맑고 촉촉하게 빛나는 '유리알 피부(글래스 스킨)'를 주제로 다뤘습니다. 한국식 스킨케어에서 널리 알려진 광채 피부 표현에 대한 관심이 연말에도 이어지는 모습입니다.",
+          "why": "연말 모임 직전에는 강한 각질 제거나 처음 쓰는 제품을 피하고, 순한 세안과 수분 보습으로 피부결을 정돈하는 편이 안전합니다.",
+          "article": {
+            "source": "Google News EN (Beauty Trends)",
+            "title": "All I want for Christmas is glass skin - HELLO!",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcmdSYjBEdXZZZzBobVM3Rzdaem9SRzRJNldaRnBrS3ZUbzRTenZZS3RXZDRrOXRlaktsYS02S3VSVzNGcDJFVE1xUVltbmFvd2JhR2hwYWdvQ0dteFlJUzdmeDF4ZjFBeXI5d3Q1LUpoOEM3d245YVpUQXVGOFVybGNvWEJUOGFRQm9pajNmdldRdXozalo0ZUZ1M0IxUWd6dEE?oc=5",
+            "published": "2026-12-23T16:32:10.000Z",
+            "snippet": "All I want for Christmas is glass skin HELLO!"
+          }
+        }
+      ]
+    },
+    {
+      "name": "스킨케어 성분·제품",
+      "items": [
+        {
+          "index": 16,
+          "title_ko": "리쥬란, PDRN 스킨케어와 얼굴·바디용 홈케어 기기 결합",
+          "summary": "리쥬란이 PDRN 스킨케어를 가정용 얼굴·바디 기기와 함께 선보였다는 소식입니다. PDRN은 피부 재생 관련 시술로 알려진 성분이지만, 바르는 제품은 주사 시술과 전달 방식이 달라 같은 효과를 기대하기는 어렵습니다.",
+          "why": "홈케어 기기는 권장 사용 시간과 횟수를 지키고, 시술 직후이거나 염증이 있는 피부라면 사용 전에 전문가와 상담하세요.",
+          "article": {
+            "source": "Google News EN (Beauty Trends)",
+            "title": "Rejuran pairs PDRN skin care with at-home face and body device - Personal Care Insights",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcjNKc1F4eHVQVU1md0RnRE9felBZOVVxcFJjMEViX3JvdXAwbWtVcEpXdmkzek9YOE5LZEczelZCRjJObXcxSEp3dWo5akVDdlV1OEhtOGozeVV6azlQZlV0VU9uVkMxYXI5QUtYaUxZUnhoUmtBaC04bVNwcXNEUlVqWFZJRUlKc1BvUFlNM0plRGxpVjJhVkZR?oc=5",
+            "published": "2026-12-23T15:00:06.000Z",
+            "snippet": "Rejuran pairs PDRN skin care with at-home face and body device Personal Care Insights"
+          }
+        },
+        {
+          "index": 38,
+          "title_ko": "일동제약, 기미 앰플 '멜로미인' 출시…약국 스킨케어 시장 본격화",
+          "summary": "일동제약이 기미 관리용 앰플 '멜로미인'을 내놓으며 약국 스킨케어 시장 공략에 나섰습니다. 제약사들이 약국 유통을 활용해 색소 고민 제품을 넓히는 흐름으로 볼 수 있습니다.",
+          "why": "기미는 자외선에 쉽게 악화되고 재발도 잦으므로, 어떤 제품을 쓰든 겨울에도 자외선 차단제를 꾸준히 바르는 것이 중요합니다.",
+          "article": {
+            "source": "Google News (피부·스킨케어)",
+            "title": "일동제약, 기미 앰플 '멜로미인' 출시…약국 스킨케어 시장 본격화 - 뉴스포스트",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pWWJsc3JRNnRsSzB0anFnbEVndV81TmRFeGREdFR6YjhidkpVYzZsR01iak42dmdwbkwzVU5fZGxvZkY4blE5Q09lVWdGdHNIOEgxOTRENU1LaHpGY2ZLUHJZanhDbjZZN2c?oc=5",
+            "published": "2026-12-23T06:29:05.000Z",
+            "snippet": "일동제약, 기미 앰플 '멜로미인' 출시…약국 스킨케어 시장 본격화 뉴스포스트"
+          }
+        },
+        {
+          "index": 33,
+          "title_ko": "설화수, 7년 만에 최상위 스킨케어 라인 개편…'진설명작' 공개",
+          "summary": "설화수가 7년 만에 최상위 하이엔드 스킨케어 라인을 개편하고 '진설명작'을 공개했습니다. 고가 스킨케어 시장에서 브랜드 경쟁력을 강화하려는 움직임으로 풀이됩니다.",
+          "why": "가격보다 내 피부 타입과 성분의 궁합이 중요하므로, 고가 제품은 샘플로 먼저 자극 여부를 확인해 보세요.",
+          "article": {
+            "source": "Google News (피부·스킨케어)",
+            "title": "설화수, 7년 만에 최상위 하이엔드 스킨케어 라인 개편…‘진설명작’ 공개 - 이코노미사이언스",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Va2MwLUt3WWZUMU1naTFVdnNtdldkcGtyOFB4T1FnYkRDVkR4TXZvaURvUkV2czZuTlJZei1pRHQ5SXVhTER5RFBEeGZBUnZreVBYYjRLdGdWdW9UV0xyaGJSY0ZPV0xBMi1HVlo4WQ?oc=5",
+            "published": "2026-12-23T07:33:36.000Z",
+            "snippet": "설화수, 7년 만에 최상위 하이엔드 스킨케어 라인 개편…‘진설명작’ 공개 이코노미사이언스"
+          }
+        }
+      ]
+    },
+    {
+      "name": "전문가 팁",
+      "items": [
+        {
+          "index": 5,
+          "title_ko": "임신 중 생물학적 제제: 건선·아토피 피부염 환자의 안전성 고려 사항",
+          "summary": "Dermatology Times가 건선과 아토피 피부염에 쓰는 생물학적 제제를 임신 중 사용할 때의 안전성 문제를 다뤘습니다. 같은 매체는 약물의 태반 통과와 임신 결과를 다룬 콘텐츠도 함께 공개했습니다.",
+          "why": "임신 중이거나 임신을 계획한다면 치료제를 임의로 중단하지 말고 피부과와 산부인과 전문의에게 먼저 상의하세요.",
+          "article": {
+            "source": "Google News EN (Dermatology)",
+            "title": "Biologics in Pregnancy: Safety Considerations for Psoriasis and Atopic Dermatitis - Dermatology Times",
+            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM0cyckNPc3lkT3VTTHBBSVlyYzZUUkFYYzRnNmdSV2lrekhzb2w5dVRHRS1JMzVYbE43XzNFZTd1Y0ZZeW0yazd0UGRhcm44YmtXOFkySTFyTFlLYTE5V3FZeGJHM1VlMlRPX3V0MnotalJDd2NVRHA1U3FPcUdubFJhSFhKdXFaZzA4a2Rza0FmeUlHTFdTeFlFYWhGWVdIQXZwbmJkajluWXZBZjJISVZWSnoybDRadFE?oc=5",
+            "published": "2026-12-23T19:33:40.000Z",
+            "snippet": "Biologics in Pregnancy: Safety Considerations for Psoriasis and Atopic Dermatitis Dermatology Times"
+          }
+        },
+        {
+          "index": 17,
+          "title_ko": "중등도 이상 판상 건선, 바르는 약만으로 충분하지 않은 이유",
+          "summary": "오마르 누어(Omar Noor) 전문의가 중등도에서 중증인 판상 건선은 바르는 약만으로 충분하지 않다는 점을 설명한 콘텐츠입니다. 증상 정도에 맞춰 치료 단계를 조정할 필요가 있다는 취지입니다.",
+          "why": "각질과 붉은 반점이 넓게 퍼지거나 반복된다면 피부관리만으로 해결하려 하지 말고 전문의 진단을 받으세요.",
+          "article": {
+            "source": "Google News EN (Dermatology)",
+            "title": "Why Topicals Aren't Enough for Moderate-to-Severe Plaque Psoriasis, with Omar Noor, MD - Dermatology Times",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVkRIclg3eUtsZ3hfQjluWHNKcU5vOWVyYlpNX3gxcENhbzBuNmZBcXNGVzJvLUFSMmdPVWI5ZE1TU3RaSUttSzgtVVZ4S2t0Z0ZvSDVFU2d1c3ZwY2xfWTUtZjAyYld4Nk1HZmFTOWZuWWtJTlQxNXEtUTVjbE83amlrTHJRdkppNGh1OVRVT1Z2Tkt3QWg4LVdiaGFvTldXX21Zc2FaQQ?oc=5",
+            "published": "2026-12-23T14:07:10.000Z",
+            "snippet": "Why Topicals Aren't Enough for Moderate-to-Severe Plaque Psoriasis, with Omar Noor, MD Dermatology Times"
+          }
+        },
+        {
+          "index": 7,
+          "title_ko": "화농성 한선염, 생물학적 제제 치료가 필요한 시점 알아보기",
+          "summary": "화농성 한선염(HS) 환자에게 생물학적 제제 치료를 시작할 적절한 시점을 다룬 전문가용 콘텐츠입니다. 이 질환은 겨드랑이나 사타구니 등에 통증성 염증이 반복되는 만성 피부질환입니다.",
+          "why": "같은 부위에 아픈 종기가 되풀이되면 압출이나 마사지를 피하고 피부과에서 정확한 진단을 받는 것이 좋습니다.",
+          "article": {
+            "source": "Google News EN (Dermatology)",
+            "title": "Recognizing the Right Time for Biologic Intervention in HS - Dermatology Times",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMGpXS2xIZW9VQnZNMFlzX1drUlZNMmFJNFl6LXFXWjZ1bUdYMnlyanVqcFl4OFd3bkdyejRMc3NLeDJIVThkUXlTWkpBd1FEbGdhLUxBZTRtVWFrS3NaWFB1VlNSNFBFeVFzYndBdjhFcDR3TzFVN2xDN3h1c1ItRTVsX1hQTm9kbVVwbm5nM1JTVG9zSnFOeTY5RjM?oc=5",
+            "published": "2026-12-23T18:42:11.000Z",
+            "snippet": "Recognizing the Right Time for Biologic Intervention in HS Dermatology Times"
+          }
+        }
+      ]
+    },
+    {
+      "name": "피부 트렌드",
+      "items": [
+        {
+          "index": 1,
+          "title_ko": "2026년 피부과학 결산: 백반증과 2027년 신약 파이프라인",
+          "summary": "로스 라두스키(Ross Radusky) 전문의가 백반증을 중심으로 2026년 피부과 분야를 돌아보고 2027년 치료제 개발 전망을 이야기한 문답입니다. 개발 중인 치료제는 효과와 안전성 검증, 허가 과정을 거쳐야 실제로 사용할 수 있습니다.",
+          "why": "하얗게 색이 빠진 반점이 생기거나 번진다면 미백·색소 관리보다 피부과 진료가 먼저입니다.",
+          "article": {
+            "source": "Google News EN (Dermatology)",
+            "title": "Q&A: Dermatology in 2026—Vitiligo and the 2027 Pipeline, With Ross Radusky, MD - HCP Live",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUDJCUFkzVmVzN0RrZ0llbmE0U1FxSnZhbkhrWkRXV2pLVHlXN2tQR3hkT0JYZHEtYzlUN3FiR21GVEFfTWl2R2tkekJTemNUWTZPQTFwemtMV0lNOEc5TU9GSEtFVzNGY0tydUZuMm5UcE03dlk4U1RkUFpiZkE2YWFKY0hsMXlITFpsdGpUaXJQQQ?oc=5",
+            "published": "2026-12-23T22:02:17.000Z",
+            "snippet": "Q&A: Dermatology in 2026—Vitiligo and the 2027 Pipeline, With Ross Radusky, MD HCP Live"
+          }
+        },
+        {
+          "index": 14,
+          "title_ko": "암리텔리맙 중단이 남긴 OX40 표적 치료의 교훈",
+          "summary": "린다 스타인 골드(Linda Stein Gold) 전문의가 암리텔리맙(amlitelimab) 중단과 OX40 표적 치료에서 얻은 교훈을 설명한 문답입니다. OX40은 아토피 피부염 등 염증성 질환 치료제 연구에서 주목받아 온 면역 관련 표적입니다.",
+          "why": "새로운 치료법이 모두 실제 사용으로 이어지는 것은 아니므로, 신약 소식을 기다리기보다 현재 검증된 치료와 보습 관리를 꾸준히 이어가세요.",
+          "article": {
+            "source": "Google News EN (Dermatology)",
+            "title": "Q&A: Amlitelimab Discontinuation—OX40 Lessons, With Linda Stein Gold, MD - Dermatology Times",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVG1ROXkySUE2T0liSzNTeGNHVU1KQTgtS0c3STNWSGNaM0RYV3Q0eS1jTTl1TS1wVTZoU0pjaEZXSU5wcWcxOGpfUmZxaGdLYkhoUHUxRnhjdFpKM0ZDQVdVaTREeTB1dUJZR0NMS2pOa1JmNkRDOTJNR0JXTVlIOGRQTUJ3WS1BTkZzTHlHSC1oeEhWYVJWQU1TdlVGUEdncXpTTA?oc=5",
+            "published": "2026-12-23T15:07:10.000Z",
+            "snippet": "Q&A: Amlitelimab Discontinuation—OX40 Lessons, With Linda Stein Gold, MD Dermatology Times"
+          }
+        },
+        {
+          "index": 8,
+          "title_ko": "2026~2027년 미국 보톡스 통계와 트렌드, 환경이 피부 건강에 미치는 영향",
+          "summary": "미국의 보톡스 관련 통계와 트렌드를 소개하면서 환경이 피부 건강에 미치는 영향까지 함께 다룬 기사입니다. 시술에 대한 관심과 더불어 자외선, 대기오염 같은 생활 환경 요인도 피부 관리의 주제로 떠오르고 있습니다.",
+          "why": "시술 여부와 관계없이 자외선 차단, 꼼꼼한 세안, 보습이 피부 노화 관리의 기본입니다.",
+          "article": {
+            "source": "Google News EN (Dermatology)",
+            "title": "Botox in the United States 2026-2027: Statistics, Trends, and the Impact of the Environment on Skin Health - Noticias Ambientales",
+            "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNa2M4MFdwZWlKREpQOGNDTUV3NzZic3JwTGIzTzlhOFY3TjVoaWRtdzBMS3p2Z2dUWUFyYmNIalNza2U4bVY4WEpKTzFiYlFaVGVqcVBqNkFZWi1HbmEwTjEtaTl5bkhJNzFScHVwck5OVUozNjczWlgxcURTZDg2aGtTaGZjQjdmSkFJUmlyeWFodmkteFNHWHBCV0RYVDFLd3Z0dGRTYWU0cW9DR0tXREVJMndkaERzOHVZRkt6b1RtQkFWdm5ISGFvTG14VmZoLS1IQ0JVNUdLR1JVVkJJ0gHkAUFVX3lxTFBTbGpuWXpDRC0yUUNnRFN5Zm16bGFzampzckpyUHk0Qnc2Y3htakNvQkZfdmZTcGZlNWxGbW9CeUkyRjhLNHJZd2V2eWsybkg5ZG0wLTJPcDdwcXhOVTgxeklZR1FJTHJrMzRMU0lfbHNmcTY5UzhXSVRHSGpGUndIdE90ZmxIS0pjanNMZjV5NnlmTUY2bkw2cm9QLV9POUdJUU83aGY3YlZELVhRVC1XWnRFNlNvTFdnSVJpZzg3WVVENVI5TEl0bFpUeEg2dWxCa1NHMmY1a2pGMVpNUVluSGZMYg?oc=5",
+            "published": "2026-12-23T18:39:52.000Z",
+            "snippet": "Botox in the United States 2026-2027: Statistics, Trends, and the Impact of the Environment on Skin Health Noticias Ambientales"
+          }
+        }
+      ]
+    },
+    {
+      "name": "뷰티 뉴스",
+      "items": [
+        {
+          "index": 27,
+          "title_ko": "제프리스, AI가 이끄는 뷰티 업계 재편 전망…수혜 기업 제시",
+          "summary": "투자은행 제프리스가 인공지능(AI)이 뷰티 업계의 판도를 바꿀 수 있다고 보고 유망 기업을 꼽았습니다. 투자 관점의 전망이므로 제품 효능에 대한 평가와는 구분해서 볼 필요가 있습니다.",
+          "why": "AI 피부 분석이나 제품 추천은 참고 자료로 활용하고, 피부 질환이 의심되면 전문의 진단을 우선하세요.",
+          "article": {
+            "source": "Google News EN (Beauty Trends)",
+            "title": "Jefferies flags AI-driven beauty shake-up, names sector winners - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPU2lkUEdFZjNxMlJJN21oYkJlTmEwZFV0ZVZfWFZfS3hrS2hNamVUUm9jaE9JVEtkeVZ0QlB6c2xyLWpvWkxpSjJseElkTVRuRmY5MnlLbG1DcDB4N0Nvcy1OSEc2RzVEY3JTMnBOM3E4aDFEcFVXZ0lrS0lCSUJCSE1VTzVTRVUzbjVtUENxU2hEbkFzUGZ0WDliSzA?oc=5",
+            "published": "2026-12-23T09:54:36.000Z",
+            "snippet": "Jefferies flags AI-driven beauty shake-up, names sector winners Yahoo Finance"
+          }
+        },
+        {
+          "index": 2,
+          "title_ko": "뷰티 투자자들, 신흥 스킨케어·웰니스 브랜드에 주목",
+          "summary": "뷰티 업계의 투자·인수 관계자들이 떠오르는 스킨케어와 웰니스 브랜드를 지원하고 있다는 소식입니다. 피부 관리와 건강 관리를 함께 다루는 브랜드에 대한 업계의 관심을 보여줍니다.",
+          "why": "신생 브랜드 제품을 고를 때는 유행보다 전성분과 임상 근거를 확인하고, 소량으로 피부 테스트를 먼저 해보세요.",
+          "article": {
+            "source": "Google News EN (Beauty Trends)",
+            "title": "Beauty dealmakers back emerging skin care, wellness brands - Mass Market Retailers",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT0lBNU1oaTBVLXI5a3hqMnRlekMwNjBQaEoxVjdncV91d05faHVQNFVTaC1jWGtQR0JYd1VudDdwUm1ScDhFdkZvSk5kdTlhUC1rWDliRUY2N1NjQ1kwM3dxc05CTUhjN2NiQ2VBRG5OanR3X3F3VndxTXc5ajRJbldCM1I4R0J1TU9kM3pOSENzVHZrMG5TWWYzUEs?oc=5",
+            "published": "2026-12-23T20:21:27.000Z",
+            "snippet": "Beauty dealmakers back emerging skin care, wellness brands Mass Market Retailers"
+          }
+        }
+      ]
+    }
+  ]
+}
