@@ -1,0 +1,212 @@
+{
+  "overview": "SAP가 AI 기반 경영계획 솔루션 기업 Pigment 인수를 추진한다는 소식이 이번 주 최대 이슈로, 약 30억 규모로 보도되며 7년 만에 최대 M&A로 평가됩니다. AI 분야에서는 Joule Studio 런타임 무료 제공이 12월로 종료되고 AI Units 기반 과금으로 전환된다는 보도가 나와 비용 점검이 필요합니다. 제품 측면에서는 SAP HANA Cloud 2026년 12월 릴리스에서 스케일아웃이 정식 출시되고 SAP-RPT-TS 기반 예측 기능이 강화되었습니다. 커뮤니티에서는 SLT 없는 ECC-Datasphere 연계, 고객 관리형 키 설정, Edge Integration Cell의 JMS 구성 등 실무형 기술 글이 다수 공유되었습니다.",
+  "categories": [
+    {
+      "name": "비즈니스·시장",
+      "items": [
+        {
+          "index": 25,
+          "title_ko": "SAP, Pigment 인수 추진 공식 발표",
+          "summary": "SAP가 뉴스센터를 통해 경영계획 소프트웨어 기업 Pigment 인수 계획을 발표했습니다. 다른 보도에 따르면 현재 독점 협상 단계이며, 거래 규모는 약 30억(매체에 따라 달러 또는 유로로 표기)으로 전해졌습니다.",
+          "why": "SAP의 계획·분석 제품 전략이 달라질 수 있어 관련 솔루션을 제안하거나 운영하는 컨설턴트는 후속 로드맵을 주시해야 합니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP to Acquire Pigment - SAP News Center",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS3FWcDYxVGEyMmtnMXhtcXR4WGpzZVl2LWVTZExVS2VOQUYxRnlrdWFrQi00UFduV0J5WXFKYWF5SmREZHBEekQ2UHpBOFRoZVAyLUNGeHlnaXJxSXRFU3NDZVdBMnBac3dEMnEtUjdaUDdFR1FjNF91U2M5VGVLRS15QWN0RlZQT1drdHhZTncwS2oxTlE?oc=5",
+            "published": "2026-12-22T07:31:27.000Z",
+            "snippet": "SAP to Acquire Pigment SAP News Center"
+          }
+        },
+        {
+          "index": 20,
+          "title_ko": "SAP, Pigment 인수로 계획과 실행의 연결 노린다",
+          "summary": "ERP Today는 SAP의 Pigment 인수 계획을 경영계획과 실제 업무 실행을 연결하려는 시도로 소개했습니다. Constellation Research도 이번 인수를 AI 우선 엔터프라이즈 플래닝을 겨냥한 행보로 다루었습니다.",
+          "why": "계획 데이터와 ERP 실행 프로세스의 통합이 향후 FP&A 및 공급망 계획 프로젝트의 주요 논의 주제가 될 수 있습니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP Plans Pigment Acquisition to Connect Planning With Execution - ERP Today",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vS1B1M3FhUUZyWUtqc3JpX1hvZWFSREFYZzlwTW5Qb3Jzclhvd0N2SzU1V1FmcnJIeHhtZnBud3ptRXNXdVZyNlZCLVpzZVQyUzQ0VlFsZUFJbmFs?oc=5",
+            "published": "2026-12-22T16:16:03.000Z",
+            "snippet": "SAP Plans Pigment Acquisition to Connect Planning With Execution ERP Today"
+          }
+        }
+      ]
+    },
+    {
+      "name": "국내 동향",
+      "items": [
+        {
+          "index": 18,
+          "title_ko": "SAP, AI 대체 우려 속 피그먼트 인수 추진…7년 만에 최대 M&A",
+          "summary": "지디넷코리아는 AI가 기존 소프트웨어를 대체할 수 있다는 우려 속에서 SAP가 피그먼트 인수를 추진한다고 보도했습니다. 성사될 경우 SAP에 7년 만에 최대 규모의 M&A가 됩니다.",
+          "why": "국내 고객사가 SAP의 AI 전략과 계획 솔루션의 향방을 문의할 때 배경 설명 자료로 활용할 수 있습니다.",
+          "article": {
+            "source": "Google News (KR)",
+            "title": "SAP, AI 대체 우려 속 피그먼트 인수 추진…7년 만에 최대 M&A - 지디넷코리아",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFeTFqSkVtX3loYXlyRHhSRmdGY3BBMDZ3dnBhcDJGSXhqZmRSdGt4VTVjekVzX0V1SmFuTFhKc1JpLXhNQjFOckZzbVpqQkxmMUpHQlJ3?oc=5",
+            "published": "2026-12-23T00:43:27.000Z",
+            "snippet": "SAP, AI 대체 우려 속 피그먼트 인수 추진…7년 만에 최대 M&A 지디넷코리아"
+          }
+        }
+      ]
+    },
+    {
+      "name": "AI·BTP",
+      "items": [
+        {
+          "index": 3,
+          "title_ko": "SAP Joule Studio 런타임 무료 제공 12월 종료, 에이전트는 AI Units로 과금",
+          "summary": "ERP Today에 따르면 SAP의 Joule Studio 런타임 무료 제공이 12월에 종료됩니다. 이후 에이전트 사용량은 AI Units를 기준으로 측정됩니다.",
+          "why": "Joule Studio로 에이전트를 개발·운영 중인 고객은 예상 사용량과 라이선스 비용을 즉시 점검해야 합니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "SAP’s Free Joule Studio Runtime Ends in December as AI Units Meter Its Agents - ERP Today",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41VFJYS0w5bVoxSGhKVGJTUnF3WHNKdkYydjFYWlNHVVZKaEh2OEhEVjROSUhqZ2MxbnpyQ2VHNlNvdU4yNERVRF9zRk1wRTQ3VnpoblBrVzhUWVhzWkc4RHRBNm14QkRHWHZjOVd3VTZNZEQtMFNSSTBfWQ?oc=5",
+            "published": "2026-12-23T17:42:07.000Z",
+            "snippet": "SAP’s Free Joule Studio Runtime Ends in December as AI Units Meter Its Agents ERP Today"
+          }
+        },
+        {
+          "index": 2,
+          "title_ko": "Kyndryl, 자사 업무에서 SAP 애플리케이션 내장형 AI 에이전트 평가",
+          "summary": "IT 서비스 기업 Kyndryl이 SAP 애플리케이션에 내장된 AI 에이전트를 자사 운영 환경에서 평가하고 있다고 ERP Today가 전했습니다.",
+          "why": "대형 IT 서비스 기업의 자체 적용 사례로, 고객에게 내장형 AI 에이전트 도입을 제안할 때 참고할 수 있습니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "Kyndryl Evaluates SAP’s In-Application AI Agents in Its Own Operations - ERP Today",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kLW4yelkzMk5IZ2FhMUZTY0ZoWkJqenRRZlF1UUw5a1hNeVdjSEw4WGpOR3NwRjU5YmtCQzVVcGFhc3R6Y0xIOWVzTE93SWdRSERHcENXZjlfYUZwbkR2OGdFSnEyRC1PYWdTS19sWEVBS2M?oc=5",
+            "published": "2026-12-23T17:51:59.000Z",
+            "snippet": "Kyndryl Evaluates SAP’s In-Application AI Agents in Its Own Operations ERP Today"
+          }
+        },
+        {
+          "index": 5,
+          "title_ko": "Google Cloud, 비즈니스 AI를 위한 Cortex Framework 확장",
+          "summary": "Google Cloud가 비즈니스 AI 활용을 지원하기 위해 Cortex Framework를 확장했습니다. Cortex Framework는 SAP를 비롯한 기업 데이터를 Google Cloud에서 분석·활용하도록 돕는 프레임워크입니다.",
+          "why": "SAP 데이터를 BigQuery 등 Google Cloud 환경과 연계하는 고객의 아키텍처 선택지에 영향을 줄 수 있습니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "Google Cloud expands Cortex Framework for business AI - IT Brief New Zealand",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYUxIb3NOX1F4d21TVXdURmRyRWtzaGtCWG82LVM5X0RoWmgyLVZ6S3JfR0NyZGc2elhTTk1XSmxyRjlTMVUtT05pUThNekZNWS15eHBZTnJHTHZwU1BIaUIxSjYwc1lhQl9OcnlEX2ZXSkRRSWhoSlBNODRvZFN3bFZ4VjJJcU1n?oc=5",
+            "published": "2026-12-23T16:00:00.000Z",
+            "snippet": "Google Cloud expands Cortex Framework for business AI IT Brief New Zealand"
+          }
+        },
+        {
+          "index": 30,
+          "title_ko": "Johns Hopkins Aramco Healthcare, SAP Business AI 에이전트 해커톤 MENA 최고상 수상",
+          "summary": "Johns Hopkins Aramco Healthcare가 SAP Business AI 에이전트 해커톤에서 중동·북아프리카(MENA) 지역 최고상을 받았다고 SAP 뉴스센터가 전했습니다.",
+          "why": "의료 업종 고객이 SAP Business AI 에이전트 개발에 직접 참여한 사례로, 업종별 활용 방안을 구상할 때 참고할 만합니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "Johns Hopkins Aramco Healthcare Wins Top MENA Honor in SAP Business AI Agent Hackathon - SAP News Center",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS1lGSENkMWJXcDJHcUlvLXVDbndKRVAyOXVTZ01SUWx6SDA5MGtBblVLLUZwNWlIc2RsUHRUa2t6OWEyZGJ0OERYZXpFRDVzNEtVUFp1MzlaUjBjQ2pKX29Lc0l3N0JXaUxxWlVaYUlzUDdlZE5QbmFocGhHRWd0Zk0tZjZXQWxEclJJOHFWN2kzV2NKV2tjemNxejRyYlJxX282Z0xtX1pVakdDX3ZZWTNJYlAybUpTNWFqVzJR?oc=5",
+            "published": "2026-12-21T08:00:00.000Z",
+            "snippet": "Johns Hopkins Aramco Healthcare Wins Top MENA Honor in SAP Business AI Agent Hackathon SAP News Center"
+          }
+        }
+      ]
+    },
+    {
+      "name": "제품/기술",
+      "items": [
+        {
+          "index": 0,
+          "title_ko": "SAP HANA Cloud 2026년 12월 신기능 소개",
+          "summary": "이번 릴리스에서는 스케일아웃이 정식 출시(GA)되고 SAP-RPT-TS를 활용한 AI 기반 예측 기능이 강화되었습니다. 성능, 데이터 통합, 보안, 데이터베이스 관리 영역의 개선 사항도 포함됩니다.",
+          "why": "대용량 워크로드의 확장 설계와 예측 시나리오 구현 방식을 재검토할 근거가 됩니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "What’s New in SAP HANA Cloud – December 2026",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/what-s-new-in-sap-hana-cloud-december-2026/ba-p/14547252",
+            "published": "2026-12-23T19:46:11.000Z",
+            "snippet": "Discover what's new in SAP HANA Cloud with our December 2026 release! From the general availability of scale-out and enhanced AI-powered forecasting with SAP-RPT-TS to innovations in performance, data integration, security, and database administration, we're continuing to expand the capabilities of SAP HANA Cloud as the Database for Business AI."
+          }
+        },
+        {
+          "index": 28,
+          "title_ko": "SAP Customer Experience 2026 결산: 자율형 CX가 도래한 해",
+          "summary": "SAP가 2026년 고객 경험(CX) 부문의 성과를 돌아보며, 올해를 '자율형 CX'가 본격화된 해로 규정했습니다.",
+          "why": "CX 솔루션 담당자가 SAP의 자율형 AI 방향성을 파악하고 내년도 제안 방향을 잡는 데 도움이 됩니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP Customer Experience 2026: The Year Autonomous CX Arrived - SAP News Center",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMTBWSFRGTzJmaDhpQUctUzRRVFpucHdZckNzVjNXeXNDRVNQdi1fTVJPTnBEcEZvVndYWU9yNzVNRy0tazRtNElGdjhIRGVwT3F1dXhDaXN4NVpNYUhnTnh1UWJrb1RmOVoxQjNkM2pWVF9POGpJd29xLVA4a0ZOSmN0bUFPWi1DT0FrSlhR?oc=5",
+            "published": "2026-12-21T11:20:09.000Z",
+            "snippet": "SAP Customer Experience 2026: The Year Autonomous CX Arrived SAP News Center"
+          }
+        },
+        {
+          "index": 27,
+          "title_ko": "S/4HANA 전환이 해결하지 못한 데이터 문제",
+          "summary": "IBM이 S/4HANA 마이그레이션을 마친 뒤에도 기업에 남아 있는 데이터 문제를 짚은 글입니다. 시스템 전환만으로 데이터 과제가 모두 해결되지는 않는다는 문제의식을 담고 있습니다.",
+          "why": "전환 프로젝트 범위를 정할 때 데이터 관련 과제를 별도로 다뤄야 한다는 점을 고객에게 환기할 수 있습니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "The Data Problem Your S/4HANA Migration Didn’t Solve - IBM",
+            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY0JTT3JoSl9fRGh2MFZpUUprUzQ1bkJUUEwxUTk4MFo4bHVOZ1NWSWhoRDFTc2xjMU9DNnRKQ1djUVNNdVpneE03bS1zb0h1NWpXdVppS1BYS0drWkhOVTJOZGpSLW9Fcjk2YjdtRHZPWW9wM1RCS2o3S2JRUjVqMHlKY0VLU1JEZ09BaWxqTQ?oc=5",
+            "published": "2026-12-21T13:08:10.000Z",
+            "snippet": "The Data Problem Your S/4HANA Migration Didn’t Solve IBM"
+          }
+        }
+      ]
+    },
+    {
+      "name": "커뮤니티·기술팁",
+      "items": [
+        {
+          "index": 6,
+          "title_ko": "SLT 없이 SAP ECC와 SAP Datasphere 연계하기: 2026년 페더레이션·복제 방식",
+          "summary": "Remote Tables, Replication Flows, Data Flows와 하이브리드 연결을 활용해 ECC 데이터를 Datasphere에 통합하는 방법을 설명합니다. 이제 상당수 통합 시나리오를 SAP SLT 없이 구현할 수 있다는 점을 다룹니다.",
+          "why": "ECC를 유지하는 고객의 데이터 통합 아키텍처를 단순화할 수 있는지 검토하는 데 유용합니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "SAP ECC and SAP Datasphere: Data Integration Without SLT — Federation, Replication  in 2026",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/sap-ecc-and-sap-datasphere-data-integration-without-slt-federation/ba-p/14547295",
+            "published": "2026-12-23T14:22:07.000Z",
+            "snippet": "SAP ECC integration with SAP Datasphere has evolved significantly in 2026. Explore Remote Tables, Replication Flows, Data Flows and hybrid connectivity, and discover how many integration scenarios can now be implemented without SAP SLT."
+          }
+        },
+        {
+          "index": 9,
+          "title_ko": "열쇠는 누가 쥐고 있는가? SAP Credential Store의 고객 관리형 키 설정",
+          "summary": "SAP Credential Store에서 고객 관리형 키(CMK)를 설정하는 방법을 은행 금고에 빗대어 설명합니다. 고객이 키를 직접 소유하면 접근 권한을 스스로 결정하고, 키를 회수해 접근을 차단할 수 있다는 점이 핵심입니다.",
+          "why": "보안 규제가 엄격한 고객의 BTP 도입 시 암호화 키 통제 요건에 대응하는 데 활용할 수 있습니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "Who Holds the Key? Setting Up Customer-Managed Keys in SAP Credential Store",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/who-holds-the-key-setting-up-customer-managed-keys-in-sap-credential-store/ba-p/14543098",
+            "published": "2026-12-23T10:38:14.000Z",
+            "snippet": "When you store valuables in a bank vault, one question is just as important as the strength of the vault itself. Who owns the key?If the bank owns the key, you have to trust that only authorized people can use it. If you own the key, you decide who gets access and who doesn't. Revoke the key, and nobody can open the vault, not even the bank.The same applies to storing secrets in the cloud. While S"
+          }
+        },
+        {
+          "index": 13,
+          "title_ko": "Edge Integration Cell에서 Generic JMS 어댑터 구성하기",
+          "summary": "SAP Integration Suite의 Edge Integration Cell에서 여러 JMS 제공업체에 맞춰 Generic JMS 어댑터를 구성하는 방법을 안내합니다. 사전 작업인 JMS 드라이버 업로드 방법은 같은 날 게시된 별도 글에서 다룹니다.",
+          "why": "온프레미스 메시징 시스템을 Edge Integration Cell과 연동하는 프로젝트의 구성 작업에 참고할 수 있습니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "Configuring the Generic JMS Adapter in SAP Integration Suite, Edge Integration Cell",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/configuring-the-generic-jms-adapter-in-sap-integration-suite-edge/ba-p/14530121",
+            "published": "2026-12-23T07:00:00.000Z",
+            "snippet": "How to configure Generic JMS adapter with the different JMS providers"
+          }
+        },
+        {
+          "index": 10,
+          "title_ko": "CAP 앱을 다시 작성하지 않고 SAP BTP에 Rust 도입하기: sap-btp-rs 살펴보기",
+          "summary": "기존 CAP Node.js 서비스와 Application Router는 그대로 두고, 성능 병목이 되는 데이터 처리 구간 앞단에만 Rust를 배치하는 하이브리드 방식을 소개합니다. OData v4, CDS 모델링, XSUAA 세션 처리를 Rust로 새로 구현할 필요가 없다는 점을 강조합니다.",
+          "why": "기존 CAP 투자를 유지하면서 BTP 애플리케이션의 성능 병목을 개선하는 대안으로 검토할 수 있습니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "Bringing Rust to SAP BTP Without Rewriting Your CAP Apps: Inside sap-btp-rs",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/bringing-rust-to-sap-btp-without-rewriting-your-cap-apps-inside-sap-btp-rs/ba-p/14547202",
+            "published": "2026-12-23T09:33:32.000Z",
+            "snippet": "Nobody wants to throw away SAP CAP or @sap/approuter and rewrite OData v4, CDS modeling, and XSUAA session handling in Rust from scratch. Honestly, that would be a terrible idea.Instead, we took a hybrid approach with sap-btp-rs: keep your unmodified CAP Node.js services and Application Router on nodejs_buildpack, and put pure Rust right in front of the specific data-plane hot paths where V8 hurts"
+          }
+        }
+      ]
+    }
+  ]
+}
