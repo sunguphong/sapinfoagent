@@ -1,0 +1,209 @@
+{
+  "overview": "오늘 SAP MM 관련 신규 공고는 2건으로 적은 편이며, MM이 명시된 것은 제이투이의 대기업 SAP SD/MM/PP 개발(서울 서초구, 6년 이상) 1건입니다. 에스에프인촌의 글로벌 컨설팅펌 SAP 컨설턴트(서울 강남구, 5년 이상)는 모집 모듈이 표시되지 않아 MM 포함 여부를 확인해야 합니다. 계속 모집 중인 공고는 SD/MM 등 운영 포지션이 많고, S/4HANA 전환 쪽에서는 두산 디지털이노베이션의 PS/PP/MM 컨설턴트(10~17년)가 12월 27일 마감을 앞두고 있습니다. 동국 계열에서는 인터지스의 청주 복합물류센터 개소와 동국씨엠의 AI 데이터센터용 강판 상용화 추진 소식이 있으며, 아주스틸 관련 새 소식은 없습니다.",
+  "categories": [
+    {
+      "name": "구축·S/4HANA 프로젝트",
+      "items": [
+        {
+          "index": 23,
+          "title_ko": "제이투이 · 대기업 SAP SD/MM/PP 개발 (SI, 양재)",
+          "summary": "대기업 SAP SI 프로젝트에서 SD/MM/PP 영역 개발을 맡을 인력을 모집합니다. 근무지는 서울 서초구(양재), 경력은 6년 이상이며 잡코리아 즉시 지원이 가능합니다. 고용형태와 마감일은 목록에 표시되어 있지 않습니다.",
+          "why": "경력 6년 이상, 서울 양재 근무 조건이며, 공고명이 '개발'이므로 컨설팅보다 ABAP 개발 비중이 큰지와 고용형태를 먼저 확인하는 것이 좋습니다.",
+          "article": {
+            "source": "잡코리아",
+            "title": "[SAP SI 양재] 대기업 SAP SD/MM/PP 개발 (1)",
+            "company": "㈜제이투이",
+            "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50588482",
+            "published": "2026-12-23T05:03:44.070Z",
+            "jkCompanyNo": "98114",
+            "snippet": "회사: ㈜제이투이 / 서울 서초구 / 솔루션·SI·CRM·ERP, IT컨설팅 / 즉시 지원 / 경력6년↑ / 회사정보: 사원수 120명 / 매출액 97억 6천만원 (2025년) / 영업이익 1억 1,482만원 (2025년)",
+            "companyInfo": {
+              "title": "㈜제이투이",
+              "employees": "120명",
+              "revenue": "97억 6천만원 (2025년)",
+              "operatingProfit": "1억 1,482만원 (2025년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/98114"
+            },
+            "jobHistory": {
+              "count": 2,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%E3%88%9C%EC%A0%9C%EC%9D%B4%ED%88%AC%EC%9D%B4"
+            },
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "신규 공고",
+      "items": [
+        {
+          "index": 24,
+          "title_ko": "에스에프인촌(글로벌 컨설팅펌 채용 대행) · ERP(SAP) 컨설턴트",
+          "summary": "글로벌 컨설팅펌에서 일할 ERP(SAP) 경력 컨설턴트를 모집합니다. 근무지는 서울 강남구, 경력 5년 이상, 대졸 이상, 정규직이며 마감은 1월 22일(금)입니다. 모집 모듈은 목록에 표시되어 있지 않습니다.",
+          "why": "5년 이상 정규직이고 마감까지 여유가 있으나, MM 포지션 포함 여부와 실제 채용사를 지원 전에 확인해야 합니다.",
+          "article": {
+            "source": "사람인",
+            "title": "[글로벌 컨설팅펌] ERP (SAP) 컨설턴트 경력인재 채용",
+            "company": "에스에프인촌(주)",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55912462",
+            "published": "2026-12-23T00:00:00.000Z",
+            "snippet": "회사: 에스에프인촌(주) / 조건: 서울 강남구 경력5년↑ 대졸↑ 정규직 / 마감: ~ 01/22(금) / 분야: 컨설턴트 , 컨설팅",
+            "jobHistory": {
+              "count": 3,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EC%97%90%EC%8A%A4%EC%97%90%ED%94%84%EC%9D%B8%EC%B4%8C(%EC%A3%BC)"
+            },
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "계속 모집 중",
+      "items": [
+        {
+          "index": 62,
+          "title_ko": "석세스코리아컨설팅 · SAP SM 모듈 운영 담당자 (FI, CO, SD, PP, MM)",
+          "summary": "FI, CO, SD, PP, MM 모듈의 SAP 운영(SM) 담당자를 모집합니다. 근무지는 서울 마포구, 경력 3년 이상, 대졸 이상, 정규직입니다. 마감은 '내일마감'으로 표시되어 있습니다.",
+          "why": "경력 3년 이상이면 지원할 수 있는 정규직 운영 포지션으로, 마감이 임박했으므로 접수 가능 여부를 바로 확인해야 합니다.",
+          "article": {
+            "source": "사람인",
+            "title": "SAP SM 모듈 운영 (FI, CO, SD, PP, MM) 담당자",
+            "company": "주) 석세스코리아컨설팅",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55885564",
+            "published": "2026-12-19T00:00:00.000Z",
+            "snippet": "회사: 주) 석세스코리아컨설팅 / 조건: 서울 마포구 경력3년↑ 대졸↑ 정규직 / 마감: 내일마감 / 분야: SAP , SI·시스템통합 , ERP , CRM , SCM 외",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EC%A3%BC)%20%EC%84%9D%EC%84%B8%EC%8A%A4%EC%BD%94%EB%A6%AC%EC%95%84%EC%BB%A8%EC%84%A4%ED%8C%85"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 91,
+          "title_ko": "두산 디지털이노베이션 · SAP PS/PP/MM 컨설턴트 (SCM)",
+          "summary": "S/4HANA 전환 프로젝트에서 SCM·제조 영역의 솔루션 아키텍처 정의와 구축을 이끌고, 구매계획부터 입고·재고·생산·출하까지 이어지는 업무 흐름과 모듈 간 연계를 설계합니다. 근무지는 경기 성남시 분당구와 경남 창원시 성산구, 경력은 10~17년입니다. 마감은 12월 27일입니다.",
+          "why": "10년 이상 경력자를 위한 S/4HANA 전환 리딩 포지션으로 마감이 사흘 남았으며, 같은 포지션으로 보이는 사람인 헤드헌팅 공고는 정규직, 12월 29일 마감으로 표시되어 있습니다.",
+          "article": {
+            "source": "리멤버",
+            "title": "SAP PS/PP/MM 컨설턴트 (SCM)",
+            "company": "(주)두산 디지털이노베이션",
+            "link": "https://career.rememberapp.co.kr/job/posting/360742",
+            "published": "2026-12-10T15:00:00.000Z",
+            "snippet": "회사: (주)두산 디지털이노베이션 / 경력: 10~17년 / 지역: 경기도 성남시 분당구, 경상남도 창원시 성산구 / 마감: 2026-12-27 / • SAP S/4HANA 전환 프로젝트의 SCM·Manufacturing 영역 Solution Architecture 정의 및 구축 리딩 • 구매계획부터 입고, 재고, 생산, 출하까지 이어지는 End-to-End 업무 흐름과 모듈 간 Integration 설계 • 수요·공급계획 및 생산계획 프로세스 설계, BOM·Routing·MRP·생산오더 등 제조 마스",
+            "jobHistory": {
+              "count": 4,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=(%EC%A3%BC)%EB%91%90%EC%82%B0%20%EB%94%94%EC%A7%80%ED%84%B8%EC%9D%B4%EB%85%B8%EB%B2%A0%EC%9D%B4%EC%85%98"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 47,
+          "title_ko": "HR컨설팅(중견기업 채용 대행) · SAP ERP 운영 및 개발 (SD/MM)",
+          "summary": "중견기업에서 SD/MM 모듈 중심의 SAP ERP 운영과 개발을 맡을 인력을 모집합니다. 근무지는 서울 강남구, 경력 5년 이상, 학력 무관, 정규직입니다. 마감은 1월 5일(화)입니다.",
+          "why": "학력 제한이 없는 5년 이상 정규직이며, 분야에 ABAP과 ECC가 포함되어 있어 개발 역량 요구 수준을 확인하는 것이 좋습니다.",
+          "article": {
+            "source": "사람인",
+            "title": "[중견기업] SAP ERP 운영 및 개발 (SD/MM)",
+            "company": "HR컨설팅(주)",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55890940",
+            "published": "2026-12-21T00:00:00.000Z",
+            "snippet": "회사: HR컨설팅(주) / 조건: 서울 강남구 경력5년↑ 학력무관 정규직 / 마감: ~ 01/05(화) / 분야: ABAP , SAP , ERP , ERP , ECC 외",
+            "jobHistory": {
+              "count": 5,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=HR%EC%BB%A8%EC%84%A4%ED%8C%85(%EC%A3%BC)"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 63,
+          "title_ko": "에스크후(글로벌 뷰티·헬스케어 기업 채용 대행) · SAP SD/MM 운영·기획",
+          "summary": "글로벌 뷰티·헬스케어 기업 ERP팀에서 SAP SD/MM 운영과 기획을 담당합니다. 근무지는 서울 강남구, 경력 5~13년, 대졸 이상, 정규직입니다. 채용 시 마감됩니다.",
+          "why": "5~13년 경력의 MM 컨설턴트가 현업 기업 ERP팀으로 옮길 수 있는 정규직 기회이며, 채용 시 마감이라 조기에 종료될 수 있습니다.",
+          "article": {
+            "source": "사람인",
+            "title": "글로벌 뷰티·헬스케어 기업 ERP팀 SAP SD/MM 운영·기획",
+            "company": "에스크후",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55884556",
+            "published": "2026-12-19T00:00:00.000Z",
+            "snippet": "회사: 에스크후 / 조건: 서울 강남구 경력 5~13년 대졸↑ 정규직 / 마감: 채용시 / 분야: SAP , 경영혁신(PI) , 유지보수 , ERP , IT컨설팅 외",
+            "jobHistory": {
+              "count": 2,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EC%97%90%EC%8A%A4%ED%81%AC%ED%9B%84"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 86,
+          "title_ko": "에이에스피엔(ASPN) · SAP Public Cloud SD·CO·MM 컨설턴트",
+          "summary": "SAP Public Cloud의 SD, CO, MM 컨설턴트를 00명 규모로 모집합니다. 근무지는 서울 서초구이며 경력직 대상으로 잡코리아 즉시 지원이 가능합니다. 구체적인 경력 연수, 고용형태, 마감일은 목록에 표시되어 있지 않습니다.",
+          "why": "두 자릿수 채용이면서 Public Cloud 경험을 쌓을 수 있는 MM 포지션으로, 요구 연차와 고용형태는 공고에서 확인해야 합니다.",
+          "article": {
+            "source": "잡코리아",
+            "title": "[ASPN] SAP Public Cloud SD & CO & MM 컨설턴트 00명",
+            "company": "㈜에이에스피엔",
+            "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50549213",
+            "published": "2026-12-16T01:53:44.467Z",
+            "jkCompanyNo": "106459",
+            "snippet": "회사: ㈜에이에스피엔 / 서울 서초구 / 솔루션·SI·CRM·ERP, 컨설턴트 / 즉시 지원 / 경력",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%E3%88%9C%EC%97%90%EC%9D%B4%EC%97%90%EC%8A%A4%ED%94%BC%EC%97%94"
+            },
+            "isNew": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "동국제강·동국씨엠·동국시스템즈 소식",
+      "items": [
+        {
+          "index": 30,
+          "title_ko": "[동국제강그룹] 인터지스, 청주에 400억 원 규모 복합물류센터 개소",
+          "summary": "동국제강그룹 물류 계열사 인터지스가 약 400억 원을 투자한 청주 복합물류센터를 열었습니다. 반도체·이차전지 등 중부권 첨단산업의 물류 수요를 겨냥한 거점으로, 여러 언론이 같은 내용을 보도했습니다.",
+          "why": "그룹 물류 사업이 철강 외 첨단산업 고객으로 영역을 넓히려는 움직임으로 볼 수 있습니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "인터지스, 청주에 400억 복합물류센터…첨단산업 물류 확대 - 파이낸셜뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5meWd2WTJrMXh1Ul9EN09OSV8xeGdHX3I0RDdoVG9QbzJvbWRWc0haUTViZ1RJOFVuT0NoM1Rlcjl2RkxSb2J4aVhOMmgtZ2haSjd3LVFTUE9pdw?oc=5",
+            "published": "2026-12-22T06:35:45.000Z",
+            "snippet": "인터지스, 청주에 400억 복합물류센터…첨단산업 물류 확대 파이낸셜뉴스",
+            "isNew": true
+          }
+        },
+        {
+          "index": 76,
+          "title_ko": "[동국씨엠] 포스코와 함께 AI 데이터센터용 강판 상용화에 속도",
+          "summary": "포스코와 동국씨엠이 AI 데이터센터(AIDC)용 강판의 상용화를 서두르고 있다는 기사입니다. 목록에는 제목만 제공되어 제품 사양과 공급 일정은 원문에서 확인해야 합니다.",
+          "why": "데이터센터 투자 확대에 맞춰 동국씨엠이 새로운 강판 수요처를 확보할 수 있을지 지켜볼 만한 소식입니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "포스코·동국씨엠, 'AIDC용 강판' 상용화 잰걸음 - 한국아이닷컴",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01VFN2eUMwTE1SY2NiLWxjQXpxMnVXdzdRZzV4X2ZoYXFyVGRTaHdqRkUzV1NRNHBvNnBpZ1F1VDg1MDl1ZUN0d09qM3NVZXpGMTNXY1pwekc1MzBwUmRJdTlhTjUyX2R4SVNv0gFvQVVfeXFMT0xKTkpTLVlYanJFeU1qaDdFc2VDa1YyVThSN2V2RjB1NFFxY2I5amZDU05aWlZ1OXR3dWMweFRmQUc0Mmd4V0luZDBsZFVGcEk0SHdHRmNONDUzbUs4Wjd5TFN0RmdiS3NweXJaZFlR?oc=5",
+            "published": "2026-12-18T04:35:04.000Z",
+            "snippet": "포스코·동국씨엠, 'AIDC용 강판' 상용화 잰걸음 한국아이닷컴",
+            "isNew": true
+          }
+        },
+        {
+          "index": 39,
+          "title_ko": "[동국제강] 인천 철강 매출 33% 감소, 현대제철은 설비 축소·동국제강은 탄력 운영",
+          "summary": "인천 지역 철강 매출이 33% 줄어든 가운데 현대제철의 설비 축소와 동국제강의 탄력 운영을 비교한 기사입니다. 철강기업이 밀집한 인천 제물포구는 최근 산업위기 선제대응지역으로 지정되어 2년간 지원을 받게 되었습니다.",
+          "why": "지역 철강 업황 부진 속에서 동국제강이 설비 축소보다 가동 조절로 대응하고 있음을 보여 주는 소식입니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "[EZ 진단] 인천 철강매출 33%↓…현대제철 설비축소 vs 동국제강 탄력운영 - 이지경제",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1ODN6SDdpTl9BbHpiS3FIb25xSFRKTlEwdXZNY3hwR3FDTGFPaG5wc05MRFJXTTdfN2lXRW1HbmV6VUdkOWdOSk00dHpjb1U0bWpLX204QTR1SWtYRDBFeDhGN0hYUERfbW4yTGl3?oc=5",
+            "published": "2026-12-22T02:08:47.000Z",
+            "snippet": "[EZ 진단] 인천 철강매출 33%↓…현대제철 설비축소 vs 동국제강 탄력운영 이지경제",
+            "isNew": true
+          }
+        }
+      ]
+    }
+  ]
+}
