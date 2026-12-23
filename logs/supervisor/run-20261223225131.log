@@ -1,0 +1,14 @@
+2026-12-23T22:51:31.532Z run 20261223225131 start (agent=supervisor "총괄 에이전트", source=github, mode=send)
+2026-12-23T22:51:31.533Z waiting 509s until 08:00
+2026-12-23T23:00:01.997Z sap: sent
+2026-12-23T23:00:01.997Z realestate: sent
+2026-12-23T23:00:01.997Z stock: sent - 수집 경고 1건: Yahoo Finance: Status code 404
+2026-12-23T23:00:01.997Z skincare: sent
+2026-12-23T23:00:01.997Z sapmm-jobs: sent - 수집 경고 1건: LinkedIn: HTTP 429
+2026-12-23T23:00:01.997Z ces: sent
+2026-12-23T23:00:01.997Z smallbiz: sent - 수집 경고 5건: 경기도청 분야별 소식 (공식): fetch failed / 경기도청 고시·공고 (공식): fetch failed / 경기도청 경기도는 오늘 (공식): fetch failed / 중소벤처기업부 사업공고 (공식): Request timed out after 20000ms / 중소벤처기업부 보도자료 (공식): Request timed out after 20000ms
+2026-12-23T23:00:01.997Z pc: SAP MM 구인정보 · 원티드 PC 수집본: ok 06:31 수집 · 24건
+2026-12-23T23:00:01.997Z pc: 관리 웹 공개 주소: ok 응답 정상
+2026-12-23T23:00:01.999Z html saved: /home/runner/work/sapinfoagent/sapinfoagent/output/supervisor/2026-12-24_20261223225131.html
+2026-12-23T23:00:03.340Z mail sent: <ff31a565-c166-050b-9108-4ec6ea5ca8c8@gmail.com> -> upsan77@gmail.com
+2026-12-23T23:00:03.341Z done
