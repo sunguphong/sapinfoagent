@@ -1,0 +1,207 @@
+{
+  "overview": "■ 전날 미국 증시\n23일(현지시간) 뉴욕증시는 다우 0.65%, S&P500 0.82%, 나스닥 1.14% 상승으로 일제히 마감했고, 다우는 5만선, 나스닥은 2만5000선을 회복했습니다. 미·중 무역휴전 6개월 연장 소식과 엔비디아를 비롯한 반도체·AI주 반등이 상승을 이끌었습니다. 다만 물가 상승률이 3.8%, 근원물가가 3년래 최고인 3.4%로 나타나 장중 등락이 컸습니다. 물가와 성장 지표가 연준의 금리 인상 전망을 뒷받침하면서 달러는 강세를 보였고, 유가는 소폭 하락했습니다. 국채금리의 구체적 수치는 제공된 기사 목록에서 확인되지 않습니다.\n■ 오늘 국내 증시 전망\n코스피와 코스닥은 미국 기술주 반등과 미·중 긴장 완화에 힘입어 상승 우세로 출발할 가능성이 있습니다. 코스피는 최근 5200선으로 언급되며, 코스닥은 관련 기사가 없어 전망의 불확실성이 더 큽니다. 달러 강세와 미국 금리 인상 우려는 원화와 외국인 수급에 부담이 되어 상승 폭을 제한할 수 있습니다. 야간선물, 원·달러 환율, 외국인 매매 수치는 기사 목록에 없어 개장 전 별도 확인이 필요합니다. 주목할 업종은 반도체와 AI 인프라이며, 엔비디아 투자의견 하향에 따른 대만 증시 급락 여파와 성탄절 휴장을 앞둔 관망세가 주요 리스크입니다.",
+  "categories": [
+    {
+      "name": "미국 증시 마감",
+      "items": [
+        {
+          "index": 12,
+          "title_ko": "[뉴욕마감] 미·중 무역휴전 6개월 연장에 랠리 재개…다우 5만선 회복",
+          "summary": "미·중 무역휴전이 6개월 연장됐다는 소식에 뉴욕증시가 상승 마감했습니다. 다른 마감 기사를 종합하면 다우는 0.65%, S&P500은 0.82%, 나스닥은 1.14% 올랐고 반도체주 강세가 두드러졌습니다.",
+          "why": "무역 불확실성 완화와 기술주 반등은 반도체·자동차 등 국내 수출주의 투자심리 개선에 도움이 될 가능성이 있습니다.",
+          "article": {
+            "source": "Google News 뉴욕증시 마감 (KR)",
+            "title": "[뉴욕마감]미중 무역휴전 6개월 연장에 랠리 재개…다우 5만선 회복 - 뉴스1",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZSlI1OU9Ya0JWSWpEdmVXOUVkMGhvTlQ4WXJHTWh5Y1h1emNtZzctNV9qc3FMdmZCOWdKSUxBVnV2Y25Gd1dGNmFMcG9uX2F3TDM2eWFRZ2xhX0ZJMlNRZTFaU0JlSGs?oc=5",
+            "published": "2026-12-23T21:23:47.000Z",
+            "snippet": "[뉴욕마감]미중 무역휴전 6개월 연장에 랠리 재개…다우 5만선 회복 뉴스1"
+          }
+        },
+        {
+          "index": 28,
+          "title_ko": "높은 물가에도 증시 랠리…트럼프, 대중 반도체 규제에 우려 시사",
+          "summary": "예상보다 부담스러운 물가 지표에도 미국 증시는 상승했습니다. 트럼프 대통령이 중국 관련 반도체 규제에 우려를 나타낸 점도 시장의 관심을 받았습니다.",
+          "why": "규제 완화 기대가 커지면 중국 사업 비중이 있는 삼성전자·SK하이닉스와 장비주 심리에 우호적일 수 있으나, 정책이 확정된 것은 아닙니다.",
+          "article": {
+            "source": "Google News Fed·macro (EN)",
+            "title": "Stocks Rally Despite Higher Inflation as Trump Signals Concern Over China Chip Restrictions - International Business Times",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYWZKYndlNGZPRHhMNjk2RGg5dEdlRDFhVTJsd2Z5WmR4R2RuaG5SbDRNNmNhLVdfOXlSOFVUQkNfenR1OHlXOXVxNXpuNUgxWVRYaWx0RFJhNDZzbmY2eVlxWVdpdnNrNnFHMU0xMFN2UUduTHdwQjZabmVRbjZoMnphN2d5aWFTazNV?oc=5",
+            "published": "2026-12-23T21:03:17.000Z",
+            "snippet": "Stocks Rally Despite Higher Inflation as Trump Signals Concern Over China Chip Restrictions International Business Times"
+          }
+        }
+      ]
+    },
+    {
+      "name": "매크로·금리·환율",
+      "items": [
+        {
+          "index": 26,
+          "title_ko": "미국 근원물가 3.4%로 3년래 최고…뉴욕 주요 지수는 상승세 유지",
+          "summary": "미국 근원물가 상승률이 3.4%로 3년 만에 가장 높은 수준을 기록했습니다. 다른 기사에서는 전체 물가 상승률이 3.8%로 전해졌으며, 일부 매체는 물가 압력이 둔화했다고 평가해 해석이 엇갈렸습니다.",
+          "why": "물가 부담이 금리 상승으로 이어지면 바이오·2차전지 등 성장주의 반등 폭이 제한될 가능성이 있습니다.",
+          "article": {
+            "source": "Google News Fed·macro (EN)",
+            "title": "US core inflation hits three-year high of 3.4% as Wall Street indexes hold gains - UkrMedia News",
+            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZWdMeHItQV9vYkxhbUg0ZEg0S2h2bzBFUU9JODZ5NjEzV1NweVg3UTdQSUlfQ1lfV0t4LXVhclpBdzFJNUl4aWJCM1FDTk40aVV0RHo4M3N3YW5aQVIzVVJSclNJQnYxRXBIZHdoTEVXdEJvRng1dWl2WnNNNmZBamdSc29rQQ?oc=5",
+            "published": "2026-12-23T21:04:49.000Z",
+            "snippet": "US core inflation hits three-year high of 3.4% as Wall Street indexes hold gains UkrMedia News"
+          }
+        },
+        {
+          "index": 45,
+          "title_ko": "물가·성장 지표가 연준 금리 인상 전망 뒷받침…달러 강세",
+          "summary": "미국의 물가와 성장 지표가 연준의 금리 인상 베팅을 뒷받침하면서 달러가 상승했습니다. 금리 인상 기대가 이어지며 금 가격은 약 한 달 만의 최저 수준에 근접했습니다.",
+          "why": "달러 강세는 원화 약세와 외국인 매도 압력으로 이어질 수 있어 국내 지수 상승 폭을 제한할 요인입니다.",
+          "article": {
+            "source": "Google News Fed·macro (EN)",
+            "title": "Dollar gains as inflation, growth data back Fed hike bets - Reuters",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
+            "published": "2026-12-23T19:43:36.000Z",
+            "snippet": "Dollar gains as inflation, growth data back Fed hike bets Reuters"
+          }
+        },
+        {
+          "index": 0,
+          "title_ko": "[글로벌 마켓] 미국 물가 발표 후 뉴욕증시 상승, 유가는 소폭 하락",
+          "summary": "미국 물가 보고서 발표 이후 뉴욕증시는 오르고 유가는 소폭 내렸습니다. 다만 외환시장에서는 끈질긴 물가와 함께 호르무즈 해협 관련 원유 변수가 위험 요인으로 거론됐습니다.",
+          "why": "유가 하락은 항공·화학 업종의 비용 부담을 덜 수 있지만, 정유주에는 부담이 될 수 있고 중동 변수에 따른 변동성도 남아 있습니다.",
+          "article": {
+            "source": "Google News Fed·macro (EN)",
+            "title": "GLOBAL MARKETS-Wall Street gains, oil dips after US inflation report - London South East",
+            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSmYtMzhlMmdwTFhYTE83NEg1SUVMMTZpU0FRSDRudk5LTFpDUXhPeHlXeHpiWjlkS29hRkFETHNRR2RqUmlKZ2NPNjJiTlVObzM0V05pbnlrVm5PSy1aWTI0N3BSMjRNbmsxcjI2MENRTG9zdk40V0hoQUNfWU81U05nUFVydzlWZERlUDJPcy1vWGQxREc3akVlM2dNR2dqU2l2VHJmZ0hrUTFacVp4WGFHSF92UQ?oc=5",
+            "published": "2026-12-23T21:42:00.000Z",
+            "snippet": "GLOBAL MARKETS-Wall Street gains, oil dips after US inflation report London South East"
+          }
+        },
+        {
+          "index": 19,
+          "title_ko": "미국 경제 성장세 강화…2027년 연준의 선택은",
+          "summary": "미국 경제 성장에 탄력이 붙으면서 2027년 연준의 통화정책 방향에 관심이 쏠리고 있습니다. 견조한 성장과 높은 물가가 겹치며 시장에서는 금리 인상 가능성이 거론됩니다.",
+          "why": "미국 경기 호조는 자동차·반도체 등 수출주에 긍정적이나, 긴축 우려는 국내 증시의 밸류에이션에 부담이 될 수 있습니다.",
+          "article": {
+            "source": "Google News Fed·macro (EN)",
+            "title": "US economic growth gains momentum. What will the Fed do in 2027? - MarketPulse",
+            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdFZhU09pRjRXOVBCU2Z2ZEtVV1RYZHdTVGpSX2hhMl9qMlJMNmYwVnhwVUxvTVhna1Vac1IyQjd3N3dCeGtzdFkxcXFJYms3d05adzdnaTYzUkpwaXlvTTdqbFd1VUJxSy1qamwtM1labTRsaFV2RFh0b3M3QjFGQ3VsVFJYUTkzRTBaY05CZXhFNFVy?oc=5",
+            "published": "2026-12-23T21:12:00.000Z",
+            "snippet": "US economic growth gains momentum. What will the Fed do in 2027? MarketPulse"
+          }
+        }
+      ]
+    },
+    {
+      "name": "국내 증시 전망",
+      "items": [
+        {
+          "index": 7,
+          "title_ko": "코스피 5200선인데 내년 1만까지?…삼성전자·SK하이닉스가 관건",
+          "summary": "코스피가 5200선에 머무는 가운데 내년 1만선까지 오를 수 있다는 전망이 나왔습니다. 전망의 실현 여부는 삼성전자와 SK하이닉스에 달려 있다는 분석입니다.",
+          "why": "간밤 미국 반도체주 반등이 두 종목으로 이어지면 오늘 코스피는 상승 우세 흐름을 보일 가능성이 있습니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "코스피 5200선인데 내년 1만까지 간다고?…삼성전자·SK하이닉스에 달렸다 - 데일리25",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uYkRob2JTZ0Jmb25kVGNpQm56WlREVkdhWlpQX3NRRlpfTVhfdTNjdUxxQWY3WFhIX1hObmxNSXZNUFJmRXE0TzZ4R1Y0aFE5YTR2OXc2c1pYS1JScDBsSEliRWxlbTZiblE2akxR?oc=5",
+            "published": "2026-12-23T21:35:00.000Z",
+            "snippet": "코스피 5200선인데 내년 1만까지 간다고?…삼성전자·SK하이닉스에 달렸다 데일리25"
+          }
+        },
+        {
+          "index": 43,
+          "title_ko": "내년 삼성전자·SK하이닉스 260조원 주주환원 전망…코스피 수급 바뀌나",
+          "summary": "삼성전자와 SK하이닉스의 내년 주주환원 규모가 260조원에 이를 것이라는 전망이 제시됐습니다. 대규모 환원이 코스피의 수급 구조를 바꿀 수 있다는 분석입니다.",
+          "why": "주주환원 기대는 반도체 대형주의 하단을 지지할 수 있으나, 전망치인 만큼 당일 수급에 미치는 영향은 제한적일 수 있습니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "내년 삼전닉스 260조 주주환원 전망 … 코스피 수급 판이 바뀐다 - 매일경제",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kQ1pHSllVZjdOdkdOMlp5eHJhT0d4SlM4ZzNmX1pxNkxYX0ZiRzdNWFpOQ2NrT1huYkl6ZDM4VTdSclc4aC1KbzVlUzRDNE8xZUE?oc=5",
+            "published": "2026-12-23T19:50:00.000Z",
+            "snippet": "내년 삼전닉스 260조 주주환원 전망 … 코스피 수급 판이 바뀐다 매일경제"
+          }
+        },
+        {
+          "index": 47,
+          "title_ko": "국내 증권사 8곳, 2027년 코스피 상단 평균 8262.5 전망",
+          "summary": "국내 증권사 8곳이 제시한 2027년 코스피 상단 전망치의 평균은 8262.5로 집계됐습니다. 별도 보도에서는 최고 9000까지 제시한 전망도 소개됐습니다.",
+          "why": "중장기 낙관론은 심리에 보탬이 될 수 있지만, 현재 지수와 격차가 커 오늘 방향을 판단할 근거로는 제한적입니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "국내 증권사 8곳, 2027년 코스피 상단 평균 8262.5로 전망 - Traders Union",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb3Y1cE5vTVgyVUZEeGgxQmhhQzNqbVR4SnJDN21qLTVlRHYwZm81YlVLRU9WT1hLdld1Z3d4bk9GS3VfRnVuUjVHOE00R1FoSkx4bVAxbWdicHUwVDdmSlBINlJQVWhuX3F5eS1rOXhHZjEtX05yaDU4ZFJ5Q0Q3b0ZDbWtRZ3pUQS1R?oc=5",
+            "published": "2026-12-23T15:08:47.000Z",
+            "snippet": "국내 증권사 8곳, 2027년 코스피 상단 평균 8262.5로 전망 Traders Union"
+          }
+        },
+        {
+          "index": 32,
+          "title_ko": "코스피 급락에 소비심리 석 달째 악화…집값 전망 8개월 만에 최저",
+          "summary": "코스피가 반토막 난 여파로 소비심리가 석 달 연속 나빠졌습니다. 집값 전망도 8개월 만에 가장 낮은 수준으로 떨어졌습니다.",
+          "why": "소비심리 위축은 유통·건설 등 내수 업종에 부담이며, 개인 투자자의 매수 여력과 지수 반등 강도를 제한할 수 있습니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "반토막 난 코스피에 소비심리 석달째 악화…집값 전망 8개월 만에 최저 - 뉴스1",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pN0tvd242TVIydm9rbE8wTmk3VVlST25DT3JPOTRPb1N1YVJTRXJXYjdxNDlTVk1CbFVsVnlCZWpqbC1SUGFMbE9vRzd6TGZhQU5HRg?oc=5",
+            "published": "2026-12-23T21:00:00.000Z",
+            "snippet": "반토막 난 코스피에 소비심리 석달째 악화…집값 전망 8개월 만에 최저 뉴스1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "반도체·주요 업종",
+      "items": [
+        {
+          "index": 36,
+          "title_ko": "엔비디아, 스페이스X의 2500억달러 규모 AI 반도체 구매 전망에 강세",
+          "summary": "스페이스X가 2500억달러 규모의 AI 반도체를 구매할 것이라는 전망에 엔비디아 주가가 강세를 보였습니다. 국내에서도 SK하이닉스와 삼성전자에 미칠 영향에 관심이 모이고 있습니다.",
+          "why": "AI 반도체 투자 확대 기대는 고대역폭메모리(HBM)를 공급하는 SK하이닉스·삼성전자와 관련 소부장주에 우호적으로 작용할 가능성이 있습니다.",
+          "article": {
+            "source": "Google News 반도체·대형주 (KR)",
+            "title": "엔비디아, 스페이스X 2500억달러 규모 AI 반도체 구매 전망…주가 강세 - 마켓인",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BWFVJZHFMTlk0MmZIbUdQNEFSbGNqRTktbGNpMk50bl9PUWdGNkZmVGJUeW8tMVcxNGxiN2ttVENhMUpDTFUwcEZaVmRhb09RZFRhTUl1ZHVLZmE2OFl1MmRyZk9SMF8zaWkzOUJwYnQ1X1U?oc=5",
+            "published": "2026-12-23T20:54:27.000Z",
+            "snippet": "엔비디아, 스페이스X 2500억달러 규모 AI 반도체 구매 전망…주가 강세 마켓인"
+          }
+        },
+        {
+          "index": 15,
+          "title_ko": "엔비디아 투자의견 하향에 AI주 타격…대만 증시 약 1,400포인트 급락",
+          "summary": "엔비디아 투자의견 하향이 AI 관련주에 충격을 주면서 대만 증시가 1,400포인트 가까이 급락했습니다. 이후 뉴욕증시에서는 엔비디아가 반등해 투자심리가 일부 회복됐습니다.",
+          "why": "엔비디아 반등은 국내 반도체주에 안도 요인이지만, AI 고평가 우려가 남아 있어 장중 변동성이 커질 수 있습니다.",
+          "article": {
+            "source": "Google News chips·big tech (EN)",
+            "title": "Taiwan stocks plunge nearly 1,400 points as Nvidia downgrade hits AI shares - International Business Times",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QWFdrRlhsQzJ3dGlIV1ZLSmhibUpoS2FTUkdqblZIRUVKYnA4UGhYRDFMZ1RWY0ZXTUU1NWJuSXBlZTZaUzhSU3o4T0RSTVk1Y0ZzMHg3d2Uzb1FSWkNMdFdYUi1Sd2pQelRV?oc=5",
+            "published": "2026-12-23T21:18:06.000Z",
+            "snippet": "Taiwan stocks plunge nearly 1,400 points as Nvidia downgrade hits AI shares International Business Times"
+          }
+        },
+        {
+          "index": 37,
+          "title_ko": "[美특징주] ASML, 미국 반도체 수출규제 대응 로비 추진…주가 반등",
+          "summary": "ASML이 미국의 반도체 수출규제에 대응하기 위해 로비를 추진한다는 소식이 전해졌습니다. 이날 ASML 주가는 반등했습니다.",
+          "why": "장비 수출규제의 향방은 삼성전자·SK하이닉스의 중국 공장 운영과 국내 장비주 심리에 영향을 줄 수 있는 변수입니다.",
+          "article": {
+            "source": "Google News 반도체·대형주 (KR)",
+            "title": "[美특징주]ASML, 美 반도체 수출규제 대응 로비 추진…주가 반등 - 이데일리",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWG9RY0pkT1RJQ3NRUS15dURZcGVsbGdfcDhueGdGOEh0Q0tHc2IwQXF6OW1ZaDRfQzJQd1NfbGVjaF9BTDhlek1TS2JOWUNXMFBNODJNX1lKNW9nQk5keXFOaXRCMFppcVFMaU9YbnRqUG9mOWRvWnFHXzdXaDhNNg?oc=5",
+            "published": "2026-12-23T20:21:09.000Z",
+            "snippet": "[美특징주]ASML, 美 반도체 수출규제 대응 로비 추진…주가 반등 이데일리"
+          }
+        },
+        {
+          "index": 41,
+          "title_ko": "엔비디아, 5개 분기에 걸쳐 2270억달러 자사주 매입 계획",
+          "summary": "엔비디아가 5개 분기 동안 2270억달러 규모의 자사주를 매입할 계획인 것으로 전해졌습니다. 이는 애플이 세운 분기 최대 매입 속도의 1.8배에 해당합니다.",
+          "why": "엔비디아의 주주환원 확대는 AI 반도체 투자심리를 지지해 국내 반도체 대형주에도 간접적인 호재가 될 가능성이 있습니다.",
+          "article": {
+            "source": "Google News chips·big tech (EN)",
+            "title": "Nvidia Plans $227 Billion Share Buyback Over Five Quarters, 1.8 Times Apple’s Record Quarterly Pace - bloomingbit",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMaGxpczF5ai1oSE55Mk9LVHQ1WjgwdVZoeDN6bjdRZjFTemR4enR1RWdyenlrMjRxZF91ejBVSUIwb1BlNlFqQU9Mc0F3UHFXLUliVA?oc=5",
+            "published": "2026-12-23T20:02:24.000Z",
+            "snippet": "Nvidia Plans $227 Billion Share Buyback Over Five Quarters, 1.8 Times Apple’s Record Quarterly Pace bloomingbit"
+          }
+        }
+      ]
+    }
+  ]
+}
