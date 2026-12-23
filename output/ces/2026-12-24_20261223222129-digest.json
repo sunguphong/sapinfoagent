@@ -1,0 +1,181 @@
+{
+  "overview": "CES 2027 개막(2027년 1월 6일, 라스베이거스)을 13일 앞둔 D-13 시점으로, 주요 기업의 사전 공개가 본격화됐습니다. 핵심 키워드는 '피지컬 AI'로, 현대차그룹과 기아, 삼성·LG가 모두 로봇 관련 전시를 예고했고 관심은 기술 시연에서 양산·수익성으로 옮겨가고 있습니다. TV·디스플레이에서는 삼성디스플레이와 LG디스플레이의 초대형 OLED 밝기 경쟁이 두드러지며, 삼성전자는 AI TV와 비스포크 AI 가전을 앞세웁니다. 해외에서는 중국 드리미가 대규모 전시를 계획했다가 불참하기로 했다는 소식이 눈에 띕니다. 오늘 기사는 대부분 제목 수준의 정보만 제공돼, 세부 사양과 일정은 원문 확인이 필요합니다.",
+  "categories": [
+    {
+      "name": "CES 핵심 흐름",
+      "items": [
+        {
+          "index": 0,
+          "title_ko": "CES 2027 '피지컬 AI', 양산·수익성 검증대에 오르다",
+          "summary": "CES 2027에서 로봇 등 현실 세계에서 움직이는 '피지컬 AI'가 양산 가능성과 수익성을 검증받게 된다는 분석 기사입니다. 기술 시연을 넘어 실제 사업성이 있는지가 관전 포인트로 제시됐습니다.",
+          "why": "로봇·AI 사업을 키우는 국내 기업도 이번 전시에서 기술력뿐 아니라 상용화 계획까지 평가받을 가능성이 큽니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "[경제인사이드] CES 2027 ‘피지컬 AI’ 양산·수익성 검증대에 오르다 - 천지일보",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMWUxqclI5bng0UUVwMnRJeTV4YldYTjFxNUJnQWFvblBwVWFlb1FsQ0pHTWMzNVB2ZmVLMURwMENELXdPNTJVUS16TGtHZksxU1c0THpYcUtDcmZkVVN5dl9XWjZNOGlSVXc?oc=5",
+            "published": "2026-12-23T22:00:00.000Z",
+            "snippet": "[경제인사이드] CES 2027 ‘피지컬 AI’ 양산·수익성 검증대에 오르다 천지일보"
+          }
+        }
+      ]
+    },
+    {
+      "name": "국내 기업 동향",
+      "items": [
+        {
+          "index": 49,
+          "title_ko": "정의선 회장, CES 2027 참석…로보틱스 사업 경쟁력 강화",
+          "summary": "정의선 현대차그룹 회장이 CES 2027 현장을 찾아 로보틱스 사업 경쟁력 강화에 나선다는 소식입니다. 현대차그룹은 이에 앞서 휴머노이드 로봇 아틀라스와 모셔널 로보택시를 담은 'CES 2027 캠페인' 티저도 공개했습니다.",
+          "why": "총수가 직접 참석하는 만큼 로봇과 자율주행이 그룹의 핵심 성장축임을 보여주는 신호로 읽힙니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "정의선, CES 2027 간다…로보틱스 사업 경쟁력 강화 - 전자신문",
+            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVN29RLUR4UXA5YlVCMjBmLW0yYzVxcjF1Z2xrcEVnYmpWZngzR2lWU2ZUWlcySFg3SjdwYWtEbUhISktJLS1sTGpJSVpMUQ?oc=5",
+            "published": "2026-12-23T08:38:54.000Z",
+            "snippet": "정의선, CES 2027 간다…로보틱스 사업 경쟁력 강화 전자신문"
+          }
+        },
+        {
+          "index": 10,
+          "title_ko": "기아, CES서 PBV·로보틱스 결합 비전 공개…'이지스왑 스테이션' 시연",
+          "summary": "기아가 CES에서 목적기반차량(PBV)과 로보틱스를 결합한 비전을 공개하고 '이지스왑 스테이션'을 시연합니다. 해외 매체는 기아가 차체를 바꿔 끼울 수 있는 전기 밴을 선보인다고 전했습니다.",
+          "why": "차량 한 대를 여러 용도로 쓰는 방식이 구체화되면 국내 물류·상용차 시장의 활용 모델에도 영향을 줄 수 있습니다.",
+          "article": {
+            "source": "Google News CES 혁신상·전시 (KR)",
+            "title": "“CES서 PBV·로보틱스 결합 비전 공개”..기아, ‘이지스왑 스테이션’ 시연 - 데일리카",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BSEp5em9NbFNQbW5faE1rTm1pWVljNnZxY3JGOXpibGpiWm9fUlR4NlhYVEFWS2ZkTkZ5eUlMeUJydXRVOURCbVk2Nll4dll5V2lHaTI0b3ZxLWZRdTRLME5faUJCUDFTYXZsVEg4aGktM182SFE?oc=5",
+            "published": "2026-12-23T18:22:50.000Z",
+            "snippet": "“CES서 PBV·로보틱스 결합 비전 공개”..기아, ‘이지스왑 스테이션’ 시연 데일리카"
+          }
+        },
+        {
+          "index": 11,
+          "title_ko": "누가 더 쓸만할까…삼성·LG 로봇, CES서 맞대결",
+          "summary": "삼성과 LG가 CES 2027에서 나란히 로봇을 선보이며 실용성 경쟁을 벌일 전망입니다. 삼성은 AI 컴패니언도 예고했는데, 한 해외 매체는 앞서 공개된 로봇 '볼리'의 사례를 들어 회의적인 시각을 보였습니다.",
+          "why": "가정용 로봇이 콘셉트를 넘어 실제 구매할 만한 제품이 될지 가늠할 기회입니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "누가 더 쓸만할까… 삼성·LG 로봇, CES서 맞대결 - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2RW92Qkt4WVEtYnZWcHNrODhpYnBfMy1TRVV3ZTBXaXNtVDZCcy1KMXZKdVVyUEtCaVNIM2dMYkNLTlN4Z1RqOVEtRlE4bmpoTzRmOE9GZ2FhaTFmZGZ1TVZrR09tb1h3bkh2V9IBckFVX3lxTE9JY2Z4a25KYnlIckFHaXFZUC1JRy1ycV94aGZ4S2Q3SGd6SkNiV1I1aEdXMFdxd2g3c3FaN0VRTms0RG1GTEpDaThMN3IxUDEzWlhUVWU4MHBYQnpodDN4c1FvNGxBQmVUOVpWdFJEZWVZdw?oc=5",
+            "published": "2026-12-23T18:19:00.000Z",
+            "snippet": "누가 더 쓸만할까… 삼성·LG 로봇, CES서 맞대결 머니투데이"
+          }
+        },
+        {
+          "index": 32,
+          "title_ko": "삼성디스플레이·LG디스플레이, CES서 초대형 OLED '밝기' 격돌",
+          "summary": "두 회사가 CES에서 초대형 OLED 패널의 밝기를 놓고 경쟁합니다. 관련 외신에 따르면 삼성은 최대 5,200니트의 83인치 QD-OLED TV 패널을, LG디스플레이는 밝기를 높인 97인치 OLED TV 패널을 공개할 예정입니다.",
+          "why": "OLED의 약점으로 꼽히던 밝기가 개선되면 미니 LED 진영과의 프리미엄 TV 경쟁에서 국내 패널 업계에 힘이 될 수 있습니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "삼성D·LGD, CES서 초대형 OLED ‘밝기’ 격돌 - 국민일보",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xUjdWbU5tZUJhaGU1Nnl1UzhxZGw5MkJYNUI0Tko0VXlFeVJxeEY5cmFFYnQta1FQYldDeUhhTExTOW9rQlhfYmVUNVAtR3hRTDZROXUyNEk?oc=5",
+            "published": "2026-12-23T15:24:00.000Z",
+            "snippet": "삼성D·LGD, CES서 초대형 OLED ‘밝기’ 격돌 국민일보"
+          }
+        },
+        {
+          "index": 48,
+          "title_ko": "스마트 TV에서 에이전틱 AI TV로…삼성전자, '16년 진화의 역사' 조명",
+          "summary": "삼성전자가 CES 2027을 앞두고 스마트 TV에서 에이전틱 AI TV로 이어진 16년의 발전 과정을 소개했습니다. 해외에서는 삼성이 'TVi'라는 새 브랜드명을 실수로 노출했다는 보도도 나왔습니다.",
+          "why": "TV 경쟁의 초점이 화질에서 사용자를 대신해 작업을 수행하는 AI 기능으로 넓어지고 있음을 보여줍니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "[CES 2027] 스마트 TV에서 에이전틱 AI TV로…삼성전자, '16년 진화의 역사' 조명 - 위키리크스한국",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YVHRXTXJJRDlPeEpIanRseTh2OW1HSHd2U1pwN0l6UWxNRnE5cG1DOXo0ZFFHZjhmYzJqZlFzVGZJRmlUUHFWUHVtT3EwblVzelprNjRjYmRjNU9WTTNDaUxmZjRvNko1T3JwTGYzVU8?oc=5",
+            "published": "2026-12-23T08:40:00.000Z",
+            "snippet": "[CES 2027] 스마트 TV에서 에이전틱 AI TV로…삼성전자, '16년 진화의 역사' 조명 위키리크스한국"
+          }
+        },
+        {
+          "index": 20,
+          "title_ko": "삼성 새 인덕션, 냄비가 끓어 넘치지 않도록 지켜본다",
+          "summary": "삼성전자가 CES 2027에 앞서 냄비가 끓어 넘치는 것을 막아주는 새 인덕션 쿡톱을 예고했습니다. 공간과 시간 활용도를 높인 비스포크 AI 가전 신제품도 함께 선보일 계획이며, 702리터 냉장고와 세탁·건조 일체형 제품이 포함된 것으로 전해졌습니다.",
+          "why": "가전 AI가 일상의 불편을 직접 덜어주는 방향으로 가고 있어 소비자가 효용을 체감하기 쉬워질 수 있습니다.",
+          "article": {
+            "source": "The Verge CES",
+            "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
+            "link": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
+            "published": "2026-12-23T16:46:55.000Z",
+            "snippet": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier this week, Samsung announced a new induction cooktop that will ensure a pot doesn't accidentally boil over when you're distracted with other tasks in the kitchen and not keeping a close eye on it. Instea"
+          }
+        },
+        {
+          "index": 25,
+          "title_ko": "LG TV, 2027년 무료 업그레이드 제공…단, 조건 있어",
+          "summary": "LG TV가 2027년에 기대를 모아온 무료 업그레이드를 받게 되지만 제약이 따른다는 보도입니다. 다른 매체도 CES 2027 소식으로 새롭게 바뀐 webOS가 LG TV에 적용된다고 전했습니다.",
+          "why": "기존 LG TV 사용자는 자신의 모델이 업데이트 대상인지와 적용 조건을 확인할 필요가 있습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "LG TVs are getting a much-anticipated free upgrade in 2027, but there's a catch - Pocket-lint",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdmxKUFZwUWVKN1RRQ1owNEN0MkxCZnZkSmN4cXl2VS01a0tOX2s3Qm1wbnFUTG50b3lhUUZENnBka3pUTlNtZGZ5cWwyT2k0NEowbkJYcXFxRW9RUnRNRmZjRVFBYmFyUHgyeXBZbGNHNXFOeTl5NHlXbmhQUEtndEx3aksxa3Zpa1c4?oc=5",
+            "published": "2026-12-23T16:01:45.000Z",
+            "snippet": "LG TVs are getting a much-anticipated free upgrade in 2027, but there's a catch Pocket-lint"
+          }
+        }
+      ]
+    },
+    {
+      "name": "혁신상·스타트업",
+      "items": [
+        {
+          "index": 42,
+          "title_ko": "CES 2027 혁신상 전체 분석: AI 하드웨어, 과대광고 넘어 실제 사업 활용으로",
+          "summary": "중국 IT 매체 36Kr이 CES 2027 혁신상 수상 목록을 분석한 기사입니다. AI 하드웨어가 화제성 단계를 지나 실용적인 비즈니스 활용으로 옮겨가고 있다고 평가했습니다.",
+          "why": "혁신상을 노리는 국내 스타트업이라면 AI 탑재 자체보다 구체적인 활용 사례를 앞세우는 전략이 중요해 보입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "CES 2027 Innovation Awards Full List Breakdown: AI Hardware Moves Beyond Hype to Real Practical Business Applications - 36Kr",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mX09NTEZxdzhKWG5ONlRGQ0tvaXM2Yl9uSnlSczMwNG5WR0czREVCQl9RTjktNEhSRFNDckRYaUs4M1ZuUTEtazRmYVJqZFVZOWRj?oc=5",
+            "published": "2026-12-23T13:51:19.000Z",
+            "snippet": "CES 2027 Innovation Awards Full List Breakdown: AI Hardware Moves Beyond Hype to Real Practical Business Applications 36Kr"
+          }
+        }
+      ]
+    },
+    {
+      "name": "해외 주요 기업",
+      "items": [
+        {
+          "index": 33,
+          "title_ko": "드리미, 라스베이거스 대규모 전시 계획 접고 CES 2027 불참",
+          "summary": "로봇청소기로 알려진 중국 드리미가 대규모 전시를 준비하다가 CES 2027 참가를 철회했습니다. 비슷한 시점에 징둥닷컴이 드리미에 투자한다는 발표도 나왔으나, 두 사안의 연관성은 제공된 정보만으로 확인되지 않습니다.",
+          "why": "국내 로봇청소기 시장에서도 활동하는 브랜드인 만큼 향후 신제품 공개와 사업 전략에 변화가 있을지 지켜볼 만합니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Dreame Pulls Out of CES 2027 After Planning a Major Las Vegas Showcase - AndroidGuys",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vQUxEMTI4TkpsVXRCZUp1Nm1tU1loSW00QmNKQ3BTcWlLdUpfZUpUNFllMnNPZnZGSU8ycWZZVVkySllPY29acTJDb2xLXy1tc3NsX285RW9kZ1lNR0szVWJTNVBJdnpXeERzTw?oc=5",
+            "published": "2026-12-23T15:02:41.000Z",
+            "snippet": "Dreame Pulls Out of CES 2027 After Planning a Major Las Vegas Showcase AndroidGuys"
+          }
+        },
+        {
+          "index": 5,
+          "title_ko": "하이센스, CES 2027에서 4색 미니 LED TV 공개",
+          "summary": "중국 하이센스가 네 가지 색상을 활용하는 미니 LED TV를 CES 2027에 선보입니다. 해외 매체들은 RGB 미니 LED의 개선을 이번 CES TV 분야의 주요 볼거리로 꼽고 있습니다.",
+          "why": "중국 업체의 미니 LED 기술 공세가 거세지면서 삼성·LG의 프리미엄 TV 전략에 압박이 될 수 있습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Hisense Brings a Four-Color MiniLED TV to CES 2027 - Yahoo Tech",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbk9BcGF1ZEFvSTh4aGdGX25kVy1FVURYaG9uS0luR1ZzcExXV1dTZy15dDZGZ3hyU0M4NTRqLWpiVUg3QUxIejlGUGtYYXlrYmNxS0RsMHZBUVdFZUJJejFDQ0FVZHZ1a05tbmkyQWVoLWJqMmprUWFjVXVYSkl0RDJycWpKX085WmljUUxETXp3VEJhZDVDWVFvcmpLZk1UaVBsclhB?oc=5",
+            "published": "2026-12-23T20:25:00.000Z",
+            "snippet": "Hisense Brings a Four-Color MiniLED TV to CES 2027 Yahoo Tech"
+          }
+        },
+        {
+          "index": 29,
+          "title_ko": "에이수스 ROG, CES 2027용 OLED 게이밍 모니터 5종 공개",
+          "summary": "에이수스의 게이밍 브랜드 ROG가 CES 2027을 앞두고 OLED 게이밍 모니터 5종을 공개했습니다. 게이밍 모니터 분야에서는 앤트게이머도 네이티브 1000Hz 제품을 예고해 고사양 경쟁이 이어지고 있습니다.",
+          "why": "OLED 모니터 제품군 확대는 국내 게이머의 선택지를 넓히고, 관련 패널을 만드는 국내 업계의 수요에도 긍정적일 수 있습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Asus ROG Reveals Five OLED Gaming Monitors for CES 2027 - Yahoo Tech",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSVAxN283ckhRSDd1b2Nla0lPRy1DRDc2bWQtc0pPR0w4Wno0d2JjR0pFb2VSQjVpaEdINDU0MlMxTXAwT1NXRUROclFxcnFwaUU1RVNoQ3F2Q3V4M1FERldEOERrbU9ocU42dXJSSGVYdklzZ1AzUWUwVERjZ19UdkYyUnZTcUdXT0lJ?oc=5",
+            "published": "2026-12-23T15:36:38.000Z",
+            "snippet": "Asus ROG Reveals Five OLED Gaming Monitors for CES 2027 Yahoo Tech"
+          }
+        }
+      ]
+    }
+  ]
+}
