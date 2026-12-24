@@ -1,0 +1,199 @@
+{
+  "overview": "■ 전날 미국 증시: 24일(현지) 뉴욕증시는 성탄 전야 조기 폐장 속에 3대 지수가 이틀째 동반 상승했습니다. 다우는 0.86%, 나스닥은 약 0.6% 올랐고, S&P500은 11월 13일 이후 가장 높은 종가를 기록했습니다(S&P500 등락률은 제공된 기사에 없음). 미·중 무역휴전 6개월 연장과 산타랠리 기대, 초대형주 강세가 상승을 이끌었습니다. 반면 반도체주는 트럼프 대통령이 칩 수출규제 법안에 서명하겠다고 밝히면서 랠리에서 소외됐습니다. 달러는 이날 소폭 약세였지만 연준 금리 전망을 바탕으로 2022년 이후 최고의 한 해를 앞두고 있고, 유가 하락은 인플레이션 우려를 덜어줬습니다(국채금리 수치는 기사에서 확인되지 않음).\n\n■ 오늘 국내 증시 전망: 오늘(25일)은 성탄절로 국내 증시가 휴장하며, 미국 증시도 쉽니다. 따라서 아래 전망은 다음 거래일인 28일(월) 개장 기준입니다. 코스피는 24일 약 0.4% 오른 5,246.43으로 이틀 연속 상승했고, 미국 증시 강세와 무역 긴장 완화를 감안하면 보합권 속 소폭 상승 우세 가능성이 있습니다. 다만 칩 수출규제가 삼성전자·SK하이닉스 등 반도체 대형주의 투자심리를 눌러 지수 상단은 제한적일 수 있습니다. 무역휴전 연장은 자동차 등 수출주와 중국 관련 소비주에 상대적으로 우호적인 재료입니다. 외국인 수급·원/달러 환율·야간선물 수치는 제공된 기사에 없어 월요일 개장 전 확인이 필요하며, 주말 사이 나올 규제 세부 내용과 연준 금리 인상 경계감이 주요 리스크입니다.",
+  "categories": [
+    {
+      "name": "미국 증시 마감",
+      "items": [
+        {
+          "index": 39,
+          "title_ko": "[뉴욕마감] 미·중 무역휴전 연장에 일제히 상승…다우 0.86%↑",
+          "summary": "24일(현지) 뉴욕증시 3대 지수가 미·중 무역휴전 연장 소식에 일제히 올랐습니다. 다우는 0.86%, 나스닥은 약 0.6% 상승했습니다. 휴전 기간은 6개월 연장된 것으로 전해졌으며, 산타랠리 기대도 매수 심리를 뒷받침했습니다.",
+          "why": "무역 긴장 완화는 자동차 등 수출주와 중국 관련 업종의 투자심리에 우호적이며, 휴장 이후 28일 개장 때 반영될 가능성이 있습니다.",
+          "article": {
+            "source": "Google News 뉴욕증시 마감 (KR)",
+            "title": "[뉴욕마감] 미중 무역휴전 연장에 일제히 상승…다우 0.86%↑ - 뉴스1",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFa1YwS08xRlA4ZXZsQW15NHpYOVFLa2M2ZzVOQ0JOenJjMWZOQWgzcE9PYWFRU3piLXloTl9GS3BOdUVUTHZmd0tfRUVWQ1Z5em9BRlJKTW8?oc=5",
+            "published": "2026-12-24T18:41:03.000Z",
+            "snippet": "[뉴욕마감] 미중 무역휴전 연장에 일제히 상승…다우 0.86%↑ 뉴스1"
+          }
+        },
+        {
+          "index": 40,
+          "title_ko": "S&P500, 11월 13일 이후 최고 종가…다우는 성탄 전야 0.9% 상승",
+          "summary": "S&P500이 11월 13일 이후 가장 높은 수준에서 거래를 마쳤습니다. 다우도 약 0.9% 오르며 연말 강세 흐름에 힘을 보탰습니다.",
+          "why": "미국 대표 지수의 회복은 국내 증시의 위험선호에 긍정적이지만, 단축 거래일의 움직임인 만큼 신호의 강도는 제한적으로 볼 필요가 있습니다.",
+          "article": {
+            "source": "Google News Wall Street close (EN)",
+            "title": "S&P 500 hits highest close since Nov. 13 as Dow gains 0.9% on Christmas Eve - MLQ.ai",
+            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOakJhMlo3WWYySndQMkNWTmJqRzVCRzBuczlLZVZwbXVqbm9IZ09JYkd2bXRHOFpGV1lVS0pDTjI3eTd3VHFqeFZadnVicFljbS1hSV9FOHNBSU04aWZfczl5cm9TM2lQUm45SUhOZmg0ckpzVmZ5eXVCbVFaTndITnM1QldDR2pZQzBIQUdZd2hvdWl2Y0pV?oc=5",
+            "published": "2026-12-24T18:33:45.000Z",
+            "snippet": "S&P 500 hits highest close since Nov. 13 as Dow gains 0.9% on Christmas Eve MLQ.ai"
+          }
+        }
+      ]
+    },
+    {
+      "name": "매크로·금리·환율",
+      "items": [
+        {
+          "index": 16,
+          "title_ko": "월가 상승·달러 소폭 하락…트럼프, 칩 규제 법안 서명 예정",
+          "summary": "뉴욕증시가 오른 가운데 달러는 소폭 하락했습니다. 트럼프 대통령은 반도체 규제를 강화하는 법안에 서명할 예정입니다.",
+          "why": "달러 약세는 원화와 외국인 수급에 우호적일 수 있으나, 칩 규제는 국내 반도체주에 부담이 될 가능성이 있습니다.",
+          "article": {
+            "source": "Google News Wall Street close (EN)",
+            "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown - Reuters",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
+            "published": "2026-12-24T19:41:31.000Z",
+            "snippet": "Wall Street higher, dollar dips as Trump to sign chip crackdown Reuters"
+          }
+        },
+        {
+          "index": 34,
+          "title_ko": "달러, 연준 금리 전망에 2022년 이후 최고의 한 해 눈앞…위안화는 강세",
+          "summary": "달러가 연준의 금리 전망에 힘입어 연간 기준으로 2022년 이후 가장 좋은 성과를 앞두고 있습니다. 위안화는 상승했습니다.",
+          "why": "연간 달러 강세 기조는 외국인 자금 유입을 제약할 수 있지만, 위안화 강세가 이어지면 원화 약세 압력은 일부 완화될 가능성이 있습니다.",
+          "article": {
+            "source": "Google News Fed·macro (EN)",
+            "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
+            "published": "2026-12-24T18:56:25.000Z",
+            "snippet": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains Reuters"
+          }
+        },
+        {
+          "index": 22,
+          "title_ko": "금값 온스당 3,635달러 상회…유가 하락에 인플레 우려 완화, 연준 금리 인상 경계",
+          "summary": "금 가격이 온스당 3,635달러를 넘어섰습니다. 유가 하락으로 인플레이션 우려는 누그러졌지만, 시장은 여전히 연준의 금리 인상 가능성에 대비하고 있습니다.",
+          "why": "유가 하락은 항공·운송·화학 업종의 비용 부담을 덜 수 있으나, 금리 인상 경계감은 바이오·2차전지 등 성장주에 부담 요인입니다.",
+          "article": {
+            "source": "Google News Fed·macro (EN)",
+            "title": "Gold rises above $3,635/oz as oil prices ease inflation dears, markets brace for Fed rate hike - Moneycontrol.com",
+            "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOEViVWthcFd4ZkhCSm1oNk52TldISFpOR2NPcU50QVlEdnpQMmQzZk93SnpSWEhtTmxjZVNIcUxyQ1dCSDJoTkdVQkZqZ051Nmdha0ltN1hKcVF3V1d2cERsTThvUVJzUTQtTW9kMHdOOUl4N1V1cEpjeUladEdsVkptRm9waTRyQUVPd2wwRzlnX0I2NGpXTlRCZjJiUXYwR3EyRktpS3ZiNzh5TEpUMEw5X001bmhNLUpGbVM4Y3JMRVgzVWFoaWZoMkNqWGppWS1ITDNOTDRGQ0ZUcDVXS2czRdIB6AFBVV95cUxQQTJjbVg4dUpQZjl2NWdRSEZUSTZLM2Jmc1hFZ3FPQk9CajBmY3cyQUxLbjd6UlQ3WFJQYWJzNXpXRUtTZjg0cmtwSGxha25BOThvYk5vdDZvODVkUUZUdVhnNlRvUnR3UF9wNUNjTmtKaG00Tno3UjlOWXZJU21qeXFHYnltR3hlbElRQ3pDMzdjYk40My14OFdvYTFUTUI5dTkzODRyd1huMHJaRTM4TmNpM3U0bXZxLVQ0M2lqU0VyM3dqN1YzbEZjbW05OHdpYnF4czRsaGxudHRZYVRYWlBsWHlVbkhw?oc=5",
+            "published": "2026-12-24T19:25:26.000Z",
+            "snippet": "Gold rises above $3,635/oz as oil prices ease inflation dears, markets brace for Fed rate hike Moneycontrol.com"
+          }
+        }
+      ]
+    },
+    {
+      "name": "국내 증시 전망",
+      "items": [
+        {
+          "index": 48,
+          "title_ko": "산타랠리 불씨? 코스피 이틀 연속 올랐지만 0.4% 상승에 그쳐",
+          "summary": "24일 코스피는 약 0.4% 올라 이틀 연속 상승했지만 오름폭은 크지 않았습니다. 산타랠리 기대가 살아 있으나 상승 탄력은 아직 약한 모습입니다.",
+          "why": "미국 증시 강세가 더해져 28일 소폭 상승 우세 가능성이 있지만, 반도체 규제 부담으로 상승폭은 제한적일 수 있습니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "산타랠리 불씨? 코스피 이틀 연속 올랐지만 0.4% '찔끔' 상승(종합) - 연합뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xY3cyWm1QSlNlb3QxdmkxY01WWXJSdFg4djhUa01UbTI2NlFPMUxtalUxaDBJWHhEV0ROczBFbV9PcG9uNjRVX2NHakZJdklaTjEzVE9tUmlTX05tUDhnStIBYEFVX3lxTE1xY3cyWm1QSlNlb3QxdmkxY01WWXJSdFg4djhUa01UbTI2NlFPMUxtalUxaDBJWHhEV0ROczBFbV9PcG9uNjRVX2NHakZJdklaTjEzVE9tUmlTX05tUDhnSg?oc=5",
+            "published": "2026-12-24T07:14:05.000Z",
+            "snippet": "산타랠리 불씨? 코스피 이틀 연속 올랐지만 0.4% '찔끔' 상승(종합) 연합뉴스"
+          }
+        },
+        {
+          "index": 44,
+          "title_ko": "코스피, 5,293.32로 출발해 5,246.43 마감",
+          "summary": "24일 코스피는 5,293.32로 출발한 뒤 5,246.43에 마감했습니다. 종가가 시가보다 약 47포인트 낮아 장 초반의 상승폭을 상당 부분 반납했습니다.",
+          "why": "시가 부근인 5,290선에서 매물 부담이 확인된 만큼, 28일 상승 출발하더라도 이 구간의 안착 여부가 단기 방향의 가늠자가 될 수 있습니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "코스피 5293.32 출발 뒤 5246.43 마감 - 비건뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmOVBxN3FjdjFUb2pDTlJuREc5cW56b0g2VUg2ZXhFaGlOMy1mUGhnQ3poZ2wxMF92NDZucVVxOFowOTh0bExEaWhtYUxMVXVPZUFUUy15Ulh2azZLeVZuV0twM1AxQQ?oc=5",
+            "published": "2026-12-24T12:58:52.000Z",
+            "snippet": "코스피 5293.32 출발 뒤 5246.43 마감 비건뉴스"
+          }
+        },
+        {
+          "index": 47,
+          "title_ko": "'안갯속' 연말 장세, 새해 코스피 상단은?…\"반도체, 내년 2분기 이후 기대\"",
+          "summary": "연말 장세의 방향성이 뚜렷하지 않은 가운데 새해 코스피 상단을 짚은 내용입니다. 반도체는 내년 2분기 이후를 기대할 만하다는 의견이 제시됐습니다.",
+          "why": "반도체 모멘텀이 내년 2분기 이후로 늦춰진다면 단기적으로는 지수 주도력이 약해지고 업종별 순환매가 나타날 가능성이 있습니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "[머니버스] '안갯속' 연말 장세, 새해 코스피 상단은 어디까지?…\"반도체, 내년 2분기 이후 기대\" - SBS 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHVm5xVXhBVXNlYVJPOXFBUmtwd0RrSDYzVUE5RnJJYjBENkstdmM2QXF3aFIzZUhGRUg3Y3JNallmY1dURW9fMGdLd3VyVlNhb2E0SUV5aWZYaVRuYmlON0s4SklvaWhFT3fSAWZBVV95cUxPemEyWmpWSEswX3JDRHlLcWl6UE5xYWcyc3FGVUVZTXJkaUxRUlQ1R3A3d2dPclpjUzVXT3NPLU1VcWZtRC1CWHpZSFJJMG9wRXJYaGNWZFpqemJvT1A0aThIU1JVYkE?oc=5",
+            "published": "2026-12-24T07:23:24.000Z",
+            "snippet": "[머니버스] '안갯속' 연말 장세, 새해 코스피 상단은 어디까지?…\"반도체, 내년 2분기 이후 기대\" SBS 뉴스"
+          }
+        },
+        {
+          "index": 45,
+          "title_ko": "내년 코스피 장밋빛 전망?…증권사 최고 9,000 제시",
+          "summary": "증권사들이 내년 코스피 전망치를 내놓은 가운데 최고 9,000까지 제시됐습니다. 24일 종가 5,246.43보다 약 72% 높은 수준으로, 전망 범위의 최상단에 해당합니다.",
+          "why": "중장기 기대심리에는 긍정적이지만 현재 지수와의 격차가 커, 단기 방향을 판단하는 근거로는 제한적입니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "내년 코스피 장밋빛? 증권사, 최고 9000 전망 - 국제신문",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSXM4QXJ2TzJaZDk1Y0FCNWI5TWZOX2JNV2JqUWxFTWo4bldEa2RKTFVnR20wTy1VWjR2dnJyNWV2S05JVDFua2FxZlN4MTMzTEoydVREd3FMeWd2T2dxRjlMSGJJYmF5R1E0M1pQSTNnSGl6c3NtdUxNV05yZUp1b2pMN3NrWXFXOXNaNmFB?oc=5",
+            "published": "2026-12-24T09:59:00.000Z",
+            "snippet": "내년 코스피 장밋빛? 증권사, 최고 9000 전망 국제신문"
+          }
+        }
+      ]
+    },
+    {
+      "name": "반도체·주요 업종",
+      "items": [
+        {
+          "index": 13,
+          "title_ko": "[美증시 특징주] 반도체, 산타랠리서 '소외'…트럼프 칩 수출규제법 서명 방침",
+          "summary": "뉴욕증시 3대 지수가 모두 오른 날 반도체주는 상승 흐름에서 소외됐습니다. 트럼프 대통령이 칩 수출규제 법안에 서명하겠다는 방침을 밝힌 것이 부담으로 작용했습니다.",
+          "why": "삼성전자·SK하이닉스와 반도체 장비주의 투자심리에 부담이 될 수 있으며, 규제 대상과 범위에 따라 28일 변동성이 커질 가능성이 있습니다.",
+          "article": {
+            "source": "Google News 반도체·대형주 (KR)",
+            "title": "[美증시 특징주] 반도체, 산타랠리서 '소외'...트럼프 칩 수출규제법 서명 방침 - 미디어펜",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE95X0NHcUlNSUJoOVIwdW5XNW1PeGRhUW83c1lHNWxzeW1XOGpXMUpsTXZUZ1FEbWdNajVrdzQ1Zl9sZHlmbmtGNjVMcGpEeUpfaUg4ddIBWEFVX3lxTE8xckxjckVoaVNId2ZYSkRMU3FQWHRXU0tDbm13X2lwYkh3UzFxSmVOY09fQ3RVS2ZFLVpYcXdaeVl3TG5pRmoyVUxyMndUQ3laTHpVeU9uVzg?oc=5",
+            "published": "2026-12-24T19:53:29.000Z",
+            "snippet": "[美증시 특징주] 반도체, 산타랠리서 '소외'...트럼프 칩 수출규제법 서명 방침 미디어펜"
+          }
+        },
+        {
+          "index": 24,
+          "title_ko": "마이크론, 2억 달러에 울프스피드 지분 9.6% 확보",
+          "summary": "메모리 업체 마이크론이 2억 달러를 투자해 울프스피드 지분 9.6%를 취득했습니다. 울프스피드는 전력반도체 소재인 실리콘카바이드(SiC) 전문 기업입니다.",
+          "why": "SK하이닉스·삼성전자의 경쟁사인 마이크론이 사업 접점을 넓히는 움직임으로, 국내 전력반도체 관련 업종에 관심이 커질 수 있으나 단기 영향은 제한적일 전망입니다.",
+          "article": {
+            "source": "Google News chips·big tech (EN)",
+            "title": "Micron Takes 9.6% Wolfspeed Stake for $200 Million. What Does It Get? - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR2M3aEVIWWRIdU9TM2JHaUc3VjBFWTRBQlc0TmhEOEZDTlBnUEg5ai1XYm5QdnJzTWZEcWFjZXNSN0o0bW9NUHAycXZWWGNsSG5MOUpzSHJCd1RKcmo0VmpNSWpnX2o5aWxlQm1GWTJsWG5qaUtWc2NPcDYzOGJQckZwSkVWck9CWmNsRURjS0JjZ2lFQlZXTUxGX2dCakV1YmVIamhrVnBLaXdEVlA2MTRVXzdzbkJFWVdVZFFvaHJPTlE?oc=5",
+            "published": "2026-12-24T19:17:57.000Z",
+            "snippet": "Micron Takes 9.6% Wolfspeed Stake for $200 Million. What Does It Get? TradingView"
+          }
+        },
+        {
+          "index": 10,
+          "title_ko": "테슬라, 393.52달러로 소폭 하락…12월 강세 후 400달러 부근 등락",
+          "summary": "테슬라 주가가 393.52달러로 소폭 내렸습니다. 12월 강세 이후 400달러 부근에서 숨을 고르는 모습입니다.",
+          "why": "국내 2차전지·자동차 부품주에는 뚜렷한 상승 재료가 되기 어려워 중립적 영향이 예상됩니다.",
+          "article": {
+            "source": "Google News chips·big tech (EN)",
+            "title": "Tesla (NASDAQ:TSLA) Edges Lower to $393.52 as Shares Linger Around $400 After a Strong December - kalkine.ca",
+            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYS1pR1VlOVd0ZjVOVEF1Slp3NDA0elBKbElzYjhhNXhtblNFUVRNeUVwdHVBYnBaLXFpekFrelo1RnNyZ1N3cGpzci0xZm5JUXlwaWhRREMzODFXUGxEQXhYU01mN0RvbjVLdzB6ejlxc1M3aFBJSDVPVm5yVHVtMUVWZ1lxeHpObWFBWllrSHhqdXFpQWZrWUxYdHlRLTNnSTR2TTU2dVlXWTFYbWNaVnBsckxERE1helE2dVYyOA?oc=5",
+            "published": "2026-12-24T20:07:00.000Z",
+            "snippet": "Tesla (NASDAQ:TSLA) Edges Lower to $393.52 as Shares Linger Around $400 After a Strong December kalkine.ca"
+          }
+        }
+      ]
+    },
+    {
+      "name": "오늘의 일정·이벤트",
+      "items": [
+        {
+          "index": 26,
+          "title_ko": "뉴욕증권거래소·나스닥, 24일 조기 폐장 후 성탄절 휴장",
+          "summary": "뉴욕증권거래소와 나스닥은 12월 24일 조기 폐장했으며 25일 성탄절에는 문을 닫습니다. 25일이 금요일이어서 미국 증시의 다음 거래일은 28일(월)입니다.",
+          "why": "국내 증시도 오늘 휴장하므로 28일 개장 때는 24일 미국 증시 결과와 연휴 사이 나온 소식이 한꺼번에 반영될 가능성이 있습니다.",
+          "article": {
+            "source": "Google News Wall Street close (EN)",
+            "title": "NYSE and Nasdaq close early on Dec. 24 and shut for Christmas Day - qz.com",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMzcxQVRkdWIzNk5wQk5rbTJnUEZFRE54bURBbnp4ek9FVk9jMjVNM3dDUnJNUTZNZjFfVWVIRWpYV2FTV3JSbzN5c0x3RXVFang2RTh1MVVOdkp1ZGRqVkNVY2Y3M0VJellNZm90OW1rLWZpdlg3UHZyRldvVy1yRU9rdXlBbWlGNHA0?oc=5",
+            "published": "2026-12-24T19:14:41.000Z",
+            "snippet": "NYSE and Nasdaq close early on Dec. 24 and shut for Christmas Day qz.com"
+          }
+        }
+      ]
+    }
+  ]
+}
