@@ -1,0 +1,181 @@
+{
+  "overview": "CES 2027 개막(2027년 1월 6일)을 12일 앞둔 D-12 시점으로, 주요 기업의 사전 공개와 전시 예고가 집중되고 있습니다. 오늘 소식의 중심은 로봇과 자율주행입니다. 현대차그룹은 휴머노이드 '아틀라스'와 무인 아이오닉 5 로보택시를 앞세우고, 삼성·LG·기아도 휴머노이드를 선보일 것으로 예고됐습니다. 디스플레이에서는 최대 5,200니트 밝기의 2027년형 QD-OLED TV 패널이, PC에서는 에이수스의 팬리스 노트북과 차세대 OLED 게이밍 모니터가 눈에 띕니다. 이번 브리핑은 기사 제목과 짧은 발췌문을 바탕으로 정리했으므로 세부 사양과 일정은 원문에서 확인하시기 바랍니다.",
+  "categories": [
+    {
+      "name": "국내 기업 동향",
+      "items": [
+        {
+          "index": 3,
+          "title_ko": "[미리보는 CES] 삼성·LG·기아 휴머노이드 출격…AI 홈·부품도 총력전",
+          "summary": "삼성·LG·기아가 CES 2027에서 휴머노이드 로봇을 선보일 것으로 예고됐습니다. 로봇뿐 아니라 AI 홈과 부품 분야에서도 국내 기업들이 총력전에 나선다는 전망입니다.",
+          "why": "국내 대기업의 경쟁 무대가 가전에서 로봇과 핵심 부품으로 넓어지고 있음을 보여줍니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "[미리보는 CES] 삼성·LG·기아 휴머노이드 출격…AI 홈·부품도 총력전 - IT조선",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0ZEJhZ2hOQ0hBb191TFBhT0UwUzk5UGZiTDhNalBvQ1NMQU9PcVN5M0h1NjQxZUdJcmJ5MkNsR0NqaFFtbzdfaU9Cb2RJVHFodG5mR09va05sLXFWY2xWYmZjX3U3VWhaQzVUQldDanPSAXRBVV95cUxOX0dVSTZVa1pGZ05Ta2hOUk42TjF5Nlk3S2g2QldNemV1MHFjcEx4T2dhX2x0UnpMbVQyTDlyUmVObUtnOTIyRHQ3RVNraklNbVlZdXBDQmhuNVBnQ1pvcUZqNUlqZVJ0SXRGcjVUN3lnUHNEeg?oc=5",
+            "published": "2026-12-24T21:30:00.000Z",
+            "snippet": "[미리보는 CES] 삼성·LG·기아 휴머노이드 출격…AI 홈·부품도 총력전 IT조선"
+          }
+        },
+        {
+          "index": 1,
+          "title_ko": "[CES 2027] 현대차그룹 '아틀라스' 어디까지 왔나…양산 채비에 부품 사업도 탄력",
+          "summary": "현대차그룹의 휴머노이드 로봇 '아틀라스'가 양산 준비 단계에 들어섰다는 점을 CES 2027을 앞두고 짚은 기사입니다. 로봇 양산 움직임과 함께 관련 부품 사업도 탄력을 받고 있다고 전했습니다.",
+          "why": "휴머노이드 양산이 본격화되면 국내 로봇 부품 업계에 새로운 수요가 생길 수 있습니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "[CES 2027] 현대차그룹 '아틀라스' 어디까지 왔나…양산 채비에 부품 사업도 탄력 - 팝콘뉴스",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tWG04Ym50c3dYcXNmNk8zMWJrU05NdTVjd2hQcTVfYTV4Q3BESkhZdS1IUmVRTlUwZU93bE1GZEpsbDRMOTdpVjhtQmppdUVGWEVLZ1VNeUZzZ01wMzgzQ3JPZWdmTnJfaGhfeDZxUdIBckFVX3lxTE9iZzAxU3pOUmp5Z0hybnhnWm1LVkRXT0swa0dqbVpNMWcyckdCdUNhOWphRldEQkloLUhMTGZvVzI3ZzNUNnFLNU5ZLWVIZWo3eFVLbHJJVW40QU5wMFpfYmJHMllTcmw5YXh4bDU0RmxUQQ?oc=5",
+            "published": "2026-12-24T22:00:00.000Z",
+            "snippet": "[CES 2027] 현대차그룹 '아틀라스' 어디까지 왔나…양산 채비에 부품 사업도 탄력 팝콘뉴스"
+          }
+        },
+        {
+          "index": 17,
+          "title_ko": "모셔널 로보택시, 빈 운전석으로 라스베이거스 달린다…아틀라스가 CES 2027 앞서 배웅",
+          "summary": "모셔널의 로보택시가 운전석을 비운 채 라스베이거스를 달리는 모습이 CES 2027을 앞두고 소개됐습니다. 해외 매체에 따르면 현대차 티저에는 아틀라스와 무인 아이오닉 5 로보택시가 함께 등장합니다.",
+          "why": "현대차그룹이 로봇과 자율주행을 하나의 미래 사업으로 묶어 알리고 있어, 실제 사업화 속도가 관전 포인트입니다.",
+          "article": {
+            "source": "Google News CES 혁신상·전시 (KR)",
+            "title": "모셔널 로보택시, 빈 운전석으로 라스베이거스 달린다…아틀라스가 CES 2027 앞서 배웅 - 위키트리",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uaVllOXljNEtFZXk0TkRpWXk3UWVwV3RtQXdYMEZ1dkl1VTdnRlpLTENSN3VOUU96TWhMdGVqZXpjREs5aUdoSVFPR1ctQWFqYXctUnBB?oc=5",
+            "published": "2026-12-24T15:29:00.000Z",
+            "snippet": "모셔널 로보택시, 빈 운전석으로 라스베이거스 달린다…아틀라스가 CES 2027 앞서 배웅 위키트리"
+          }
+        },
+        {
+          "index": 8,
+          "title_ko": "[CES 2027 인사이드②] LG, 초경량 그램부터 로봇 눈·손까지…AI 사업 확장",
+          "summary": "LG가 초경량 노트북 '그램'부터 로봇의 눈과 손에 해당하는 부품·기술까지 AI 사업 영역을 넓히고 있다는 내용입니다. 완제품과 로봇용 핵심 기술을 함께 내세우는 전략으로 소개됐습니다.",
+          "why": "LG의 로봇 전략이 완제품을 넘어 센싱·구동 등 부품 영역으로 확장되는지 가늠할 수 있습니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "［CES 2027 인사이드②］LG, 초경량 그램부터 로봇 눈·손까지…AI 사업 확장 - 글로벌이코노믹",
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORXZrenZDakV4SERFX0wwdVJHZ29fbGl2N2h6T05nRkpBUXdtTkFPaENPVVhqeUdSdkdHTDlGOEtJeU5lZTJpWmhtTWhjUHl4QlJRVFFoeGJjUVM0MG5iNTJoZVN1NVhoN2xLUnEzX1ltRHdLWFF1VWRIbUZnYVN6Rmh3?oc=5",
+            "published": "2026-12-24T19:10:00.000Z",
+            "snippet": "［CES 2027 인사이드②］LG, 초경량 그램부터 로봇 눈·손까지…AI 사업 확장 글로벌이코노믹"
+          }
+        },
+        {
+          "index": 24,
+          "title_ko": "삼성전자, '더 퍼스트룩 2027'에서 비스포크 AI의 다음 단계 공개 예고",
+          "summary": "삼성전자가 CES 2027을 앞두고 여는 '더 퍼스트룩 2027' 행사에서 비스포크 AI 가전의 새로운 모습을 공개한다고 영상으로 예고했습니다. 행사는 온라인 생중계로도 볼 수 있는 것으로 전해졌습니다.",
+          "why": "내년 국내에 출시될 삼성 AI 가전의 방향을 미리 확인할 기회입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "[Video] [CES 2027] Samsung To Unveil the Next Chapter of Bespoke AI at The First Look 2027 - samsung.com",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQVVEa2ZTZE5zZ295WWhLWkJnalh3ZUJlRlNFZUJGdmdJRjBqWThDeUlwdXZQZE1HMkRQQldmbFlWbmNpTWwzQmZfWEl6dGg4MVVUS1R4U0pSOEYxYWhqNEFyanZMaWhUM1JCbUFyZS1ieWFFSlEwUnMxSFlPWktiUGRTeG9CRFlsS3ZnaGNQbWMxdWRNNXRlN0ZUYldNSjlvUXItMk40SGItTUx3V1U3c0dnbVk?oc=5",
+            "published": "2026-12-24T13:24:31.000Z",
+            "snippet": "[Video] [CES 2027] Samsung To Unveil the Next Chapter of Bespoke AI at The First Look 2027 samsung.com"
+          }
+        },
+        {
+          "index": 2,
+          "title_ko": "[CES 2027] K조선이 선택한 피지컬 AI…선박 블록 인식부터 용접까지",
+          "summary": "국내 조선업계가 선박 블록 인식부터 용접까지 피지컬 AI를 활용하는 흐름을 CES 2027과 연계해 다뤘습니다. AI와 로봇의 적용 범위가 조선소의 생산 공정으로 넓어지고 있음을 보여줍니다.",
+          "why": "피지컬 AI가 국내 주력 제조업 현장에 적용되는 사례로, 산업용 로봇·AI 기업에 기회가 될 수 있습니다.",
+          "article": {
+            "source": "Google News CES 혁신상·전시 (KR)",
+            "title": "[CES 2027] K조선이 선택한 피지컬 AI…선박 블록 인식부터 용접까지 - 팝콘뉴스",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40bTg5NWVKWnpfN0VTTXpCWXRTcHhrTDNpcWRoVzJCYVBBeURXWk9PampoZlVyakZCNnVRZTFDUWZYN3FJT3FvMUJCRTdjVEJaMkdzV2FtZWZ0WnlBbmU4Z3l4WFlQTlFkVnRmVkRZb9IBckFVX3lxTE5XZTNLWjRmT1l6QkwyekFuRGRsWG4yXzhfc2J2akc1SlAxM25UZUlTZldJeXFwdnlMUjZjT21Ca1ZrUXdka2dyLVBaZUw1RlBjazRoVVo3dVJKU1hKUl82RDBGbnBRT29Mc29FNG1MY1AtZw?oc=5",
+            "published": "2026-12-24T22:00:00.000Z",
+            "snippet": "[CES 2027] K조선이 선택한 피지컬 AI…선박 블록 인식부터 용접까지 팝콘뉴스"
+          }
+        }
+      ]
+    },
+    {
+      "name": "신제품·기술 트렌드",
+      "items": [
+        {
+          "index": 12,
+          "title_ko": "2027년형 QD-OLED TV 패널, 5,200니트 밝기 달성…83인치로 확대",
+          "summary": "2027년형 QD-OLED TV 패널의 밝기가 최대 5,200니트에 이르고, 크기도 83인치까지 확대됩니다. 다른 매체도 삼성의 83인치 QD-OLED를 CES 2027 관련 소식으로 전했습니다.",
+          "why": "대형 프리미엄 TV 시장에서 국내 업체 간 OLED 패널 경쟁이 한층 치열해질 수 있습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "2027 QD-OLED TV panel hits 5200 nits, expands to 83\" - FlatpanelsHD",
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0NHA2VnJHaDdDUl9scjFCVHZNdEhHd1hPU1VvR3c5M2VwX3lUOUI5VjlaaEdCQnRKdkU1Ui1lV3JjN0E4ODZ4RnRxellkM1RDX3V5MjVaSTRUeUNydWh4Ykd4UjB1bmYteGpzT0F5Z2RNWWtiUFNHVjVB?oc=5",
+            "published": "2026-12-24T16:44:38.000Z",
+            "snippet": "2027 QD-OLED TV panel hits 5200 nits, expands to 83\" FlatpanelsHD"
+          }
+        },
+        {
+          "index": 35,
+          "title_ko": "에이수스, CES 2027 앞두고 팬리스 노트북 '비보북 S14' 예고",
+          "summary": "에이수스가 냉각팬이 없는 '비보북 S14'를 CES 2027 공개 제품으로 예고했습니다. 해외 매체는 이 제품을 맥북 에어와 비슷한 방식의 팬리스 노트북으로 소개했습니다.",
+          "why": "조용하고 가벼운 윈도우 노트북의 선택지가 늘어 그램 등 국내 제품과 경쟁할 가능성이 있습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "ASUS teases fanless Vivobook S14 for CES 2027 - VideoCardz.com",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVUkxb1JIdVoxUnpVNXNpTGpseDFhLU90b2RzYWM3M01xQWV2ZFRoSlJEazQ4VWRyY004VzVwRS1LUmt3eHFocEZoeENIMlltb1h4T2k5RnMwOG4wZE9YaXpvYk00UkJhbWE2ZG9NN2lwV19MejJ1NS1HMDB4c0ZVeVZmOHR5RTh5czlzM3VVWUhUb3B6MXJMTzZBQXkzU2ZtTWllRmt4WkdzT3NlOThJZWF3?oc=5",
+            "published": "2026-12-24T10:57:06.000Z",
+            "snippet": "ASUS teases fanless Vivobook S14 for CES 2027 VideoCardz.com"
+          }
+        },
+        {
+          "index": 44,
+          "title_ko": "에이수스, CES 2027 겨냥 차세대 OLED 게이밍 모니터 라인업 공개",
+          "summary": "에이수스의 게이밍 브랜드 ROG가 CES 2027에 맞춰 차세대 OLED 게이밍 모니터 라인업을 공개했습니다. 관련 보도에 따르면 밝기는 1,800니트이며, '써멀브릿지'의 냉각 성능은 20% 향상됐습니다.",
+          "why": "OLED 게이밍 모니터의 밝기와 발열 관리 경쟁이 빨라져 국내 모니터 업체와 구매자 모두 참고할 만합니다.",
+          "article": {
+            "source": "Google News CES 혁신상·전시 (KR)",
+            "title": "에이수스, CES 2027 겨냥 차세대 OLED 게이밍 모니터 라인업 공개 - 미디어픽",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtby10dmxmWW1HQS05QmxpcFFfWkl1ZGtJVFVWTDFZdlRwUllkNXNSckhJdkZjaUNubld4Wl9fNFd0RjBDZVkxN0tlYzZqZkZsYXBvaHJlWWlOU0pFRHJ5VXk4RDhETTdDZ1BB?oc=5",
+            "published": "2026-12-24T09:20:01.000Z",
+            "snippet": "에이수스, CES 2027 겨냥 차세대 OLED 게이밍 모니터 라인업 공개 미디어픽"
+          }
+        }
+      ]
+    },
+    {
+      "name": "해외 주요 기업",
+      "items": [
+        {
+          "index": 10,
+          "title_ko": "어질리티 휴머노이드 '디짓 5', CES 2027서 첫 실물 공개…아직 시제품 단계",
+          "summary": "어질리티의 휴머노이드 로봇 '디짓 5'가 CES 2027에서 처음으로 실물을 드러냅니다. 다만 전시되는 제품은 아직 시제품 단계입니다.",
+          "why": "아틀라스 등 국내 기업의 휴머노이드와 완성도 및 상용화 수준을 비교해 볼 수 있는 경쟁 제품입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Agility’s Digit 5 Humanoid Makes Its In-Person Debut at CES 2027, Still as a Prototype - Hardware Busters",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGYUFhWlR1Y1drTlA2M1FSS0dZUUVoRnEyS3JpY2IwRHRLcDNwbnpKNVJYQk5QXzRXVm9BNkJQSmdoRVRKa29kWFlBTzlzSHVoTks0aDhHaVlPRGYwRG9GVzBNWmNOY1VFYjRqal9rQ1pCQTBBRXRQNTFROA?oc=5",
+            "published": "2026-12-24T17:30:00.000Z",
+            "snippet": "Agility’s Digit 5 Humanoid Makes Its In-Person Debut at CES 2027, Still as a Prototype Hardware Busters"
+          }
+        },
+        {
+          "index": 21,
+          "title_ko": "디웨이브 퀀텀, CES 2027에서 상용 양자컴퓨팅 실시간 시연",
+          "summary": "양자컴퓨팅 기업 디웨이브 퀀텀이 CES 2027에서 상용 양자컴퓨팅 기술을 실시간으로 시연할 예정입니다. 양자컴퓨팅의 산업 현장 활용 가능성을 알리는 데 초점을 맞춘 것으로 보입니다.",
+          "why": "양자컴퓨팅 도입을 검토하는 국내 기업이 실제 활용 수준을 살펴볼 기회입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "D Wave Quantum (QBTS) To Show Live Commercial Quantum Demos At CES 2027 - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdDQ1UXlaZjVpd0Rnc2l4dGJJSkhrYXF4NkJtTzFNOWo1Ny1HeXRLWnhibDJWdXJGdmNudE0tYlUzQ284dEdFUWczWVptZjFYM050R1JCMGZSbEpXU3hucmc3VjFfTmcwMHBzajVJOFZ5SGIwTVRqZjZDVzlxMFc3TzFHYnl5Vi1fSE5hcmRQYTJCZw?oc=5",
+            "published": "2026-12-24T14:09:39.000Z",
+            "snippet": "D Wave Quantum (QBTS) To Show Live Commercial Quantum Demos At CES 2027 Yahoo Finance"
+          }
+        }
+      ]
+    },
+    {
+      "name": "혁신상·스타트업",
+      "items": [
+        {
+          "index": 9,
+          "title_ko": "이탈리아, CES 2027에 역대 최대 70개 스타트업 파견",
+          "summary": "이탈리아가 CES 2027에 역대 최대 규모인 70개 스타트업을 선보입니다. 자국의 제조 노하우에 AI와 로봇 기술을 접목한 점을 내세웁니다.",
+          "why": "국가 단위의 스타트업 전시 경쟁이 커지는 만큼, 국내 스타트업에는 차별화와 협력 상대 발굴이 중요해졌습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Italy Brings a Record 70 Startups to CES 2027, Blending Manufacturing Know-How With Advances in AI and Robotics - The Tennessean",
+            "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQeUVZeUMzU29HM2JsRVJDT0RBeGJwcWVSTXNDZ0E5Q0cwRVpJYWcwaTd0eVhiVGtjcUF2YXR2amdjc1V5ckZDbnBRUXdiV0V5RUdndmJ4SnBLR1FZbTZ4ZUtJMTJqRU40VnVIRlRPdHhaMFFMb2NQeHZfM1hlTEc0WklqZHhyVVp0V09hVlpraDBCYVBXd3dfMmctYXRveXk4RERDTDFNLU8wLWJaRjhPalU1SVc0azNzNHFXbmFFSGFTSWZKSnpKNVNYN19mUWRDWkhnM2szVWMxWVZWLXVDcnFUZ2oxUnRLRTBsUC1Tdng3SFVIbWJZRA?oc=5",
+            "published": "2026-12-24T17:43:03.000Z",
+            "snippet": "Italy Brings a Record 70 Startups to CES 2027, Blending Manufacturing Know-How With Advances in AI and Robotics The Tennessean"
+          }
+        }
+      ]
+    }
+  ]
+}
