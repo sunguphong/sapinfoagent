@@ -1,0 +1,282 @@
+[
+  {
+    "source": "Google News (EN)",
+    "title": "Market Power Kills Innovation - E3-Magazin",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FYXhnd01rY2VwRWdVRmVmQUQ5Ml9XT1ZjUkd4OGR0bW4ydnZzZXdUVGVnc3p5bkpwcjZvS1NvN3BTUUlndFdLcDVYT3R5YUNrbzVxeERoTGIxYmNuWVE?oc=5",
+    "published": "2026-12-24T19:00:00.000Z",
+    "snippet": "Market Power Kills Innovation E3-Magazin"
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "What’s New in SAP HANA Cloud – December 2026",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/what-s-new-in-sap-hana-cloud-december-2026/ba-p/14547252",
+    "published": "2026-12-24T13:53:18.000Z",
+    "snippet": "Discover what's new in SAP HANA Cloud with our December 2026 release! From the general availability of scale-out and enhanced AI-powered forecasting with SAP-RPT-TS to innovations in performance, data integration, security, and database administration, we're continuing to expand the capabilities of SAP HANA Cloud as the Database for Business AI."
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "One GitHub Repository, Multiple PPMS SCVs - Branch-Level Mapping in Hyperspace Explained",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/one-github-repository-multiple-ppms-scvs-branch-level-mapping-in-hyperspace/ba-p/14547581",
+    "published": "2026-12-24T11:42:48.000Z",
+    "snippet": "Most Hyperspace onboarding guides describe a one-to-one relationship between a GitHub repository and a PPMS Software Component Version. The actual mapping unit is the branch, meaning one repository can serve multiple SCVs simultaneously.This post explains the architecture, the security findings implications, and the step-by-step configuration."
+  },
+  {
+    "source": "Google News (EN)",
+    "title": "👔 Bridgewater, NJ Executive & Management Roles with Multiple Openings - NewsBreak: Local News & Alerts",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdEZnM0gxVHVDUWdVOU4tUG45V2tGa3JqdkgzQ0RXS2N5ZVdtUWplMnJNV1dTSEszbXZxUkJNY01RVWNudURXdFFoOHJlUTNNemVqSEpndXJMSV9xbjR2dzBQbGdpTmNmNkZ5ZmhBR1JZaktFRE5vQTZEclUwZ0dtN0VtR2piU2pwNGNmSGVCLURXTjJ2cHR3TEJ4d2djUXJzVDhrUGxaOWpHRWtONmpKNTZjMzZvV1YtNEhxckJ5UlNHWnp4ZTNmbTZDcW1aOUlWMDUtbXM1LWY?oc=5",
+    "published": "2026-12-24T09:07:01.000Z",
+    "snippet": "👔 Bridgewater, NJ Executive & Management Roles with Multiple Openings NewsBreak: Local News & Alerts"
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "SAP Cloud ALM Integration with GLPI: Turning Health Monitoring Alerts into Tickets",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/sap-cloud-alm-integration-with-glpi-turning-health-monitoring-alerts-into/ba-p/14546315",
+    "published": "2026-12-24T07:36:31.000Z",
+    "snippet": "An alert that nobody acts on is just noise. SAP Cloud ALM Health Monitoring is great at detecting issues in your SAP landscape, but the action happens in the service desk. For many European companies, that service desk is GLPI, the open-source and sovereign ITSM platform.In this blog, I share a real implementation that connects the two tools in both directions. A Health Monitoring alert opens a GL"
+  },
+  {
+    "source": "Google News (EN)",
+    "title": "South Korea's ITcen PNS, Inspien Team Up on Post-Quantum Cryptography Supply Chain Security Venture - BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01dzdKS2tGQ1dGNnJNQ281WkNqVUV3T2xKZVItcmM5MGM4MS1FcTdCaDU0LVdwMXJxMmhkMVpybHJqNGhqNEpRY0dBejJqdTJDVGthb3NFYzFrUkdyRFVLcndnUUdzcGhoUUpYejFUTmdZSk1DNnc?oc=5",
+    "published": "2026-12-24T07:35:00.000Z",
+    "snippet": "South Korea's ITcen PNS, Inspien Team Up on Post-Quantum Cryptography Supply Chain Security Venture BigGo Finance"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "datakulture launches Bizweave to make legacy data ready for analytics and AI - Press Trust of India",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOWZRUDN4cldTa2lpdmExenV3RjhBMGkxZy1FYWt5X3ZPZXA4NjJvakJmZ2lBRURZeU9lR21zXy0xVlg3YlQtS3JqZTJFTnRjNDFMa1JXZnF6VmtrRFdEdFdwYlI1OVROUWtjdjhYX0RDNktwWEFfa09QUENieW80TkJfazRoVk4weHJZTlBtaGFkcml6aW9MNUZuTHd2RXlwcHY3cVJVN2laX0FyTHNhRFRvaFdLcndhR0l6ZEZGdw?oc=5",
+    "published": "2026-12-24T06:47:28.000Z",
+    "snippet": "datakulture launches Bizweave to make legacy data ready for analytics and AI Press Trust of India"
+  },
+  {
+    "source": "Google News (KR)",
+    "title": "아이티센피엔에스·인스피언, 포스트 양자 시대 보안에 협력 나서 - IT조선",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvM0VLY050cmp2T1Y4LXRfOExXbTFNMmRCRHMtQnc0TEkzSjJhOXJFMFFzMl9JTTJTNkhDdnFpbVNuNlA3UC12aEdKMHlfZ25ySy1oM1FlcG9DWF8zLTRBcHRPeENObTdETWxDVHl6Yk3SAXRBVV95cUxPZDlLd0Y4c25CcExYdjB2d29lazZxV0FMTl85b1ZiejNDSXVKb1ViRG5BRnlwSWJ4Mm92b1JIY0N0VXN2UEl3ZEdjMkxzVktMMGxwWWVmOHY2R3RqbjZrZTV3R1FpRlR1anBBQmpPc0xUd1EzSQ?oc=5",
+    "published": "2026-12-24T06:02:26.000Z",
+    "snippet": "아이티센피엔에스·인스피언, 포스트 양자 시대 보안에 협력 나서 IT조선"
+  },
+  {
+    "source": "Google News 행사 (KR)",
+    "title": "저소득 경제를 위한 금융 정책, 디지털 자산 및 암호화폐에 관한 전국 워크숍이 곧 개최될 예정입니다. - Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUnV6REltLTdpUWZLb18wUkt0NnBQdnZFRXAzdnpxYVplMmlqcm03QVhRZlFyUGp5VlMxeDZlVm9mczk4d0c5eGxsRE9jQnFIOFlqT2NvcHZUSlRlMGRNUURiQ1E0NkJ2LXM0SV9ZSjUya3FvM3Q5bmctY1BMSWNVV1VVV0p0WjB5SWQzdzBfQjQxeVVVMk9NcFp2MEQ5dldGcmhKYW9MdG9DNzA3Sl9yc09lY1QxWElvQi1uTy1xRVFvRHdmU0tRSA?oc=5",
+    "published": "2026-12-24T02:56:03.000Z",
+    "snippet": "저소득 경제를 위한 금융 정책, 디지털 자산 및 암호화폐에 관한 전국 워크숍이 곧 개최될 예정입니다. Vietnam.vn"
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "S/4HANA Cloud Private Edition (021) - クライアント000でのユーザ作成",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/s-4hana-cloud-private-edition-021-%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88000%E3%81%A7%E3%81%AE%E3%83%A6%E3%83%BC%E3%82%B6%E4%BD%9C%E6%88%90/ba-p/14547418",
+    "published": "2026-12-24T02:10:17.000Z",
+    "snippet": "はじめにSAP S/4HANA Cloud Private Editionでは、ABAPシステムのクライアント000で技術設定や運用業務を行うためのユーザを、サービスリクエスト（SR）で作成できます。今回は、クライアント000上に顧客向けの技術ユーザまたは管理ユーザを作成する方法について紹介します。SRテンプレート：Create Initial User for ABAP System クライアント000上にユーザ作成「Create Initial User for ABAP System」のSRを作成し、対象のABAPシステム(SID)と作成するユーザを選択します。複数のシステムを同時に選択し、選択した各システムに複数のユーザを作成できます。SAP Enterprise Cloud Servicesのサービス範囲内で管理される、クライアント000の標準的な顧客向けユーザには以下があります"
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "From Mandated Use to Strategic Leverage: A Six-Stage AI Maturity Model",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/from-mandated-use-to-strategic-leverage-a-six-stage-ai-maturity-model/ba-p/14547414",
+    "published": "2026-12-24T01:55:25.000Z",
+    "snippet": "This post talks about a 6 stage maturity model for the adoption of AI technology and what each stage means."
+  },
+  {
+    "source": "Google News (KR)",
+    "title": "아이티센피엔에스·인스피언, 공급망까지 양자내성암호 전환 협력 - 뉴스웍스",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56MVdnaGRBR25ab3ZuV1Q3OVVtcDFyYlRDTWViYVcwWEZQbUlxSDVGaUotMmRDS1U4QUt6dGV2ZzBfbDNNSjUzeVRsak1ZNDZLNzlCaXhpNVpXNTJNcWktaTBDdV9HOUI5TTNyNGRVZ9IBc0FVX3lxTE0zV3d1OG5qQmp4Ylp6VlEzdlMwOGhTdGNqNjhLZjF0SF9xN0k3OVUxY0pkeC1MN21yLWQ2dUQxZWRiRHRSZE12M25hamxOQlprNUNzaFdQQ21SbGQzY2Q1RXZXUGFmSXJ4a0NjakotUkFfcWs?oc=5",
+    "published": "2026-12-24T01:45:34.000Z",
+    "snippet": "아이티센피엔에스·인스피언, 공급망까지 양자내성암호 전환 협력 뉴스웍스"
+  },
+  {
+    "source": "Google News (EN)",
+    "title": "ITCEN PNS and Inspien partner to develop post-quantum security services - Chosunbiz",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE54U2I0cE9RMnAwUDZEOVhqWlVKcW9QVDV5UXZFUVBzWjhJUGhEajU4VmtQLWZZOVA0V29pV19MWHFhTEtNMDdaVG9oRXJkQjd6X0ZaM1VrOHhSd0sxVXE2aS1EalUwVVE3ZDFiSy1aZ2hnSHpGbU5Udkdn0gGOAUFVX3lxTE10NG4yOExrSy1tSE9lXzBsT2dVTkhjMGc1cWVKMDVtOUxYeE1TdUtiZG5URGIyLVIwWV9feV9Edk5yQnlLSjNGdHVKaHdySlU5NVNpVjZlRXBqeW03NERXNURXaG14U0ZQUE9CMTFYNjYxWWI0eHJ6Y1BQRnl1UXRWTVQ4YTJYMU1rMXRwZVE?oc=5",
+    "published": "2026-12-24T01:42:00.000Z",
+    "snippet": "ITCEN PNS and Inspien partner to develop post-quantum security services Chosunbiz"
+  },
+  {
+    "source": "Google News (EN)",
+    "title": "Rimini Street EVP Lyskawa Exercises Options and Sells Shares - StockTitan",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPXy11VFVRblg2MzkyTzRWMUp4RDJvV2J0MHY5QkcyM0JyUUxtekFTOHdiMk1SbS1nc2dMamNSN21kUXBqZGhjQVE4R01iZmJKV05aeXJRc3BEb05YSkxJRXZlN3pSMHNPT2t6MUJDSlluNEFGaTZrM1JmYTBDWFhUWnA3YXRNSE9iY1pUc0o3QWs1VDU5T3BIRVFSVFc0dUVyaE5uMlZ0OUNKWnV0ZXk4Sw?oc=5",
+    "published": "2026-12-24T01:42:00.000Z",
+    "snippet": "Rimini Street EVP Lyskawa Exercises Options and Sells Shares StockTitan"
+  },
+  {
+    "source": "Google News (KR)",
+    "title": "아이티센피엔에스·인스피언, PQC 기반 공급망 보안 사업 협력 - Chosunbiz",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcmhtLWxVRjdYUWNRdHV4WGF4aHNyYjdYSGpVWkFwSDFjdDhEVXpQVU5xRC02WktaUU15LThFLXJHN1pNYkYzRHQtdHVhT2tCTlUtdzZkVlZ3TmIyVEdqZjllM3YzOWdWUEsxS1U1M3BPNUI4R1VETnhjNzR5WUNfU2dB?oc=5",
+    "published": "2026-12-24T01:42:00.000Z",
+    "snippet": "아이티센피엔에스·인스피언, PQC 기반 공급망 보안 사업 협력 Chosunbiz"
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "S/4HANA Cloud Private Edition (020) - リモートクライアントコピー",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/s-4hana-cloud-private-edition-020-%E3%83%AA%E3%83%A2%E3%83%BC%E3%83%88%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E3%82%B3%E3%83%94%E3%83%BC/ba-p/14547409",
+    "published": "2026-12-24T01:19:53.000Z",
+    "snippet": "はじめにS/4HANAの運用では、別のシステムにある既存クライアントから、RFC接続を利用して設定やデータをコピーすることがあります。この操作をリモートクライアントコピーと呼びます。主な利用ケースは以下のとおりです。別システムの既存の設定を基に、新たなテスト用クライアントを準備する。別システムのクライアントを基に、検証用の環境を用意する。研修や操作確認に使用するクライアントを別システムに準備する。コピー対象は選択するプロファイルによって異なります。コピー先が既に存在する場合はデータが上書きされるため、対象クライアントとコピーするデータを事前に確認してください。また、コピー元とコピー先のシステムの互換性や接続要件も確認する必要があります。同一システム内でコピーするローカルクライアントコピーについては、S/4HANA Cloud Private Edition (019) - ロカールクライア"
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "S/4HANA Cloud Private Edition (019) - ロカールクライアントコピー",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/s-4hana-cloud-private-edition-019-%E3%83%AD%E3%82%AB%E3%83%BC%E3%83%AB%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E3%82%B3%E3%83%94%E3%83%BC/ba-p/14547407",
+    "published": "2026-12-24T00:57:14.000Z",
+    "snippet": "はじめにS/4HANAの運用では、同一システム内の既存クライアントから別のクライアントへ、設定やデータをコピーすることがあります。主な利用ケースは以下のとおりです。既存の設定を基に、新たなテスト用クライアントを準備する。既存のテスト用クライアントをコピーし、他の検証と分離した環境を用意する。研修や操作確認に使用するクライアントを準備する。コピー対象は選択するプロファイルによって異なります。コピー先が既に存在する場合はデータが上書きされるため、対象クライアントとコピーするデータを事前に確認してください。本記事では、S/4HANA Cloud Private Editionでローカルクライアントコピーを依頼する際の入力項目を紹介します。SRテンプレート: Copy Client within One SAP System ローカルクライアントコピーここでは、以下の条件を例に、ローカルクライアン"
+  },
+  {
+    "source": "Google News (EN)",
+    "title": "What Is SAP? The Letters, the Software and the Job-Ad Codes - Digital Boom",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nVWUwcWtnbHpxcUJlTGdCaXZMY2tXM1hELVBFU2lJOXUtWmpaSC1mQm1qc3doQ3dNbFFudlhoT0EwN3g5NDlvamFSVWl5SXZpUjJDZ2hQTHh0UQ?oc=5",
+    "published": "2026-12-24T00:55:19.000Z",
+    "snippet": "What Is SAP? The Letters, the Software and the Job-Ad Codes Digital Boom"
+  },
+  {
+    "source": "Google News (KR)",
+    "title": "아이티센피엔에스·인스피언, PQC 기반 공급망 보안 사업 맞손 - 데이터넷",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XY056OU5ucFB2QzZtSVVXLUtHQml0UXVxZFhDYlZQMEd5Qm5ZUWJkWTBiTFdtdUJSZjJPZk1hY3d2Q0IyWUoxeXhIX01SS1FOUmc2cmJwTmxLLTJYakZRd1J1U2ltLXNrT3dRdA?oc=5",
+    "published": "2026-12-24T00:24:36.000Z",
+    "snippet": "아이티센피엔에스·인스피언, PQC 기반 공급망 보안 사업 맞손 데이터넷"
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "S/4HANA Cloud Private Edition (018) - 既存ロードバランサのパラメータ変更(AWS)",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/s-4hana-cloud-private-edition-018-%E6%97%A2%E5%AD%98%E3%83%AD%E3%83%BC%E3%83%89%E3%83%90%E3%83%A9%E3%83%B3%E3%82%B5%E3%81%AE%E3%83%91%E3%83%A9%E3%83%A1%E3%83%BC%E3%82%BF%E5%A4%89%E6%9B%B4-aws/ba-p/14547405",
+    "published": "2026-12-24T00:06:05.000Z",
+    "snippet": "はじめにS/4HANAシステムにてロードバランサを作成後、パラメータを変更したい場合、下記のSRテンプレートをご利用願います。SRテンプレート: Modify Hyperscaler Setup Parameters of an Existing LB (Azure/AWS/GCP) 設定変更を依頼可能なパラメータ現時点で変更可能なロードバランサ関連パラメータは下記となります。内部向けロードバランサ:設定項目説明Next Hop Server ChangeNext Hop Serverの追加、削除、または両方Next Hop Server Port ChangeNext Hop Serverがリッスンするポート番号の変更Next Hop Server Protocol Change HTTP or HTTPSNext Hop Serverがリッスンするプロトコル（HTTPまたはHTTPS）"
+  },
+  {
+    "source": "Google News (EN)",
+    "title": "The AI advantage hiding in plain sight in your ERP - Fast Company",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ0I2dlV6Z3AtRXRjTURxZlVxNkdEMnJfcWR6NGc1NWI1TFVSNWtWdHlHYUwxellJU21nTXV6UjA0QkVoM0FpdzRsVW1NX0dFWVNscWRTR2U5SDNFNHdEOGNyLTlZdllPeW1zV2FMYjYtSVQtX2t3SzljVzNFTVplMA?oc=5",
+    "published": "2026-12-23T21:55:06.000Z",
+    "snippet": "The AI advantage hiding in plain sight in your ERP Fast Company"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "SAP’s Pigment Acquisition Raises The Stakes For Enterprise Planning - Forrester",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNFo1dWh1QjFvVlRNaUVCa2JXUGhMRWc4Qkd1bmdVZGlCYnZ3T1dFOVlWTXZ6Vkd0Z2VSRGc0UW52bnF3NFpEbVVXejlOWDYwNmY5Q01XRjRIQnN2VkpaNE02aHp4LTRvbm9veXNXTHQyUWc0MDZWMVlhZFpRdVJnOWs0ekd1VG94OThFdE5HZzRSNERXcVRNbFo5XzB5dXZD?oc=5",
+    "published": "2026-12-23T19:25:20.000Z",
+    "snippet": "SAP’s Pigment Acquisition Raises The Stakes For Enterprise Planning Forrester"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "Kyndryl Evaluates SAP’s In-Application AI Agents in Its Own Operations - ERP Today",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kLW4yelkzMk5IZ2FhMUZTY0ZoWkJqenRRZlF1UUw5a1hNeVdjSEw4WGpOR3NwRjU5YmtCQzVVcGFhc3R6Y0xIOWVzTE93SWdRSERHcENXZjlfYUZwbkR2OGdFSnEyRC1PYWdTS19sWEVBS2M?oc=5",
+    "published": "2026-12-23T17:51:59.000Z",
+    "snippet": "Kyndryl Evaluates SAP’s In-Application AI Agents in Its Own Operations ERP Today"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "SAP’s Free Joule Studio Runtime Ends in December as AI Units Meter Its Agents - ERP Today",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41VFJYS0w5bVoxSGhKVGJTUnF3WHNKdkYydjFYWlNHVVZKaEh2OEhEVjROSUhqZ2MxbnpyQ2VHNlNvdU4yNERVRF9zRk1wRTQ3VnpoblBrVzhUWVhzWkc4RHRBNm14QkRHWHZjOVd3VTZNZEQtMFNSSTBfWQ?oc=5",
+    "published": "2026-12-23T17:42:07.000Z",
+    "snippet": "SAP’s Free Joule Studio Runtime Ends in December as AI Units Meter Its Agents ERP Today"
+  },
+  {
+    "source": "Google News 행사 (KR)",
+    "title": "혼다는 2027년 감사절 행사에서 새로운 전기 오토바이 라인업을 선보일 예정이다. - Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNGREeGdocEtybmNma1E2bGhvSUZQckNwR21XcUF2dTF6NTNvRHBjZ2tCWEIzaVlHZ3JLRFBoX0Jid1Z3WGtaYnBlYU5zZFFlREtzbF9yUjc3bExNa2ttbHAyZnBBLW81eGtuVnZITmlTdEM5NEZkT1RZNGhLUS03bmk3aHJ2MXkzNVBPeHNiNlFQOEJDZmc?oc=5",
+    "published": "2026-12-23T13:57:01.000Z",
+    "snippet": "혼다는 2027년 감사절 행사에서 새로운 전기 오토바이 라인업을 선보일 예정이다. Vietnam.vn"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "SAP poised to add €3bn AI Pigment to palette - Computer Weekly",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSGEzS1ExVkhfdk1oS2ctNjk4U1ZBc0Z3YWk1bkpEdnp1dFU5S2xVeGdLYS1WT0JKQVZINUl5TGZnWUJjU25TUnphM2hoM3o4d05ZWWlBd2pKSXhtMkt4WmlIam1Sa0hLeU1LaE9YLVhBcGhwM3pKcFF2UTI4aHRPQjJVX21BZmtmM1hSTEhETll6czg?oc=5",
+    "published": "2026-12-23T13:48:43.000Z",
+    "snippet": "SAP poised to add €3bn AI Pigment to palette Computer Weekly"
+  },
+  {
+    "source": "Google News 행사 (KR)",
+    "title": "망덴에서 울트라 트레일 러닝 대회가 개최될 예정입니다. - Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRE9qbFNOUjJNOUFHdzN1bG1mR2ptaWxCclU1UVVOS0lfaEs1WHRSWjhaYU85S2hfQjVPWmt6YnRvc2NWc2tKMDdkR0JSLTJabGZUYU9MMjJOb2lpdmhMN092YWdCNjFRQ0dXVkdDaWl5dmlBODZJV0FLY0sxQkFzNG4wOA?oc=5",
+    "published": "2026-12-23T08:12:01.000Z",
+    "snippet": "망덴에서 울트라 트레일 러닝 대회가 개최될 예정입니다. Vietnam.vn"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "SAP to acquire Pigment, eyes AI-first enterprise planning - Constellation Research",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNXg2cktWX3Jxd3dVcXBBTWdKNXcwT2dhYjdfVl94UWFoVUVzUUtzb2tSNEY2c2Ewek5fX2Zsal94MDcwR2xTbE03bjVfLUFaRWctWVl0MEZIWjg4RW1EcDFfTDhEM1RET09IcmtKMjVacTR5cExqdTV6MmY5U25kTWxaSk5QOE9EVklPTHVyejQ2dHVGU3YyUGxTak9yT2c?oc=5",
+    "published": "2026-12-22T17:10:10.000Z",
+    "snippet": "SAP to acquire Pigment, eyes AI-first enterprise planning Constellation Research"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "SAP Plans Pigment Acquisition to Connect Planning With Execution - ERP Today",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vS1B1M3FhUUZyWUtqc3JpX1hvZWFSREFYZzlwTW5Qb3Jzclhvd0N2SzU1V1FmcnJIeHhtZnBud3ptRXNXdVZyNlZCLVpzZVQyUzQ0VlFsZUFJbmFs?oc=5",
+    "published": "2026-12-22T16:16:03.000Z",
+    "snippet": "SAP Plans Pigment Acquisition to Connect Planning With Execution ERP Today"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "SAP's Potential Pigment Acquisition: Why the AI Deal Could Reshape Enterprise Business Planning - BBN Times",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTFJSX0VDa1UwYWd0NkI5cFBvazIybjlnMVlsRHJraHpBOVJVRkRZZHFySDdvaVBaaFJYMWVfVWExeFM5by1SUGZNQ1FZQlI5d3NnSTh4bVNENWZoLUUwcWdPV2JQUS11eGVhemFQQVMwcWxaUHRxc3NiNjI3SlRhblpKbW82d044?oc=5",
+    "published": "2026-12-22T13:26:46.000Z",
+    "snippet": "SAP's Potential Pigment Acquisition: Why the AI Deal Could Reshape Enterprise Business Planning BBN Times"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "SAP stock on 22.12.: Jefferies sees turnaround in 2027 - AktienCheck.de",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VX1pfcTZpNjRaXzE0c1dQMmtHblVTR3M0VEtsQU16dHEtM3lrdU9zUXNjRnQ2NEFRbXBnWnp6eS0xT0c2dVB4U2lLOVFHY20yc3RmY05oZFdQaG04ejNtNDE5N0ZFTGUxY2lYWWhOVUNlYUJLaEV3?oc=5",
+    "published": "2026-12-22T10:25:37.000Z",
+    "snippet": "SAP stock on 22.12.: Jefferies sees turnaround in 2027 AktienCheck.de"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "SAP Stock: Group Targets Billion-Dollar Start-up Buy Pigment - AktienCheck.de",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ickxlVjFCbWd5cHBFX2VaYjFqTmJxakR5cFJfMkx3UDJuQVZDOE40YlJnR0JObl91UllINVN4Tm0xYkF1b2JvWTBvSXB3SVFYUF8xeUx3UF9lUHpMZzVuQmJidmgxbktBRUFOT2dBbw?oc=5",
+    "published": "2026-12-22T09:09:22.000Z",
+    "snippet": "SAP Stock: Group Targets Billion-Dollar Start-up Buy Pigment AktienCheck.de"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "Filler: The Missing \"P\" in ERP - E3-Magazin",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBycWhBRDRLaS1hdnlYM0pNeVpxaWZrMU5YUkpzTXdJWHhZUks3ZUJsZmtTeEp6UW1pLTB6NW43TnRSdk5QZkJkOUdqejlQV0ZIYjNIVHU0YWV3Nkppc0NzelhOekN6by1hUmJtTThvRQ?oc=5",
+    "published": "2026-12-22T08:00:00.000Z",
+    "snippet": "Filler: The Missing \"P\" in ERP E3-Magazin"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "SAP to Acquire Pigment - SAP News Center",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS3FWcDYxVGEyMmtnMXhtcXR4WGpzZVl2LWVTZExVS2VOQUYxRnlrdWFrQi00UFduV0J5WXFKYWF5SmREZHBEekQ2UHpBOFRoZVAyLUNGeHlnaXJxSXRFU3NDZVdBMnBac3dEMnEtUjdaUDdFR1FjNF91U2M5VGVLRS15QWN0RlZQT1drdHhZTncwS2oxTlE?oc=5",
+    "published": "2026-12-22T07:31:27.000Z",
+    "snippet": "SAP to Acquire Pigment SAP News Center"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "Turning Malaysia’s AI ambitions into tangible business performance - The Star",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSGExT2hWbmVINTVtcGY3aVZfT0J4ZGM4SmdvTUhVd3Z6ekRLaVpfM2NuZy1MMEF2cFlkcklpWThwVzhNYml6ckd3NHhUbWxISHpWZnEyVkdPUEpkSm5DZnU5TkhyMEJ4cWRzUVl1ZGg1ODllS2tTV0JrM28wdng1ZlhwRDY0aXN4YmRwRmdRbDMyalRQMGZvUndLXzUtSE1jS2ZXZDFnRnoyZktKN2x6MDZyZw?oc=5",
+    "published": "2026-12-22T00:32:00.000Z",
+    "snippet": "Turning Malaysia’s AI ambitions into tangible business performance The Star"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "The Data Problem Your S/4HANA Migration Didn’t Solve - IBM",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY0JTT3JoSl9fRGh2MFZpUUprUzQ1bkJUUEwxUTk4MFo4bHVOZ1NWSWhoRDFTc2xjMU9DNnRKQ1djUVNNdVpneE03bS1zb0h1NWpXdVppS1BYS0drWkhOVTJOZGpSLW9Fcjk2YjdtRHZPWW9wM1RCS2o3S2JRUjVqMHlKY0VLU1JEZ09BaWxqTQ?oc=5",
+    "published": "2026-12-21T13:08:10.000Z",
+    "snippet": "The Data Problem Your S/4HANA Migration Didn’t Solve IBM"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "SAP Stock: AI Attacks the Model, the Balance Sheet holds firm - AktienCheck.de",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SeUVZMnluaHRZRkxGWXA3Wi1pUGJTV1RFNkdJeVRCblBoeXNYOHBFSjQxbGtlcGg5d0drX2lsajFndngzemxObkpBNlBuVmk4cGdyTTJsb2IwZnJEN2xZYVpjQWQ3OTlpaVJBRGQ1bDZsNGxfaXRr?oc=5",
+    "published": "2026-12-21T08:58:04.000Z",
+    "snippet": "SAP Stock: AI Attacks the Model, the Balance Sheet holds firm AktienCheck.de"
+  },
+  {
+    "source": "Google News 행사 (EN)",
+    "title": "Johns Hopkins Aramco Healthcare Wins Top MENA Honor in SAP Business AI Agent Hackathon - SAP News Center",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS1lGSENkMWJXcDJHcUlvLXVDbndKRVAyOXVTZ01SUWx6SDA5MGtBblVLLUZwNWlIc2RsUHRUa2t6OWEyZGJ0OERYZXpFRDVzNEtVUFp1MzlaUjBjQ2pKX29Lc0l3N0JXaUxxWlVaYUlzUDdlZE5QbmFocGhHRWd0Zk0tZjZXQWxEclJJOHFWN2kzV2NKV2tjemNxejRyYlJxX282Z0xtX1pVakdDX3ZZWTNJYlAybUpTNWFqVzJR?oc=5",
+    "published": "2026-12-21T08:00:00.000Z",
+    "snippet": "Johns Hopkins Aramco Healthcare Wins Top MENA Honor in SAP Business AI Agent Hackathon SAP News Center"
+  },
+  {
+    "source": "Google News 행사 (KR)",
+    "title": "형기 만료가 가까워진 사람들에게 법률 지식을 제공하고 취업 기회를 창출합니다. - Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS0docW9HTXJnRmJwZ3lJVWEta0lsLTVBOXROZVV0VU5ySVhYancwRDZkWDBDMFFjWHowQ0N4WFNrNldtS0VJVDl1ZzVOVF9wcDdyYVZFLTluaUtJendzQTRraVhmeEo4ZWowa1VfRkVadkloaU9WMXEtZXpSVDg3aFhXMy1vbDFOb0ZobUVrQ2tCamFRVG9IbmpkbXR6ZXM?oc=5",
+    "published": "2026-12-19T07:41:16.000Z",
+    "snippet": "형기 만료가 가까워진 사람들에게 법률 지식을 제공하고 취업 기회를 창출합니다. Vietnam.vn"
+  },
+  {
+    "source": "Google News 행사 (KR)",
+    "title": "단트리 신문사는 인공지능, 데이터센터, 그리고 두 자릿수 산업 성장을 위한 에너지에 관한 세미나를 개최할 예정입니다. - Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMHRBU3FFdW5QS1ByczlPQ1A1Y2d1MFlDaVJNZkRLOEx5cTJaWnAzOTY5WThyS0VsUFJGZ2xBVWJESzFPVVhiS0RMOWMyWGhLc25yOE03UWpsQmV1bW13V0JwcDUycVRSV2pmZXhxajhrQ2xqSXBkcjJ0aVNQaWtaNjFGQkJTaEwxZXFOSnkzWjdlbXQzbUlYcXNnUERScUhnTE5Da1FTbzgxTnVCdzJYME54VXBCZEhfUndoZ2tsdzVrTnB0?oc=5",
+    "published": "2026-12-19T01:54:31.000Z",
+    "snippet": "단트리 신문사는 인공지능, 데이터센터, 그리고 두 자릿수 산업 성장을 위한 에너지에 관한 세미나를 개최할 예정입니다. Vietnam.vn"
+  }
+]

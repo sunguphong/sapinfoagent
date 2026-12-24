@@ -1,0 +1,225 @@
+{
+  "overview": "SAP가 AI 기반 기업 계획 플랫폼 Pigment 인수를 발표하면서 계획과 실행을 잇는 전략이 이번 주 최대 화두로 떠올랐습니다. 제품 측면에서는 스케일아웃 정식 출시와 SAP-RPT-TS 기반 예측 강화를 담은 SAP HANA Cloud 12월 릴리스가 공개되었고, Joule Studio 런타임의 무료 제공이 12월에 끝나고 AI Units 기반 과금이 적용된다는 소식도 전해졌습니다. 국내에서는 아이티센피엔에스와 인스피언이 양자내성암호(PQC) 기반 공급망 보안 사업에서 협력하기로 했습니다. 커뮤니티에서는 Cloud ALM과 GLPI 연동, S/4HANA Cloud Private Edition 운영 요청 방법 등 실무형 글이 다수 올라왔습니다.",
+  "categories": [
+    {
+      "name": "비즈니스·시장",
+      "items": [
+        {
+          "index": 33,
+          "title_ko": "SAP, Pigment 인수 발표",
+          "summary": "SAP가 기업 계획 플랫폼 업체 Pigment를 인수한다고 공식 뉴스 채널을 통해 발표했습니다. 관련 보도들은 이번 인수를 AI 우선 기업 계획 전략과 계획·실행 연결을 위한 행보로 소개했으며, Computer Weekly는 규모를 30억 유로로 전했습니다.",
+          "why": "SAP의 계획 솔루션 방향에 영향을 줄 수 있는 사안이므로 관련 제품을 제안하거나 운영하는 컨설턴트는 후속 로드맵 발표를 지켜볼 필요가 있습니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP to Acquire Pigment - SAP News Center",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS3FWcDYxVGEyMmtnMXhtcXR4WGpzZVl2LWVTZExVS2VOQUYxRnlrdWFrQi00UFduV0J5WXFKYWF5SmREZHBEekQ2UHpBOFRoZVAyLUNGeHlnaXJxSXRFU3NDZVdBMnBac3dEMnEtUjdaUDdFR1FjNF91U2M5VGVLRS15QWN0RlZQT1drdHhZTncwS2oxTlE?oc=5",
+            "published": "2026-12-22T07:31:27.000Z",
+            "snippet": "SAP to Acquire Pigment SAP News Center"
+          }
+        },
+        {
+          "index": 21,
+          "title_ko": "Forrester: SAP의 Pigment 인수로 기업 계획 시장 경쟁 격화",
+          "summary": "Forrester가 SAP의 Pigment 인수가 기업 계획 시장의 판을 키웠다는 취지의 분석을 내놓았습니다. 인수 발표 직후 나온 시장조사기관의 시각이라는 점에서 참고할 만합니다.",
+          "why": "계획 솔루션을 검토 중인 고객에게 시장 구도 변화를 설명할 때 외부 분석 자료로 활용할 수 있습니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP’s Pigment Acquisition Raises The Stakes For Enterprise Planning - Forrester",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNFo1dWh1QjFvVlRNaUVCa2JXUGhMRWc4Qkd1bmdVZGlCYnZ3T1dFOVlWTXZ6Vkd0Z2VSRGc0UW52bnF3NFpEbVVXejlOWDYwNmY5Q01XRjRIQnN2VkpaNE02aHp4LTRvbm9veXNXTHQyUWc0MDZWMVlhZFpRdVJnOWs0ekd1VG94OThFdE5HZzRSNERXcVRNbFo5XzB5dXZD?oc=5",
+            "published": "2026-12-23T19:25:20.000Z",
+            "snippet": "SAP’s Pigment Acquisition Raises The Stakes For Enterprise Planning Forrester"
+          }
+        },
+        {
+          "index": 0,
+          "title_ko": "E3-Magazin: 시장 지배력이 혁신을 죽인다",
+          "summary": "SAP 전문 매체 E3-Magazin이 시장 지배력이 혁신을 저해한다는 주장을 담은 글을 게재했습니다. 제공된 목록에는 제목만 있어 구체적인 논거는 원문 확인이 필요합니다.",
+          "why": "SAP 생태계의 비판적 시각을 파악해 고객의 벤더 종속 우려에 대응하는 데 참고할 수 있습니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "Market Power Kills Innovation - E3-Magazin",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FYXhnd01rY2VwRWdVRmVmQUQ5Ml9XT1ZjUkd4OGR0bW4ydnZzZXdUVGVnc3p5bkpwcjZvS1NvN3BTUUlndFdLcDVYT3R5YUNrbzVxeERoTGIxYmNuWVE?oc=5",
+            "published": "2026-12-24T19:00:00.000Z",
+            "snippet": "Market Power Kills Innovation E3-Magazin"
+          }
+        }
+      ]
+    },
+    {
+      "name": "AI·BTP",
+      "items": [
+        {
+          "index": 23,
+          "title_ko": "SAP Joule Studio 런타임 무료 제공 12월 종료, 에이전트는 AI Units로 과금",
+          "summary": "ERP Today는 SAP의 Joule Studio 런타임 무료 제공이 12월에 종료된다고 보도했습니다. 이후 에이전트 사용량은 AI Units를 기준으로 측정됩니다.",
+          "why": "Joule Studio로 에이전트를 개발하거나 시범 운영 중인 고객은 예상 사용량과 비용, 계약 조건을 바로 점검해야 합니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP’s Free Joule Studio Runtime Ends in December as AI Units Meter Its Agents - ERP Today",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41VFJYS0w5bVoxSGhKVGJTUnF3WHNKdkYydjFYWlNHVVZKaEh2OEhEVjROSUhqZ2MxbnpyQ2VHNlNvdU4yNERVRF9zRk1wRTQ3VnpoblBrVzhUWVhzWkc4RHRBNm14QkRHWHZjOVd3VTZNZEQtMFNSSTBfWQ?oc=5",
+            "published": "2026-12-23T17:42:07.000Z",
+            "snippet": "SAP’s Free Joule Studio Runtime Ends in December as AI Units Meter Its Agents ERP Today"
+          }
+        },
+        {
+          "index": 22,
+          "title_ko": "Kyndryl, 자사 업무에서 SAP 애플리케이션 내장형 AI 에이전트 평가",
+          "summary": "Kyndryl이 SAP 애플리케이션에 내장된 AI 에이전트를 자사 운영 환경에서 평가하고 있다고 ERP Today가 전했습니다. 서비스 기업이 자체 업무를 대상으로 검증에 나선 사례입니다.",
+          "why": "내장형 AI 에이전트의 실제 적용 가능성을 고객과 논의할 때 참고할 수 있는 사례입니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "Kyndryl Evaluates SAP’s In-Application AI Agents in Its Own Operations - ERP Today",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kLW4yelkzMk5IZ2FhMUZTY0ZoWkJqenRRZlF1UUw5a1hNeVdjSEw4WGpOR3NwRjU5YmtCQzVVcGFhc3R6Y0xIOWVzTE93SWdRSERHcENXZjlfYUZwbkR2OGdFSnEyRC1PYWdTS19sWEVBS2M?oc=5",
+            "published": "2026-12-23T17:51:59.000Z",
+            "snippet": "Kyndryl Evaluates SAP’s In-Application AI Agents in Its Own Operations ERP Today"
+          }
+        },
+        {
+          "index": 37,
+          "title_ko": "Johns Hopkins Aramco Healthcare, SAP Business AI 에이전트 해커톤서 MENA 최고상 수상",
+          "summary": "Johns Hopkins Aramco Healthcare가 SAP Business AI 에이전트 해커톤에서 중동·북아프리카(MENA) 지역 최고 영예를 안았습니다. SAP News Center가 수상 소식을 전했습니다.",
+          "why": "의료 업종에서 SAP 기반 AI 에이전트 활용 아이디어를 찾는 실무자에게 참고 사례가 됩니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "Johns Hopkins Aramco Healthcare Wins Top MENA Honor in SAP Business AI Agent Hackathon - SAP News Center",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS1lGSENkMWJXcDJHcUlvLXVDbndKRVAyOXVTZ01SUWx6SDA5MGtBblVLLUZwNWlIc2RsUHRUa2t6OWEyZGJ0OERYZXpFRDVzNEtVUFp1MzlaUjBjQ2pKX29Lc0l3N0JXaUxxWlVaYUlzUDdlZE5QbmFocGhHRWd0Zk0tZjZXQWxEclJJOHFWN2kzV2NKV2tjemNxejRyYlJxX282Z0xtX1pVakdDX3ZZWTNJYlAybUpTNWFqVzJR?oc=5",
+            "published": "2026-12-21T08:00:00.000Z",
+            "snippet": "Johns Hopkins Aramco Healthcare Wins Top MENA Honor in SAP Business AI Agent Hackathon SAP News Center"
+          }
+        },
+        {
+          "index": 10,
+          "title_ko": "의무적 사용에서 전략적 활용으로: 6단계 AI 성숙도 모델",
+          "summary": "AI 기술 도입 과정을 6단계 성숙도 모델로 정리한 SAP Community 글입니다. 각 단계가 무엇을 의미하는지 설명합니다.",
+          "why": "고객의 AI 도입 수준을 진단하고 다음 단계 과제를 논의하는 틀로 활용할 수 있습니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "From Mandated Use to Strategic Leverage: A Six-Stage AI Maturity Model",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/from-mandated-use-to-strategic-leverage-a-six-stage-ai-maturity-model/ba-p/14547414",
+            "published": "2026-12-24T01:55:25.000Z",
+            "snippet": "This post talks about a 6 stage maturity model for the adoption of AI technology and what each stage means."
+          }
+        }
+      ]
+    },
+    {
+      "name": "제품/기술",
+      "items": [
+        {
+          "index": 1,
+          "title_ko": "SAP HANA Cloud 2026년 12월 신기능",
+          "summary": "SAP HANA Cloud 12월 릴리스에서 스케일아웃이 정식 출시(GA)되고 SAP-RPT-TS를 활용한 AI 기반 예측 기능이 강화되었습니다. 성능, 데이터 통합, 보안, 데이터베이스 관리 영역의 개선 사항도 포함됩니다.",
+          "why": "대용량 워크로드의 확장 설계와 시계열 예측 시나리오를 검토할 때 새로운 선택지가 됩니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "What’s New in SAP HANA Cloud – December 2026",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/what-s-new-in-sap-hana-cloud-december-2026/ba-p/14547252",
+            "published": "2026-12-24T13:53:18.000Z",
+            "snippet": "Discover what's new in SAP HANA Cloud with our December 2026 release! From the general availability of scale-out and enhanced AI-powered forecasting with SAP-RPT-TS to innovations in performance, data integration, security, and database administration, we're continuing to expand the capabilities of SAP HANA Cloud as the Database for Business AI."
+          }
+        },
+        {
+          "index": 35,
+          "title_ko": "IBM: S/4HANA 마이그레이션이 해결하지 못한 데이터 문제",
+          "summary": "IBM이 S/4HANA로 전환한 뒤에도 남아 있는 데이터 문제를 주제로 글을 공개했습니다. 시스템 전환만으로 데이터 과제가 모두 해결되지는 않는다는 문제의식을 담고 있습니다.",
+          "why": "전환 프로젝트 범위에 데이터 품질과 거버넌스 과제를 별도로 반영해야 하는지 점검하는 계기가 됩니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "The Data Problem Your S/4HANA Migration Didn’t Solve - IBM",
+            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY0JTT3JoSl9fRGh2MFZpUUprUzQ1bkJUUEwxUTk4MFo4bHVOZ1NWSWhoRDFTc2xjMU9DNnRKQ1djUVNNdVpneE03bS1zb0h1NWpXdVppS1BYS0drWkhOVTJOZGpSLW9Fcjk2YjdtRHZPWW9wM1RCS2o3S2JRUjVqMHlKY0VLU1JEZ09BaWxqTQ?oc=5",
+            "published": "2026-12-21T13:08:10.000Z",
+            "snippet": "The Data Problem Your S/4HANA Migration Didn’t Solve IBM"
+          }
+        }
+      ]
+    },
+    {
+      "name": "국내 동향",
+      "items": [
+        {
+          "index": 18,
+          "title_ko": "아이티센피엔에스·인스피언, PQC 기반 공급망 보안 사업 협력",
+          "summary": "아이티센피엔에스와 인스피언이 양자내성암호(PQC) 기반 공급망 보안 사업에서 협력하기로 했습니다. 양사는 포스트 양자 시대에 대비해 공급망까지 양자내성암호 전환을 넓히는 데 힘을 모읍니다.",
+          "why": "기업 간 연계 구간의 암호화 체계도 향후 전환 대상이 될 수 있어 SAP 인터페이스 보안 담당자가 동향을 살펴볼 만합니다.",
+          "article": {
+            "source": "Google News (KR)",
+            "title": "아이티센피엔에스·인스피언, PQC 기반 공급망 보안 사업 맞손 - 데이터넷",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XY056OU5ucFB2QzZtSVVXLUtHQml0UXVxZFhDYlZQMEd5Qm5ZUWJkWTBiTFdtdUJSZjJPZk1hY3d2Q0IyWUoxeXhIX01SS1FOUmc2cmJwTmxLLTJYakZRd1J1U2ltLXNrT3dRdA?oc=5",
+            "published": "2026-12-24T00:24:36.000Z",
+            "snippet": "아이티센피엔에스·인스피언, PQC 기반 공급망 보안 사업 맞손 데이터넷"
+          }
+        }
+      ]
+    },
+    {
+      "name": "커뮤니티·기술팁",
+      "items": [
+        {
+          "index": 4,
+          "title_ko": "SAP Cloud ALM과 GLPI 연동: 상태 모니터링 알림을 티켓으로 전환",
+          "summary": "SAP Cloud ALM Health Monitoring과 오픈소스 ITSM 플랫폼 GLPI를 양방향으로 연결한 실제 구현 사례입니다. 모니터링에서 발생한 알림이 GLPI로 전달되어 서비스 데스크의 처리로 이어지도록 구성했습니다.",
+          "why": "Cloud ALM 알림을 기존 서비스 데스크 프로세스와 연결하려는 운영팀이 설계 참고 자료로 쓸 수 있습니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "SAP Cloud ALM Integration with GLPI: Turning Health Monitoring Alerts into Tickets",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/sap-cloud-alm-integration-with-glpi-turning-health-monitoring-alerts-into/ba-p/14546315",
+            "published": "2026-12-24T07:36:31.000Z",
+            "snippet": "An alert that nobody acts on is just noise. SAP Cloud ALM Health Monitoring is great at detecting issues in your SAP landscape, but the action happens in the service desk. For many European companies, that service desk is GLPI, the open-source and sovereign ITSM platform.In this blog, I share a real implementation that connects the two tools in both directions. A Health Monitoring alert opens a GL"
+          }
+        },
+        {
+          "index": 2,
+          "title_ko": "하나의 GitHub 저장소로 여러 PPMS SCV 관리: Hyperspace 브랜치 단위 매핑",
+          "summary": "Hyperspace에서 PPMS 소프트웨어 컴포넌트 버전(SCV)과의 실제 매핑 단위는 저장소가 아닌 브랜치이므로, 저장소 하나로 여러 SCV를 동시에 지원할 수 있다고 설명합니다. 아키텍처와 보안 점검 결과에 미치는 영향, 단계별 설정 방법을 다룹니다.",
+          "why": "Hyperspace 환경에서 여러 버전을 병행 관리하는 개발팀이 저장소 구조와 보안 결과 관리 방식을 정하는 데 도움이 됩니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "One GitHub Repository, Multiple PPMS SCVs - Branch-Level Mapping in Hyperspace Explained",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/one-github-repository-multiple-ppms-scvs-branch-level-mapping-in-hyperspace/ba-p/14547581",
+            "published": "2026-12-24T11:42:48.000Z",
+            "snippet": "Most Hyperspace onboarding guides describe a one-to-one relationship between a GitHub repository and a PPMS Software Component Version. The actual mapping unit is the branch, meaning one repository can serve multiple SCVs simultaneously.This post explains the architecture, the security findings implications, and the step-by-step configuration."
+          }
+        },
+        {
+          "index": 9,
+          "title_ko": "S/4HANA Cloud Private Edition (021): 클라이언트 000 사용자 생성",
+          "summary": "ABAP 시스템의 클라이언트 000에서 기술 설정과 운영 업무를 수행할 사용자를 서비스 요청(SR)으로 생성하는 방법을 소개합니다. 'Create Initial User for ABAP System' 템플릿을 사용하며, 여러 시스템을 선택해 각각 여러 사용자를 한 번에 만들 수 있습니다.",
+          "why": "Private Edition에서 클라이언트 000 접근이 필요한 Basis 담당자가 요청 절차를 빠르게 파악할 수 있습니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "S/4HANA Cloud Private Edition (021) - クライアント000でのユーザ作成",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/s-4hana-cloud-private-edition-021-%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88000%E3%81%A7%E3%81%AE%E3%83%A6%E3%83%BC%E3%82%B6%E4%BD%9C%E6%88%90/ba-p/14547418",
+            "published": "2026-12-24T02:10:17.000Z",
+            "snippet": "はじめにSAP S/4HANA Cloud Private Editionでは、ABAPシステムのクライアント000で技術設定や運用業務を行うためのユーザを、サービスリクエスト（SR）で作成できます。今回は、クライアント000上に顧客向けの技術ユーザまたは管理ユーザを作成する方法について紹介します。SRテンプレート：Create Initial User for ABAP System クライアント000上にユーザ作成「Create Initial User for ABAP System」のSRを作成し、対象のABAPシステム(SID)と作成するユーザを選択します。複数のシステムを同時に選択し、選択した各システムに複数のユーザを作成できます。SAP Enterprise Cloud Servicesのサービス範囲内で管理される、クライアント000の標準的な顧客向けユーザには以下があります"
+          }
+        },
+        {
+          "index": 15,
+          "title_ko": "S/4HANA Cloud Private Edition (020): 원격 클라이언트 복사",
+          "summary": "RFC 연결을 이용해 다른 시스템의 클라이언트에서 설정과 데이터를 복사하는 원격 클라이언트 복사를 설명합니다. 대상 클라이언트가 이미 있으면 데이터가 덮어써지므로 복사 범위와 시스템 간 호환성, 연결 요건을 사전에 확인해야 합니다.",
+          "why": "테스트·검증·교육용 클라이언트를 준비할 때 데이터 손실 위험을 줄이는 점검 자료로 활용할 수 있습니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "S/4HANA Cloud Private Edition (020) - リモートクライアントコピー",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/s-4hana-cloud-private-edition-020-%E3%83%AA%E3%83%A2%E3%83%BC%E3%83%88%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E3%82%B3%E3%83%94%E3%83%BC/ba-p/14547409",
+            "published": "2026-12-24T01:19:53.000Z",
+            "snippet": "はじめにS/4HANAの運用では、別のシステムにある既存クライアントから、RFC接続を利用して設定やデータをコピーすることがあります。この操作をリモートクライアントコピーと呼びます。主な利用ケースは以下のとおりです。別システムの既存の設定を基に、新たなテスト用クライアントを準備する。別システムのクライアントを基に、検証用の環境を用意する。研修や操作確認に使用するクライアントを別システムに準備する。コピー対象は選択するプロファイルによって異なります。コピー先が既に存在する場合はデータが上書きされるため、対象クライアントとコピーするデータを事前に確認してください。また、コピー元とコピー先のシステムの互換性や接続要件も確認する必要があります。同一システム内でコピーするローカルクライアントコピーについては、S/4HANA Cloud Private Edition (019) - ロカールクライア"
+          }
+        },
+        {
+          "index": 19,
+          "title_ko": "S/4HANA Cloud Private Edition (018): 기존 로드밸런서 파라미터 변경(AWS)",
+          "summary": "이미 생성된 로드밸런서의 파라미터를 전용 SR 템플릿으로 변경하는 방법을 안내합니다. 내부용 로드밸런서는 Next Hop Server의 추가·삭제와 포트, 프로토콜(HTTP/HTTPS) 변경 등을 요청할 수 있습니다.",
+          "why": "AWS 기반 Private Edition의 네트워크 구성을 바꿀 때 SR로 요청 가능한 항목을 미리 확인할 수 있습니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "S/4HANA Cloud Private Edition (018) - 既存ロードバランサのパラメータ変更(AWS)",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/s-4hana-cloud-private-edition-018-%E6%97%A2%E5%AD%98%E3%83%AD%E3%83%BC%E3%83%89%E3%83%90%E3%83%A9%E3%83%B3%E3%82%B5%E3%81%AE%E3%83%91%E3%83%A9%E3%83%A1%E3%83%BC%E3%82%BF%E5%A4%89%E6%9B%B4-aws/ba-p/14547405",
+            "published": "2026-12-24T00:06:05.000Z",
+            "snippet": "はじめにS/4HANAシステムにてロードバランサを作成後、パラメータを変更したい場合、下記のSRテンプレートをご利用願います。SRテンプレート: Modify Hyperscaler Setup Parameters of an Existing LB (Azure/AWS/GCP) 設定変更を依頼可能なパラメータ現時点で変更可能なロードバランサ関連パラメータは下記となります。内部向けロードバランサ:設定項目説明Next Hop Server ChangeNext Hop Serverの追加、削除、または両方Next Hop Server Port ChangeNext Hop Serverがリッスンするポート番号の変更Next Hop Server Protocol Change HTTP or HTTPSNext Hop Serverがリッスンするプロトコル（HTTPまたはHTTPS）"
+          }
+        }
+      ]
+    }
+  ]
+}
