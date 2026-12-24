@@ -1,0 +1,295 @@
+{
+  "overview": "12월 3주 전국 아파트값은 보합이었지만, 서울은 0.11% 하락하고 경기는 올라 지역별 흐름이 엇갈렸습니다. 서울 전셋값은 0.05% 올랐으며, 국토교통부 장관은 전세 매물이 회복되고 오름폭도 줄고 있다고 평가했습니다. 정책 쪽에서는 호남반도체 산단 주변 토지거래허가구역 94% 축소와 외국인 부동산 위법 의심 거래 543건 적발이 눈에 띕니다. 동탄에서는 올해 집값이 24% 올랐다는 보도와 함께, 화성시가 동탄2신도시 신규 나들목 설치를 위한 사전타당성조사 용역에 착수했다는 소식이 나왔습니다.",
+  "categories": [
+    {
+      "name": "시장·시세",
+      "items": [
+        {
+          "index": 23,
+          "title_ko": "전국 아파트값 보합…서울 매매가격 0.11% 하락, 전셋값은 0.05% 상승",
+          "summary": "주간 조사에서 전국 아파트 매매가격은 보합을 기록했습니다. 서울은 매매가격이 0.11% 내린 반면 전셋값은 0.05% 올라 매매와 전세의 방향이 갈렸습니다.",
+          "why": "서울에서 매매가는 내리고 전셋값은 오르고 있어, 실수요자가 매수와 전세 비용을 다시 비교해 볼 만한 시점입니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "전국 아파트값 보합…서울 매매가격 0.11% 하락, 전셋값은 0.05% 상승 - 포인트데일리",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1udmYzZEhxbTdHT0tpMnpoR3cyc1N5SUFYdVU2TFpGY3ZqRDUtYXo5SU10SHp1SE51bVNqR2lDZ3ZjaHRfN194QjlRZE9aMHNUc1JJLXd0YktkNW1UZnpZR19sU1RXQVVrM3JpS0NPZ27SAXRBVV95cUxNb2ZNTUNwR0ZTX0NEMUFpaXA3cDhpOG9JZ1lxY29iMTF5S2ljUThtbUZkRjFpQXR0SldQUW5NZWpxX2xLbHJmMmlmYzJpV2ZTa2xTOTBIUlZ6SE9JandTT0Y3V3gyeGgxUWxMR1pHSE5sOXhFbg?oc=5",
+            "published": "2026-12-24T10:10:00.000Z",
+            "snippet": "전국 아파트값 보합…서울 매매가격 0.11% 하락, 전셋값은 0.05% 상승 포인트데일리"
+          }
+        },
+        {
+          "index": 18,
+          "title_ko": "서울 아파트값 4주째 하락…25개 자치구 중 12곳 내림세",
+          "summary": "서울 아파트값이 4주째 하락했고, 25개 자치구 가운데 12곳이 내림세를 보였습니다. 다른 매체는 '2주 연속 하락'으로 보도해 하락 기간은 기사마다 차이가 있습니다.",
+          "why": "하락한 자치구가 절반 정도여서, 서울 전체 평균보다 관심 지역의 흐름을 따로 확인하는 것이 중요합니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "서울 아파트값 4주째 하락…25개 자치구 중 12곳 내림세 - 한겨레",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4Z0F0b2VDTTF0X2pGVHR5SENPWWM4T0VjZnJ2NnJLeXlRSlpCLUlXZ0gtblBwMjFZZTRBcnZ6R3dDZzNaZ3ZYeWg1cE5ORFBodmwyRFB1Ym9WSUVPS2JMMldPNTRYWVJyWExZVkVoWS1wZw?oc=5",
+            "published": "2026-12-24T11:35:00.000Z",
+            "snippet": "서울 아파트값 4주째 하락…25개 자치구 중 12곳 내림세 한겨레"
+          }
+        },
+        {
+          "index": 25,
+          "title_ko": "강남 -0.22% 하락에도 경기는 상승…연말 아파트값 '디커플링'",
+          "summary": "강남 아파트값이 0.22% 내린 반면 경기 지역은 상승해 수도권 안에서도 흐름이 엇갈렸습니다. 다른 보도에서도 강남3구 약세와 경기 남부 상승세가 함께 언급됐습니다.",
+          "why": "경기 남부 매수를 고려한다면 서울 하락 소식만 보고 가격 조정을 기대하기는 어려울 수 있습니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "강남 -0.22% 주저앉는데 경기는 뛰었다…연말 아파트값 ‘디커플링’ - 청년투데이",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EVkdJUE16MFgxa2tPZW1ZNnREVGtIemdsSUFuM1JLNVdWemFpRnY2MFZTeklCVEZuRTJIYURyR2VWal9lUGhGWkdhUnplMGF1UkhRUi1jNk1vWUlFNGpzUl9GVFFrSllITEE?oc=5",
+            "published": "2026-12-24T09:37:19.000Z",
+            "snippet": "강남 -0.22% 주저앉는데 경기는 뛰었다…연말 아파트값 ‘디커플링’ 청년투데이"
+          }
+        },
+        {
+          "index": 24,
+          "title_ko": "은마 30억 원 선 깨지고 강남 밖도 5억 원 '뚝'…심상찮은 서울",
+          "summary": "강남 재건축 대표 단지인 은마아파트의 가격이 30억 원 아래로 내려갔다는 보도입니다. 강남 이외 지역에서도 5억 원가량 떨어진 사례가 나온 것으로 전해졌습니다.",
+          "why": "큰 폭의 하락 사례는 시장 심리를 보여주지만 개별 거래일 수 있어, 실거래가와 거래량을 함께 확인해야 합니다.",
+          "article": {
+            "source": "Google News 정책·규제",
+            "title": "은마 30억 깨지고 강남 밖도 5억 '뚝'…서울 심상찮다 - 한국경제",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iYkFIbGg2Y3daWHRWQndZRlc4bXJHUUJHUmR1amlsbXhDbVhBcTMybDFJTndzdU9JcU9jWjF3SEh4LWpaa3A0RlZGaHFBMDNJMzNGTkkyU2F0Zw?oc=5",
+            "published": "2026-12-24T09:40:33.000Z",
+            "snippet": "은마 30억 깨지고 강남 밖도 5억 '뚝'…서울 심상찮다 한국경제"
+          }
+        },
+        {
+          "index": 3,
+          "title_ko": "서울 아파트 매매수급, 수요·공급 균형 수준에 근접",
+          "summary": "서울 아파트의 평균 매매수급 지표가 수요와 공급이 동등한 수준에 가까워졌습니다.",
+          "why": "수급이 균형에 가까우면 매수자와 매도자 어느 한쪽이 일방적으로 유리하지 않아 가격 협상의 여지를 살펴볼 수 있습니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "서울 아파트 평균 매매수급, 수요·공급 동등 수준 근접 - 연합뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oTXU1YXlfNW9YV3F6VjloUFVRMGVSd2I1amNMQ3N4NXRaVmNPdHcyZXZzREFVR0tMV0tCM0t0dGE1Y0dHYzd4Q2ROYWJuVFZPY2l4V1FKSU1mLVnSAWBBVV95cUxNQXNRUHN5aXhINnhRZHNGSzhYLUg3aGtNUk9UVkNQZFVYUmNOSUtUWVp4czZRejEyQnVKV1gzbUQzazV4Z0N6bTBUYS1JeUNFcEo2ZnJoYWkzRWhYc005SW0?oc=5",
+            "published": "2026-12-24T21:01:01.000Z",
+            "snippet": "서울 아파트 평균 매매수급, 수요·공급 동등 수준 근접 연합뉴스"
+          }
+        },
+        {
+          "index": 10,
+          "title_ko": "오를까 내릴까…내년 집값, 금리 부담 속 전망 엇갈려",
+          "summary": "2027년 집값을 두고 상승과 하락 전망이 엇갈리고 있습니다. 금리 부담이 주요 변수로 꼽혔습니다.",
+          "why": "방향성이 불확실한 만큼 집값 상승 기대보다 감당할 수 있는 대출 상환액을 기준으로 계획을 세우는 편이 안전합니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "오를까 내릴까…내년 집값, 금리 부담 속 전망 엇갈려 - 더구루",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VUUFid3NNbTFaTHl5RUtmc0paOGpSVnIzRE8xRGl1REVlSU1SOGxYaGJsX18ybzc0MDl2V25tRzRoY3BwSldZVmhqWFExT29oV18zbjFnQkk5d0IyT3JpeGkxSQ?oc=5",
+            "published": "2026-12-24T15:00:28.000Z",
+            "snippet": "오를까 내릴까…내년 집값, 금리 부담 속 전망 엇갈려 더구루"
+          }
+        }
+      ]
+    },
+    {
+      "name": "전월세",
+      "items": [
+        {
+          "index": 29,
+          "title_ko": "홍지선 장관 \"서울 전세 매물 회복 흐름…오름폭도 점차 줄어\"",
+          "summary": "홍지선 장관은 서울 전세 매물이 회복되는 흐름이며 전셋값 오름폭도 점차 줄고 있다고 밝혔습니다. 다만 서울 전월세 가격 상승이 이어지고 매물이 강남에 몰려 있다는 지적도 별도 보도에서 나왔습니다.",
+          "why": "정부 진단과 체감 상황이 다를 수 있어, 전세를 구한다면 희망 지역의 실제 매물 수를 직접 확인해야 합니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "홍지선 장관 \"서울 전세 매물 회복 흐름…오름폭도 점차 줄고 있어\" - 뉴스1",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tYjhabWZDUkNkZWxHeXNFVWx3dl84SkhyZXExTlp1ZWJDMW1mZDlCSmNfSmlXVURxeFBzLS1UdEd2ZWg5VkJrX1pJLXRLUXBWcXg5WlRYVkg1LVk?oc=5",
+            "published": "2026-12-24T09:11:10.000Z",
+            "snippet": "홍지선 장관 \"서울 전세 매물 회복 흐름…오름폭도 점차 줄고 있어\" 뉴스1"
+          }
+        },
+        {
+          "index": 0,
+          "title_ko": "\"5억 전세 살다 2500만 원 더 내라고?\"…내년 서울 집값 흔들 변수는",
+          "summary": "5억 원 전세의 보증금을 2,500만 원, 즉 5% 올려 주는 상황을 예로 들며 내년 서울 집값의 변수를 짚은 기사입니다.",
+          "why": "내년에 재계약을 앞둔 세입자라면 보증금 인상분을 미리 자금 계획에 반영해 둘 필요가 있습니다.",
+          "article": {
+            "source": "Google News 부동산 시장",
+            "title": "\"5억 전세 살다 2500만원 더 내라고?\"…내년 서울 집값 흔들 변수는 - 파이낸셜뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kSjBZOUhqS2dtMW40d0I5QmpTU0FmMTJRYVdSakhYSmppM3RLOFNoSzVrd3I2Y1ZzVkpIRUEzc080ejBLNW8yV3ozOWYwbHlmNHVMRzktWHVCZw?oc=5",
+            "published": "2026-12-24T21:30:00.000Z",
+            "snippet": "\"5억 전세 살다 2500만원 더 내라고?\"…내년 서울 집값 흔들 변수는 파이낸셜뉴스"
+          }
+        }
+      ]
+    },
+    {
+      "name": "정책·규제",
+      "items": [
+        {
+          "index": 13,
+          "title_ko": "호남반도체 산단 주변 토지거래허가구역 94% 축소",
+          "summary": "전남광주통합특별시가 호남반도체 산단 주변 토지거래허가구역을 재정비해 지정 면적을 94% 줄입니다. 시행일과 해제되는 구체적인 지번은 제공된 기사 정보에 없어 공고 확인이 필요합니다.",
+          "why": "허가구역에서 빠지면 토지 거래가 쉬워지지만, 개발 기대에 따른 단기 가격 변동에는 주의해야 합니다.",
+          "article": {
+            "source": "Google News 정책·규제",
+            "title": "호남반도체 산단 토허구역 94% 축소 - 서울신문",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE13WGxvazdCeVlGU3BLaG5yVlhzUHlEblBHTlJtaVRvTG1VOS14VVZxSHZMdkpmZXEwMTZoS3hfNGJhdXhOVjlRTDY2cWZ5OHhwZkJYalNRNA?oc=5",
+            "published": "2026-12-24T14:25:19.000Z",
+            "snippet": "호남반도체 산단 토허구역 94% 축소 서울신문"
+          }
+        },
+        {
+          "index": 22,
+          "title_ko": "외국인 부동산 '위법 의심' 543건 적발…강남3구·용산에 집중",
+          "summary": "외국인의 부동산 거래에서 위법이 의심되는 사례 543건이 적발됐습니다. 적발 사례는 서울 강남3구와 용산에 집중됐습니다.",
+          "why": "고가 주택 지역의 외국인 거래에 대한 감시가 강화될 수 있어 해당 지역 수요에 영향을 줄 수 있습니다.",
+          "article": {
+            "source": "Google News 정책·규제",
+            "title": "외국인 부동산 ‘위법 의심’ 543건 적발…서울 강남3구·용산에 집중 - 공감신문",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qUDdvZVJDYnJTWENGYnVQNlY2MVdRTTBDZXIzUzBQMVd5SXVfd1FfV1gxQVFFYmdqT2NlNXNDMVJlWVVqdjRfWEJveGpwc2NzUndWcTBUc1J0d0d4azhBLXR4bUlmZ1Zk?oc=5",
+            "published": "2026-12-24T10:24:58.000Z",
+            "snippet": "외국인 부동산 ‘위법 의심’ 543건 적발…서울 강남3구·용산에 집중 공감신문"
+          }
+        },
+        {
+          "index": 26,
+          "title_ko": "국토교통부, 공공임대주택 입주 문턱 낮춘다",
+          "summary": "국토교통부가 주거 안정을 위해 공공임대주택의 입주 문턱을 낮추기로 했습니다. 완화되는 자격 요건과 시행 시기는 제공된 기사 정보에 없어 국토교통부 발표문 확인이 필요합니다.",
+          "why": "그동안 자격 요건에 걸렸던 무주택 가구라면 신청 가능 여부를 다시 확인해 볼 만합니다.",
+          "article": {
+            "source": "Google News 정책·규제",
+            "title": "국토교통부, 공공임대주택의 입주 문턱을 낮춰 국민의 실질적인 주거 안정을 도모 - 정경시사 FOCUS",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ic1RMSmFJU1hXM1Rmc0JvMXdKQzdVeXNpR2x1aWtpU19IVlN1NzNYY0Q4cjJlLUN6OC1saERCTHpuM1FSREdmalNZZjFGMk5oMWZHR0o0cEpyM1oxRDJOeFpJcGZpLTVL?oc=5",
+            "published": "2026-12-24T09:30:16.000Z",
+            "snippet": "국토교통부, 공공임대주택의 입주 문턱을 낮춰 국민의 실질적인 주거 안정을 도모 정경시사 FOCUS"
+          }
+        }
+      ]
+    },
+    {
+      "name": "지역 동향",
+      "items": [
+        {
+          "index": 27,
+          "title_ko": "2만 명 오는 세종·원주 입주물량 '1%'…청사 후보지 벌써 신고가",
+          "summary": "2만 명의 유입이 예상되는 세종과 원주의 입주물량이 '1%' 수준에 그친다는 보도입니다. 청사 후보지 주변에서는 벌써 신고가 거래가 나온 것으로 전해졌습니다.",
+          "why": "인구 유입에 비해 새 아파트가 부족하면 매매와 전월세 가격이 함께 오를 수 있습니다.",
+          "article": {
+            "source": "Google News 분양·청약",
+            "title": "2만명 오는 세종·원주 입주물량 ‘1%’…청사 후보지 벌써 신고가 - 서울경제",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wX0NDV25YRzBwTWRQVEhHSmJVbjVKUWpOd2tFN2p3U1h6cHRuOHhlbnJ0UXFWN0ZVWTZHT3ZfYkhmejhDalFVeW5vQmJ6RTBlX2fSAVNBVV95cUxNWTdYTTFYX255OGVwMlh1dm9vbWNPOVRzbkxveDZmZUFwYTdreVplWmJIM0FsY2pXMWFBcm1TNnJyZ3draWRGbEZSdkZqTzNtTXVwRQ?oc=5",
+            "published": "2026-12-24T09:19:21.000Z",
+            "snippet": "2만명 오는 세종·원주 입주물량 ‘1%’…청사 후보지 벌써 신고가 서울경제"
+          }
+        },
+        {
+          "index": 4,
+          "title_ko": "\"7만 5천 명 지방으로\"…공공기관 대이동, 집값 들썩일 곳은?",
+          "summary": "공공기관 지방 이전으로 약 7만 5천 명이 이동할 것이라는 전망과 함께, 집값에 영향을 받을 지역을 짚었습니다.",
+          "why": "이전 지역의 주택 수요가 늘 수 있지만, 확정되지 않은 후보지에 미리 투자하는 것은 위험이 큽니다.",
+          "article": {
+            "source": "Google News 부동산 시장",
+            "title": "“7.5만명 지방으로”…공공기관 대이동, 집값 들썩일 곳은? [이슈파이팅] - MTN 머니투데이방송",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rb3J3TnAwQV9nSUhpY1pGbXFNUWZxVVN0bU9rNmZ4QmYtY2ZqNjJjcHhscGFhbUFSUGplXzRZSmVGSzZnUFdieXdBMGNxUnN3bmJKc181UkNKY3NVQXNF?oc=5",
+            "published": "2026-12-24T20:00:30.000Z",
+            "snippet": "“7.5만명 지방으로”…공공기관 대이동, 집값 들썩일 곳은? [이슈파이팅] MTN 머니투데이방송"
+          }
+        },
+        {
+          "index": 33,
+          "title_ko": "세종 아파트 매매가격 3주 연속 상승",
+          "summary": "세종시 아파트 매매가격이 3주 연속 올랐습니다. 전국 평균이 보합에 머문 것과 대비되는 흐름입니다.",
+          "why": "세종에서 내 집 마련을 준비한다면 상승세가 이어지는지와 입주물량을 함께 살펴봐야 합니다.",
+          "article": {
+            "source": "Google News 아파트 매매·전세",
+            "title": "세종 아파트 매매 3주 연속 상승 - 뉴스엔톡",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1STHV5RTJtdFBGamRqbV9DcF9IUldTS0FFVVI5V3Vqck05MHV1SjJMUjhpZTJsYnk2VE14Sk8wbG1EcVUwNXBaNFpiYWh5WkhtWlNzWVI1eFdrVUpRdkJ4M2hSVktlZGgwcnFLUA?oc=5",
+            "published": "2026-12-24T08:50:51.000Z",
+            "snippet": "세종 아파트 매매 3주 연속 상승 뉴스엔톡"
+          }
+        }
+      ]
+    },
+    {
+      "name": "동탄 소식",
+      "items": [
+        {
+          "index": 6,
+          "title_ko": "강남 4구는 올해 상승분 다 반납했는데…동탄은 왜 24%나 올랐나",
+          "summary": "강남 4구가 올해 상승분을 모두 반납한 것과 달리 동탄 집값은 24% 올랐다는 보도입니다. 기사는 동탄이 강세를 보인 배경을 다뤘습니다.",
+          "why": "단기간에 크게 오른 만큼 동탄 매수를 고려한다면 추가 상승 기대와 가격 부담을 함께 따져봐야 합니다.",
+          "article": {
+            "source": "Google News 동탄",
+            "title": "강남 4구 올해 상승분 다 날렸는데…동탄은 왜 24%나 올랐나 - 세계일보",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1SekFmdEtXOFVwT00tZ0NCUmEwZ3d2Yzd5VWpfcjY5T1pSV0F6Rlh0YXFMbURGTUd4RVpBYTlkcUNDc2hvQ0ZzeTdJWFdyY3hRclpaTjJ3WmY?oc=5",
+            "published": "2026-12-24T20:00:00.000Z",
+            "snippet": "강남 4구 올해 상승분 다 날렸는데…동탄은 왜 24%나 올랐나 세계일보"
+          }
+        },
+        {
+          "index": 1,
+          "title_ko": "화성시, 동탄2신도시 신규 나들목 설치 추진…사전타당성조사 용역 착수",
+          "summary": "화성시가 동탄2신도시에 새 나들목을 설치하기 위한 사전타당성조사 용역에 착수했습니다. 아직 타당성을 검토하는 초기 단계로, 설치가 확정된 것은 아닙니다.",
+          "why": "실현되면 고속도로 접근성이 좋아질 수 있지만, 초기 단계인 만큼 확정된 호재로 보기는 이릅니다.",
+          "article": {
+            "source": "Google News 동탄",
+            "title": "화성특례시, 동탄2신도시 신규 나들목 설치 추진… 사전타당성조사 용역 착수 - 서프라이즈뉴스",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qNTlrZHhuM3lxUFhOTjBOU3l0c1dHWFRaQnRMXzZmQ09vRkVKX0VFMzJDdWhsVU9XNXhRVkU1YzdOMkRBZTBDVHZJWmJiVnAxYTRhZy13T1dTTEFXbVh3MlN3MHVkUnJfYUZMMkRB?oc=5",
+            "published": "2026-12-24T21:08:48.000Z",
+            "snippet": "화성특례시, 동탄2신도시 신규 나들목 설치 추진… 사전타당성조사 용역 착수 서프라이즈뉴스"
+          }
+        },
+        {
+          "index": 8,
+          "title_ko": "장동희 화성시의원, 동탄역 버스터미널 지하화·경부고속도로 직결 제안",
+          "summary": "장동희 화성시의원이 5분 발언에서 동탄 복합환승센터 조성 방향을 제시했습니다. 동탄역 버스터미널을 지하화하고 경부고속도로와 직접 연결하자는 내용으로, 확정된 계획이 아닌 의원 제안입니다.",
+          "why": "채택되면 동탄역 환승 편의와 주변 교통이 개선될 수 있어 화성시의 후속 검토를 지켜볼 만합니다.",
+          "article": {
+            "source": "Google News 동탄",
+            "title": "장동희 화성시의원, 동탄역 버스터미널 지하화·경부고속도로 직결 제안 - 미디어와이",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CZ3ZvN0hJZEdQd0pSTTd4aUxSRGk0OThrQW8xRmtjTmt0dWRCZGtGYmZ5YUVSUE9BVEdLSGtrdmR2dE4wM2dSQVR0cDhrNUhFUlJDNk9kOFBWQ1A2QklObGxyMkp3Q0VKdHp2N0F30gFuQVVfeXFMTkJndm83SElkR1B3SlJNN3hpTFJEaTQ5OGtBbzFGa2NOa3R1ZEJka0ZiZnlhRVJQT0FUR0tIa2t2ZHZ0TjAzZ1JBVHRwOGs1SEVSUkM2T2Q4UFZDUDZCSU5sbHIySndDRUp0enY3QXc?oc=5",
+            "published": "2026-12-24T15:54:34.000Z",
+            "snippet": "장동희 화성시의원, 동탄역 버스터미널 지하화·경부고속도로 직결 제안 미디어와이"
+          }
+        },
+        {
+          "index": 43,
+          "title_ko": "아크메르 동탄, 화성시 역대 최대 규모 공공기여금 납부",
+          "summary": "아크메르 동탄이 화성시 역대 최대 규모의 공공기여금을 납부했습니다. 금액과 사용처는 제공된 기사 정보에서 확인되지 않습니다.",
+          "why": "공공기여금이 지역 기반시설에 쓰이면 주민의 생활 여건 개선으로 이어질 수 있습니다.",
+          "article": {
+            "source": "Google News 동탄 트램",
+            "title": "아크메르 동탄, 화성시 역대 최대 규모 공공기여금 납부 - 기호일보",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CMlZrOEtzeWdpX2ZzbWhITDdfVHlwYnhfUG5nVk1POGlFLWlPQVZaR2wwTDhvRE5Gd1ZzcDBSNHh2bXdnZWltMGUzcUJVMVJqYlA1bktGTy1Tc0xudHU1Zy1rOFRJUWU3OXZzSWRXcw?oc=5",
+            "published": "2026-12-24T00:44:25.000Z",
+            "snippet": "아크메르 동탄, 화성시 역대 최대 규모 공공기여금 납부 기호일보"
+          }
+        },
+        {
+          "index": 42,
+          "title_ko": "동탄테크노밸리총연합회, 출범 첫해 송년회 개최",
+          "summary": "올해 출범한 동탄테크노밸리총연합회가 첫 송년회를 열었습니다.",
+          "why": "집값에 직접 영향을 주는 소식은 아니지만, 동탄의 일자리 거점인 테크노밸리의 교류 움직임을 보여줍니다.",
+          "article": {
+            "source": "Google News 동탄",
+            "title": "동탄테크노밸리총연합회, 출범 첫해 송년회 성료 - 화성신문",
+            "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9kVmdjcVd6UnpBQTFpc2lyaGgyeG5TSjZJWWNkVzBuRnZiTjFEUzhxcW9xalE3TE11YmJQYXdxWGNWUQ?oc=5",
+            "published": "2026-12-24T00:51:00.000Z",
+            "snippet": "동탄테크노밸리총연합회, 출범 첫해 송년회 성료 화성신문"
+          }
+        }
+      ]
+    },
+    {
+      "name": "GTX-C",
+      "items": [
+        {
+          "index": 19,
+          "title_ko": "군포시민이 뽑은 올해 최고 시정 뉴스는 'GTX-C 노선 본격 착공'",
+          "summary": "군포시가 발표한 '2026년 10대 뉴스'에서 GTX-C 노선 착공이 1위에 올랐습니다. 시민들이 뽑은 결과로, 교통망 확충에 대한 지역의 기대가 반영됐습니다.",
+          "why": "착공으로 사업은 진전됐지만 개통까지는 시간이 걸리므로, 노선 주변 매수 때는 공사 일정과 이미 반영된 가격을 확인해야 합니다.",
+          "article": {
+            "source": "Google News GTX-C",
+            "title": "군포시민 올해 최고 시정 뉴스는 'GTX-C 노선 본격 착공'...10대 뉴스 - 국제뉴스",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82YUcyMFN2SXdWTktJUXpTRVN6MWJuRWVCZnVMdFZ3aGZuaDZpYzdNQUtYXzcxSmYxdS1vNlQtVExxc01KZG1IN2xkZ09VbUpmcW14VDI2ZHowVlc0NEpsMjh2SVdZNmFFanI3MjhB?oc=5",
+            "published": "2026-12-24T10:35:16.000Z",
+            "snippet": "군포시민 올해 최고 시정 뉴스는 'GTX-C 노선 본격 착공'...10대 뉴스 국제뉴스"
+          }
+        }
+      ]
+    }
+  ]
+}
