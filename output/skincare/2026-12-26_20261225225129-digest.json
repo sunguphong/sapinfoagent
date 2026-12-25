@@ -1,0 +1,150 @@
+{
+  "overview": "오늘은 백반증 치료의 진전, 아토피 신약의 건강보험 등재 임박, 비대면 초진의 먹는 여드름약 처방 제한 등 피부과 치료 소식이 눈에 띕니다. 스킨케어에서는 NAD를 앞세운 '피부 장수' 관리와, 바디·색조 제품까지 넓어진 스킨케어 기능이 주요 흐름입니다. 한겨울에는 찬 바람과 난방으로 피부 장벽이 약해지기 쉬우니 미지근한 물로 짧게 세안하고, 세안 직후 세라마이드·글리세린 등이 든 보습제를 바르며, 낮에는 자외선 차단제를 챙기세요. 오늘 목록에는 동탄 지역 피부관리실 관련 소식이 없었으며, 각 요약은 기사 제목과 일반적인 피부 지식을 바탕으로 작성했으므로 자세한 내용은 원문 확인이 필요합니다.",
+  "categories": [
+    {
+      "name": "피부 건강·치료 소식",
+      "items": [
+        {
+          "index": 16,
+          "title_ko": "아토피 신약 '엡글리스주' 건강보험공단 협상 완료…다음 달 등재",
+          "summary": "아토피 피부염 치료제 엡글리스주가 국민건강보험공단과의 협상을 마치고 다음 달 건강보험에 등재될 예정이라는 소식입니다. 엡글리스(성분명 레브리키주맙)는 아토피 염증에 관여하는 물질인 IL-13을 억제하는 생물학적 주사제입니다.",
+          "why": "겨울철 아토피 악화로 고민이라면 급여 적용 기준과 본인에게 맞는 치료인지 피부과 전문의와 상담해 보세요.",
+          "article": {
+            "source": "Google News (뷰티 제품·성분)",
+            "title": "아토피 신약 '엡글리스주' 공단 협상 완료…내달 등재 - 데일리팜",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wbEY3dTVJQm0xQjM3dVRaTUh6aVAtOXYyeE12aEZOWDQ2czBwZzBBTXYtNzRTUF9KNFlQVXdiYWtoU0Z4dWlYRGtvSUJLT1dSYmQ5SFM1cHZvUWRSaGxn?oc=5",
+            "published": "2026-12-25T02:17:37.000Z",
+            "snippet": "아토피 신약 '엡글리스주' 공단 협상 완료…내달 등재 데일리팜"
+          }
+        },
+        {
+          "index": 22,
+          "title_ko": "비대면 초진서 먹는 여드름약 처방 '제한'…탈모약·인공눈물은 '허용'",
+          "summary": "비대면 초진에서 먹는 여드름약 처방은 제한되고, 탈모약과 인공눈물은 허용된다는 내용입니다. 대표적인 먹는 여드름약인 이소트레티노인은 태아 기형 위험과 심한 건조증 등의 부작용이 있어 의료진의 관리가 필요합니다.",
+          "why": "먹는 여드름약이 필요하다면 대면 진료를 우선 고려하고, 복용 중에는 피부가 예민해질 수 있으니 관리실 방문 시 꼭 알려 주세요.",
+          "article": {
+            "source": "Google News (뷰티 제품·성분)",
+            "title": "비대면 초진서 먹는 여드름약 처방 '제한'…탈모약·인공눈물은 '허용' - MEDI:GATE NEWS",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mcHhQR05ycTBUMFNzcHhkVVU1WGtMeFYzZXMxdUdqb0tWTlNiZmNKLW1FbHFPVEVtbjFmV3Fsbmp6VVotZTFza1FXcGhEQ05ySmg0aUo1NA?oc=5",
+            "published": "2026-12-25T00:10:37.000Z",
+            "snippet": "비대면 초진서 먹는 여드름약 처방 '제한'…탈모약·인공눈물은 '허용' MEDI:GATE NEWS"
+          }
+        },
+        {
+          "index": 1,
+          "title_ko": "Q&A로 돌아본 2026년 피부과: 첫 경구용 백반증 치료제와 화농성 한선염 임상의 난항",
+          "summary": "피부과 전문지 Dermatology Times가 2026년 피부과 분야의 주요 변화를 문답 형식으로 정리했습니다. 첫 먹는 백반증 치료제의 등장과 화농성 한선염(HS) 임상시험의 난항이 핵심 주제입니다.",
+          "why": "해외에서 나온 새 치료제는 국내 허가 여부와 적용 대상이 다를 수 있으므로 전문의에게 확인하는 것이 안전합니다.",
+          "article": {
+            "source": "Google News EN (Dermatology)",
+            "title": "Q&A: 2026 in Dermatology—First Oral Vitiligo Therapy and HS Trial Setbacks - Dermatology Times",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeldxX2RZTFNHcjFJVnZOWDZfeDNRNVZFM0lneDZiLXNCeTJXa1NtYjhkNTRjYlNJZlVpdGlvSENleUc3ZHBTSGE3QThOSVQtNF9kVGpTelBXWVVyenRGY1lEb3pYOEdVRjNGWWtoWUhQUUFLYU9xLXZtZk5waHk0NFc2aEZfWVQ3SGpoLUZfVE02ckNvbXR2bmVfYThITEFidlJGWU5KRQ?oc=5",
+            "published": "2026-12-25T20:06:09.000Z",
+            "snippet": "Q&A: 2026 in Dermatology—First Oral Vitiligo Therapy and HS Trial Setbacks Dermatology Times"
+          }
+        },
+        {
+          "index": 5,
+          "title_ko": "2026년 백반증 치료: 색소 회복, 진행 억제, 개인 맞춤 관리의 발전",
+          "summary": "2026년 백반증 치료의 흐름을 색소 회복, 질환 안정화, 개인별 맞춤 관리라는 세 가지 측면에서 다룬 기사입니다. 백반증은 멜라닌 세포가 손실되어 피부에 흰 반점이 생기는 질환입니다.",
+          "why": "흰 반점이 새로 생기거나 번진다면 미용 관리에 앞서 피부과 진단을 받고, 해당 부위의 자외선 차단에 신경 쓰세요.",
+          "article": {
+            "source": "Google News EN (Dermatology)",
+            "title": "Vitiligo in 2026: Advancing Repigmentation, Disease Stabilization, and Individualized Care - Dermatology Times",
+            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZlJQQ05SVFR3S1VJNDJSZmw1RGZJRTZTOWw5WG9hRXRqZFZtRi1pWUpUNmZFSmdpZlZsdFdqSjF3Y3pMREhkWDVXajNXTDFfaXROT0VWZkE4VmlUcG9RSXVJVzVLWUFfRktsTVZ1SDc1Rktsd19CV2xFYlhsZklLYndpMVo0YlA2RVluTW16bHFlY085eEU2RXRXYUx1UlFQYnZtMzcyczY0TlgybjhPcHRfMlZ3UncwVFRlSTVsamYzSjA?oc=5",
+            "published": "2026-12-25T14:05:40.000Z",
+            "snippet": "Vitiligo in 2026: Advancing Repigmentation, Disease Stabilization, and Individualized Care Dermatology Times"
+          }
+        }
+      ]
+    },
+    {
+      "name": "스킨케어 성분·제품",
+      "items": [
+        {
+          "index": 3,
+          "title_ko": "노화 관리 화두 된 NAD…피부 장수 스킨케어 주목",
+          "summary": "NAD가 노화 관리의 화두로 떠오르며 '피부 장수'를 내세운 스킨케어가 주목받고 있다는 소식입니다. NAD는 세포의 에너지 대사와 DNA 복구에 관여하는 조효소로 나이가 들며 감소하는 경향이 알려져 있지만, 바르는 제품의 노화 개선 효과는 아직 근거가 더 필요합니다.",
+          "why": "새로운 성분에만 기대기보다 자외선 차단제, 레티노이드, 나이아신아마이드처럼 연구가 더 많이 쌓인 성분을 기본으로 삼는 것이 좋습니다.",
+          "article": {
+            "source": "Google News (피부·스킨케어)",
+            "title": "노화 관리 화두 된 NAD…피부 장수 스킨케어 주목 - 재경일보",
+            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WaUZBOVhVZXFwYm54bFRqY3I3WDlEQ2NsZElpWjNCUVhMTFhxUl84dzVpOUYyNXR2elVrellZNkU5QjJRbjMwbkMtYw?oc=5",
+            "published": "2026-12-25T16:34:00.000Z",
+            "snippet": "노화 관리 화두 된 NAD…피부 장수 스킨케어 주목 재경일보"
+          }
+        },
+        {
+          "index": 14,
+          "title_ko": "보습 넘어 탄력·진정까지…바디·색조에 스며든 스킨케어",
+          "summary": "보습 위주였던 바디·색조 제품에 탄력과 진정 등 스킨케어 기능이 더해지는 흐름을 다룬 기사입니다. 얼굴 중심이던 기능성 관리가 몸과 메이크업 영역으로 넓어지고 있음을 보여 줍니다.",
+          "why": "겨울에는 팔다리도 쉽게 건조해지므로 샤워 후 물기가 마르기 전에 바디 보습제를 충분히 발라 주세요.",
+          "article": {
+            "source": "Google News (피부·스킨케어)",
+            "title": "보습 넘어 탄력·진정까지... 바디·색조에 스며든 스킨케어 [최기자의 화장품 털기] - 시장경제신문",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14OUM5WUN5Qk5tNkJWLXRndTVLMG8wVmpFaW16SlZnZnVDaTVINDFpT0hTYl9uNFprNDdtU1RmM0w3NVdmTTRZbTUtcnhWb3publFEWnViRnY0SWdPdFpQa1RjcWZaRHhnSU1SSzZ3cDY?oc=5",
+            "published": "2026-12-25T04:12:35.000Z",
+            "snippet": "보습 넘어 탄력·진정까지... 바디·색조에 스며든 스킨케어 [최기자의 화장품 털기] 시장경제신문"
+          }
+        },
+        {
+          "index": 2,
+          "title_ko": "'짜고, 누르고, 굴리고'…제약업계, '겔' 제형으로 소비자 접점 확대",
+          "summary": "제약업계가 짜거나 누르고 굴리는 등 다양한 사용 방식의 겔 제품으로 소비자와의 접점을 넓히고 있다는 소식입니다. 겔은 일반적으로 산뜻하게 발리고 끈적임이 적은 제형입니다.",
+          "why": "겔 제형은 가볍지만 건성 피부에는 보습력이 부족할 수 있어, 겨울에는 크림을 덧바르면 도움이 됩니다.",
+          "article": {
+            "source": "Google News (뷰티 제품·성분)",
+            "title": "‘짜고, 누르고, 굴리고’…제약업계, ‘겔’로 소비자 접점 늘린다 - 마이데일리",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fRExfMWJLeWU0aG9XWGI5RVVkcFJ6R0g3WTRHd0wyenhfNmptQkc2bjBTWGxjZ0VDSnNEckotNFZEYmgxMEZWQ2FpTjFOY0ZuUF9RVGhkYjRzT0hDaUNwTQ?oc=5",
+            "published": "2026-12-25T16:35:20.000Z",
+            "snippet": "‘짜고, 누르고, 굴리고’…제약업계, ‘겔’로 소비자 접점 늘린다 마이데일리"
+          }
+        }
+      ]
+    },
+    {
+      "name": "뷰티 뉴스",
+      "items": [
+        {
+          "index": 10,
+          "title_ko": "연말연시, 미용 서비스 수요 증가",
+          "summary": "베트남 매체 Vietnam.vn이 연말연시에 미용 서비스 수요가 높아진다고 전했습니다. 모임과 행사가 몰리는 시기에 외모 관리에 대한 관심이 커지는 흐름입니다.",
+          "why": "중요한 일정 직전에는 처음 받는 시술이나 강한 필링을 피하고, 진정·보습 위주의 관리를 여유 있게 예약하세요.",
+          "article": {
+            "source": "Google News (피부·스킨케어)",
+            "title": "연말연시에는 미용 서비스에 대한 수요가 높습니다. - Vietnam.vn",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5iMmR0V2RRdnlLOVdnYjlmZzIwbFpTaldiNUVyaDlLUVh5Qm5zaEtwMjZ4RVRHcDYxWVlzdk9ma3NhMVdRVi0wdk5TbUg0YUltaDQ0dXBVOVNKSTJYcUJXaHNrQ2FPbFJfeXRmbEh5Um5Fdw?oc=5",
+            "published": "2026-12-25T08:50:17.000Z",
+            "snippet": "연말연시에는 미용 서비스에 대한 수요가 높습니다. Vietnam.vn"
+          }
+        },
+        {
+          "index": 13,
+          "title_ko": "2026년 결산 | 세포라: 글로벌 매장 확장, K-뷰티 협업, AI 기반 쇼핑의 부상",
+          "summary": "글로벌 뷰티 유통사 세포라의 2026년을 매장 확장, K-뷰티 파트너십, AI 기반 커머스라는 세 가지 키워드로 정리한 기사입니다. K-뷰티가 세포라의 한 해를 설명하는 주요 주제로 꼽혔습니다.",
+          "why": "AI 제품 추천은 참고용으로 활용하고, 최종 선택은 본인의 피부 타입과 전성분을 확인한 뒤 결정하세요.",
+          "article": {
+            "source": "Google News EN (Beauty Trends)",
+            "title": "2026 in Review | Sephora: Global Retail Expansion, K-Beauty Partnerships and the Rise of AI-Powered Commerce - Global Cosmetics News",
+            "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVkJNVDhLbUQ3bDJFcE80VXg2QlMwZXJZRUFQcWpNMTc2bGJ1blBLbWxSaVc2TGc1LTdrMnU2MkVjYmc2WW95M0RXYldrU3Rsc2dyZnV6LXlhMWpscWZwU25paFFQSUJ3Wko1ZjRIQUdJbXFlVVE3eTdhQUk5LTRqVFl1TmFQNGlEUEVfVU1fdktSQVgtWHhaT2d6UzU2c2pHYUV2Y0w4SWg0XzhUSDllQmRZOVRna29WUnprVzI1NUs1ZjRCSVJQdUhSMTlYclF1UEd5SFViMHA?oc=5",
+            "published": "2026-12-25T06:01:27.000Z",
+            "snippet": "2026 in Review | Sephora: Global Retail Expansion, K-Beauty Partnerships and the Rise of AI-Powered Commerce Global Cosmetics News"
+          }
+        },
+        {
+          "index": 21,
+          "title_ko": "P&G, 스킨케어 브랜드 'Drmtlgy' 품으며 포트폴리오 확대",
+          "summary": "생활용품 기업 P&G가 스킨케어 브랜드 Drmtlgy를 추가하며 스킨케어 사업을 넓힌다는 소식입니다. 대형 소비재 기업이 스킨케어 분야에 계속 관심을 두고 있음을 보여 줍니다.",
+          "why": "브랜드의 규모나 이미지보다 성분, 농도, 내 피부와의 적합성을 기준으로 제품을 고르는 것이 현명합니다.",
+          "article": {
+            "source": "Google News EN (Beauty Trends)",
+            "title": "P&G Adds Drmtlgy, Expanding Skincare Portfolio 12/18/2026 - MediaPost",
+            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQlZlQU1ZNkxvcGdpai1VeGo4eGpMWTdmaW1CWWEwVkphR1FqV0FlR09WejBMc2ZTckkzY18yT040NkViWHU5QVJHVVI2Tms4NHZfaDhkUHRETFdkSkgtUzF6elVmbURkanM1b3YwWUhYOFBCTkZnZ0lHMjJ4YjlwdnN5N1JicEtnLWRSUjd5VjJ5ZTNaN3FDRkk5MUpKRV9aaEgwcWV5ZVVDMmpCazk1bHJ5eGY2N2FZanc?oc=5",
+            "published": "2026-12-25T00:29:53.000Z",
+            "snippet": "P&G Adds Drmtlgy, Expanding Skincare Portfolio 12/18/2026 MediaPost"
+          }
+        }
+      ]
+    }
+  ]
+}
