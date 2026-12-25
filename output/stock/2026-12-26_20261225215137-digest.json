@@ -1,0 +1,207 @@
+{
+  "overview": "■ 전날 미국 증시\n25일(현지 금요일)은 성탄절 휴장이어서, 직전 거래일인 24일(목) 마감이 최신 시황입니다. 24일 뉴욕증시는 3대 지수가 일제히 상승 마감했으나 반도체주는 차별화 흐름을 보였고, ASML은 1.50% 하락했습니다. 제공된 기사에는 제목 수준의 정보만 있어 지수별 등락률과 국채금리·유가 수치는 확인되지 않습니다. 주간으로는 엔비디아가 약 15%, 테슬라가 약 8% 오른 반면 샌디스크는 약 9% 내렸고, AMD도 반도체 법안 이슈 속에 최근 상승분의 3분의 1을 반납한 것으로 전해졌습니다. 연준 긴축 베팅이 달러를 떠받치는 가운데, 이번 분기 S&P500에서는 기술 업종만 부진해 지수의 부담으로 지목됐습니다.\n■ 다음 주(월요일) 국내 증시 전망\n월요일(28일) 코스피·코스닥은 보합권 등락이 우세해 보이며, 미국 증시의 성탄 전 상승은 하단을 지지할 수 있지만 반도체 차별화와 긴축 우려로 상승 폭은 제한적일 가능성이 있습니다. 올해 거래일이 사흘만 남아 배당락과 연말 거래 감소에 따른 변동성에 유의해야 합니다. 달러 강세 압력은 원/달러 환율과 외국인 수급에 부담이 될 수 있으나, 기사에서 외국인 순매수·환율·야간선물 수치는 확인되지 않아 개장 전 점검이 필요합니다. 업종별로는 미국 반도체 법안과 메모리 업황 논쟁의 영향을 받는 반도체, 상대적 강세를 보여온 자동차가 관심 대상입니다. 주말에는 반도체 법안 서명 관련 소식과 연준 긴축 전망의 변화가 주요 변수입니다.",
+  "categories": [
+    {
+      "name": "미국 증시 마감",
+      "items": [
+        {
+          "index": 3,
+          "title_ko": "미국 증시, 성탄 전 거래일 일제히 상승 마감…반도체는 차별화",
+          "summary": "성탄절 휴장을 앞둔 24일(현지) 뉴욕증시 주요 지수가 일제히 상승 마감했습니다. 다만 반도체주는 종목별로 흐름이 엇갈렸습니다. 구체적인 지수 등락률은 제공된 정보에서 확인되지 않습니다.",
+          "why": "미국 지수 상승은 월요일 국내 투자심리에 우호적이지만, 반도체 차별화로 삼성전자·SK하이닉스에 미치는 온기는 제한적일 수 있습니다.",
+          "article": {
+            "source": "Google News 뉴욕증시 마감 (KR)",
+            "title": "[서울데이터랩]미국 증시, 성탄 전 거래일 일제히 상승 마감…반도체는 차별화 - 서울신문",
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56M25jUlBvWFhELUlPaDJRLXk2QnNKcm55anh1RUw3aFltcnAtQzB6S290cXo5V2dISWN6ZWEzVlpkVTdWSUIwRHBWaEJwVlRxLUd6NzBaRGpmU3hmdVpRbnVudEhYRGpKbldQaWVPM3BtT1l4Zzg3NW53?oc=5",
+            "published": "2026-12-25T21:28:09.000Z",
+            "snippet": "[서울데이터랩]미국 증시, 성탄 전 거래일 일제히 상승 마감…반도체는 차별화 서울신문"
+          }
+        },
+        {
+          "index": 6,
+          "title_ko": "이번 분기 S&P500, 기술주만 빼고 전 업종 상승…기술주가 지수 발목",
+          "summary": "이번 분기 S&P500의 모든 업종이 오른 가운데 기술 업종만 하락한 것으로 나타났습니다. 기사는 비중이 큰 기술주의 부진이 시장 전체를 끌어내리고 있다고 짚었습니다.",
+          "why": "기술주에서 다른 업종으로 자금이 옮겨가는 흐름이 이어지면 반도체 비중이 높은 코스피에는 부담이 될 가능성이 있습니다.",
+          "article": {
+            "source": "Google News Wall Street close (EN)",
+            "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It's Dragging the Whole Market Down - 24/7 Wall St.",
+            "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNckFpa2VOdTBieU9qYUhlOE1xUW8wUlFOSFEtcFN6N2NrdWEyM3VKV0JtbXMwZUplemw1aGhYSmdEXzZiYUtBdTJibU85QWF5NXVZaTNvMnJPd0lRaWNpZkNORnMxWXczaG9BMXZZellaQnZQTEg5bUhKRmthZUF5b05JdWtxZ3U1X2VhNE9mdUpHTzZlNTZQa01abG93LU0tRFFkcmExUng3ZHFZc3F0UThVaXhvOU42U1dINVVDa0haUTZkenZyX0psNWYzQQ?oc=5",
+            "published": "2026-12-25T21:02:00.000Z",
+            "snippet": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It's Dragging the Whole Market Down 24/7 Wall St."
+          }
+        },
+        {
+          "index": 10,
+          "title_ko": "다우 선물 점검: 산타 랠리 이어질까",
+          "summary": "성탄 연휴 이후에도 산타 랠리가 연장될지가 관심사로 떠올랐습니다. 기사는 아마존, 스페이스X, 비자 등을 주목할 종목으로 거론했습니다.",
+          "why": "미국의 연말 랠리가 이어지면 국내 증시의 위험 선호에도 도움이 될 수 있으나, 월요일 국내 개장 시점에는 새로운 미국 현물 마감 결과가 없습니다.",
+          "article": {
+            "source": "Google News Wall Street close (EN)",
+            "title": "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
+            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQjRhYWE3bWFjTl85ZnpLX0hFNlByZHhhRmxCLTQ3c3BqaExFSEQzMDcxVDVfYmx5cENXZENTU05yQ2ZMVWJlX0JZWkdlTERYOVJRV3RpV05BVjFpb3JTR3JRSWJjX3daUWhaS2FNckhpOUtOVHlpS3NMZ2xOM1hLN0VUb0RsSzNDUnZwaDdLQ2hNM2NjcHMtU3Z4dkdDSjViM09EQUJDZ2pqZHJnOENUQVktU2ZqYzVWTGJZdTJPM25WR0pYX2pNVEdiWjdEVmttX1RpcXNR?oc=5",
+            "published": "2026-12-25T19:49:00.000Z",
+            "snippet": "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points Investor's Business Daily"
+          }
+        }
+      ]
+    },
+    {
+      "name": "매크로·금리·환율",
+      "items": [
+        {
+          "index": 4,
+          "title_ko": "유로/달러 전망: 과매도 반등에도 연준 긴축 베팅이 달러 지지",
+          "summary": "유로화가 과매도 이후 반등했지만, 연준의 긴축을 예상하는 베팅이 달러를 계속 떠받치고 있다는 분석입니다. 구체적인 환율 수준은 제공된 정보에 없습니다.",
+          "why": "달러 강세가 이어지면 원/달러 환율 상승 압력으로 외국인 수급에 부담이 될 수 있고, 자동차 등 수출주에는 일부 완충 요인이 될 수 있습니다.",
+          "article": {
+            "source": "Google News Fed·macro (EN)",
+            "title": "EUR/USD forecast: Oversold bounce but Fed tightening bets keep dollar underpinned - www.stonex.com",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYXhaczBKeVlXZ014bGdqWHMwaV9FWl9BdE1VcHl6TTFGSTBvc3N5R3dVd1c4Y0xhT2pwbjhqZ3RxZlVuM2wzLVU2QlhFcWx3dWxYeEZfT0RfU1JYWUJITmtLMnV2aHY4ZTNaUFp3UzlYR0FMTkw3cVUxSDVaR091cnYzUTQ0Q3VLdXNBWXJ2dGg0WlUtY2hLeFJpWFNaaUdwZlRVd0ptUTJ5NF9FUXlGUEpVbEdDQVFJRV9ZTVhKSXJfRGJUeFZJ?oc=5",
+            "published": "2026-12-25T21:11:47.000Z",
+            "snippet": "EUR/USD forecast: Oversold bounce but Fed tightening bets keep dollar underpinned www.stonex.com"
+          }
+        },
+        {
+          "index": 14,
+          "title_ko": "월가 전략가 \"S&P500, 15% 하락해 3월 저점까지 밀릴 수도\"",
+          "summary": "한 월가 전략가가 S&P500이 약 15% 하락해 지난 3월 저점으로 되돌아갈 수 있다고 경고했습니다. 이는 개별 전략가의 하방 시나리오로, 시장 전반의 합의된 전망은 아닙니다.",
+          "why": "미국 증시의 조정 우려가 커지면 외국인의 위험자산 축소로 이어져 코스피 대형주의 변동성이 확대될 수 있습니다.",
+          "article": {
+            "source": "Google News Wall Street close (EN)",
+            "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows - 24/7 Wall St.",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUFQzdHFJOXV0TXlId2d2ZmcwLTB1dHFmYnNSTnN4QjZxa3ZCOHFsR3dDM3l4WnFEZFZFSmxTUnhNV2xzZjJJWXVvZlhraER6cmV6ODQwZUV5R09HVUVHVTRrRXRkT2lxa0dIM0hGZjQxQUZCQ2VTLWc5cFZUMERiR0ttZDVhVDdkNFh3empGcWhoRERqZ0pvNEMzdkNiaEVMRFFRVlpVVVZMTDZN?oc=5",
+            "published": "2026-12-25T18:32:00.000Z",
+            "snippet": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows 24/7 Wall St."
+          }
+        }
+      ]
+    },
+    {
+      "name": "다음 주 국내 증시 전망",
+      "items": [
+        {
+          "index": 7,
+          "title_ko": "[주간증시전망] 올해 증시 마지막 3일…배당락·FOMC 긴축 우려",
+          "summary": "다음 주 국내 증시는 올해 마지막 3거래일을 남겨두고 있습니다. 배당락과 FOMC발 긴축 우려가 주요 변수로 꼽혔습니다. 기사 제목만으로는 예상 지수 범위나 환율 수치가 확인되지 않습니다.",
+          "why": "배당락일에는 금융·통신 등 고배당 업종을 중심으로 지수가 기계적으로 약해 보일 수 있고, 긴축 우려는 성장주에 부담이 될 가능성이 있습니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "[주간증시전망] 올해 증시 마지막 3일⋯배당락·FOMC 긴축 우려 - 이투데이",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sdHluMFlyazBlVFNnNDBIeXZpSjYzZHRzT2Y2WU1sU3I4VTJSN0R2V050QlUtQ0FYMWNGVFhwcVNmY19nSFJYcVZRdmxGR0NNd2xfbQ?oc=5",
+            "published": "2026-12-25T21:00:00.000Z",
+            "snippet": "[주간증시전망] 올해 증시 마지막 3일⋯배당락·FOMC 긴축 우려 이투데이"
+          }
+        },
+        {
+          "index": 24,
+          "title_ko": "[2026 증시결산·2027 전망] 9,000에서 5,000대로 추락한 코스피, 2027년 어디로",
+          "summary": "코스피가 올해 9,000선에서 5,000대까지 밀린 과정을 결산하고 2027년 방향을 짚은 기사입니다. 지수의 큰 낙폭이 연말 시장을 이해하는 핵심 배경으로 제시됐습니다.",
+          "why": "급락 이후의 반등 기대와 불안 심리가 맞서고 있어, 연말 얇은 거래 속에서 지수 변동성이 커질 수 있습니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "[2026 증시결산·2027 전망] 9,000에서 5,000대로 추락한 코스피, 2027년 어디로 갈까? - 강릉뉴스",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16VHFOeW1ZeW12RGFuWkhDNlhTbzFjMmVxN2g0MVg1Tl9IRzc4T2J5eXJ2eUNfYWdzQnF5djNxSmYxVGZwX2lvTXpvUnZvTllHd0I4cmpJX0xWTlB6Mjh2WnhjWkMwYUx1OVhaYXFCcw?oc=5",
+            "published": "2026-12-25T16:56:52.000Z",
+            "snippet": "[2026 증시결산·2027 전망] 9,000에서 5,000대로 추락한 코스피, 2027년 어디로 갈까? 강릉뉴스"
+          }
+        },
+        {
+          "index": 47,
+          "title_ko": "코스피 내년 전망은? 국내 증권사 '최고 9000' vs 월가 '7000선'",
+          "summary": "내년 코스피에 대해 국내 증권사는 최고 9,000을, 월가는 7,000선을 제시해 시각차가 드러났습니다. 대형 증권사 8곳의 전망을 토대로 '8,000피' 가능성을 따져본 보도도 나왔습니다.",
+          "why": "중장기 기대는 투자심리를 지지할 수 있지만, 연간 전망이므로 월요일 지수 방향에 미치는 직접적 영향은 제한적입니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "코스피 내년 전망은? 국내 증권사 '최고 9000' vs 월가 '7000선' - 더구루",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hYUpyS2dRUnhaNlRPb3dRU25WMlFIbkYyY0tFbjZhRDI2MGVmeHp3WmZ4OFc1ZEpwV0pWS3UzdnZrMW1yQTZNUWRGMVh6QlNfT0xzZm8yUEt6RFgyNUE?oc=5",
+            "published": "2026-12-25T15:00:44.000Z",
+            "snippet": "코스피 내년 전망은? 국내 증권사 '최고 9000' vs 월가 '7000선' 더구루"
+          }
+        },
+        {
+          "index": 15,
+          "title_ko": "삼성·SK하이닉스, 코스피 예상 순이익의 72% 차지",
+          "summary": "삼성전자와 SK하이닉스가 코스피 예상 순이익의 72%를 차지한다는 분석입니다. 2027년 반도체 시장 규모는 3,465조 원, PC 가격은 15.7% 상승할 것으로 전망됐습니다.",
+          "why": "이익이 두 종목에 집중돼 있어 메모리 업황 전망의 변화가 코스피 전체 방향을 좌우할 가능성이 큽니다.",
+          "article": {
+            "source": "Google News 오늘 국내 증시 전망 (KR)",
+            "title": "삼성·SK하이닉스, 코스피 예상 순이익 72% 차지…2027년 반도체 3465조 원·PC값 15.7% 상승 - 글로벌이코노믹",
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdDdocmJNYV9pT2kyYmswVGtWNDZxa1JZVGlpdTZSSHM3R0dINnJMY2NfNXJyU0FBalNLMHhTTm1SaG1GNzNwaGpLNmpIek1wOUV5cjhUeG5pRHVNaVZZVWkzMkpGMlJCT0dxLWt6SmM2emt0ZXBnNldfMXphZVowTjJn?oc=5",
+            "published": "2026-12-25T18:25:00.000Z",
+            "snippet": "삼성·SK하이닉스, 코스피 예상 순이익 72% 차지…2027년 반도체 3465조 원·PC값 15.7% 상승 글로벌이코노믹"
+          }
+        },
+        {
+          "index": 32,
+          "title_ko": "반도체 고점론·금리…주가는 앞당겨 반영했다",
+          "summary": "반도체 업황이 정점을 지났다는 '칩 피크설'과 금리 부담을 주가가 이미 선반영했다는 취지의 기사입니다. 악재가 상당 부분 가격에 반영됐는지가 쟁점입니다.",
+          "why": "선반영 인식이 확산되면 반도체주의 추가 하락 압력은 줄어들 수 있으나, 금리 우려가 다시 커지면 반등은 제한적일 수 있습니다.",
+          "article": {
+            "source": "Google News 반도체·대형주 (KR)",
+            "title": "칩피크설·금리…주가는 앞당겨 반영했다 - 중앙일보",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RdGpsbEM2MVBYWmdHamNRanVubTl3ejhqMHM0Q2daTU50eTZXWkdqNXZDNHQzMkVYUUpCZzNoelVLVkRfS194bWduaHNzdnJ5eWtnT3JB?oc=5",
+            "published": "2026-12-25T16:13:23.000Z",
+            "snippet": "칩피크설·금리…주가는 앞당겨 반영했다 중앙일보"
+          }
+        }
+      ]
+    },
+    {
+      "name": "반도체·주요 업종",
+      "items": [
+        {
+          "index": 41,
+          "title_ko": "트럼프, \"주가 크게 끌어내릴 수 있다\"던 반도체 법안에 서명 예정",
+          "summary": "트럼프 대통령이 주가를 '매우 상당히' 떨어뜨릴 수 있다고 언급했던 반도체 법안에 서명할 예정이라고 전해졌습니다. 기사는 반도체 장비업체 램리서치의 이해관계가 더 크다고 평가했습니다. AMD도 법안 이슈가 불거진 주간에 최근 상승분의 3분의 1을 반납한 것으로 보도됐습니다.",
+          "why": "서명 여부와 세부 내용에 따라 삼성전자·SK하이닉스와 국내 반도체 장비주의 변동성이 커질 수 있어 주말 핵심 변수로 꼽힙니다.",
+          "article": {
+            "source": "Google News 반도체·대형주 (KR)",
+            "title": "Trump Will Sign the Chip Bill He Said Could Drive Stocks Down “Very Substantially.” Lam Has More at Stake - TIKR.com",
+            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQemZhMjVxXzVsSjhtWVNWb2c1OTgtYjlRT1A5V19kTjktQzh0S01IWlM0TWRLY0FKUlBCWHYxMFgxbUZCVGNiYXMzUGNDUi1SSDZDTk9Cb2pqbHhTTVdaTHA0VjJlSk9aTDhFVkRCTENGb3o3NV93a0hjX0tXOEdFWjZIZHR3U3owVkpkTTdTaDBDM2JDNFV5U1EtaTlHcTJZMlM1djVyMlJFYkxWcV9yVFNWN0ZqRlZhTUkwV1J3Mk9QNFNwclYxWVQ4SQ?oc=5",
+            "published": "2026-12-25T15:32:36.000Z",
+            "snippet": "Trump Will Sign the Chip Bill He Said Could Drive Stocks Down “Very Substantially.” Lam Has More at Stake TIKR.com"
+          }
+        },
+        {
+          "index": 33,
+          "title_ko": "젠슨 황 \"사실상 제품을 임대하게 될 것\"…엔비디아 한 주간 15% 상승",
+          "summary": "젠슨 황 엔비디아 최고경영자가 AI 칩을 사실상 임대하는 형태의 새로운 사업 모델을 언급했습니다. 엔비디아 주가는 한 주 동안 약 15% 상승한 것으로 전해졌습니다.",
+          "why": "엔비디아 강세는 SK하이닉스·삼성전자 등 HBM 공급망 심리에 긍정적일 수 있으나, 임대 모델이 실제 수요에 미칠 영향은 더 확인이 필요합니다.",
+          "article": {
+            "source": "Google News chips·big tech (EN)",
+            "title": "'We're Essentially Going to Be Renting the Product,' Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here's What It Means for a 65-Year-Old With $150,000 in NVDA - 24/7 Wall St.",
+            "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOTmdaNFc0LWE1UE9WN2tSSTlnbW95NHFua20yd1kyMURXYl9xRHJhME5wSG9PdjhyTXpzR1ZaRmp3QWFJaG1WRW5XR2JyR2poMEp5ZHY0NVBya2lhVXlRaHh1YzFhOC15YTBKb0JDYTVXYVpwTXNLb1dhaHdkVklqSENCVERPbDlmTFJzNHJlbDV6Vkk0bUpZT28xaUJYT0JtX0FqTlVTNUE1dUZxekdYZWRDWm41aW13Q3N0Zk01Mm5xY0w0R0N0ZXcxMURDWm43SXZ2eW1EeUFMcDBfU1NCUllSMXlNWXUwYTNic1JWRm5OZ3NpWmZXcHV5ZGI0VkdXYjJaTEhZejFrOG9sR3dQQVR0LVEzRkxQSS01cXAzRQ?oc=5",
+            "published": "2026-12-25T16:05:00.000Z",
+            "snippet": "'We're Essentially Going to Be Renting the Product,' Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here's What It Means for a 65-Year-Old With $150,000 in NVDA 24/7 Wall St."
+          }
+        },
+        {
+          "index": 8,
+          "title_ko": "관세전쟁 멈췄지만 반도체 전쟁 계속…'삼전닉스' 주가 불확실성 여전",
+          "summary": "관세 갈등은 일단 멈췄지만 반도체를 둘러싼 경쟁과 규제 갈등은 이어지고 있다는 내용입니다. 이에 따라 삼성전자와 SK하이닉스 주가의 불확실성도 해소되지 않았다고 짚었습니다.",
+          "why": "관세 완화는 수출주 전반에 우호적이지만, 반도체 정책 위험은 코스피 대형주의 상단을 제한할 가능성이 있습니다.",
+          "article": {
+            "source": "Google News 반도체·대형주 (KR)",
+            "title": "관세전쟁 멈췄지만 반도체 전쟁 계속…'삼전닉스' 주가 불확실성 여전 - 뉴스1",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YY1gzeUI3b001Sk1XQkFlaFhRSERnVlF1UENRVFU4QnBmbmVuZGZKVXFOTzBYWmM1Rng5Q0ZtbjN6cHJMRDJHRnlzeGlLZmJydGlNajFKQVMzYl9aYjZr?oc=5",
+            "published": "2026-12-25T21:00:00.000Z",
+            "snippet": "관세전쟁 멈췄지만 반도체 전쟁 계속…'삼전닉스' 주가 불확실성 여전 뉴스1"
+          }
+        },
+        {
+          "index": 42,
+          "title_ko": "삼성전자·SK하이닉스 주춤할 때 79% 뛴 현대차그룹주, 더 오를까",
+          "summary": "반도체 대형주가 주춤한 사이 현대차그룹주가 79% 상승했다는 보도입니다. 기사는 추가 상승 여력이 있는지를 다뤘으며, 상승률의 산정 기간은 제공된 정보에서 확인되지 않습니다.",
+          "why": "반도체에서 자동차로의 순환매가 이어질 수 있지만, 상승 폭이 컸던 만큼 연말 차익실현 매물이 나올 가능성도 있습니다.",
+          "article": {
+            "source": "Google News 반도체·대형주 (KR)",
+            "title": "삼성전자·SK하이닉스 주춤할 때 79% 뛰었다…현대차그룹주 더 오를까 - 데일리25",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nN0FJZ0QwNWRwbE1BMHVIWlBVRDc2X2d2VnlXQUhuNE12ckxtcjVjUXZzVUNhdFJWaTUycVRkMWh6OWdFZ1RwN2lZZ1J3Q2txUUdQTzF4NUhGVlpkVDBySkJNLVpJOVlOVDdzN2NB?oc=5",
+            "published": "2026-12-25T15:30:00.000Z",
+            "snippet": "삼성전자·SK하이닉스 주춤할 때 79% 뛰었다…현대차그룹주 더 오를까 데일리25"
+          }
+        }
+      ]
+    }
+  ]
+}
