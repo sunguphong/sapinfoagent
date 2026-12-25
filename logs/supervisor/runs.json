@@ -1005,5 +1005,24 @@
     "mailTo": "upsan77@gmail.com",
     "mailSentAt": "2026-12-24T23:00:03.046Z",
     "finishedAt": "2026-12-24T23:00:03.046Z"
+  },
+  {
+    "id": "20261225225134",
+    "agent": "supervisor",
+    "startedAt": "2026-12-25T22:51:34.953Z",
+    "date": "2026-12-26",
+    "source": "github",
+    "mode": "send",
+    "status": "success",
+    "log": "run-20261225225134.log",
+    "base": "2026-12-26_20261225225134",
+    "checked": 7,
+    "issues": 2,
+    "picked": 2,
+    "html": "2026-12-26_20261225225134.html",
+    "mailId": "<6d33ebc4-1f1d-6683-1885-8750e0c661a2@gmail.com>",
+    "mailTo": "upsan77@gmail.com",
+    "mailSentAt": "2026-12-25T23:00:02.394Z",
+    "finishedAt": "2026-12-25T23:00:02.394Z"
   }
 ]
