@@ -1,0 +1,150 @@
+{
+  "overview": "오늘은 SAP MM 관련 신규 공고가 없으며, 이전에 안내한 공고 중 MM 업무가 명시된 4건을 다시 정리했습니다. 현대오토에버(SD·MM·PM 컨설팅/운영), 두산 디지털이노베이션(PS·PP·MM), 에이에스피엔(SAP Public Cloud SD·CO·MM), 제이투이(대기업 SD·MM·PP 개발)입니다. 경력 연차가 확인되는 곳은 현대오토에버 3~8년과 제이투이 6년 이상이고, 운영·클라우드 컨설팅·SI 개발이 섞여 있으며 마감일은 4건 모두 목록에서 확인되지 않습니다. 동국 계열에서는 인터지스의 400억원 규모 청주 복합물류센터 개소와 인천 제물포구의 산업위기선제대응지역 지정 관련 기사가 새로 올라왔고, 아주스틸 관련 새 기사는 없습니다.",
+  "categories": [
+    {
+      "name": "계속 모집 중",
+      "items": [
+        {
+          "index": 3,
+          "title_ko": "현대오토에버 · SAP ERP 컨설팅/운영 솔루션 아키텍트 (SD, MM, PM)",
+          "summary": "현대오토에버 EnIT 부문에서 SD·MM·PM 모듈의 SAP ERP 컨설팅과 운영을 맡을 정규직을 모집합니다. 경력 3~8년 대상이며, 같은 포지션의 LinkedIn 공고에 근무지가 서울로 표시되어 있습니다. 마감일은 목록에서 확인되지 않습니다.",
+          "why": "MM이 모집 모듈로 명시된 경력 3~8년 정규직 공고이며, 사원수 6,444명 규모의 대기업 계열 IT 회사입니다.",
+          "article": {
+            "source": "원티드",
+            "title": "[EnIT] Solution Architect - SAP ERP 컨설팅/운영 (SD, MM, PM)",
+            "company": "현대오토에버",
+            "link": "https://www.wanted.co.kr/wd/385542",
+            "published": "2026-12-25T21:31:07.392Z",
+            "snippet": "회사: 현대오토에버 / 경력: 3~8년 / 정규직 / 회사정보: 사원수 6,444명 / 매출액 3조 2,500억원 (2025년) / 영업이익 2,155억 9천만원 (2025년)",
+            "companyInfo": {
+              "title": "현대오토에버㈜",
+              "employees": "6,444명",
+              "revenue": "3조 2,500억원 (2025년)",
+              "operatingProfit": "2,155억 9천만원 (2025년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/19481"
+            },
+            "jobHistory": {
+              "count": 8,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%ED%98%84%EB%8C%80%EC%98%A4%ED%86%A0%EC%97%90%EB%B2%84"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 75,
+          "title_ko": "두산 디지털이노베이션 · SAP PS/PP/MM 컨설턴트 (SCM)",
+          "summary": "두산 디지털이노베이션이 SAP ERP 분야별 경력채용으로 SCM 영역의 PS·PP·MM 컨설턴트를 모집합니다. 근무지는 경기 성남시이고 홈페이지에서 지원합니다. 구체적인 경력 연차와 고용형태, 마감일은 목록에서 확인되지 않습니다.",
+          "why": "성남 근무의 MM 포함 SCM 컨설턴트 경력직으로, 요구 연차와 마감일은 두산 채용 홈페이지에서 확인해야 합니다.",
+          "article": {
+            "source": "잡코리아",
+            "title": "[디지털이노베이션] SAP ERP 분야별 경력채용-SAP PS/PP/MM 컨설턴트 (SCM)",
+            "company": "두산",
+            "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50535160",
+            "published": "2026-12-14T04:11:07.540Z",
+            "jkCompanyNo": "29750582",
+            "snippet": "회사: 두산 / 두산그룹 / 경기 성남시 / 금속·재료·자재, IT컨설팅 / 홈페이지 지원 / 경력 / 회사정보: 사원수 1,859명 / 매출액 1조 7,675억원 (2025년) / 영업이익 3,282억 1백만원 (2025년)",
+            "companyInfo": {
+              "title": "(주)두산",
+              "employees": "1,859명",
+              "revenue": "1조 7,675억원 (2025년)",
+              "operatingProfit": "3,282억 1백만원 (2025년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/29750582"
+            },
+            "jobHistory": {
+              "count": 2,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EB%91%90%EC%82%B0"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 74,
+          "title_ko": "에이에스피엔(ASPN) · SAP Public Cloud SD·CO·MM 컨설턴트",
+          "summary": "에이에스피엔이 SAP Public Cloud 분야의 SD·CO·MM 컨설턴트를 00명 규모로 모집합니다. 근무지는 서울 서초구이며 경력직 대상으로 즉시 지원할 수 있습니다. 구체적인 경력 연차와 고용형태, 마감일은 목록에서 확인되지 않습니다.",
+          "why": "두 자릿수 인원을 뽑는 서초구 근무 경력직으로, SAP Public Cloud 경험을 쌓거나 활용하려는 MM 컨설턴트가 검토할 만합니다.",
+          "article": {
+            "source": "잡코리아",
+            "title": "[ASPN] SAP Public Cloud SD & CO & MM 컨설턴트 00명",
+            "company": "㈜에이에스피엔",
+            "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50549213",
+            "published": "2026-12-16T01:53:44.467Z",
+            "jkCompanyNo": "106459",
+            "snippet": "회사: ㈜에이에스피엔 / 서울 서초구 / 솔루션·SI·CRM·ERP, 컨설턴트 / 즉시 지원 / 경력 / 회사정보: 사원수 300명 / 매출액 - / 영업이익 -",
+            "companyInfo": {
+              "title": "㈜에이에스피엔",
+              "employees": "300명",
+              "revenue": "",
+              "operatingProfit": "",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/106459"
+            },
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%E3%88%9C%EC%97%90%EC%9D%B4%EC%97%90%EC%8A%A4%ED%94%BC%EC%97%94"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 32,
+          "title_ko": "제이투이 · 대기업 SAP SD/MM/PP 개발 (양재 SI)",
+          "summary": "제이투이가 양재에서 진행하는 대기업 SAP SI 업무의 SD·MM·PP 개발 인력을 모집합니다. 근무지는 서울 서초구, 경력은 6년 이상이며 즉시 지원할 수 있습니다. 고용형태와 마감일은 목록에서 확인되지 않습니다.",
+          "why": "경력 6년 이상을 요구하는 서초구 근무 공고로, 제목상 컨설팅이 아닌 개발 포지션이므로 실제 역할과 고용형태를 먼저 확인하는 것이 좋습니다.",
+          "article": {
+            "source": "잡코리아",
+            "title": "[SAP SI 양재] 대기업 SAP SD/MM/PP 개발 (1)",
+            "company": "㈜제이투이",
+            "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50588482",
+            "published": "2026-12-23T05:03:44.070Z",
+            "jkCompanyNo": "98114",
+            "snippet": "회사: ㈜제이투이 / 서울 서초구 / 솔루션·SI·CRM·ERP, IT컨설팅 / 즉시 지원 / 경력6년↑ / 회사정보: 사원수 120명 / 매출액 97억 6천만원 (2025년) / 영업이익 1억 1,482만원 (2025년)",
+            "companyInfo": {
+              "title": "㈜제이투이",
+              "employees": "120명",
+              "revenue": "97억 6천만원 (2025년)",
+              "operatingProfit": "1억 1,482만원 (2025년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/98114"
+            },
+            "jobHistory": {
+              "count": 2,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%E3%88%9C%EC%A0%9C%EC%9D%B4%ED%88%AC%EC%9D%B4"
+            },
+            "isNew": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "동국제강·동국씨엠·동국시스템즈 소식",
+      "items": [
+        {
+          "index": 52,
+          "title_ko": "[인터지스] 400억원 규모 청주 복합물류센터 개소",
+          "summary": "동국제강그룹 물류 계열사 인터지스가 충북 청주에 400억원 규모의 복합물류센터를 열었습니다. 첨단산업 물류 시장을 공략하기 위한 거점이며, 청주시도 개소식 소식을 전했습니다. 이전 메일에서 다룬 사안의 추가 보도입니다.",
+          "why": "그룹 물류 사업이 철강 외 첨단산업 고객으로 넓어지는 움직임으로 볼 수 있습니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "인터지스, 400억원 규모 청주 복합물류센터 개소…첨단산업 물류 공략 - 비즈니스플러스",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4RERTYnNGM01xNkpMcUJFLS1xY3ZSbGpXaE1Uend3VFdieWFpLUZsUVVJMTk2QUNTc0NRYThyOXNTdDNCRjFoSFFTWDJ0eXJxNHJoV0FNSU1MZXZ3eTFRTWtBb1hEaTBlQk9ZUExPUQ?oc=5",
+            "published": "2026-12-22T05:50:22.000Z",
+            "snippet": "인터지스, 400억원 규모 청주 복합물류센터 개소…첨단산업 물류 공략 비즈니스플러스",
+            "isNew": true
+          }
+        },
+        {
+          "index": 64,
+          "title_ko": "[동국제강 관련 업황] 인천 제물포구, 산업위기선제대응지역 지정",
+          "summary": "인천 제물포구가 산업위기선제대응지역으로 지정되어 2년간 맞춤형 지원을 받게 됐습니다. 인천 철강산업 지원이 본격화된다는 보도도 함께 나왔습니다. 동국제강에 대한 개별 지원 내용은 목록에서 확인되지 않습니다.",
+          "why": "동국제강이 생산 거점을 둔 인천 지역 철강 업황의 부진과 정책 지원 흐름을 함께 보여주는 소식입니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "인천 제물포구, '산업위기선제대응지역' 지정… 2년간 맞춤형 지원 - 한국미래일보",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ibjFnX2I2dzFjMlFGa3I0dTNlRTFtTXF3a0tpYnE0YmZnZnZudTBYWThaYlA2SFVYaGM1UXlYeVl5NFdPdlE3ckwzQWFNNXhGdEplY1dfYnc3czFvbzUtRE9CQlZmcGJJekx1N0V4RTJmUQ?oc=5",
+            "published": "2026-12-21T00:19:52.000Z",
+            "snippet": "인천 제물포구, '산업위기선제대응지역' 지정… 2년간 맞춤형 지원 한국미래일보",
+            "isNew": true
+          }
+        }
+      ]
+    }
+  ]
+}
