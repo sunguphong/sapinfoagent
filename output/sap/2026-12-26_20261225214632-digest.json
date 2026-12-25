@@ -1,0 +1,168 @@
+{
+  "overview": "SAP가 AI 기반 기업 계획 플랫폼 Pigment 인수 계획을 발표했으며, 외신은 거래 규모를 약 30억 유로로 전하고 있습니다. AI 부문에서는 Joule Studio 런타임의 무료 제공이 12월에 끝나고 에이전트 사용량이 AI Units로 계량된다는 소식이 나와 비용 점검이 필요해졌습니다. 국내에서는 웅진이 SAP Business One 관련 데이터 유출 가능성을 알렸다는 보도가 있어 해당 고객사의 확인이 필요합니다. 이 밖에 S/4HANA 전환 후에도 남는 데이터 문제와 2027년 레거시 ERP 현대화 전략이 다뤄졌습니다.",
+  "categories": [
+    {
+      "name": "비즈니스·시장",
+      "items": [
+        {
+          "index": 20,
+          "title_ko": "SAP, Pigment 인수 발표",
+          "summary": "SAP가 공식 뉴스센터를 통해 Pigment 인수 계획을 발표했습니다. 관련 보도들은 Pigment를 AI 기반 기업 계획 플랫폼으로 소개하며, 이번 인수를 AI 우선 계획 전략의 일환으로 해석합니다.",
+          "why": "SAP의 계획 솔루션 방향에 영향을 줄 수 있어 SAC Planning이나 BPC를 다루는 컨설턴트는 후속 로드맵 발표를 지켜볼 필요가 있습니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP to Acquire Pigment - SAP News Center",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS3FWcDYxVGEyMmtnMXhtcXR4WGpzZVl2LWVTZExVS2VOQUYxRnlrdWFrQi00UFduV0J5WXFKYWF5SmREZHBEekQ2UHpBOFRoZVAyLUNGeHlnaXJxSXRFU3NDZVdBMnBac3dEMnEtUjdaUDdFR1FjNF91U2M5VGVLRS15QWN0RlZQT1drdHhZTncwS2oxTlE?oc=5",
+            "published": "2026-12-22T07:31:27.000Z",
+            "snippet": "SAP to Acquire Pigment SAP News Center"
+          }
+        },
+        {
+          "index": 14,
+          "title_ko": "SAP, Pigment 인수로 계획과 실행의 연결 추진",
+          "summary": "ERP Today는 SAP의 Pigment 인수 계획을 기업의 계획 업무와 실행 업무를 연결하려는 움직임으로 소개했습니다. 계획 플랫폼과 ERP 실행 영역의 결합이 이번 거래의 핵심 관점으로 제시됩니다.",
+          "why": "재무·공급망 계획과 S/4HANA 실행 데이터를 연계하는 프로젝트의 향후 아키텍처를 검토할 때 참고할 수 있습니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP Plans Pigment Acquisition to Connect Planning With Execution - ERP Today",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vS1B1M3FhUUZyWUtqc3JpX1hvZWFSREFYZzlwTW5Qb3Jzclhvd0N2SzU1V1FmcnJIeHhtZnBud3ptRXNXdVZyNlZCLVpzZVQyUzQ0VlFsZUFJbmFs?oc=5",
+            "published": "2026-12-22T16:16:03.000Z",
+            "snippet": "SAP Plans Pigment Acquisition to Connect Planning With Execution ERP Today"
+          }
+        },
+        {
+          "index": 11,
+          "title_ko": "SAP, 30억 유로 규모 AI 기업 Pigment 편입 눈앞",
+          "summary": "Computer Weekly는 SAP가 약 30억 유로 규모로 AI 계획 플랫폼 기업 Pigment를 포트폴리오에 추가할 전망이라고 보도했습니다.",
+          "why": "거래 규모를 통해 SAP가 AI 기반 계획 영역에 두는 투자 우선순위를 가늠할 수 있습니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP poised to add €3bn AI Pigment to palette - Computer Weekly",
+            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSGEzS1ExVkhfdk1oS2ctNjk4U1ZBc0Z3YWk1bkpEdnp1dFU5S2xVeGdLYS1WT0JKQVZINUl5TGZnWUJjU25TUnphM2hoM3o4d05ZWWlBd2pKSXhtMkt4WmlIam1Sa0hLeU1LaE9YLVhBcGhwM3pKcFF2UTI4aHRPQjJVX21BZmtmM1hSTEhETll6czg?oc=5",
+            "published": "2026-12-23T13:48:43.000Z",
+            "snippet": "SAP poised to add €3bn AI Pigment to palette Computer Weekly"
+          }
+        }
+      ]
+    },
+    {
+      "name": "AI·BTP",
+      "items": [
+        {
+          "index": 9,
+          "title_ko": "SAP Joule Studio 무료 런타임 12월 종료, 에이전트는 AI Units로 계량",
+          "summary": "SAP가 무료로 제공하던 Joule Studio 런타임이 12월에 종료됩니다. 이후 에이전트 사용량은 AI Units 기준으로 계량된다고 ERP Today가 전했습니다.",
+          "why": "Joule Studio로 에이전트를 개발하거나 운영 중인 고객사는 계약 조건과 예상 사용량을 바로 점검해야 합니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP’s Free Joule Studio Runtime Ends in December as AI Units Meter Its Agents - ERP Today",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41VFJYS0w5bVoxSGhKVGJTUnF3WHNKdkYydjFYWlNHVVZKaEh2OEhEVjROSUhqZ2MxbnpyQ2VHNlNvdU4yNERVRF9zRk1wRTQ3VnpoblBrVzhUWVhzWkc4RHRBNm14QkRHWHZjOVd3VTZNZEQtMFNSSTBfWQ?oc=5",
+            "published": "2026-12-23T17:42:07.000Z",
+            "snippet": "SAP’s Free Joule Studio Runtime Ends in December as AI Units Meter Its Agents ERP Today"
+          }
+        },
+        {
+          "index": 8,
+          "title_ko": "Kyndryl, 자사 운영에 SAP 애플리케이션 내장 AI 에이전트 평가",
+          "summary": "IT 서비스 기업 Kyndryl이 SAP 애플리케이션에 내장된 AI 에이전트를 자사 운영 환경에서 평가하고 있습니다. 서비스 기업이 자체 업무에 먼저 적용해 보는 사례입니다.",
+          "why": "내장형 AI 에이전트 도입을 고객에게 제안할 때 참고할 만한 실제 기업의 검토 사례입니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "Kyndryl Evaluates SAP’s In-Application AI Agents in Its Own Operations - ERP Today",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kLW4yelkzMk5IZ2FhMUZTY0ZoWkJqenRRZlF1UUw5a1hNeVdjSEw4WGpOR3NwRjU5YmtCQzVVcGFhc3R6Y0xIOWVzTE93SWdRSERHcENXZjlfYUZwbkR2OGdFSnEyRC1PYWdTS19sWEVBS2M?oc=5",
+            "published": "2026-12-23T17:51:59.000Z",
+            "snippet": "Kyndryl Evaluates SAP’s In-Application AI Agents in Its Own Operations ERP Today"
+          }
+        },
+        {
+          "index": 25,
+          "title_ko": "Johns Hopkins Aramco Healthcare, SAP Business AI 에이전트 해커톤 MENA 최고상 수상",
+          "summary": "Johns Hopkins Aramco Healthcare가 SAP Business AI 에이전트 해커톤에서 중동·북아프리카(MENA) 지역 최고상을 받았습니다. SAP 뉴스센터가 수상 소식을 공개했습니다.",
+          "why": "고객사가 직접 SAP Business AI 에이전트를 활용한 사례로, 의료 등 산업별 활용 아이디어를 찾는 데 참고할 수 있습니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "Johns Hopkins Aramco Healthcare Wins Top MENA Honor in SAP Business AI Agent Hackathon - SAP News Center",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS1lGSENkMWJXcDJHcUlvLXVDbndKRVAyOXVTZ01SUWx6SDA5MGtBblVLLUZwNWlIc2RsUHRUa2t6OWEyZGJ0OERYZXpFRDVzNEtVUFp1MzlaUjBjQ2pKX29Lc0l3N0JXaUxxWlVaYUlzUDdlZE5QbmFocGhHRWd0Zk0tZjZXQWxEclJJOHFWN2kzV2NKV2tjemNxejRyYlJxX282Z0xtX1pVakdDX3ZZWTNJYlAybUpTNWFqVzJR?oc=5",
+            "published": "2026-12-21T08:00:00.000Z",
+            "snippet": "Johns Hopkins Aramco Healthcare Wins Top MENA Honor in SAP Business AI Agent Hackathon SAP News Center"
+          }
+        }
+      ]
+    },
+    {
+      "name": "제품/기술",
+      "items": [
+        {
+          "index": 22,
+          "title_ko": "S/4HANA 마이그레이션이 해결하지 못한 데이터 문제",
+          "summary": "IBM이 S/4HANA로 전환한 뒤에도 해결되지 않고 남는 데이터 문제를 다룬 글을 게시했습니다. 시스템 전환만으로 데이터 과제가 자동으로 해소되지는 않는다는 문제의식을 담고 있습니다.",
+          "why": "전환 프로젝트 범위에 데이터 품질과 거버넌스 과제를 별도로 반영해야 하는지 검토하는 계기가 됩니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "The Data Problem Your S/4HANA Migration Didn’t Solve - IBM",
+            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY0JTT3JoSl9fRGh2MFZpUUprUzQ1bkJUUEwxUTk4MFo4bHVOZ1NWSWhoRDFTc2xjMU9DNnRKQ1djUVNNdVpneE03bS1zb0h1NWpXdVppS1BYS0drWkhOVTJOZGpSLW9Fcjk2YjdtRHZPWW9wM1RCS2o3S2JRUjVqMHlKY0VLU1JEZ09BaWxqTQ?oc=5",
+            "published": "2026-12-21T13:08:10.000Z",
+            "snippet": "The Data Problem Your S/4HANA Migration Didn’t Solve IBM"
+          }
+        },
+        {
+          "index": 1,
+          "title_ko": "2027년 레거시 ERP 현대화: 업그레이드, 교체, 재구축 중 무엇을 택할까",
+          "summary": "기존 ERP를 현대화하는 방안으로 업그레이드, 교체, 재구축의 세 가지 선택지를 다룬 기사입니다. 2027년을 앞둔 기업의 의사결정을 주제로 합니다.",
+          "why": "ECC 고객과 전환 방식을 논의할 때 선택지를 정리하는 틀로 활용할 수 있습니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "Legacy ERP Modernization in 2027: Upgrade, Replace, or Rebuild Your Existing System? - The Manila Times",
+            "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTm9YNTNJdUFVV2MtLUpnZEZOajRWdVNESHRTV2xZNDAzZVp5eFVQTkVuQXFxVVYyS0MtT1ZSNmYwOU9nZEF3ekI5UXh4aWtseXVSeWEyTTI5R2NKajdDaHhuUjN4amM4TGQzdEM4dTktdmlBa2pmYWNPS3k4UVlrc0prcVY2a290N3NHTkxWQXdxMW12Z05hZ2paS204QVI0aFlvc0I2SFRRT3lnOHozZ1RVRjh6bzRzMzIxSkwxVS11MlVMcnhLdDlXMlNDanVLS3FlSEVPRjE5Y1VjZ1RQenZNeWQzUdIB6wFBVV95cUxQbTUySVdWenR4OTBFa2FFME96bjE4bXh5VmZCd0J2UlY1NU5kUVF4eVFlYVVWVENKckJHcl92MHRKcWJkMXRiRnJxUjZiRXFmVzdTRk1RNTV5dEVXaGI5NHQ1azltbWsxR1YybFJSa1JOV3M3UmJveUlSVVpfMENFWHUyZDFmSm90ZlpmQks3bFZXWWlxTHpyNVAtbHBQUXBMSmp1WENId3MwOFQ0d2pmNkZvOFNSZHlTYXBlMUpaQWFyMXVrcm9IaGlDaWhrV1hBSC1tWjd0WWVkS3FzazBkSlpHTzVpb1pKci04?oc=5",
+            "published": "2026-12-25T10:32:44.000Z",
+            "snippet": "Legacy ERP Modernization in 2027: Upgrade, Replace, or Rebuild Your Existing System? The Manila Times"
+          }
+        },
+        {
+          "index": 18,
+          "title_ko": "ERP에서 사라진 'P'",
+          "summary": "E3-Magazin이 ERP의 'P', 즉 계획(Planning)이 빠져 있다는 점을 제목으로 내건 칼럼을 실었습니다. SAP의 Pigment 인수 발표와 같은 날 게재됐습니다.",
+          "why": "ERP에서 계획 기능이 차지하는 위상을 되짚어 보며 고객의 계획 업무 요구를 점검하는 데 참고할 수 있습니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "Filler: The Missing \"P\" in ERP - E3-Magazin",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBycWhBRDRLaS1hdnlYM0pNeVpxaWZrMU5YUkpzTXdJWHhZUks3ZUJsZmtTeEp6UW1pLTB6NW43TnRSdk5QZkJkOUdqejlQV0ZIYjNIVHU0YWV3Nkppc0NzelhOekN6by1hUmJtTThvRQ?oc=5",
+            "published": "2026-12-22T08:00:00.000Z",
+            "snippet": "Filler: The Missing \"P\" in ERP E3-Magazin"
+          }
+        }
+      ]
+    },
+    {
+      "name": "국내 동향",
+      "items": [
+        {
+          "index": 4,
+          "title_ko": "웅진, SAP B1 데이터 유출 가능성 경고",
+          "summary": "웅진이 SAP Business One(B1)과 관련해 데이터 유출 가능성이 있다고 알렸다는 내외경제TV 보도입니다. 제공된 기사 정보만으로는 유출 여부와 피해 범위, 원인이 확인되지 않습니다.",
+          "why": "웅진을 통해 SAP B1을 이용하는 고객사는 공식 안내를 확인하고 계정과 접근 권한을 점검할 필요가 있습니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "Woongjin warns of possible SAP B1 data leak — NBNTV Global - 내외경제TV",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBialVXb3VCQVpicE8tbEY0S25ueXVfMjhGS3BKSEVHdGx6aGp0MV9VYld0R1lMSlBnZFF3dnozb3l3MkNQcnhFRjNRX2ZySGJHTEppeVYwZHIyTFkzWHNfRU5IYVJWRGhIVldya3ZLdw?oc=5",
+            "published": "2026-12-25T00:12:48.000Z",
+            "snippet": "Woongjin warns of possible SAP B1 data leak — NBNTV Global 내외경제TV"
+          }
+        },
+        {
+          "index": 2,
+          "title_ko": "2026년의 관심사는 '다음에 올 변화'였다",
+          "summary": "SAP 뉴스센터가 2026년의 관심사를 '다음에 올 변화'라는 키워드로 돌아본 한국어 콘텐츠를 게시했습니다. 한 해를 마무리하며 변화에 대한 관심을 조명한 글입니다.",
+          "why": "SAP가 연말에 강조하는 메시지를 파악해 내년 고객 제안과 커뮤니케이션 방향을 잡는 데 참고할 수 있습니다.",
+          "article": {
+            "source": "Google News (KR)",
+            "title": "2026년의 관심사는 ‘다음에 올 변화’였다 - SAP News Center",
+            "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUEhpdURjVzljMER0S0RkSXh4cGVwbGNIOGFOS2lnMzFCb19tbU5qaTFOdlNWOWFtNXJQVmFvUzhlZUI0U1dleFo2cVZoS0s4cllWVjA5bkk4dmtJbmJmQmRWVWFsV1lheFJtRDFQYUZaOGVNY1NZdFJNZG03QW00dkVMNFQyQkVlNkR0VUx4QVM2S25iSTA1SnVFZVMzWldQSG1vcTM4NjRyS1JSemIzeTNGMElUYjZBMHY0X1RmXzZrZGNOempTZXhWbm5KMGNjaFJaZjRWNW5fTV9lOTFwcDJPakZEckFoZzFyZ1NQbkpDUlBqVzlPSHpaenV0bFU?oc=5",
+            "published": "2026-12-25T05:36:23.000Z",
+            "snippet": "2026년의 관심사는 ‘다음에 올 변화’였다 SAP News Center"
+          }
+        }
+      ]
+    }
+  ]
+}
