@@ -1,0 +1,11 @@
+2026-12-26T21:46:42.841Z run 20261226214642 start (agent=sap "SAP 브리핑", source=github, mode=send)
+2026-12-26T21:46:42.842Z collecting from 7 feeds...
+2026-12-26T21:46:52.451Z fetched 50, selected 9 (last 72h), feed errors: 4
+2026-12-26T21:46:52.451Z feed error: Google News (EN): Status code 503
+2026-12-26T21:46:52.451Z feed error: Google News (KR): Status code 503
+2026-12-26T21:46:52.451Z feed error: Google News 행사 (KR): Status code 503
+2026-12-26T21:46:52.451Z feed error: Google News 행사 (EN): Status code 503
+2026-12-26T21:46:52.452Z summarizing with claude (opus)...
+2026-12-26T21:47:12.924Z html saved: /home/runner/work/sapinfoagent/sapinfoagent/output/sap/2026-12-27_20261226214642.html
+2026-12-26T21:47:13.904Z mail sent: <4dca1899-fc80-2c42-d832-81e50db10d54@gmail.com> -> upsan77@gmail.com
+2026-12-26T21:47:13.905Z done

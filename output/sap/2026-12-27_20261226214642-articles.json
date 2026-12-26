@@ -1,0 +1,65 @@
+[
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "SAP Joule: The Guide to SAP's AI — Versions and Capabilities",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/sap-joule-the-guide-to-sap-s-ai-versions-and-capabilities/ba-p/14547982",
+    "published": "2026-12-26T10:01:27.000Z",
+    "snippet": "IntroductionWhen SAP announced Joule , it was positioned as a generative AI copilot — a chat panel that could answer questions and help navigate SAP applications. Years on, Joule has evolved into something far more ambitious: the central AI layer through which SAP wants enterprises to run their business operations autonomously.Today, Joule is not a single product. It is a stack — comprising an end"
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "What’s New in SAP HANA Cloud – December 2026",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/what-s-new-in-sap-hana-cloud-december-2026/ba-p/14547252",
+    "published": "2026-12-24T13:53:18.000Z",
+    "snippet": "Discover what's new in SAP HANA Cloud with our December 2026 release! From the general availability of scale-out and enhanced AI-powered forecasting with SAP-RPT-TS to innovations in performance, data integration, security, and database administration, we're continuing to expand the capabilities of SAP HANA Cloud as the Database for Business AI."
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "One GitHub Repository, Multiple PPMS SCVs - Branch-Level Mapping in Hyperspace Explained",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/one-github-repository-multiple-ppms-scvs-branch-level-mapping-in-hyperspace/ba-p/14547581",
+    "published": "2026-12-24T11:42:48.000Z",
+    "snippet": "Most Hyperspace onboarding guides describe a one-to-one relationship between a GitHub repository and a PPMS Software Component Version. The actual mapping unit is the branch, meaning one repository can serve multiple SCVs simultaneously.This post explains the architecture, the security findings implications, and the step-by-step configuration."
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "SAP Cloud ALM Integration with GLPI: Turning Health Monitoring Alerts into Tickets",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/sap-cloud-alm-integration-with-glpi-turning-health-monitoring-alerts-into/ba-p/14546315",
+    "published": "2026-12-24T07:36:31.000Z",
+    "snippet": "An alert that nobody acts on is just noise. SAP Cloud ALM Health Monitoring is great at detecting issues in your SAP landscape, but the action happens in the service desk. For many European companies, that service desk is GLPI, the open-source and sovereign ITSM platform.In this blog, I share a real implementation that connects the two tools in both directions. A Health Monitoring alert opens a GL"
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "S/4HANA Cloud Private Edition (021) - クライアント000でのユーザ作成",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/s-4hana-cloud-private-edition-021-%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88000%E3%81%A7%E3%81%AE%E3%83%A6%E3%83%BC%E3%82%B6%E4%BD%9C%E6%88%90/ba-p/14547418",
+    "published": "2026-12-24T02:10:17.000Z",
+    "snippet": "はじめにSAP S/4HANA Cloud Private Editionでは、ABAPシステムのクライアント000で技術設定や運用業務を行うためのユーザを、サービスリクエスト（SR）で作成できます。今回は、クライアント000上に顧客向けの技術ユーザまたは管理ユーザを作成する方法について紹介します。SRテンプレート：Create Initial User for ABAP System クライアント000上にユーザ作成「Create Initial User for ABAP System」のSRを作成し、対象のABAPシステム(SID)と作成するユーザを選択します。複数のシステムを同時に選択し、選択した各システムに複数のユーザを作成できます。SAP Enterprise Cloud Servicesのサービス範囲内で管理される、クライアント000の標準的な顧客向けユーザには以下があります"
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "From Mandated Use to Strategic Leverage: A Six-Stage AI Maturity Model",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/from-mandated-use-to-strategic-leverage-a-six-stage-ai-maturity-model/ba-p/14547414",
+    "published": "2026-12-24T01:55:25.000Z",
+    "snippet": "This post talks about a 6 stage maturity model for the adoption of AI technology and what each stage means."
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "S/4HANA Cloud Private Edition (020) - リモートクライアントコピー",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/s-4hana-cloud-private-edition-020-%E3%83%AA%E3%83%A2%E3%83%BC%E3%83%88%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E3%82%B3%E3%83%94%E3%83%BC/ba-p/14547409",
+    "published": "2026-12-24T01:19:53.000Z",
+    "snippet": "はじめにS/4HANAの運用では、別のシステムにある既存クライアントから、RFC接続を利用して設定やデータをコピーすることがあります。この操作をリモートクライアントコピーと呼びます。主な利用ケースは以下のとおりです。別システムの既存の設定を基に、新たなテスト用クライアントを準備する。別システムのクライアントを基に、検証用の環境を用意する。研修や操作確認に使用するクライアントを別システムに準備する。コピー対象は選択するプロファイルによって異なります。コピー先が既に存在する場合はデータが上書きされるため、対象クライアントとコピーするデータを事前に確認してください。また、コピー元とコピー先のシステムの互換性や接続要件も確認する必要があります。同一システム内でコピーするローカルクライアントコピーについては、S/4HANA Cloud Private Edition (019) - ロカールクライア"
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "S/4HANA Cloud Private Edition (019) - ロカールクライアントコピー",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/s-4hana-cloud-private-edition-019-%E3%83%AD%E3%82%AB%E3%83%BC%E3%83%AB%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E3%82%B3%E3%83%94%E3%83%BC/ba-p/14547407",
+    "published": "2026-12-24T00:57:14.000Z",
+    "snippet": "はじめにS/4HANAの運用では、同一システム内の既存クライアントから別のクライアントへ、設定やデータをコピーすることがあります。主な利用ケースは以下のとおりです。既存の設定を基に、新たなテスト用クライアントを準備する。既存のテスト用クライアントをコピーし、他の検証と分離した環境を用意する。研修や操作確認に使用するクライアントを準備する。コピー対象は選択するプロファイルによって異なります。コピー先が既に存在する場合はデータが上書きされるため、対象クライアントとコピーするデータを事前に確認してください。本記事では、S/4HANA Cloud Private Editionでローカルクライアントコピーを依頼する際の入力項目を紹介します。SRテンプレート: Copy Client within One SAP System ローカルクライアントコピーここでは、以下の条件を例に、ローカルクライアン"
+  },
+  {
+    "source": "SAP Community (Technology Blog)",
+    "title": "S/4HANA Cloud Private Edition (018) - 既存ロードバランサのパラメータ変更(AWS)",
+    "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/s-4hana-cloud-private-edition-018-%E6%97%A2%E5%AD%98%E3%83%AD%E3%83%BC%E3%83%89%E3%83%90%E3%83%A9%E3%83%B3%E3%82%B5%E3%81%AE%E3%83%91%E3%83%A9%E3%83%A1%E3%83%BC%E3%82%BF%E5%A4%89%E6%9B%B4-aws/ba-p/14547405",
+    "published": "2026-12-24T00:06:05.000Z",
+    "snippet": "はじめにS/4HANAシステムにてロードバランサを作成後、パラメータを変更したい場合、下記のSRテンプレートをご利用願います。SRテンプレート: Modify Hyperscaler Setup Parameters of an Existing LB (Azure/AWS/GCP) 設定変更を依頼可能なパラメータ現時点で変更可能なロードバランサ関連パラメータは下記となります。内部向けロードバランサ:設定項目説明Next Hop Server ChangeNext Hop Serverの追加、削除、または両方Next Hop Server Port ChangeNext Hop Serverがリッスンするポート番号の変更Next Hop Server Protocol Change HTTP or HTTPSNext Hop Serverがリッスンするプロトコル（HTTPまたはHTTPS）"
+  }
+]

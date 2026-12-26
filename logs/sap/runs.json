@@ -1467,5 +1467,31 @@
     "mailTo": "upsan77@gmail.com",
     "mailSentAt": "2026-12-25T21:46:59.502Z",
     "finishedAt": "2026-12-25T21:46:59.502Z"
+  },
+  {
+    "id": "20261226214642",
+    "agent": "sap",
+    "startedAt": "2026-12-26T21:46:42.469Z",
+    "date": "2026-12-27",
+    "source": "github",
+    "mode": "send",
+    "status": "success",
+    "log": "run-20261226214642.log",
+    "base": "2026-12-27_20261226214642",
+    "fetched": 50,
+    "selected": 9,
+    "usedHours": 72,
+    "feedErrors": [
+      "Google News (EN): Status code 503",
+      "Google News (KR): Status code 503",
+      "Google News 행사 (KR): Status code 503",
+      "Google News 행사 (EN): Status code 503"
+    ],
+    "picked": 9,
+    "html": "2026-12-27_20261226214642.html",
+    "mailId": "<4dca1899-fc80-2c42-d832-81e50db10d54@gmail.com>",
+    "mailTo": "upsan77@gmail.com",
+    "mailSentAt": "2026-12-26T21:47:13.904Z",
+    "finishedAt": "2026-12-26T21:47:13.904Z"
   }
 ]
