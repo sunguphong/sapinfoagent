@@ -1,0 +1,212 @@
+{
+  "overview": "연말 한파와 건조한 실내 난방이 겹치는 시기로, 자극을 줄인 세안과 충분한 보습, 자외선 차단이라는 기본 관리가 가장 중요합니다. 오늘은 여드름 항생제를 장기간 복용하면 목 안 세균의 내성 유전자가 크게 늘 수 있다는 연구가 국내외에서 함께 주목받았습니다. 아토피 피부의 니코틴 노출 문제와 재발 관리 등 피부 장벽과 관련된 소식도 이어졌습니다. 시장에서는 과학적 근거를 갖춘 스킨케어가 성장을 이끌고 있으며, 겨울 네일과 윤기 있는 머릿결 트렌드도 눈에 띕니다.",
+  "categories": [
+    {
+      "name": "계절 피부 관리",
+      "items": [
+        {
+          "index": 4,
+          "title_ko": "새해에는 더 똑똑하게: 기본으로 돌아가는 사계절 피부 건강 가이드",
+          "summary": "새해를 맞아 일 년 내내 피부 건강을 지키기 위한 기본 관리법을 소개한 기사입니다. 복잡한 단계를 늘리기보다 기본에 충실한 관리를 강조합니다.",
+          "why": "겨울에는 미지근한 물로 짧게 세안하고 물기가 마르기 전에 보습제를 바르며, 낮에는 자외선 차단제를 챙기는 것이 좋습니다.",
+          "article": {
+            "source": "Google News EN (Dermatology)",
+            "title": "New year, smarter skin: A back-to-basics guide to year-round skin health - American Press",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbi0zRk01U2x5Q0lpaEc5czdKeWlBVUtmNUdTdmt2ZlV6LTVVMnNsa3FrLW1DTTZ1a1BXbGxnbGVPUjItUTZRa3Y4MHhBN3JacFc1VjRjSVJWOTBTaU12blBzbUY4Mk92NGcyM3MyaHExVEo5N3hIeXJiXzRPdFROYkFmc0JjdmQzakcxZGswZU13VGNURU9fLTY3SWxUa1RKTUFTSzZSUV84N3BW?oc=5",
+            "published": "2026-12-26T15:47:58.000Z",
+            "snippet": "New year, smarter skin: A back-to-basics guide to year-round skin health American Press"
+          }
+        },
+        {
+          "index": 0,
+          "title_ko": "샤워할 때 '이곳' 대충 씻으면 악취에 피부질환까지 생길 수도",
+          "summary": "샤워할 때 소홀히 씻기 쉬운 부위를 제대로 관리하지 않으면 냄새는 물론 피부질환으로 이어질 수 있다는 내용입니다. 꼼꼼한 세정 습관의 중요성을 짚었습니다.",
+          "why": "피부가 접히는 부위는 순한 세정제로 부드럽게 씻고 물기를 완전히 말리되, 건조한 겨울에는 세게 문지르지 않는 것이 좋습니다.",
+          "article": {
+            "source": "Google News (피부·스킨케어)",
+            "title": "샤워할 때 ‘이곳’ 대충 씻었다간…악취는 물론 피부질환까지 생길 수도 [헬시타임] - 서울경제",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlN2xYSWRXR1VoQ01SZXZFcHpLYmZReGE5MVFJWDRoQk9xM0JybGF5cUI2cHVxUmdZREFYYndscUMyNFlKbXY3Y0xTZDNINmhyaFHSAVNBVV95cUxOdjRWbHM1MjYydDZ6WWRueFJnZl83ZXZrU25iREJITGRxLVM5UXZoamc0cU4ycnI5X05NYWYtTTV3WVhxSVpVYTB6MVhYQ0pnOUx4aw?oc=5",
+            "published": "2026-12-26T22:02:53.000Z",
+            "snippet": "샤워할 때 ‘이곳’ 대충 씻었다간…악취는 물론 피부질환까지 생길 수도 [헬시타임] 서울경제"
+          }
+        }
+      ]
+    },
+    {
+      "name": "전문가 팁·피부 건강",
+      "items": [
+        {
+          "index": 31,
+          "title_ko": "여드름 항생제 16주 복용했더니 목 안 세균 내성 유전자 30배 증가",
+          "summary": "여드름 치료용 항생제를 16주간 복용한 뒤 목 안 세균의 항생제 내성 유전자가 약 30배 늘었다는 연구 결과입니다. 해외 보도에 따르면 해당 약물은 독시사이클린이며, 연구는 의학 학술지 JAMA 계열을 통해 알려졌습니다.",
+          "why": "복용 중인 항생제를 임의로 중단하거나 연장하지 말고, 복용 기간과 대안을 피부과 전문의와 상의하세요.",
+          "article": {
+            "source": "Google News (뷰티 제품·성분)",
+            "title": "여드름 항생제 16주 먹었더니…목 안 세균 내성 유전자 30배 늘어 - 헬스경향",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRdkRlOWQyRnhaWjlxRzFuMlIyT1p0VW1DMXZIX0t5di1MSTlUMlVUYTlpT2VJTkRMcXdtcTNQcWhIU3F3SDRYVGV2c3hibDduTTJVVkl1QXo0cGc1RzBESnVPYUd0X0xmNERJ?oc=5",
+            "published": "2026-12-26T01:51:55.000Z",
+            "snippet": "여드름 항생제 16주 먹었더니…목 안 세균 내성 유전자 30배 늘어 헬스경향"
+          }
+        },
+        {
+          "index": 21,
+          "title_ko": "담배 끊는 게 다가 아니다: 아토피 아이 피부로 니코틴이 침투하는 이유",
+          "summary": "아토피가 있는 아이의 피부를 통해 니코틴이 침투할 수 있다는 점을 다룬 건강 기사입니다. 직접적인 흡연뿐 아니라 아이 주변의 니코틴 노출에도 주의가 필요하다는 취지입니다.",
+          "why": "아토피 자녀가 있다면 보습으로 피부 장벽을 관리하고, 옷과 실내에 남은 담배 잔여물 노출도 줄이는 것이 좋습니다.",
+          "article": {
+            "source": "Google News (뷰티 제품·성분)",
+            "title": "담배 끊는게 다가 아닙니다…아토피 아이 피부 뚫고 `니코틴 침투`, 왜? [매일비타민] - 매일신문",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE11eXZSQVgxczVtbEdyRXQzSklLY0YxQ0piS0pYcjRrVVJZbl9nZGVSWHhNRWFBOUljcURGMGxOZlNsRk40dEhONHhiV3paekM0N1BNbHBsMVlZZVNzTEd2OXdn?oc=5",
+            "published": "2026-12-26T06:54:00.000Z",
+            "snippet": "담배 끊는게 다가 아닙니다…아토피 아이 피부 뚫고 `니코틴 침투`, 왜? [매일비타민] 매일신문"
+          }
+        },
+        {
+          "index": 23,
+          "title_ko": "재발성 아토피 피부염을 줄이는 지속적인 치료법",
+          "summary": "아토피 피부염의 재발을 줄이기 위한 지속적인 치료를 다룬 베트남 매체의 기사입니다. 증상이 있을 때만이 아니라 꾸준히 관리하는 접근에 초점을 맞췄습니다.",
+          "why": "건조한 겨울에는 증상이 가라앉은 뒤에도 보습을 계속하고, 치료제 조절은 전문의와 상의하는 것이 안전합니다.",
+          "article": {
+            "source": "Google News (뷰티 제품·성분)",
+            "title": "지속적인 치료법, 재발성 아토피 피부염 제한 - Laodong.vn",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdDZBcjJxT2c3c3l1cDJnUThJSS0xTXJHWnZaSVhxN2RnY3hyODBnWEtySTZEZGU1VTVkRWtpZl8tSUZWanA5NTJram1jMFBSdXc2QUpURU5wZUItVTFzZGVaWlFZRFhhYS1wem5ZUVViYU1Fak41MERtRi1EM3BWaDZoMkt0bkJVeWJjeE5sekRNNUQxYktvbnoydk5vQ3ZYaHlqbw?oc=5",
+            "published": "2026-12-26T05:22:38.000Z",
+            "snippet": "지속적인 치료법, 재발성 아토피 피부염 제한 Laodong.vn"
+          }
+        },
+        {
+          "index": 9,
+          "title_ko": "이 피부질환이 있다면 진단되지 않은 심장 손상이 있을 수도",
+          "summary": "특정 피부질환을 가진 사람에게 아직 발견되지 않은 심장 손상이 있을 수 있다는 해외 건강 보도입니다. 제공된 목록에는 구체적인 질환명이 나와 있지 않아 원문 확인이 필요합니다.",
+          "why": "만성 피부질환이 있다면 피부 증상만 보지 말고 정기 건강검진도 함께 챙기는 것이 좋습니다.",
+          "article": {
+            "source": "Google News EN (Dermatology)",
+            "title": "People With This Skin Condition May Have Undiagnosed Heart Damage - Yahoo Health",
+            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZF9Tbmg2SzZReXVBdURJNTRlZlBmd3F2b1RYOEZEUUdnRW1rT3MtM1doajJObjFMRGlWVERKOXBib01hNDE2RUk0ZXdIVFFFM3hoZU1Pa21FNjU2dmM0NTlUT0EwYnQ2ZWhVNUJlVFIzM01Dck9QSVhLTzAxbG9QalpzQ3dCU0U3czM0Wnlfc1p3M1hnS0hROUgyczhqNGRVMURJQ1d2UGRRNHQtd081TllvZG9oVDBZRWc?oc=5",
+            "published": "2026-12-26T12:10:00.000Z",
+            "snippet": "People With This Skin Condition May Have Undiagnosed Heart Damage Yahoo Health"
+          }
+        },
+        {
+          "index": 11,
+          "title_ko": "그로버병이란? 원인과 치료법",
+          "summary": "미국 클리블랜드 클리닉이 그로버병의 개념과 원인, 치료법을 정리한 자료입니다. 그로버병은 주로 몸통에 가려운 붉은 발진이 생기는 피부질환으로 알려져 있습니다.",
+          "why": "몸통의 가려운 발진이 오래간다면 단순 건조증으로 넘기지 말고, 관리 시술 전에 피부과 진료를 받아보세요.",
+          "article": {
+            "source": "Google News EN (Dermatology)",
+            "title": "Grover’s Disease: What It Is, Causes & Treatment - Cleveland Clinic",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1IaEFPWHA1ZG1ZVHdmNW1CdldNRXFvUVluNkd0QzF4S1MyS2pjMllLWEcyYUh1bk9Ea3FJNjlVcE1PclJvc0lBekw2TkpjWTJiVENiWEh4SWpfWHRBQW55cEhxQjRiQkw5NENIaWFwWQ?oc=5",
+            "published": "2026-12-26T09:28:39.000Z",
+            "snippet": "Grover’s Disease: What It Is, Causes & Treatment Cleveland Clinic"
+          }
+        }
+      ]
+    },
+    {
+      "name": "스킨케어 성분·제품",
+      "items": [
+        {
+          "index": 12,
+          "title_ko": "과학 기반 스킨케어가 뷰티 성장 견인, 색조 화장품은 부진",
+          "summary": "영국 유통 전문지 더 그로서는 과학적 근거를 내세운 스킨케어가 뷰티 시장의 성장을 이끌고 있다고 전했습니다. 반면 색조 화장품은 어려움을 겪고 있는 것으로 나타났습니다.",
+          "why": "제품을 고를 때는 유행이나 광고 문구보다 성분과 함량, 임상 근거를 확인하는 습관이 도움이 됩니다.",
+          "article": {
+            "source": "Google News EN (Beauty Trends)",
+            "title": "Science-backed skincare fuels beauty growth as cosmetics struggle - The Grocer",
+            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZTdILVdIOXJUdW1ORWd2c3VsQmNQa3RNZWpOME5fVTVxVkZEWU02SWJHS2lTUW0xS2kzc2VRWXAwUGRnMkxrR3JSeVVOcWtRZHZXNmM0YmFSSGlqNDZFQVlXWUxRbnZ2UEp0eFR6MUkxbnhBWndnZFlxRktkLVpPWDY1LTNTU1R6X1ZiMDFGNXNVYTNxZkNaRFp2YXdUYlZTSU81ZE1MM3BGSVpJMVhrNEptOFBwY1dnZjZxLXdTYw?oc=5",
+            "published": "2026-12-26T09:01:48.000Z",
+            "snippet": "Science-backed skincare fuels beauty growth as cosmetics struggle The Grocer"
+          }
+        },
+        {
+          "index": 20,
+          "title_ko": "리쥬란 코스메틱, 미국 온라인몰 리볼브에 K뷰티 기술 선보여",
+          "summary": "리쥬란 코스메틱이 미국 온라인 패션·뷰티 쇼핑몰 리볼브에 입점했다는 소식입니다. 국내 스킨케어 기술에 대한 해외 시장의 관심을 보여주는 사례입니다.",
+          "why": "바르는 화장품과 병원에서 받는 주사 시술은 작용 방식과 효과가 다르므로 구분해서 기대치를 정하는 것이 좋습니다.",
+          "article": {
+            "source": "Google News EN (Beauty Trends)",
+            "title": "Rejuran Cosmetics Brings K-Beauty Tech to Revolve - Happi | Household And Personal Products Industry",
+            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTXB4d3BUcU5QZlJGSkwzeHpFcFhVbkt0SmF3dzN3VnlMTVVhd2FBeVFIVkpIbDB4dEk1Z2JyN3RLcDRRSXAwYUFxd2k2emtvUy1fd1FlM2pIYWxYWkFQVjVHa01wNUdhZWdhLVlxbVpZc2RKd1hVaGtZTjRkS2dzY2xRUXRMSlBsRGpoZl83WQ?oc=5",
+            "published": "2026-12-26T07:00:00.000Z",
+            "snippet": "Rejuran Cosmetics Brings K-Beauty Tech to Revolve Happi | Household And Personal Products Industry"
+          }
+        }
+      ]
+    },
+    {
+      "name": "뷰티 트렌드",
+      "items": [
+        {
+          "index": 7,
+          "title_ko": "손이 덜 가는 겨울 네일 트렌드 '스노 크롬'",
+          "summary": "겨울에 어울리는 네일 트렌드로 '스노 크롬'이 소개됐습니다. 관리 부담이 적은 네일을 원하는 사람에게 알맞은 스타일로 꼽혔습니다.",
+          "why": "겨울에는 손톱 주변이 쉽게 갈라지므로 네일 후 큐티클 오일과 핸드크림을 꾸준히 발라주세요.",
+          "article": {
+            "source": "Google News EN (Beauty Trends)",
+            "title": "'Snow Chrome' Is The Perfect Winter Manicure Trend For Low-Maintenance Nails - Women.com",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY0JkRlAtTVdSZ0d6aDRkdWRsMnJwWVlTZHNjVTM3QTJ0Wl9tc1BKeEZqcGl2Q0NkRWpnNnpyaEpjY1pmXzU4UUdoYXZzWVpvWl9YeDg0cml3Q3N6YmdZX3ZRQWMyQ2NUMENESC1vVVFVOXdHajk0YlpoODRreW5keDNlRDQ1VDNWZHVzdV83QTNkalQwdlFtWWZ3?oc=5",
+            "published": "2026-12-26T14:00:00.000Z",
+            "snippet": "'Snow Chrome' Is The Perfect Winter Manicure Trend For Low-Maintenance Nails Women.com"
+          }
+        },
+        {
+          "index": 25,
+          "title_ko": "보기에도 만지기에도 좋은 '캐시미어 헤어' 트렌드",
+          "summary": "하퍼스 바자 인디아가 '캐시미어 헤어'를 새로운 뷰티 트렌드로 소개했습니다. 보이는 아름다움만큼 부드러운 촉감을 중시하는 것이 특징입니다.",
+          "why": "건조한 계절에는 드라이어 온도를 낮추고 컨디셔너로 수분과 윤기를 지키는 것이 부드러운 머릿결에 도움이 됩니다.",
+          "article": {
+            "source": "Google News EN (Beauty Trends)",
+            "title": "'Cashmere hair' is the beauty trend that looks as good as it feels - Harper's Bazaar India",
+            "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaGlpSGxLZ0I5X2FKZUR1ZUpZWktCSFpIRkk2U1NPckhOdXd1bTFENmRYdkdWdVlwdkRybFNhUkZvN29SSk5IazM0dDV2SFZFMHhVc0lpSERMOVV1Wnc4MGFuc1pjdVhGMWFxYUZtcDBoQzlWRFVCQ0FudW5PNFFVZmMwbkJSMVk5Y0EyVUJpZHM5d3lDOFpRd09HVHhUMzJocVAyMXc5YTZJSWhwZVBJWFZ5YmdZRUtNeWtta0c1a3RiZWFDamxVQtIByAFBVV95cUxOaGlpSGxLZ0I5X2FKZUR1ZUpZWktCSFpIRkk2U1NPckhOdXd1bTFENmRYdkdWdVlwdkRybFNhUkZvN29SSk5IazM0dDV2SFZFMHhVc0lpSERMOVV1Wnc4MGFuc1pjdVhGMWFxYUZtcDBoQzlWRFVCQ0FudW5PNFFVZmMwbkJSMVk5Y0EyVUJpZHM5d3lDOFpRd09HVHhUMzJocVAyMXc5YTZJSWhwZVBJWFZ5YmdZRUtNeWtta0c1a3RiZWFDamxVQg?oc=5",
+            "published": "2026-12-26T03:30:13.000Z",
+            "snippet": "'Cashmere hair' is the beauty trend that looks as good as it feels Harper's Bazaar India"
+          }
+        },
+        {
+          "index": 5,
+          "title_ko": "2026년 탈모 치료: 표적 치료의 발전과 모발 재성장의 새로운 기준",
+          "summary": "피부과 전문지 더마톨로지 타임스가 2026년 탈모 치료 분야의 흐름을 정리했습니다. 표적 치료의 발전과 모발 재성장에 대한 새로운 관점이 핵심 주제입니다.",
+          "why": "탈모는 원인에 따라 치료법이 다르므로 두피 관리에만 의존하지 말고 초기에 전문의 진단을 받는 것이 중요합니다.",
+          "article": {
+            "source": "Google News EN (Dermatology)",
+            "title": "Alopecia in 2026: Advancing Targeted Therapies and Redefining Hair Regrowth - Dermatology Times",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT29iRUZ5Vmp1dkEteHU0a1ZVZU9QakNldjE3eTFDZTh4alFFcm9mRUsteHl5dDVkd1FRV2E3T3dqUVhwYi00Tk9sNVR0T0VURG9KR2J2RGNXSm1tanAydFZBTG5rZDlYT09Dai1oZkswajZBajFfVXRiMUlITlV5ME1sNEFHRkVSc0ZmUXhid2RTekcxQkZMeG9NR1FIWTN6ckFCUjdkWnhTbEQ2MmVnSG5R?oc=5",
+            "published": "2026-12-26T14:27:32.000Z",
+            "snippet": "Alopecia in 2026: Advancing Targeted Therapies and Redefining Hair Regrowth Dermatology Times"
+          }
+        }
+      ]
+    },
+    {
+      "name": "뷰티 뉴스",
+      "items": [
+        {
+          "index": 33,
+          "title_ko": "화장품 다음은 피부과? K뷰티에 다시 베팅한 사모펀드",
+          "summary": "사모펀드의 K뷰티 투자 관심이 화장품에서 피부과 분야로 넓어지고 있다는 보도입니다. 피부 관리와 미용 의료 시장의 성장 가능성에 주목한 움직임으로 풀이됩니다.",
+          "why": "피부 관리 선택지가 늘어날수록 규모나 가격보다 상담의 충실함과 위생, 시술자의 전문성을 먼저 확인하세요.",
+          "article": {
+            "source": "Google News (피부·스킨케어)",
+            "title": "화장품 다음은 피부과?…K뷰티에 또 베팅한 사모펀드 - 이데일리",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQzgtUGpkcTRnWEI3b2Y1SVBEUU9YZVdSYURKNzhfaHJaLTlrMHJlWUcza3ROV21LNE1JTzFXZmk3VWRRR0VjbGN5ZXU3Q09STGRpNVhzbHpHbVJtb2gyWXhHWHROck5XUHdObGxNaDVrMDl2NnBQUzltcWhFQ2pCRw?oc=5",
+            "published": "2026-12-26T00:30:04.000Z",
+            "snippet": "화장품 다음은 피부과?…K뷰티에 또 베팅한 사모펀드 이데일리"
+          }
+        },
+        {
+          "index": 27,
+          "title_ko": "세계적인 테니스 스타들의 한국 버킷리스트에 오른 스킨케어",
+          "summary": "인천을 찾은 세계적인 테니스 선수들이 한국에서 하고 싶은 일을 밝혔습니다. 오사카는 떡볶이, 파올리니는 스킨케어, 시비옹테크는 박물관을 꼽았습니다.",
+          "why": "야외 활동이나 운동이 잦다면 겨울에도 자외선 차단과 운동 후 순한 세안, 보습을 챙기는 것이 좋습니다.",
+          "article": {
+            "source": "Google News (피부·스킨케어)",
+            "title": "오사카는 떡볶이, 파올리니는 스킨케어, 시비옹테크는 박물관... 세계적인 테니스 스타들의 '한국 버킷리스트' [인천 현장] - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HT3ZRREZDNHhmMU1uY3ZrOVdwUHdzR2JGVjhQc0R4VS0zZHNFNHhZMzdOMS1FaDQzOU5jVEpoSERCZ3JIQ2p3dzRHdmRZQ0U2cVY0NXRIMWtuV2xtSkFqbVZZSXBfZjlmSWfSAW9BVV95cUxQZ0NiTGF2cUxiQnVycC1wcVZhOWFkVlVMdURJTmRHVWNtcndaQ2Ztb0JxRVhOeU0tTDBkbHpYdmZHVEg2TDhNT1NoS2hNODhEM3hDNXhKd2J3WmdLdjVmSDY5ZXJLSnlERnRTVTk1MUU?oc=5",
+            "published": "2026-12-26T03:21:53.000Z",
+            "snippet": "오사카는 떡볶이, 파올리니는 스킨케어, 시비옹테크는 박물관... 세계적인 테니스 스타들의 '한국 버킷리스트' [인천 현장] 머니투데이"
+          }
+        }
+      ]
+    }
+  ]
+}
