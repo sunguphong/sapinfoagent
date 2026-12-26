@@ -1,0 +1,14 @@
+2026-12-26T22:51:33.159Z run 20261226225133 start (agent=supervisor "총괄 에이전트", source=github, mode=send)
+2026-12-26T22:51:33.160Z waiting 507s until 08:00
+2026-12-26T23:00:01.848Z sap: sent - 수집 경고 4건: Google News (EN): Status code 503 / Google News (KR): Status code 503 / Google News 행사 (KR): Status code 503 / Google News 행사 (EN): Status code 503 | 수집 건수 급감: 50건 (최근 평균 128건)
+2026-12-26T23:00:01.848Z realestate: sent
+2026-12-26T23:00:01.848Z stock: off
+2026-12-26T23:00:01.848Z skincare: sent
+2026-12-26T23:00:01.848Z sapmm-jobs: sent - 수집 경고 2건: 잡코리아: fetch failed / 리멤버: HTTP 403
+2026-12-26T23:00:01.848Z ces: sent
+2026-12-26T23:00:01.848Z smallbiz: sent
+2026-12-26T23:00:01.848Z pc: SAP MM 구인정보 · 원티드 PC 수집본: ok 06:31 수집 · 24건
+2026-12-26T23:00:01.848Z pc: 관리 웹 공개 주소: ok 응답 정상
+2026-12-26T23:00:01.851Z html saved: /home/runner/work/sapinfoagent/sapinfoagent/output/supervisor/2026-12-27_20261226225133.html
+2026-12-26T23:00:02.830Z mail sent: <209fb631-1e3e-3dea-2740-c0e0c1e77607@gmail.com> -> upsan77@gmail.com
+2026-12-26T23:00:02.831Z done
