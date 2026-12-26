@@ -1,0 +1,33 @@
+2026-12-26T21:51:55.581Z run 20261226215155 start (agent=sapmm-jobs "SAP MM 구인정보", source=github, mode=send)
+2026-12-26T21:51:55.582Z collecting from 9 feeds...
+2026-12-26T21:52:07.781Z fetched 111, selected 89 (last 336h), feed errors: 2
+2026-12-26T21:52:07.781Z feed error: 잡코리아: fetch failed
+2026-12-26T21:52:07.781Z feed error: 리멤버: HTTP 403
+2026-12-26T21:55:48.136Z company info: 0 / 21 companies
+2026-12-26T21:55:48.136Z company info error: 비에스지파트너스: fetch failed
+2026-12-26T21:55:48.136Z company info error: 원티드_일본 현지 채용: fetch failed
+2026-12-26T21:55:48.137Z company info error: 현대오토에버: fetch failed
+2026-12-26T21:55:48.137Z company info error: 코오롱베니트: fetch failed
+2026-12-26T21:55:48.137Z company info error: 기웅정보통신: fetch failed
+2026-12-26T21:55:48.137Z company info error: 에스에이피(SAP): fetch failed
+2026-12-26T21:55:48.137Z company info error: 딜로이트(Deloitte): fetch failed
+2026-12-26T21:55:48.137Z company info error: 에스케이그룹 (SK): fetch failed
+2026-12-26T21:55:48.137Z company info error: 주) 석세스코리아컨설팅: fetch failed
+2026-12-26T21:55:48.137Z company info error: (주)핀커스코리아: fetch failed
+2026-12-26T21:55:48.137Z company info error: IBM: fetch failed
+2026-12-26T21:55:48.137Z company info error: CJ OliveNetworks: fetch failed
+2026-12-26T21:55:48.137Z company info error: 한스컨설팅: fetch failed
+2026-12-26T21:55:48.137Z company info error: 에스에프인촌(주): fetch failed
+2026-12-26T21:55:48.137Z company info error: Hyundai Autoever (현대오토에버): fetch failed
+2026-12-26T21:55:48.137Z company info error: OpenText: fetch failed
+2026-12-26T21:55:48.137Z company info error: SAP: fetch failed
+2026-12-26T21:55:48.138Z company info error: Aitek Group: fetch failed
+2026-12-26T21:55:48.138Z company info error: (주)피플케어코리아: fetch failed
+2026-12-26T21:55:48.138Z company info error: HR컨설팅(주): fetch failed
+2026-12-26T21:55:48.138Z company info error: (주)코리아휴먼리소시스: fetch failed
+2026-12-26T21:55:48.144Z job history: 467 postings, 42 cards with repeat company
+2026-12-26T21:55:48.147Z new: 10 / 89
+2026-12-26T21:55:48.147Z summarizing with claude (opus)...
+2026-12-26T21:56:15.515Z html saved: /home/runner/work/sapinfoagent/sapinfoagent/output/sapmm-jobs/2026-12-27_20261226215155.html
+2026-12-26T21:56:16.460Z mail sent: <1434a2e2-652e-aa18-95c3-03f06094f08f@gmail.com> -> upsan77@gmail.com
+2026-12-26T21:56:16.466Z done
