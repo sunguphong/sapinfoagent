@@ -1,0 +1,192 @@
+{
+  "overview": "오늘 새로 올라온 SAP 공고는 2건이며, 이 중 MM과 관련 있는 것은 IBM의 SAP HANA SCM·FI 컨설턴트 1건입니다. 나머지 1건은 FI/CO(FCM) 전용이라 제외했습니다. 계속 모집 중인 공고에서는 석세스코리아컨설팅(1/1 마감)과 중견기업 SD/MM 운영·개발(1/5 마감)의 마감이 가깝고, 경력이 표시된 MM 공고는 대체로 3~6년 이상을 요구합니다. 추린 공고는 운영(SM)·개발 쪽이 많고, 구축·클라우드 쪽으로는 에이에스피엔의 Public Cloud 컨설턴트 채용이 있습니다. 동국 계열사 쪽은 장선익 사장 승진 등 11월 말 임원인사와 철강 통상·북미 수출 관련 기사가 새로 잡혔고, 아주스틸은 새로 전할 소식이 없습니다.",
+  "categories": [
+    {
+      "name": "신규 공고",
+      "items": [
+        {
+          "index": 26,
+          "title_ko": "IBM · SAP HANA SCM·FI 컨설턴트",
+          "summary": "IBM이 서울 근무 SAP 컨설턴트를 모집하는 공고로, 공고명에 SAP HANA 기반 SCM과 FI 영역이 함께 표시되어 있습니다. 경력 요건, 고용형태, 마감일은 목록 정보에 나와 있지 않습니다.",
+          "why": "근무지는 서울이며, 공고명에 MM이 직접 적혀 있지 않으므로 SCM 범위에 구매·자재관리가 포함되는지와 요구 경력을 원문에서 확인해야 합니다.",
+          "article": {
+            "source": "LinkedIn",
+            "title": "SAP Consultant - SAP HANA SCM FI",
+            "company": "IBM",
+            "link": "https://kr.linkedin.com/jobs/view/sap-consultant-sap-hana-scm-fi-at-ibm-4463965404",
+            "published": "2026-12-27T00:00:00.000Z",
+            "snippet": "회사: IBM / 지역: 서울",
+            "jobHistory": {
+              "count": 12,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=IBM"
+            },
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "계속 모집 중",
+      "items": [
+        {
+          "index": 29,
+          "title_ko": "석세스코리아컨설팅 · SAP SM 모듈 운영 담당자 (FI, CO, SD, PP, MM)",
+          "summary": "MM을 포함한 SAP 여러 모듈의 운영(SM) 담당자를 뽑는 공고입니다. 근무지는 서울 마포구이며 경력 3년 이상, 대졸 이상, 정규직 조건입니다. 마감은 1월 1일(금)입니다.",
+          "why": "경력 3년 이상이면 지원할 수 있는 정규직 운영 포지션이며, 마감이 나흘 남아 지원하려면 서둘러야 합니다.",
+          "article": {
+            "source": "사람인",
+            "title": "SAP SM 모듈 운영 (FI, CO, SD, PP, MM) 담당자",
+            "company": "주) 석세스코리아컨설팅",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55935130",
+            "published": "2026-12-26T00:00:00.000Z",
+            "snippet": "회사: 주) 석세스코리아컨설팅 / 조건: 서울 마포구 경력3년↑ 대졸↑ 정규직 / 마감: ~ 01/01(금) / 분야: SAP , SI·시스템통합 , ERP , CRM , SCM 외",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EC%A3%BC)%20%EC%84%9D%EC%84%B8%EC%8A%A4%EC%BD%94%EB%A6%AC%EC%95%84%EC%BB%A8%EC%84%A4%ED%8C%85"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 76,
+          "title_ko": "중견기업(HR컨설팅 진행) · SAP ERP 운영 및 개발 (SD/MM)",
+          "summary": "HR컨설팅(주)이 진행하는 중견기업의 SAP SD/MM 운영·개발 채용입니다. 근무지는 서울 강남구이며 경력 5년 이상, 학력 무관, 정규직 조건입니다. 마감은 1월 5일(화)입니다.",
+          "why": "경력 5년 이상에 학력 제한이 없는 정규직이며, 분야에 ABAP과 ECC가 표시되어 있어 개발 업무 비중을 확인할 필요가 있습니다.",
+          "article": {
+            "source": "사람인",
+            "title": "[중견기업] SAP ERP 운영 및 개발 (SD/MM)",
+            "company": "HR컨설팅(주)",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55890940",
+            "published": "2026-12-21T00:00:00.000Z",
+            "snippet": "회사: HR컨설팅(주) / 조건: 서울 강남구 경력5년↑ 학력무관 정규직 / 마감: ~ 01/05(화) / 분야: ABAP , SAP , ERP , ERP , ECC 외",
+            "jobHistory": {
+              "count": 5,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=HR%EC%BB%A8%EC%84%A4%ED%8C%85(%EC%A3%BC)"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 3,
+          "title_ko": "현대오토에버 · SAP ERP 컨설팅/운영 솔루션 아키텍트 (SD, MM, PM)",
+          "summary": "현대오토에버가 SD, MM, PM 모듈의 SAP ERP 컨설팅과 운영을 맡을 솔루션 아키텍트를 모집합니다. 경력 3~8년, 정규직이며 LinkedIn에 올라온 같은 공고 기준 근무지는 서울입니다. 마감일은 표시되어 있지 않습니다.",
+          "why": "사원수 6,444명 규모의 대형 IT 기업 정규직으로, 경력 3~8년의 MM 컨설턴트가 우선 검토할 만합니다.",
+          "article": {
+            "source": "원티드",
+            "title": "[EnIT] Solution Architect - SAP ERP 컨설팅/운영 (SD, MM, PM)",
+            "company": "현대오토에버",
+            "link": "https://www.wanted.co.kr/wd/385542",
+            "published": "2026-12-27T21:31:07.529Z",
+            "snippet": "회사: 현대오토에버 / 경력: 3~8년 / 정규직 / 회사정보: 사원수 6,444명 / 매출액 3조 2,500억원 (2025년) / 영업이익 2,155억 9천만원 (2025년)",
+            "companyInfo": {
+              "title": "현대오토에버㈜",
+              "employees": "6,444명",
+              "revenue": "3조 2,500억원 (2025년)",
+              "operatingProfit": "2,155억 9천만원 (2025년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/19481"
+            },
+            "jobHistory": {
+              "count": 8,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%ED%98%84%EB%8C%80%EC%98%A4%ED%86%A0%EC%97%90%EB%B2%84"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 81,
+          "title_ko": "에이에스피엔(ASPN) · SAP Public Cloud SD·CO·MM 컨설턴트",
+          "summary": "에이에스피엔이 SAP Public Cloud의 SD, CO, MM 컨설턴트를 00명 규모로 모집합니다. 근무지는 서울 서초구이며 경력직 대상입니다. 구체적인 경력 연차, 고용형태, 마감일은 표시되어 있지 않습니다.",
+          "why": "두 자릿수 채용이고 MM이 명시된 클라우드 ERP 포지션이며, 요구 연차와 고용형태는 원문에서 확인해야 합니다.",
+          "article": {
+            "source": "잡코리아",
+            "title": "[ASPN] SAP Public Cloud SD & CO & MM 컨설턴트 00명",
+            "company": "㈜에이에스피엔",
+            "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50549213",
+            "published": "2026-12-16T01:53:44.467Z",
+            "jkCompanyNo": "106459",
+            "snippet": "회사: ㈜에이에스피엔 / 서울 서초구 / 솔루션·SI·CRM·ERP, 컨설턴트 / 즉시 지원 / 경력",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%E3%88%9C%EC%97%90%EC%9D%B4%EC%97%90%EC%8A%A4%ED%94%BC%EC%97%94"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 43,
+          "title_ko": "제이투이 · 대기업 SAP SD/MM/PP 개발",
+          "summary": "제이투이가 대기업 SAP SI 업무에 참여할 SD/MM/PP 개발 인력을 모집합니다. 근무지는 서울 서초구(양재)이며 경력 6년 이상 조건입니다. 고용형태와 마감일은 표시되어 있지 않습니다.",
+          "why": "경력 6년 이상을 요구하는 개발 중심 포지션이므로, 모듈 컨설팅 위주 경력이라면 ABAP 개발 요구 수준을 먼저 확인하는 것이 좋습니다.",
+          "article": {
+            "source": "잡코리아",
+            "title": "[SAP SI 양재] 대기업 SAP SD/MM/PP 개발 (1)",
+            "company": "㈜제이투이",
+            "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50588482",
+            "published": "2026-12-23T05:03:44.070Z",
+            "jkCompanyNo": "98114",
+            "snippet": "회사: ㈜제이투이 / 서울 서초구 / 솔루션·SI·CRM·ERP, IT컨설팅 / 즉시 지원 / 경력6년↑ / 회사정보: 사원수 120명 / 매출액 97억 6천만원 (2025년) / 영업이익 1억 1,482만원 (2025년)",
+            "companyInfo": {
+              "title": "㈜제이투이",
+              "employees": "120명",
+              "revenue": "97억 6천만원 (2025년)",
+              "operatingProfit": "1억 1,482만원 (2025년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/98114"
+            },
+            "jobHistory": {
+              "count": 2,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%E3%88%9C%EC%A0%9C%EC%9D%B4%ED%88%AC%EC%9D%B4"
+            },
+            "isNew": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "동국제강·동국씨엠·동국시스템즈 소식",
+      "items": [
+        {
+          "index": 89,
+          "title_ko": "[동국제강] 오너 4세 장선익 사장 승진, 그룹 임원인사·조직 개편 단행",
+          "summary": "동국제강 오너 4세 장선익이 사장으로 승진하며 그룹 경영 전면에 나섰다는 소식입니다. 동국제강그룹은 정기 임원인사와 함께 조직 개편도 단행했습니다. 11월 말에 보도된 사안으로, 이번에 새로 수집된 기사 여러 건을 하나로 합쳤습니다.",
+          "why": "4세 경영 체제가 본격화되는 인사여서 그룹의 의사결정 구조와 투자 방향에 변화가 있을지 지켜볼 만합니다.",
+          "article": {
+            "source": "Google News 동국시스템즈",
+            "title": "동국제강 4세 장선익, 사장 승진…그룹 ‘경영 컨트롤타워’ 전면에 - 뉴스로드",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZdWtoLUw2YVpsenN1d1liRG1QTmMyVy02dElUTFprdWhKMU5LSUVVektIODJYZW8zWFk1UWFFYXVaSmZiUzk4MnR1R2VBYkV5T1JhWjF6TmU2LXpBVzRyRW11SUVxZDNKdkxv0gFvQVVfeXFMTm5KLWFjY1hhbjM1UWUtNFIwZ1BMYThrYjd3cm5vR0RqMEI3VF9GT2xRT2N6NFlyS0oxT0M4cFhNeUZacVp4dThmWEJCUlhfd0padDBKU3YxQlZxMHJ6cFRZSS14SXZYYWdhcDNWck53?oc=5",
+            "published": "2026-11-28T08:00:00.000Z",
+            "snippet": "동국제강 4세 장선익, 사장 승진…그룹 ‘경영 컨트롤타워’ 전면에 뉴스로드",
+            "isNew": true
+          }
+        },
+        {
+          "index": 23,
+          "title_ko": "[동국씨엠] 대만 철강사, 한국산 덤핑률 32.55% 주장",
+          "summary": "대만 철강사가 한국물가협회의 냉연 가격을 근거로 한국산 제품의 덤핑률이 32.55%라고 주장했다는 보도입니다. 동국씨엠 관련 검색에서 수집된 업계 기사이며, 제목만 확인되어 대상 품목과 동국씨엠에 대한 직접 언급 여부는 원문 확인이 필요합니다.",
+          "why": "대만의 반덤핑 조치로 이어질 경우 국내 냉연·도금 업계의 대만 수출에 부담이 될 수 있습니다.",
+          "article": {
+            "source": "Google News 동국씨엠",
+            "title": "한국물가협회 냉연값 근거로…대만 철강사, 韓 덤핑률 32.55% 주장 - 스틸데일리",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52VE9CcjU4TjBpSllBSzZZdHNjOWN4RUhDNTNKamtmNmxadkxxeUNLbEtmbHhSektmSDJfM3ZWVXVaaTJ2SHpKQkt3NE9icG54SE50N0RuV3dycXRJM2ZZMXJ5RlZObkEzbnZzUUw1eVrSAXRBVV95cUxOZGsxRG1pbFdDZ0Rrblh0ZFVVZnoyY01YbkNWYUdaemVtclNzNWRJb1pWS0RfeGZLOEY5QTRxMzFRa0N0VHRiS3hWY2tOSUFSak1abHNsTllPSDctTklxUHc1VUFvcUV4NWZrRzg5WmJua1BrMg?oc=5",
+            "published": "2026-12-27T20:00:00.000Z",
+            "snippet": "한국물가협회 냉연값 근거로…대만 철강사, 韓 덤핑률 32.55% 주장 스틸데일리",
+            "isNew": true
+          }
+        },
+        {
+          "index": 24,
+          "title_ko": "[동국제강] 관세 50%에도 한국 철강 북미 실적 57% 증가, 배경에 AI",
+          "summary": "50% 관세 부담에도 한국 철강의 북미 실적이 57% 늘었고, 그 배경으로 AI를 짚은 기사입니다. 동국제강 관련 검색에서 수집된 업계 기사이며, 제목만 확인되어 57%의 정확한 기준과 동국제강 관련 내용은 원문 확인이 필요합니다.",
+          "why": "관세 환경에서도 AI 관련 수요가 철강 수출을 떠받칠 수 있음을 시사하는 업황 신호입니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "관세 50% 맞고도 북미 57%↑⋯ 한국 철강에 AI가 뭐길래 - 브릿지경제",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rNktzLVNDbVY5enR3M0FQY1F2aGtMaEtkYjVGYVFIcE5IanVCRUVOVFRTOC1ZZFRKTzY5R1FyTllVanBzdjVJTjFWdUlmZXFPNk5BRWJfRzBUdw?oc=5",
+            "published": "2026-12-27T01:06:00.000Z",
+            "snippet": "관세 50% 맞고도 북미 57%↑⋯ 한국 철강에 AI가 뭐길래 브릿지경제",
+            "isNew": true
+          }
+        }
+      ]
+    }
+  ]
+}
