@@ -1448,5 +1448,26 @@
     "mailTo": "upsan77@gmail.com,zheng0107@daum.net",
     "mailSentAt": "2026-12-26T21:52:38.641Z",
     "finishedAt": "2026-12-26T21:52:38.641Z"
+  },
+  {
+    "id": "20261227215138",
+    "agent": "smallbiz",
+    "startedAt": "2026-12-27T21:51:38.067Z",
+    "date": "2026-12-28",
+    "source": "github",
+    "mode": "send",
+    "status": "success",
+    "log": "run-20261227215138.log",
+    "base": "2026-12-28_20261227215138",
+    "fetched": 416,
+    "selected": 60,
+    "usedHours": 24,
+    "feedErrors": [],
+    "picked": 8,
+    "html": "2026-12-28_20261227215138.html",
+    "mailId": "<8fd5c71e-ecc1-7602-25a5-d931f24a9687@gmail.com>, <fb9439ea-698b-9500-ba28-b4472d8556bf@gmail.com>",
+    "mailTo": "upsan77@gmail.com,zheng0107@daum.net",
+    "mailSentAt": "2026-12-27T21:52:14.527Z",
+    "finishedAt": "2026-12-27T21:52:14.527Z"
   }
 ]
