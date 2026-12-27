@@ -1,0 +1,147 @@
+{
+  "overview": "SAP가 기업 계획(플래닝) 솔루션 업체 Pigment 인수 계획을 발표해, AI 기반 계획과 실행의 연결이 이번 주 최대 화두로 떠올랐습니다. Joule Studio 런타임의 무료 제공이 12월로 끝나고 에이전트 사용량이 AI Units로 계량된다는 보도가 나와 비용 점검이 필요해졌습니다. S/4HANA 전환 후에도 남는 데이터 문제와 레거시 데이터의 AI 활용도 주요 주제로 다뤄졌습니다. 국내에서는 웅진의 ERP 고객지원 서버 악성코드 감염 소식이 전해져 협력사 보안 관리에 주의가 요구됩니다.",
+  "categories": [
+    {
+      "name": "비즈니스·시장",
+      "items": [
+        {
+          "index": 14,
+          "title_ko": "SAP, 기업 계획 플랫폼 Pigment 인수 발표",
+          "summary": "SAP가 Pigment를 인수한다고 공식 뉴스센터를 통해 밝혔습니다. 외신은 이번 인수를 AI 우선 기업 계획을 겨냥하고 계획과 실행을 연결하려는 움직임으로 해석했습니다.",
+          "why": "SAP Analytics Cloud 등 기존 계획 솔루션의 로드맵에 영향이 있을 수 있어, 계획 영역 프로젝트를 준비 중이라면 후속 발표를 확인해야 합니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP to Acquire Pigment - SAP News Center",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS3FWcDYxVGEyMmtnMXhtcXR4WGpzZVl2LWVTZExVS2VOQUYxRnlrdWFrQi00UFduV0J5WXFKYWF5SmREZHBEekQ2UHpBOFRoZVAyLUNGeHlnaXJxSXRFU3NDZVdBMnBac3dEMnEtUjdaUDdFR1FjNF91U2M5VGVLRS15QWN0RlZQT1drdHhZTncwS2oxTlE?oc=5",
+            "published": "2026-12-22T07:31:27.000Z",
+            "snippet": "SAP to Acquire Pigment SAP News Center"
+          }
+        }
+      ]
+    },
+    {
+      "name": "AI·BTP",
+      "items": [
+        {
+          "index": 7,
+          "title_ko": "SAP Joule Studio 런타임 무료 제공 12월 종료, 에이전트는 AI Units로 계량",
+          "summary": "ERP Today는 SAP Joule Studio 런타임의 무료 제공이 12월에 종료된다고 보도했습니다. 이에 따라 에이전트 사용량은 AI Units 기준으로 계량됩니다.",
+          "why": "Joule Studio로 에이전트를 개발·운영 중인 고객은 예상 사용량과 계약 조건을 바로 점검해야 합니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP’s Free Joule Studio Runtime Ends in December as AI Units Meter Its Agents - ERP Today",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41VFJYS0w5bVoxSGhKVGJTUnF3WHNKdkYydjFYWlNHVVZKaEh2OEhEVjROSUhqZ2MxbnpyQ2VHNlNvdU4yNERVRF9zRk1wRTQ3VnpoblBrVzhUWVhzWkc4RHRBNm14QkRHWHZjOVd3VTZNZEQtMFNSSTBfWQ?oc=5",
+            "published": "2026-12-23T17:42:07.000Z",
+            "snippet": "SAP’s Free Joule Studio Runtime Ends in December as AI Units Meter Its Agents ERP Today"
+          }
+        },
+        {
+          "index": 6,
+          "title_ko": "Kyndryl, SAP 애플리케이션 내장 AI 에이전트를 자사 업무에서 평가",
+          "summary": "IT 서비스 기업 Kyndryl이 SAP 애플리케이션에 내장된 AI 에이전트를 자사 운영 환경에서 평가하고 있다고 ERP Today가 전했습니다.",
+          "why": "내장형 에이전트를 실제 업무에서 검토하는 사례로, 고객사의 도입 검토나 PoC 설계에 참고할 수 있습니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "Kyndryl Evaluates SAP’s In-Application AI Agents in Its Own Operations - ERP Today",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kLW4yelkzMk5IZ2FhMUZTY0ZoWkJqenRRZlF1UUw5a1hNeVdjSEw4WGpOR3NwRjU5YmtCQzVVcGFhc3R6Y0xIOWVzTE93SWdRSERHcENXZjlfYUZwbkR2OGdFSnEyRC1PYWdTS19sWEVBS2M?oc=5",
+            "published": "2026-12-23T17:51:59.000Z",
+            "snippet": "Kyndryl Evaluates SAP’s In-Application AI Agents in Its Own Operations ERP Today"
+          }
+        },
+        {
+          "index": 20,
+          "title_ko": "Johns Hopkins Aramco Healthcare, SAP Business AI 에이전트 해커톤에서 MENA 최고상 수상",
+          "summary": "Johns Hopkins Aramco Healthcare가 SAP Business AI 에이전트 해커톤에서 중동·북아프리카(MENA) 지역 최고상을 받았습니다. 의료 기관이 SAP의 AI 에이전트 활용으로 성과를 인정받은 사례입니다.",
+          "why": "의료 업종에서 SAP 기반 AI 에이전트 활용 아이디어를 찾는 컨설턴트에게 참고 사례가 됩니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "Johns Hopkins Aramco Healthcare Wins Top MENA Honor in SAP Business AI Agent Hackathon - SAP News Center",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS1lGSENkMWJXcDJHcUlvLXVDbndKRVAyOXVTZ01SUWx6SDA5MGtBblVLLUZwNWlIc2RsUHRUa2t6OWEyZGJ0OERYZXpFRDVzNEtVUFp1MzlaUjBjQ2pKX29Lc0l3N0JXaUxxWlVaYUlzUDdlZE5QbmFocGhHRWd0Zk0tZjZXQWxEclJJOHFWN2kzV2NKV2tjemNxejRyYlJxX282Z0xtX1pVakdDX3ZZWTNJYlAybUpTNWFqVzJR?oc=5",
+            "published": "2026-12-21T08:00:00.000Z",
+            "snippet": "Johns Hopkins Aramco Healthcare Wins Top MENA Honor in SAP Business AI Agent Hackathon SAP News Center"
+          }
+        }
+      ]
+    },
+    {
+      "name": "제품/기술",
+      "items": [
+        {
+          "index": 16,
+          "title_ko": "S/4HANA 마이그레이션이 해결하지 못한 데이터 문제",
+          "summary": "IBM이 S/4HANA로 전환한 뒤에도 해결되지 않고 남는 데이터 문제를 다룬 글을 공개했습니다. 시스템 전환만으로 데이터 과제가 저절로 풀리지는 않는다는 문제의식을 담고 있습니다.",
+          "why": "전환 프로젝트 범위를 정할 때 데이터 품질과 거버넌스를 별도 과제로 다뤄야 할 필요성을 설명하는 근거로 쓸 수 있습니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "The Data Problem Your S/4HANA Migration Didn’t Solve - IBM",
+            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY0JTT3JoSl9fRGh2MFZpUUprUzQ1bkJUUEwxUTk4MFo4bHVOZ1NWSWhoRDFTc2xjMU9DNnRKQ1djUVNNdVpneE03bS1zb0h1NWpXdVppS1BYS0drWkhOVTJOZGpSLW9Fcjk2YjdtRHZPWW9wM1RCS2o3S2JRUjVqMHlKY0VLU1JEZ09BaWxqTQ?oc=5",
+            "published": "2026-12-21T13:08:10.000Z",
+            "snippet": "The Data Problem Your S/4HANA Migration Didn’t Solve IBM"
+          }
+        },
+        {
+          "index": 4,
+          "title_ko": "datakulture, 레거시 데이터를 분석·AI용으로 준비하는 Bizweave 출시",
+          "summary": "datakulture가 레거시 데이터를 분석과 AI에 활용할 수 있는 상태로 만들어 주는 Bizweave를 출시했습니다. SAP 시스템 지원 여부는 제공된 기사 정보만으로는 확인되지 않습니다.",
+          "why": "레거시 데이터의 AI 활용 수요를 보여 주는 소식으로, 고객사의 데이터 정비 방안을 검토할 때 시장 동향으로 참고할 만합니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "datakulture launches Bizweave to make legacy data ready for analytics and AI - Press Trust of India",
+            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOWZRUDN4cldTa2lpdmExenV3RjhBMGkxZy1FYWt5X3ZPZXA4NjJvakJmZ2lBRURZeU9lR21zXy0xVlg3YlQtS3JqZTJFTnRjNDFMa1JXZnF6VmtrRFdEdFdwYlI1OVROUWtjdjhYX0RDNktwWEFfa09QUENieW80TkJfazRoVk4weHJZTlBtaGFkcml6aW9MNUZuTHd2RXlwcHY3cVJVN2laX0FyTHNhRFRvaFdLcndhR0l6ZEZGdw?oc=5",
+            "published": "2026-12-24T06:47:28.000Z",
+            "snippet": "datakulture launches Bizweave to make legacy data ready for analytics and AI Press Trust of India"
+          }
+        }
+      ]
+    },
+    {
+      "name": "국내 동향",
+      "items": [
+        {
+          "index": 1,
+          "title_ko": "웅진, 임직원 개인정보 유출에 이어 ERP 고객지원 서버도 악성코드 감염",
+          "summary": "웅진에서 임직원 개인정보 유출에 이어 ERP 고객지원 서버의 악성코드 감염도 확인됐다고 데일리시큐가 보도했습니다. 고객사 피해 여부와 구체적인 영향 범위는 제공된 기사 정보만으로는 확인되지 않습니다.",
+          "why": "ERP 지원 업체와 연결된 원격 접속 경로, 계정, 공유 자료의 보안 상태를 점검해야 할 계기입니다.",
+          "article": {
+            "source": "Google News (KR)",
+            "title": "웅진, 임직원 개인정보 유출 이어 ERP 고객지원 서버도 악성코드 감염 - 데일리시큐",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pTGEwLWxxUWtfdGJKSmxjMEZySHFhbDY1aDJmd2wwMHB6MHppRXlTTEg3clU1Tmc0LXo5YVBmdXdDVmZ6amQ3MGxoY3BqMnh0NEdzTEhUSGgzb1VrWENXMXdPTmJlYVhoemdWMA?oc=5",
+            "published": "2026-12-27T07:09:22.000Z",
+            "snippet": "웅진, 임직원 개인정보 유출 이어 ERP 고객지원 서버도 악성코드 감염 데일리시큐"
+          }
+        },
+        {
+          "index": 0,
+          "title_ko": "기존 ERP 교체 없이 AI 도입, 데이터 통합·변환·거버넌스 일원화",
+          "summary": "지티티코리아가 기존 ERP를 교체하지 않고 AI를 도입하는 접근법을 소개했습니다. 데이터 통합과 변환, 거버넌스를 일원화하는 것이 핵심입니다.",
+          "why": "당장 ERP를 전환하기 어려운 고객에게 단계적 AI 도입을 제안할 때 비교 대상으로 검토할 수 있습니다.",
+          "article": {
+            "source": "Google News (KR)",
+            "title": "기존 ERP 교체 없이 AI 도입...데이터 통합·변환·거버넌스 일원화 - 지티티코리아",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kQWozLWZ0eFlJRjRabURsY091NmtnUno1bkRqLWRpNi1JQlFDQTYxdzhQYU4wTVFUT2dZbm1VNmNCbVRDLTlCTkd4VFctMXpmaExMVEJkemk1OVJwVzVYRmg4WE5JM3lFLXc?oc=5",
+            "published": "2026-12-27T16:00:00.000Z",
+            "snippet": "기존 ERP 교체 없이 AI 도입...데이터 통합·변환·거버넌스 일원화 지티티코리아"
+          }
+        }
+      ]
+    },
+    {
+      "name": "커뮤니티·기술팁",
+      "items": [
+        {
+          "index": 13,
+          "title_ko": "칼럼: ERP에서 사라진 'P'",
+          "summary": "SAP 전문 매체 E3-Magazin이 ERP의 'P'가 빠져 있다는 제목의 칼럼을 실었습니다. 제목의 'P'는 ERP 약어에서 계획(Planning)에 해당하지만, 세부 논지는 제공된 기사 정보만으로는 확인되지 않습니다.",
+          "why": "SAP의 Pigment 인수 발표와 맞물려 ERP에서 계획 기능의 역할을 다시 생각해 볼 만한 주제입니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "Filler: The Missing \"P\" in ERP - E3-Magazin",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBycWhBRDRLaS1hdnlYM0pNeVpxaWZrMU5YUkpzTXdJWHhZUks3ZUJsZmtTeEp6UW1pLTB6NW43TnRSdk5QZkJkOUdqejlQV0ZIYjNIVHU0YWV3Nkppc0NzelhOekN6by1hUmJtTThvRQ?oc=5",
+            "published": "2026-12-22T08:00:00.000Z",
+            "snippet": "Filler: The Missing \"P\" in ERP E3-Magazin"
+          }
+        }
+      ]
+    }
+  ]
+}
