@@ -1,0 +1,212 @@
+{
+  "overview": "SAP의 Pigment 인수 추진이 연말 최대 화두로, 계획과 실행을 연결하는 AI 기반 전사 계획 시장의 경쟁 구도에 관심이 모이고 있습니다. AI 영역에서는 AWS Nova 모델을 활용한 ABAP 성능 향상, Joule Studio의 에이전트 평가 기능, 무료 런타임 종료와 AI Units 과금 전환 소식이 이어졌습니다. 고객 사례로는 100개 이상의 SAP 시스템을 클라우드로 옮기는 Airbus의 10년 계획이 눈에 띕니다. 국내에서는 웅진의 ERP 고객지원 서비스 악성코드 감염 보도와 리벨리온의 SAP 클라우드 DB 보안 구축 사례가 전해져 보안의 중요성이 부각되었습니다.",
+  "categories": [
+    {
+      "name": "AI·BTP",
+      "items": [
+        {
+          "index": 0,
+          "title_ko": "SAP와 AWS, 맞춤 조정한 Nova 모델로 ABAP 성능 향상 발표",
+          "summary": "SAP와 AWS가 Amazon Nova 모델을 ABAP에 맞게 조정해 성능 개선을 거두었다고 ERP Today가 보도했습니다. 범용 모델을 SAP 고유 언어에 맞춰 특화한 사례입니다.",
+          "why": "ABAP 특화 모델의 발전은 커스텀 코드 개발과 S/4HANA 전환 작업의 생산성에 영향을 줄 수 있습니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "SAP and AWS Report ABAP Gains From Adapted Nova Model - ERP Today",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4SmpZZlJRcDhETDFqb2Zjc1ViVGYxWTB6SDRkaHdaNmN3MGNNVjZnSDhVMGY2V2FIUGFJUXpsQmt0MWFuWEIyb2VlZ2lDLU5QVEYzVmN4TllFRDhzQUpGVkpUbE8?oc=5",
+            "published": "2026-12-28T21:42:42.000Z",
+            "snippet": "SAP and AWS Report ABAP Gains From Adapted Nova Model ERP Today"
+          }
+        },
+        {
+          "index": 25,
+          "title_ko": "Joule Studio 무료 런타임 12월 종료, 에이전트는 AI Units로 과금",
+          "summary": "SAP가 무료로 제공하던 Joule Studio 런타임이 12월에 종료된다고 ERP Today가 보도했습니다. 이후 에이전트 사용량은 AI Units 기준으로 측정됩니다.",
+          "why": "Joule Studio로 에이전트를 개발·운영 중인 고객은 2027년 예산과 예상 사용량을 바로 점검해야 합니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP’s Free Joule Studio Runtime Ends in December as AI Units Meter Its Agents - ERP Today",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41VFJYS0w5bVoxSGhKVGJTUnF3WHNKdkYydjFYWlNHVVZKaEh2OEhEVjROSUhqZ2MxbnpyQ2VHNlNvdU4yNERVRF9zRk1wRTQ3VnpoblBrVzhUWVhzWkc4RHRBNm14QkRHWHZjOVd3VTZNZEQtMFNSSTBfWQ?oc=5",
+            "published": "2026-12-23T17:42:07.000Z",
+            "snippet": "SAP’s Free Joule Studio Runtime Ends in December as AI Units Meter Its Agents ERP Today"
+          }
+        },
+        {
+          "index": 6,
+          "title_ko": "Joule Studio의 AI 에이전트 평가 기능 살펴보기",
+          "summary": "TechEd 2026에서 공개되어 Joule Studio에 출시된 에이전트 평가(Agent Evaluation) 기능을 소개하는 SAP Community 글입니다. 에이전트에 평가가 필요한 이유를 비롯해 기능의 내용을 다룹니다.",
+          "why": "에이전트를 운영 환경에 적용하기 전에 품질을 검증하는 체계를 세우는 데 참고할 수 있습니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "Inside AI Agent Evaluation in Joule Studio",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/inside-ai-agent-evaluation-in-joule-studio/ba-p/14548235",
+            "published": "2026-12-28T11:15:05.000Z",
+            "snippet": "It has been quite a while since I wrote a blog, and it feels happy to be back in SAP Community to share updates and learn back from you on your experience & feedback. Today, I bring to you a very interesting feature on Agent Evaluations – which got released with Joule Studio – as it was unveiled during TechEd 2026. There might be questions arising in your mind as I said Agent Evaluation - Why Eval"
+          }
+        },
+        {
+          "index": 24,
+          "title_ko": "Kyndryl, SAP 애플리케이션 내장 AI 에이전트를 자사 업무에서 평가",
+          "summary": "Kyndryl이 SAP 애플리케이션에 내장된 AI 에이전트를 자사 운영 환경에서 평가하고 있다고 ERP Today가 보도했습니다. IT 서비스 기업이 스스로 첫 고객이 되어 활용성을 검토하는 사례입니다.",
+          "why": "내장형 AI 에이전트 도입을 제안하거나 검토할 때 참고할 수 있는 실제 기업의 평가 사례입니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "Kyndryl Evaluates SAP’s In-Application AI Agents in Its Own Operations - ERP Today",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kLW4yelkzMk5IZ2FhMUZTY0ZoWkJqenRRZlF1UUw5a1hNeVdjSEw4WGpOR3NwRjU5YmtCQzVVcGFhc3R6Y0xIOWVzTE93SWdRSERHcENXZjlfYUZwbkR2OGdFSnEyRC1PYWdTS19sWEVBS2M?oc=5",
+            "published": "2026-12-23T17:51:59.000Z",
+            "snippet": "Kyndryl Evaluates SAP’s In-Application AI Agents in Its Own Operations ERP Today"
+          }
+        }
+      ]
+    },
+    {
+      "name": "비즈니스·시장",
+      "items": [
+        {
+          "index": 34,
+          "title_ko": "SAP, Pigment 인수 계획 공식 발표",
+          "summary": "SAP가 뉴스센터를 통해 AI 기반 계획 플랫폼 기업 Pigment를 인수한다고 발표했습니다. Computer Weekly는 거래 규모를 30억 유로로 전했으며, ERP Today는 계획과 실행의 연결을 인수 목적으로 짚었습니다.",
+          "why": "SAP의 계획 솔루션 전략이 달라질 수 있어 관련 프로젝트를 준비하는 고객과 컨설턴트는 후속 로드맵을 지켜봐야 합니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP to Acquire Pigment - SAP News Center",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS3FWcDYxVGEyMmtnMXhtcXR4WGpzZVl2LWVTZExVS2VOQUYxRnlrdWFrQi00UFduV0J5WXFKYWF5SmREZHBEekQ2UHpBOFRoZVAyLUNGeHlnaXJxSXRFU3NDZVdBMnBac3dEMnEtUjdaUDdFR1FjNF91U2M5VGVLRS15QWN0RlZQT1drdHhZTncwS2oxTlE?oc=5",
+            "published": "2026-12-22T07:31:27.000Z",
+            "snippet": "SAP to Acquire Pigment SAP News Center"
+          }
+        },
+        {
+          "index": 23,
+          "title_ko": "Forrester \"SAP의 Pigment 인수로 전사 계획 시장 경쟁 격화\"",
+          "summary": "Forrester는 SAP의 Pigment 인수가 전사 계획 시장의 판돈을 키웠다고 평가했습니다. 이번 거래를 시장 경쟁 구도의 관점에서 다룬 분석입니다.",
+          "why": "계획 솔루션을 선정 중인 고객에게 시장 변화에 대한 제3자 시각을 제시하는 데 활용할 수 있습니다.",
+          "article": {
+            "source": "Google News 행사 (EN)",
+            "title": "SAP’s Pigment Acquisition Raises The Stakes For Enterprise Planning - Forrester",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNFo1dWh1QjFvVlRNaUVCa2JXUGhMRWc4Qkd1bmdVZGlCYnZ3T1dFOVlWTXZ6Vkd0Z2VSRGc0UW52bnF3NFpEbVVXejlOWDYwNmY5Q01XRjRIQnN2VkpaNE02aHp4LTRvbm9veXNXTHQyUWc0MDZWMVlhZFpRdVJnOWs0ekd1VG94OThFdE5HZzRSNERXcVRNbFo5XzB5dXZD?oc=5",
+            "published": "2026-12-23T19:25:20.000Z",
+            "snippet": "SAP’s Pigment Acquisition Raises The Stakes For Enterprise Planning Forrester"
+          }
+        },
+        {
+          "index": 5,
+          "title_ko": "Airbus, 100개 이상의 SAP 시스템을 클라우드로 옮기는 10년 계획 수립",
+          "summary": "Airbus가 100개가 넘는 SAP 시스템을 클라우드로 이전하는 10년 단위 계획을 세웠다고 The Register가 보도했습니다. 대규모 제조 기업의 복잡한 SAP 환경을 장기간에 걸쳐 전환하는 사례입니다.",
+          "why": "다수의 SAP 시스템을 보유한 대기업의 단계적 전환 로드맵을 설계할 때 비교 사례로 삼을 수 있습니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud - The Register",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd00xYTFoODVLR2xxWlBvUXpubWVHb043d0VVSUtBWGx5N195aG52b2lraTZkWHEwb0FTaDRJclpCMHdVTTVWOUREc2cyRm4xUmVBSVp2WV9XOTZJdlRva2VZTXVtU1dMbjA5Uk5sZkhkeURIRlBuMU5YdmVQN2pMMUVMckFXSFpfTU9ON0dYMWtDYzBPQVpFU1pyZmlaVHp6emFGZjBVS18zY2xIdF9kSFBFd25SR2hmd0didFQ5Y0U3aGpMdW8w?oc=5",
+            "published": "2026-12-28T11:42:00.000Z",
+            "snippet": "Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud The Register"
+          }
+        },
+        {
+          "index": 7,
+          "title_ko": "2026년 결산: 클라우드 ERP의 한 해",
+          "summary": "Diginomica가 올 한 해 클라우드 ERP 분야를 돌아보는 연말 결산 기사를 게재했습니다.",
+          "why": "클라우드 ERP 시장의 한 해 흐름을 정리하고 2027년 제안 전략을 세우는 데 참고할 수 있습니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "The Year in Review - the year in cloud ERP - Diginomica",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81OGN4bnlyYUFxTFpKRjgxUHhlOGk2amdKZkZ3S3dWOU9rRHRDS24wOVc4R193Nk03eWd3am0wNGs1Z0VSc0IxY3EyUXNkb3RvaTNMRU9ObEpDa3RhdXlBXw?oc=5",
+            "published": "2026-12-28T11:05:01.000Z",
+            "snippet": "The Year in Review - the year in cloud ERP Diginomica"
+          }
+        }
+      ]
+    },
+    {
+      "name": "국내 동향",
+      "items": [
+        {
+          "index": 15,
+          "title_ko": "웅진, 임직원 정보 유출 이어 ERP 고객지원 서비스까지 악성코드 감염",
+          "summary": "웅진에서 임직원 정보 유출에 이어 ERP 고객지원 서비스가 악성코드에 감염된 사실이 보도되었습니다. 제목과 요약만으로는 감염 경로와 고객사 피해 여부가 확인되지 않습니다.",
+          "why": "ERP 운영·지원 업체를 통한 위험에 대비해 외부 접속 계정과 원격 지원 경로를 점검할 필요가 있습니다.",
+          "article": {
+            "source": "Google News (KR)",
+            "title": "웅진, 임직원 정보 유출 이어 ERP 고객지원 서비스까지 악성코드 감염 - 아이티데일리",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aM3JwVlZWQkloN0lSZ3pRTTNqTE9OakJlR1ktajZCbEVuRXp6UVo2d2RhQks0NDE0TWNMRG04UVR2YjhXS1VLZDI5N3pCQWFoZ3ZqY0hMbWJORC1oNVBRVGdrYlR3bjJf?oc=5",
+            "published": "2026-12-28T03:05:08.000Z",
+            "snippet": "웅진, 임직원 정보 유출 이어 ERP 고객지원 서비스까지 악성코드 감염 아이티데일리"
+          }
+        },
+        {
+          "index": 16,
+          "title_ko": "알파비트, 리벨리온 SAP 클라우드에 'Alpha DBGuard' 구축",
+          "summary": "알파비트가 AI 반도체 기업 리벨리온의 SAP 클라우드 환경에 'Alpha DBGuard'를 구축했습니다. 회사는 이를 계기로 하이테크 보안 시장 확대에 나섭니다.",
+          "why": "SAP 클라우드 환경에서 데이터 보안 솔루션을 검토할 때 참고할 수 있는 국내 구축 사례입니다.",
+          "article": {
+            "source": "Google News (KR)",
+            "title": "알파비트, 리벨리온 SAP 클라우드에 'Alpha DBGuard' 구축…하이테크 보안시장 확대 - 전자신문",
+            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9URFB5cnVNUW53X0pjamxtZU5jM1VHcGhsbWlxdTJqRmN1MUI0NnFyWjVfb2tOVFVGTjZMZ211aEt4bHJUby1XNlRkZXdwdw?oc=5",
+            "published": "2026-12-28T02:26:39.000Z",
+            "snippet": "알파비트, 리벨리온 SAP 클라우드에 'Alpha DBGuard' 구축…하이테크 보안시장 확대 전자신문"
+          }
+        },
+        {
+          "index": 18,
+          "title_ko": "CJ프레시웨이, Rimini Street로 SAP ERP 지원 효율화",
+          "summary": "Rimini Street가 CJ프레시웨이의 SAP ERP 지원 효율을 높이고 디지털 공급망 혁신을 앞당기고 있다고 FutureCIO가 전했습니다. 국내 식자재 유통 기업이 제3자 유지보수를 활용한 사례입니다.",
+          "why": "SAP 유지보수 비용과 전환 시점을 고민하는 국내 고객이 제3자 지원의 장단점을 따져볼 때 참고할 수 있습니다.",
+          "article": {
+            "source": "Google News (EN)",
+            "title": "Rimini Street improves SAP ERP support efficiency and accelerates digital supply chain innovation at CJ Freshway - FutureCIO",
+            "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdksxeUZacm9tWkZkcFZ5X2pIRWp4UkdMVklSeC12OHVrdUtEbTlHNDE1REhvdlowLWtxR0lNQmdKWjZHWFE1YlRyUzVxWVcyX0Y4Rm5yRHRaWXJRZ1B4T2RmZWI0Q1laLU9LOVJFOVAyVC0zLVZzXzJVcmNCOWNHSjNCLWMwMzZrT0N6Zjl1U1A5Q3JrZVNPaDJHQ0JQVWg2N0lhc1kyVUVDd0R3bFJ4M2ZTa3RYRGw1X0JzUjNvWmVpcXZ6Q0ZvUWRjbTQwa1JhakE?oc=5",
+            "published": "2026-12-28T01:00:00.000Z",
+            "snippet": "Rimini Street improves SAP ERP support efficiency and accelerates digital supply chain innovation at CJ Freshway FutureCIO"
+          }
+        }
+      ]
+    },
+    {
+      "name": "커뮤니티·기술팁",
+      "items": [
+        {
+          "index": 4,
+          "title_ko": "SAP Cloud Identity Services IAS, 피싱 방지 2단계 인증으로 YubiKey 지원",
+          "summary": "SAP Cloud Identity Services의 Identity Authentication(IAS)이 YubiKey 하드웨어 보안 키를 2단계 인증 수단으로 지원합니다. 이 기능은 FIDO2/WebAuthn 표준을 사용합니다.",
+          "why": "관리자 등 고위험 계정에 피싱에 강한 인증을 적용하려는 SAP 보안 담당자에게 유용합니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "SAP Cloud Identity Services: IAS Now Supports YubiKey as Phishing-Resistant 2FA",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/sap-cloud-identity-services-ias-now-supports-yubikey-as-phishing-resistant/ba-p/14548278",
+            "published": "2026-12-28T14:10:18.000Z",
+            "snippet": "Previous Blog : What is a YubiKey and Why It's Needed Now Amid Rising Cyber Attacks - Part 1 For SAP customers and administrators, there is excellent news in the rapidly evolving landscape of enterprise identity security: SAP Cloud Identity Services – Identity Authentication (IAS) fully supports YubiKey hardware security keys as a second factor (2FA/MFA), using the FIDO2/WebAuthn standard. This po"
+          }
+        },
+        {
+          "index": 3,
+          "title_ko": "SAP Joule for Consultants 새 UI에서 사용자별 분석 기능 활용하기",
+          "summary": "SAP Joule for Consultants에 내장된 사용자별 분석 기능의 활성화 및 사용 방법을 안내하는 글입니다. 활성 사용자, 메시지 수, 시간에 따른 활용 확대 여부를 파악할 수 있습니다.",
+          "why": "컨설팅 조직이 Joule 도입 효과를 측정하고 활용도가 낮은 팀을 지원하는 데 쓸 수 있습니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "How to Enable and Use User Level Analytics in SAP Joule for Consultants (new UI)",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/how-to-enable-and-use-user-level-analytics-in-sap-joule-for-consultants-new/ba-p/14548275",
+            "published": "2026-12-28T15:40:32.000Z",
+            "snippet": "If you manage SAP Joule for Consultants tenant in your organization, you may want to understand how your users actually uses it — which users are active, how many messages they send, and whether adoption is growing over time. Especially if your user based are across teams. SAP Joule for Consultants includes a built-in User Level Analytics feature that makes this possible.In this post, I'll walk yo"
+          }
+        }
+      ]
+    },
+    {
+      "name": "세미나·박람회·웨비나",
+      "items": [
+        {
+          "index": 1,
+          "title_ko": "2027년 1월 SAP Expert Guided Implementation(EGI) 세션",
+          "summary": "SAP Community에 2027년 1월 예정된 전문가 안내형 구현(EGI) 세션 일정이 공지되었습니다. 세부 일시, 진행 방식, 참가 비용, 접수 상태는 제공된 정보에서 확인되지 않아 원문 확인이 필요합니다.",
+          "why": "SAP 전문가의 안내를 받으며 구현 역량을 높일 수 있는 기회이므로 연초 교육 계획에 반영할 만합니다.",
+          "article": {
+            "source": "SAP Community (Technology Blog)",
+            "title": "Upcoming Expert-guided Implementation (EGI) sessions for January 2027",
+            "link": "https://community.sap.com/t5/technology-blog-posts-by-sap/upcoming-expert-guided-implementation-egi-sessions-for-january-2027/ba-p/14548541",
+            "published": "2026-12-28T19:25:13.000Z",
+            "snippet": "Check out our upcoming Expert Guided Implementation (EGI) Sessions for January 2027"
+          }
+        }
+      ]
+    }
+  ]
+}
