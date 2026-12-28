@@ -1,0 +1,12 @@
+2026-12-28T21:51:31.753Z run 20261228215131 start (agent=sapmm-jobs "SAP MM 구인정보", source=github, mode=send)
+2026-12-28T21:51:31.753Z collecting from 9 feeds...
+2026-12-28T21:51:44.048Z fetched 98, selected 73 (last 336h), feed errors: 2
+2026-12-28T21:51:44.048Z feed error: 리멤버: HTTP 403
+2026-12-28T21:51:44.048Z feed error: Google News 동국씨엠: Status code 429
+2026-12-28T21:51:57.929Z company info: 5 / 23 companies
+2026-12-28T21:51:57.933Z job history: 475 postings, 39 cards with repeat company
+2026-12-28T21:51:57.960Z new: 15 / 73
+2026-12-28T21:51:57.961Z summarizing with claude (opus)...
+2026-12-28T21:52:31.850Z html saved: /home/runner/work/sapinfoagent/sapinfoagent/output/sapmm-jobs/2026-12-29_20261228215131.html
+2026-12-28T21:52:32.594Z mail sent: <496a7cf1-dbaf-8336-31bc-007f7224e423@gmail.com> -> upsan77@gmail.com
+2026-12-28T21:52:32.599Z done
