@@ -1,0 +1,186 @@
+{
+  "overview": "CES 2027 개막(1월 6일) D-7로, 주요 기업의 사전 공개와 참가 계획 발표가 몰리는 시점입니다. 오늘 소식의 중심은 휴머노이드와 피지컬 AI로, 국내 로봇·부품 기업의 출격 준비와 삼성전자의 휴머노이드 공개 가능성이 함께 전해졌습니다. 삼성전자는 C랩 스타트업 전시관과 신형 사운드바를, LG전자는 RTX 5060을 탑재한 17인치 그램 프로를 앞세웁니다. 해외에서는 AMD의 기조연설과 모토로라의 새 폴더블폰 예고가 눈에 띕니다. 이번 요약은 기사 제목과 짧은 발췌문을 바탕으로 작성했으므로 세부 내용은 원문 확인이 필요합니다.",
+  "categories": [
+    {
+      "name": "CES 주요 발표·일정",
+      "items": [
+        {
+          "index": 11,
+          "title_ko": "AMD, CES 2027 기조연설에 잭 후인… AI 시연 50여 건 예고",
+          "summary": "AMD가 CES 2027 기조연설자로 잭 후인을 내세웁니다. 50건이 넘는 AI 시연도 준비하고 있습니다.",
+          "why": "AMD의 AI 전략은 국내 PC 제조사와 부품 업계의 내년 제품 기획에 참고가 될 수 있습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "AMD sets CES 2027 keynote with Jack Huynh, plans 50-plus AI demos - Crypto Briefing",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BNkp1cnBrblVjSG9MRVk0WF9EYzlLX3YwUGRkZkl4blplOHpLbWRBM3AxVVdnSnBLNkREUl9tTkRraDQzRUQ4bklqSzB2bGZlMFFSMUtJWXFyQTJRY3U4UkppS0RBWTZ3LWww?oc=5",
+            "published": "2026-12-29T20:04:51.000Z",
+            "snippet": "AMD sets CES 2027 keynote with Jack Huynh, plans 50-plus AI demos Crypto Briefing"
+          }
+        },
+        {
+          "index": 47,
+          "title_ko": "CES 2027 미리보기: AI발 메모리 수요, 단순 기기의 생존까지 위협하나",
+          "summary": "AI의 막대한 메모리 수요 때문에 비교적 단순한 전자기기가 살아남기 어려워질 수 있는지를 짚은 CES 2027 전망 기사입니다.",
+          "why": "메모리 수급은 국내 반도체 기업에는 기회가, 완제품 업체와 소비자에게는 원가·가격 부담이 될 수 있습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "CES 2027 preview: will AI's voracious memory appetite make it hard for simpler gadgets to survive? - GamesBeat",
+            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVpMcFhkOHB5b2JYRUgxZUhGNVMxVnBmWXgzQmE4ZVJwbnp3Z0dlQWEyWnlqd0RiN05fd1V3cWw4enp3X09RV3NUYWFTSUp1b2pDdnpYVWQxNXZ1U0FTeVBPajhuQWpXTFNDaEpZaWJYcGdpS0lkbmRkZFJKQ3RIOFFrN05SeldLUUZ5QzZhajB0TVU0SWRCY3B1MHlyckdpTS1qTnFLdWMzMWdiRlFQSk04Q1JIdVlLM2c?oc=5",
+            "published": "2026-12-29T14:33:02.000Z",
+            "snippet": "CES 2027 preview: will AI's voracious memory appetite make it hard for simpler gadgets to survive? GamesBeat"
+          }
+        }
+      ]
+    },
+    {
+      "name": "국내 기업 동향",
+      "items": [
+        {
+          "index": 1,
+          "title_ko": "손과 다리, 허리까지 돌린다… CES 2027 출격 준비하는 K휴머노이드",
+          "summary": "국내 휴머노이드 로봇들이 CES 2027 출격을 준비하고 있습니다. 손과 다리는 물론 허리까지 회전하는 움직임이 특징으로 소개됐습니다.",
+          "why": "국산 휴머노이드의 기술 수준을 세계 시장에서 비교·검증받는 자리가 될 전망입니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "손과 다리, 허리까지 돌린다…CES 2027 출격 준비하는 K휴머노이드 - Korea JoongAng Daily",
+            "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNkd1Y1p4aElfRVlOUktqOElmNXdLd0lYLVpVTE9qT00zSk5iMlBlZWJPR28wMjk1Z2NmZFFPLV9RS25ncG9ES2ZYbHFxS3FsRkpHQ3NTUXNnUl9DcGx5dENjYTJVNjFrRmQ1V0toZzhORVdQclk2eFd4eGZHTnJrOGs5N2FOemxhY1hqd2ljWFFqckhYVmJtVDQ5M25nU0JRRUQyRDRBWG1YaDZGUWVRdFFkZHVxcWFFSUQwbU5xXzRTRkFsZGN2TU41REhjRlE?oc=5",
+            "published": "2026-12-29T22:00:00.000Z",
+            "snippet": "손과 다리, 허리까지 돌린다…CES 2027 출격 준비하는 K휴머노이드 Korea JoongAng Daily"
+          }
+        },
+        {
+          "index": 44,
+          "title_ko": "삼성 휴머노이드 로봇, CES 2027에서 첫 공개 가능성… 키 약 175cm",
+          "summary": "삼성의 휴머노이드 로봇이 CES 2027에서 처음 공개될 수 있다는 보도입니다. 키는 5피트 9인치(약 175cm)로 전해졌으며, 공개 여부는 아직 가능성 단계로 언급됐습니다.",
+          "why": "실제로 공개되면 삼성의 로봇 사업 방향과 국내 부품 생태계의 기회를 가늠할 단서가 됩니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Samsung's humanoid robot may debut at CES 2027, standing 5 feet 9 inches tall - BigGo Finance",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05REpXdU5mTFRTUFhfTmFESkdsRmItS0p0QVVzX3BvLXhWT3Zta0kyTFRZVFBTTHNWaHpXMnNWWXpIMWN6LV9BYUNDeTR3WmxNUW9xX2xMeG5peVFWUm5yTnFrUFZwNTVvVXN0RW1Gdkdnb2xBbFE?oc=5",
+            "published": "2026-12-29T14:55:00.000Z",
+            "snippet": "Samsung's humanoid robot may debut at CES 2027, standing 5 feet 9 inches tall BigGo Finance"
+          }
+        },
+        {
+          "index": 21,
+          "title_ko": "삼성SDS, CES 2027서 '로봇 오케스트레이션 플랫폼' 브랜드명 공개",
+          "summary": "삼성SDS가 CES 2027에서 로봇 오케스트레이션 플랫폼의 브랜드명을 공개합니다.",
+          "why": "로봇 도입 경쟁이 하드웨어를 넘어 통합 운영 소프트웨어로 넓어지고 있음을 보여줍니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "삼성SDS, CES 2027서 ‘로봇 오케스트레이션 플랫폼’ 브랜드명 공개 - elec4",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZNGJvSzVCRWFGNUpRLWN6VHJTS0VpemZvTl8zcVhWX3NRVFFlUGNCVmRLQkNtSVZyLVU2YWFVOW5FZE9nUmVQVlFhOEVoWnZPQngtZUFpd1ZqZFZyUFFHUHRYMUV0SVZkdWNmd0lR?oc=5",
+            "published": "2026-12-29T18:22:23.000Z",
+            "snippet": "삼성SDS, CES 2027서 ‘로봇 오케스트레이션 플랫폼’ 브랜드명 공개 elec4"
+          }
+        },
+        {
+          "index": 39,
+          "title_ko": "두산로보틱스, 엔비디아와 협업한 AI 에이전트 기반 샌딩 솔루션 공개",
+          "summary": "두산로보틱스가 엔비디아와 협업한 샌딩(표면 연마) 솔루션을 CES 2027에서 공개합니다. AI 에이전트를 기반으로 한 것이 특징입니다.",
+          "why": "피지컬 AI가 실제 제조 공정에 적용되는 사례로, 국내 제조업계가 눈여겨볼 만합니다.",
+          "article": {
+            "source": "Google News CES 혁신상·전시 (KR)",
+            "title": "두산로보틱스, 엔비디아와 협업한 AI 에이전트 기반 샌딩 솔루션 CES 2027서 공개 - 로봇신문",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UdnJkQzdjS1k4YmdYWEt2QmJSNjM0cUpGQ1ZNSGJuUkxIZjg0S2J3ZlV2S0ZkMi1OMnV2TzNjOGV2c1pOdUhNSkZoN25McWVSLTQ3eU56bTNIYWxJRkxXa0FZaloyZlExcVZzSQ?oc=5",
+            "published": "2026-12-29T15:34:25.000Z",
+            "snippet": "두산로보틱스, 엔비디아와 협업한 AI 에이전트 기반 샌딩 솔루션 CES 2027서 공개 로봇신문"
+          }
+        },
+        {
+          "index": 46,
+          "title_ko": "현대모비스·현대트랜시스 새 수장, CES서 첫 행보… 로봇·전동화 고객 확대",
+          "summary": "현대모비스와 현대트랜시스의 신임 수장이 CES에서 첫 행보에 나섭니다. 로봇과 전동화 분야의 고객을 넓히는 데 초점을 둡니다.",
+          "why": "국내 자동차 부품사가 로봇·전동화로 사업 영역을 넓히려는 흐름을 확인할 수 있습니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "현대모비스·트랜시스 새 수장, CES서 첫 행보…로봇·전동화 고객 넓힌다 : 네이버 블로그 - Naver Blog",
+            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSElST21mM2lJSEF0MGpVYzY5ZXR1TFZuSk1VYmpGZHRTMkxFNFppRHktNFp1QmctMUh3Q3JiVXNwZ1BsQ0wtQ3dWWkg3bzd6LVFzWXpFSE1YR1RxOHVEX0dhZTlWS042RzhjQmluUEs0eUl2bHNpYUZYWXNQNW9RdmJRM2UzYmQxMWpXNWpHRQ?oc=5",
+            "published": "2026-12-29T14:38:17.000Z",
+            "snippet": "현대모비스·트랜시스 새 수장, CES서 첫 행보…로봇·전동화 고객 넓힌다 : 네이버 블로그 Naver Blog"
+          }
+        }
+      ]
+    },
+    {
+      "name": "신제품·기술 트렌드",
+      "items": [
+        {
+          "index": 38,
+          "title_ko": "LG 그램 프로 17, RTX 5060 탑재하고 무게는 1,570g",
+          "summary": "LG전자가 CES 2027을 앞두고 RTX 5060 그래픽을 탑재한 17인치 그램 프로를 공개했습니다. 무게는 1,570g이고, 다른 보도에 따르면 배터리 용량은 90Wh입니다. GPU 소비전력은 아직 알려지지 않았습니다.",
+          "why": "가벼운 대화면 고성능 노트북을 찾는 소비자에게 새 선택지이지만, 실제 성능은 GPU 전력 사양을 확인한 뒤 판단하는 편이 좋습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "LG gram Pro 17 at CES 2027: RTX 5060 Graphics in a 1,570g Laptop, GPU Wattage Unknown - Windows Forum",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbk45NWFMUXk3Q2o4SDZLSkFpUU85VXM1d2xHWkc5YTg3ZzY4T2V1N1k0UTJiLVh0NUkwNFZsbWtzVUtjU3BPWlNOT250R3pvWDU1NUFUVFFOUm5SeWotSU1LcFpWU1NIOHRqa2FtZENuQUdOZzZLdXNPQVNoeWd3WURJTjZZOGZGOXVZUEEtYVgtYnk3OHZJTm9WeFlGV2Q2N2xSTS1VQmhtbGNtWGJpSko1dW9YRExLa0ZpaGRR?oc=5",
+            "published": "2026-12-29T15:43:33.000Z",
+            "snippet": "LG gram Pro 17 at CES 2027: RTX 5060 Graphics in a 1,570g Laptop, GPU Wattage Unknown Windows Forum"
+          }
+        },
+        {
+          "index": 0,
+          "title_ko": "삼성, CES 2027 사운드바 라인업 공개… HW-Q1000J는 아래쪽에서도 소리 구현",
+          "summary": "삼성전자의 CES 2027 사운드바 라인업이 소개됐습니다. 대표 모델 HW-Q1000J는 아래쪽에서 나오는 소리까지 구현하는 점이 특징입니다.",
+          "why": "프리미엄 홈시어터 시장에서 입체 음향 경쟁이 한층 치열해질 것으로 보입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Samsung’s HW-Q1000J Brings Sound From Below With CES 2027 Soundbar Lineup - AndroidGuys",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX19nZGluVURtcWxiVm1NcXE0Snk3dGtFU053aGt1eFhTaklIYnFqUjRwNkdWWEtXdEhvc0g4eFA2aTdLOHprclp5M1ZRdFFYUTZnUnA2MEFFdzgyZzJmMWhkTWQ4aWFBUVdTRFY4eWpmbllUTk5RSWVIVHd3ZDcwWFp5MVV5ME1xemdCZlBuZGh3djdGZF9XZ2tFcmo2MGt3NHY2cg?oc=5",
+            "published": "2026-12-29T22:00:44.000Z",
+            "snippet": "Samsung’s HW-Q1000J Brings Sound From Below With CES 2027 Soundbar Lineup AndroidGuys"
+          }
+        }
+      ]
+    },
+    {
+      "name": "혁신상·스타트업",
+      "items": [
+        {
+          "index": 4,
+          "title_ko": "옷 안에 입는 무릎 로봇으로 계단도 척척… 삼성전자, 스타트업과 CES 출격",
+          "summary": "삼성전자가 스타트업들과 함께 CES에 참가합니다. 옷 안에 착용해 계단 이동을 돕는 무릎 로봇이 대표 사례로 소개됐습니다. 관련 보도에 따르면 C랩 전시관을 마련해 스타트업의 글로벌 진출을 지원합니다.",
+          "why": "국내 스타트업이 대기업의 전시 기반을 활용해 해외 고객과 투자자를 만날 기회입니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "옷안에 무릎 로봇 '계단도 척척'…삼성전자, 스타트업과 CES 출격 - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zbFl3c0s2dl9ER2dJRTZVNEpNSUtSYWpveW9JMDMweUljdjE4NUZEMTNNeUk5cklYcWc2a1NYd0hla3lwQ0VjTG8wc3JBYllFa0JDdlNjQmxhc1pBTDBoVFJRZlBRY21ONkphX9IBckFVX3lxTE1JeUs5c21QU1BfZFJRZEUtdUZIVkl5WjVRZUttYW40dEpMdjZ0NXdicnRpV3k3VVNzMk9qeHJROW9Zb1BrbVhLVHI4cTgxMlRibWk5VjR6SjYxajNEdTJrT0R4Z0YySkJEYi1XUEdMUGhEUQ?oc=5",
+            "published": "2026-12-29T21:10:22.000Z",
+            "snippet": "옷안에 무릎 로봇 '계단도 척척'…삼성전자, 스타트업과 CES 출격 머니투데이"
+          }
+        },
+        {
+          "index": 49,
+          "title_ko": "하이퍼엑셀, 삼성 4나노 공정 LLM 추론 칩 '베르타 500' CES 2027 출품",
+          "summary": "하이퍼엑셀이 LLM(대규모 언어모델) 추론용 칩 '베르타 500'을 CES 2027에서 선보입니다. 이 칩은 삼성전자의 4나노 공정을 활용합니다.",
+          "why": "국내 AI 반도체 설계와 삼성 파운드리가 결합한 사례로, 추론용 칩 시장에서의 경쟁력을 가늠할 기회입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "HyperAccel Brings Bertha 500, a Samsung 4nm Chip for LLM Inference, to CES 2027 - Hardware Busters",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pZWI1WHZsUWIwQkdQR2hFeDAxcnFaemZ3b3NnOVFOdERldnJEUTBaUHhDVUwySjZvLV9vNl9UTUVacHE2eEpyTkV3bEZxRWlrNjhsS0Y3cU1ZYlFZUkM3TlFicVVaR2lYdklEYXFKSGpyTE52SDNwUWU4OFVyeFE?oc=5",
+            "published": "2026-12-29T14:30:00.000Z",
+            "snippet": "HyperAccel Brings Bertha 500, a Samsung 4nm Chip for LLM Inference, to CES 2027 Hardware Busters"
+          }
+        }
+      ]
+    },
+    {
+      "name": "해외 주요 기업",
+      "items": [
+        {
+          "index": 20,
+          "title_ko": "모토로라, 애플 겨냥한 '레이저 플렉스 27' 티저 공개",
+          "summary": "모토로라가 CES 2027을 앞두고 애플을 겨냥한 '레이저 플렉스 27' 티저를 공개했습니다. 다른 보도는 '아이폰 듀오' 스타일의 모토로라 폴더블폰이 CES 2027에서 데뷔할 예정이라고 전했습니다.",
+          "why": "폴더블폰 경쟁이 거세지면 삼성전자의 갤럭시 Z 시리즈와 국내 부품 업계에도 영향을 줄 수 있습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Motorola Brutally Trolls Apple With New Razr Flex 27 Teaser Ahead of CES 2027 - Gadget Review",
+            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVEk1RFlnS0puVkhJclZaLXJyWEQ3ZjktUVVETWpDX2YxSVZfMldETWhKSUd5dHNpaVlYcjRpLTN5SnZMVF9PMng4Y2dWcjFQd05rbWs2dFU1TGI0S0hQTTBUbm9XNkpTU1IzWHV2c2M4NmQ1cWU0d0hraGVKakZEaEIycXNrTmhZM1BEMnRRLUFKRWJremZiTjhsUGZkbzJYMmZqczM3bjhEUQ?oc=5",
+            "published": "2026-12-29T19:26:03.000Z",
+            "snippet": "Motorola Brutally Trolls Apple With New Razr Flex 27 Teaser Ahead of CES 2027 Gadget Review"
+          }
+        }
+      ]
+    }
+  ]
+}
