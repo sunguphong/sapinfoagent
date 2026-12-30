@@ -1,0 +1,181 @@
+{
+  "overview": "CES 2027(현지시간 1월 6~9일, 라스베이거스) 개막을 엿새 앞둔 D-6 시점으로, 주요 기업의 사전 공개와 국내 언론의 프리뷰 기사가 쏟아지고 있습니다. 가장 큰 흐름은 로봇·자율주행 등 '피지컬 AI'로, 시연을 넘어 양산과 수주 경쟁으로 옮겨가고 있다는 분석이 나옵니다. 국내에서는 삼성·현대차·LG의 휴머노이드 로봇과 현대모비스의 로봇 손·액추에이터, 배터리 업계의 신시장 공략이 주목됩니다. 디스플레이 분야에서는 삼성전자의 2027년형 오디세이 모니터 6종과 LG디스플레이의 97인치 OLED TV 패널이 개막 전에 먼저 공개됐습니다. 오늘 요약은 기사 제목 위주의 제한된 정보로 작성했으므로 세부 사양은 원문에서 확인하시기 바랍니다.",
+  "categories": [
+    {
+      "name": "CES 주요 발표·일정",
+      "items": [
+        {
+          "index": 13,
+          "title_ko": "[CES 2027 프리뷰] 시연은 끝났다…한·중·미 '피지컬 AI' 양산·수주 격돌",
+          "summary": "CES 2027의 핵심 화두로 로봇 등 현실 세계에서 움직이는 '피지컬 AI'를 꼽은 프리뷰 기사입니다. 한국·중국·미국 기업의 경쟁이 기술 시연을 넘어 양산과 수주 단계로 옮겨가고 있다고 짚었습니다.",
+          "why": "올해 전시는 기술의 화려함보다 양산 시점과 실제 고객 확보 여부를 기준으로 살펴볼 필요가 있습니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "[CES 2027 프리뷰]① 시연은 끝났다…한·중·미 ‘피지컬 AI’ 양산·수주 격돌 - 대한경제",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrNXlqeUE5cXE4czRLanFhRjRCZ1R2VXcybkxCV3ZPZEsyeW9PWjB3cHB3WkVNeFhiNXVCTHlyQWZqNy1xS094Y3Q5UWFiaXl3TkxqQ3RlTS1tbjdsUy1KeGR0U3QtQlBuMHFBYk5aQXJFczQ?oc=5",
+            "published": "2026-12-30T20:00:24.000Z",
+            "snippet": "[CES 2027 프리뷰]① 시연은 끝났다…한·중·미 ‘피지컬 AI’ 양산·수주 격돌 대한경제"
+          }
+        },
+        {
+          "index": 12,
+          "title_ko": "[CES 2027 프리뷰] 60돌 맞은 CES, 삼성이 포문 연다",
+          "summary": "1967년 시작된 CES가 60돌을 맞은 가운데, 삼성이 이번 행사의 포문을 연다는 내용의 프리뷰입니다.",
+          "why": "삼성의 초반 발표는 올해 가전·AI 전략의 방향을 가늠할 첫 신호가 될 수 있습니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "[CES 2027 프리뷰]③ 60돌 맞은 CES, 삼성이 포문 연다 - 대한경제",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FOUUxUThWRTBrUzV5OE0zbGU3OHE0bzM0cUpoN1V6dGIxV3VmRGM0d2lvaEtlZlVlYU5KdUxWX05xS0gzN0cyM1BqSjBPZG9mTWptYldjR1pzb1ljWFQwaGpOcXpmQTVZRFZVNi1wc3I2TVRo?oc=5",
+            "published": "2026-12-30T20:00:27.000Z",
+            "snippet": "[CES 2027 프리뷰]③ 60돌 맞은 CES, 삼성이 포문 연다 대한경제"
+          }
+        },
+        {
+          "index": 11,
+          "title_ko": "[CES 2027 프리뷰] 현대차·토요타 대신 웨이모·죽스…자율주행 기업 전면에",
+          "summary": "이번 CES 모빌리티 분야에서는 현대차·토요타 같은 완성차 업체 대신 웨이모·죽스 등 자율주행 기업이 전면에 나선다는 분석입니다. 전시의 무게중심이 완성차에서 자율주행 기업으로 이동하고 있음을 보여줍니다.",
+          "why": "국내 완성차·부품 업계에는 자율주행 기업이 경쟁자이자 잠재 고객으로 부상하고 있다는 의미가 있습니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "[CES 2027 프리뷰]② 현대차ㆍ토요타 대신 웨이모ㆍ죽스…자율주행 기업 전면에 - 대한경제",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ITXpXOFdmODkwdkZ5X0hwbGhyLWRvbklvRnJkYlB0d0pfdlhMQTJiMGJvMTZLWGhpY19XbnhuX28tSHhoUWwyWXhNamhqajdUbDV4T21URjk5bGRuTzYzenB3VGtoTzkwdENnWmZsRVB0MVk?oc=5",
+            "published": "2026-12-30T20:00:30.000Z",
+            "snippet": "[CES 2027 프리뷰]② 현대차ㆍ토요타 대신 웨이모ㆍ죽스…자율주행 기업 전면에 대한경제"
+          }
+        }
+      ]
+    },
+    {
+      "name": "국내 기업 동향",
+      "items": [
+        {
+          "index": 45,
+          "title_ko": "삼성·현대·LG, CES 2027서 휴머노이드 로봇 대거 공개…산업용으로 승부",
+          "summary": "삼성·현대·LG가 CES 2027에서 휴머노이드 로봇을 대거 공개하며, 볼거리보다 산업용 활용에 초점을 맞춘다는 소식입니다. 현대모비스·LG이노텍·HL만도는 로봇 손, 카메라, 액추에이터 등 관련 부품을 개발 중입니다.",
+          "why": "휴머노이드 경쟁이 커질수록 국내 부품사에도 새로운 공급 기회가 열릴 수 있습니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "[삼성·현대·LG, CES 2027서 휴머노이드 로봇 대거 공개…\"엔터테인먼트 아닌 산업용 승부\"] 이 같은 경쟁은 한국 부품 공급업체에도 기회를 제공한다. 현대모비스, LG이노텍, HL만도는 로봇 손, 카메라, 액추에이터를 개발 중 - AI넷",
+            "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5ZN1pSZTZQazk4N05INjM4X2kyMkZ2SWgtMmRMMjh6UXFMVTJkTElXRkZwSkVERHJndGt2LVpVR1Y?oc=5",
+            "published": "2026-12-30T15:11:41.000Z",
+            "snippet": "[삼성·현대·LG, CES 2027서 휴머노이드 로봇 대거 공개…\"엔터테인먼트 아닌 산업용 승부\"] 이 같은 경쟁은 한국 부품 공급업체에도 기회를 제공한다. 현대모비스, LG이노텍, HL만도는 로봇 손, 카메라, 액추에이터를 개발 중 AI넷"
+          }
+        },
+        {
+          "index": 32,
+          "title_ko": "현대모비스, CES 2027서 로봇 손·액추에이터 공개",
+          "summary": "현대모비스가 CES 2027에서 로봇 손과 로봇의 관절을 움직이는 구동장치인 액추에이터를 공개합니다. 자동차 부품에서 로봇 핵심 부품으로 영역을 넓히는 행보로 볼 수 있습니다.",
+          "why": "국내 자동차 부품 업계가 로봇을 새 성장 축으로 삼는 흐름을 보여주는 사례입니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "현대모비스 CES 2027서 로봇 손·액추에이터 공개 - 재경일보",
+            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zb3hURHVFbk9RWnl5WlJIbmxBNmRxaHVjZ25EbVZhdFNjNFduN2lQV1g0NzQ5dFhzYS1weEZ4NGRSYXFodWJ3NHFHcw?oc=5",
+            "published": "2026-12-30T17:03:00.000Z",
+            "snippet": "현대모비스 CES 2027서 로봇 손·액추에이터 공개 재경일보"
+          }
+        },
+        {
+          "index": 2,
+          "title_ko": "K-배터리, 폐배터리부터 AI 비상전원까지…신시장 선점 나선다",
+          "summary": "국내 배터리 업계가 CES 2027을 계기로 폐배터리와 AI용 비상전원 등 신시장 선점에 나선다는 소식입니다.",
+          "why": "배터리 업계가 AI 인프라와 재활용 분야로 수요처를 넓힐 수 있을지 확인할 기회입니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "[CES 2027] K-배터리, 폐배터리부터 AI 비상전원까지…신시장 선점 나선다 - 팝콘뉴스",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WVTctY1pIYl84Sm9qYVprcGl6VFVEVFB2cWZyLXc4NmJNYW5kQnNrUTZLTlRBeXZneHJ5OGxiSTRLZ2xmeE1MR0pZNGd4N1JyeVYweHRxSlNjN3hlbHB2OWtLNHJ4WXdRS1pHcXhvY9IBckFVX3lxTFBkX2l2NDd6bWZsT1JtREtYWFk2MHRkTm1kU09QV0pkU1dCaXlfN19DQk5HSFRNZHFuYmRRTmZZMXVvMktmYVYtVFczeVZ0Qy1BdFBDTG42UHZQelVVS0FiMFVmc0FkMWtqY3E3aVlQYWxBZw?oc=5",
+            "published": "2026-12-30T22:00:00.000Z",
+            "snippet": "[CES 2027] K-배터리, 폐배터리부터 AI 비상전원까지…신시장 선점 나선다 팝콘뉴스"
+          }
+        },
+        {
+          "index": 36,
+          "title_ko": "삼성전자, 2027년형 '오디세이' 게이밍 모니터 6종 공개",
+          "summary": "삼성전자가 초고주사율과 멀티 모드를 앞세운 2027년형 오디세이 게이밍 모니터 6종을 공개했으며, CES 2027에서 선보입니다. 해외 매체에 따르면 57인치 커브드 대형 모델도 포함됩니다.",
+          "why": "고급 게이밍 모니터 교체를 고려하는 소비자라면 국내 출시 일정과 가격을 확인한 뒤 결정하는 편이 좋습니다.",
+          "article": {
+            "source": "Google News CES 국내 기업 (KR)",
+            "title": "“초고주사율·멀티 모드로 승부수”..삼성전자, 2027년형 ‘오디세이 게이밍 모니터’ 6종 공개 - 데일리카",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aYUxaSXJmX1JmQ0JKNXI4V0hXREF5SzJPel8wSkliSDRYeW9ucGZQTnNRRzR0ZEJvRndIZzF0OEdHNTQ3VlZmV2RSVFdTYWE4aXN0Tmh6d25uTHZKb2pJbzhsWVZ2ZXZyOGdUeFFtRU9SVm9nTWc?oc=5",
+            "published": "2026-12-30T16:26:26.000Z",
+            "snippet": "“초고주사율·멀티 모드로 승부수”..삼성전자, 2027년형 ‘오디세이 게이밍 모니터’ 6종 공개 데일리카"
+          }
+        },
+        {
+          "index": 37,
+          "title_ko": "LG디스플레이, 더 밝고 가격 부담 낮춘 97인치 OLED TV 패널 발표",
+          "summary": "LG디스플레이가 기존보다 밝기를 높이고 가격 부담은 낮춘 97인치 OLED TV용 패널을 발표했다고 포브스가 전했습니다.",
+          "why": "초대형 OLED TV의 가격 장벽이 낮아지면 초대형 프리미엄 TV 시장에서 OLED의 경쟁력이 높아질 수 있습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "LG Display Announces Brighter, More Affordable 97-Inch OLED TV Screen - Forbes",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTHA1UkhyOVBjdWNtMVVoQWRPS2JmS0V1akxIUmtYWnByXy0yd1VaUHMweE5ONGhMeDdPcHRkRHRfWVZ6Wmc4M1F2bzRKNzFOS2NKZjJvVFVveS1pVUJ2NkM2b1RFSWhyc3piZXRGM1I2YnNGTFgyaWE5Y201b1Q2am53VDVFczZuTDMxU2RnTkxOcjJnb194RV8zZ3BZeHAxMmRZbjAyeURTX3hwUHVSVHg2UGNZMWxHemdEQw?oc=5",
+            "published": "2026-12-30T16:18:58.000Z",
+            "snippet": "LG Display Announces Brighter, More Affordable 97-Inch OLED TV Screen Forbes"
+          }
+        },
+        {
+          "index": 0,
+          "title_ko": "기아, CES 2027서 밴 차체 교체 실연…PBV 콘셉트 4종도 공개",
+          "summary": "기아가 CES 2027 현장에서 밴의 차체를 바꿔 다는 과정을 직접 시연합니다. 목적기반차량(PBV) 신규 콘셉트 4종도 함께 공개할 예정입니다.",
+          "why": "차량 한 대를 여러 용도로 활용하는 PBV의 실용성을 물류·상용차 업계에 보여줄 기회입니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Kia Will Swap a Van’s Body Live at CES 2027, and Reveal Four New PBV Concepts - CarSauce",
+            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PVDhPOHQtS25XNm90Nm1rWWVKVjZQZG14eEwxMmlfSDh2a2RTVGxwd3ZkS3p1dEpKTGxPdmhKUXR1VG1OVGdxa2NVeXBjTks1dS1qbHZLSVZKSGR6bTNpbUU5V2phN2FYUnRUU0VBNWFSaDQwdWVWMg?oc=5",
+            "published": "2026-12-30T22:11:07.000Z",
+            "snippet": "Kia Will Swap a Van’s Body Live at CES 2027, and Reveal Four New PBV Concepts CarSauce"
+          }
+        }
+      ]
+    },
+    {
+      "name": "해외 기업·기술 트렌드",
+      "items": [
+        {
+          "index": 31,
+          "title_ko": "엔비디아, CES 2027서 피지컬 AI·로봇 기술 선보인다",
+          "summary": "엔비디아가 라스베이거스에서 열리는 CES 2027에서 피지컬 AI와 로봇 기술을 중심으로 전시를 진행할 계획입니다.",
+          "why": "엔비디아의 로봇 플랫폼 전략은 국내 로봇·반도체 기업의 개발 방향과 협력 기회에 영향을 줄 수 있습니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Nvidia plans physical AI and robotics showcase at CES 2027 in Las Vegas - Crypto Briefing",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GTTJpb2FWbzMwak81bER5M2hCVDRSYTAyMjdJdC02UzRfd3ZyOWFGVFNvMVRGdWE1VDJUT0pwUHNfSFMzUDBLdkpUTXk5WHQwN1J6OThFQWhTdVhaVmhuTURJV21tZUkzN3JrSHUzYXc4SzQ?oc=5",
+            "published": "2026-12-30T17:24:43.000Z",
+            "snippet": "Nvidia plans physical AI and robotics showcase at CES 2027 in Las Vegas Crypto Briefing"
+          }
+        },
+        {
+          "index": 30,
+          "title_ko": "VESA, CES 2027서 1000Hz 인증 모니터와 '트루 블랙 1400' OLED 전시",
+          "summary": "영상 표준 단체 VESA가 CES 2027에서 인증을 받은 1000Hz 모니터를 선보입니다. HDR 화질 등급인 '트루 블랙 1400'에 해당하는 OLED 제품도 함께 전시합니다.",
+          "why": "초고주사율과 고휘도 OLED 경쟁이 인증 기준으로 구체화되면서 국내 패널·모니터 업체의 제품 전략에도 참고가 됩니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "VESA Will Show a Certified 1000Hz Monitor and True Black 1400 OLEDs at CES 2027 - Hardware Busters",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYTNWbGh1SzRzUklhWV9YRzFRRzZpX3Rta0xBeS05aGY4NmNra3RTbzU2MWlLd2p4ZXhOWFdwS3N5MzdOV3dPbWplNlNvcGgxdkFhdkt4YnVOS1BRaWN0WXpIMUNZSDFIbm42YWJpdTVybzVybktYYUNFTVc0NTBhWGV2VXUzbktPSGM4?oc=5",
+            "published": "2026-12-30T17:30:00.000Z",
+            "snippet": "VESA Will Show a Certified 1000Hz Monitor and True Black 1400 OLEDs at CES 2027 Hardware Busters"
+          }
+        }
+      ]
+    },
+    {
+      "name": "혁신상·스타트업",
+      "items": [
+        {
+          "index": 39,
+          "title_ko": "창업진흥원, CES 2027서 차세대 컴퓨팅 분야 스타트업 기술 소개",
+          "summary": "창업진흥원(KISED)이 CES 2027에서 AI 응용 서비스를 넘어선 차세대 컴퓨팅 기술을 소개합니다. 별도 발표를 통해 아침 일과부터 몰입형 체험까지 일상생활 관련 기술도 예고했습니다.",
+          "why": "국내 스타트업이 해외 투자자와 바이어를 만날 수 있는 창구라는 점에서 참가 기업의 후속 성과를 지켜볼 만합니다.",
+          "article": {
+            "source": "Google News CES 2027 (EN)",
+            "title": "Beyond AI Applications: KISED Showcases the Next Computing Frontier at CES 2027 - Fidelity Investments",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNemJ5TXBoRVNlY2pnZlBmc1pYbF90SDBOU01NQWIzS3pnTENjcGN5WktUaHhZX0JhX2pUaWdwdnhXemV2VkRVUS1SeV9YZ1JqblRoQW1VbUVsMXQ0ZHBkWjBNeU9nREpYX1lyVy0wYmNfZ0wyTVdlRVd6SGxPOW1HUHBVV2Q2S0lhNXdtZGZR?oc=5",
+            "published": "2026-12-30T16:00:07.000Z",
+            "snippet": "Beyond AI Applications: KISED Showcases the Next Computing Frontier at CES 2027 Fidelity Investments"
+          }
+        }
+      ]
+    }
+  ]
+}
