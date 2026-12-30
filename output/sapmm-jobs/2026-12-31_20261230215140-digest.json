@@ -1,0 +1,268 @@
+{
+  "overview": "오늘 SAP MM 관련 신규 공고는 3건으로, 모베이스시스템(PP·MM 컨설팅/ABAP, 경력 3년 이상), 제이투이(대기업 SD·MM·PP 개발, 경력 6년 이상), 온리원파트너스(SAP 모듈 운영, 경력 4~6년)입니다. MM이 제목에 명시된 공고는 모베이스시스템과 제이투이이며, 온리원파트너스는 담당 모듈이 표시되지 않아 확인이 필요합니다. 성격별로는 SI 개발 1건, 운영(SM) 1건, 모듈 컨설팅·개발 겸직 1건이고, S/4HANA 전환을 명시한 신규 공고는 없습니다. 동국 계열에서는 동국씨엠 이현식·동국제강 이치광 대표이사 선임 소식이 이어졌고, 아주스틸도 정수환 신임 대표 체제로 바뀌었습니다.",
+  "categories": [
+    {
+      "name": "신규 공고",
+      "items": [
+        {
+          "index": 36,
+          "title_ko": "모베이스시스템 · SAP PP·MM 모듈 컨설팅/ABAP",
+          "summary": "경기 수원시에서 근무하는 SAP PP·MM 모듈 컨설팅 및 ABAP 포지션입니다. 경력 3년 이상이 대상이며 즉시 지원할 수 있습니다. 고용형태와 마감일은 목록에 표시되지 않았습니다.",
+          "why": "MM이 명시된 경력 3년 이상 수원 근무 공고이나, 사원수 12명의 소규모 회사이고 ABAP이 함께 표기되어 있어 컨설팅과 개발의 업무 비중을 확인하는 것이 좋습니다.",
+          "article": {
+            "source": "잡코리아",
+            "title": "모베이스시스템 SAP(PP,MM) 모듈컨설팅/ ABAP",
+            "company": "㈜모베이스시스템",
+            "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50619143",
+            "published": "2026-12-30T06:33:44.537Z",
+            "jkCompanyNo": "47241197",
+            "snippet": "회사: ㈜모베이스시스템 / 경기 수원시 / 솔루션·SI·CRM·ERP, IT컨설팅 / 즉시 지원 / 경력3년↑ / 회사정보: 사원수 12명 / 매출액 - / 영업이익 -",
+            "companyInfo": {
+              "title": "㈜모베이스시스템",
+              "employees": "12명",
+              "revenue": "-",
+              "operatingProfit": "",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/47241197"
+            },
+            "jobHistory": {
+              "count": 3,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%E3%88%9C%EB%AA%A8%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%8B%9C%EC%8A%A4%ED%85%9C"
+            },
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "구축·S/4HANA 프로젝트",
+      "items": [
+        {
+          "index": 40,
+          "title_ko": "제이투이 · 대기업 SAP SD/MM/PP 개발 (SI, 양재)",
+          "summary": "서울 서초구 양재에서 진행되는 대기업 SAP SI 건으로, SD·MM·PP 모듈 개발 인력을 모집합니다. 경력 6년 이상이 대상이며 즉시 지원할 수 있습니다. 고용형태와 마감일은 목록에 표시되지 않았습니다.",
+          "why": "경력 6년 이상의 서울 양재 근무 건이지만 제목상 '개발' 포지션이므로, 모듈 컨설턴트라면 ABAP 개발 요구 수준과 고용형태를 먼저 확인해야 합니다.",
+          "article": {
+            "source": "잡코리아",
+            "title": "[SAP SI 양재] 대기업 SAP SD/MM/PP 개발 (1)",
+            "company": "㈜제이투이",
+            "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50618440",
+            "published": "2026-12-30T05:23:44.563Z",
+            "jkCompanyNo": "98114",
+            "snippet": "회사: ㈜제이투이 / 서울 서초구 / 솔루션·SI·CRM·ERP, IT컨설팅 / 즉시 지원 / 경력6년↑ / 회사정보: 사원수 120명 / 매출액 97억 6천만원 (2025년) / 영업이익 1억 1,482만원 (2025년)",
+            "companyInfo": {
+              "title": "㈜제이투이",
+              "employees": "120명",
+              "revenue": "97억 6천만원 (2025년)",
+              "operatingProfit": "1억 1,482만원 (2025년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/98114"
+            },
+            "jobHistory": {
+              "count": 3,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%E3%88%9C%EC%A0%9C%EC%9D%B4%ED%88%AC%EC%9D%B4"
+            },
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "운영(SM)·유지보수",
+      "items": [
+        {
+          "index": 96,
+          "title_ko": "온리원파트너스 · SAP SM 모듈 운영 (대기업 자회사 글로벌 IT 전문기업)",
+          "summary": "대기업 자회사인 글로벌 IT 전문기업의 SAP 모듈 운영(SM) 담당자를 모집합니다. 근무지는 서울 중구, 경력 4~6년, 대졸 이상, 정규직입니다. 마감일은 2027년 1월 14일(목)입니다.",
+          "why": "경력 4~6년·서울 중구·정규직·1월 14일 마감으로 조건이 뚜렷하지만, MM 포함 여부가 표시되지 않아 지원 전 담당 모듈 확인이 필요합니다.",
+          "article": {
+            "source": "사람인",
+            "title": "대기업 자회사 Global IT 전문 기업 SAP SM 모듈 운영",
+            "company": "온리원파트너스(주)",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55965872",
+            "published": "2026-12-30T00:00:00.000Z",
+            "snippet": "회사: 온리원파트너스(주) / 조건: 서울 중구 경력 4~6년 대졸↑ 정규직 / 마감: ~ 01/14(목) / 분야: SAP , IT컨설팅",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EC%98%A8%EB%A6%AC%EC%9B%90%ED%8C%8C%ED%8A%B8%EB%84%88%EC%8A%A4(%EC%A3%BC)"
+            },
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "계속 모집 중",
+      "items": [
+        {
+          "index": 1,
+          "title_ko": "비에스지파트너스 · SAP ERP 컨설팅(구축) 및 아웃소싱(운영)",
+          "summary": "SAP ERP 구축 컨설팅과 운영 아웃소싱 인력을 모집하는 공고입니다. 경력 3~8년, 정규직입니다. 근무지, 마감일, 담당 모듈은 목록에 표시되지 않았습니다.",
+          "why": "경력 3~8년 정규직으로 구축과 운영을 모두 다루며 사원수 345명 규모의 회사이나, MM 모집 여부는 확인이 필요합니다.",
+          "article": {
+            "source": "원티드",
+            "title": "SAP ERP 컨설팅(구축) 및 아웃소싱(운영) 3년 이상",
+            "company": "비에스지파트너스",
+            "link": "https://www.wanted.co.kr/wd/353358",
+            "published": "2026-12-30T21:31:12.001Z",
+            "snippet": "회사: 비에스지파트너스 / 경력: 3~8년 / 정규직 / 회사정보: 사원수 345명 / 매출액 871억 3천만원 (2025년) / 영업이익 108억 6천만원 (2025년)",
+            "companyInfo": {
+              "title": "㈜비에스지파트너스",
+              "employees": "345명",
+              "revenue": "871억 3천만원 (2025년)",
+              "operatingProfit": "108억 6천만원 (2025년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/22503"
+            },
+            "jobHistory": {
+              "count": 7,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EB%B9%84%EC%97%90%EC%8A%A4%EC%A7%80%ED%8C%8C%ED%8A%B8%EB%84%88%EC%8A%A4"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 0,
+          "title_ko": "비에스지파트너스 · SAP AM(운영) 담당자",
+          "summary": "SAP AM 인력을 모집하는 공고입니다. 경력 5~10년, 정규직입니다. 근무지, 마감일, 담당 모듈은 목록에 표시되지 않았습니다.",
+          "why": "경력 5~10년의 운영 경험자에게 맞는 정규직 공고이며, MM 포함 여부는 확인이 필요합니다.",
+          "article": {
+            "source": "원티드",
+            "title": "SAP AM 5년 이상",
+            "company": "비에스지파트너스",
+            "link": "https://www.wanted.co.kr/wd/353368",
+            "published": "2026-12-30T21:31:12.001Z",
+            "snippet": "회사: 비에스지파트너스 / 경력: 5~10년 / 정규직 / 회사정보: 사원수 345명 / 매출액 871억 3천만원 (2025년) / 영업이익 108억 6천만원 (2025년)",
+            "companyInfo": {
+              "title": "㈜비에스지파트너스",
+              "employees": "345명",
+              "revenue": "871억 3천만원 (2025년)",
+              "operatingProfit": "108억 6천만원 (2025년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/22503"
+            },
+            "jobHistory": {
+              "count": 7,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EB%B9%84%EC%97%90%EC%8A%A4%EC%A7%80%ED%8C%8C%ED%8A%B8%EB%84%88%EC%8A%A4"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 7,
+          "title_ko": "딜로이트 · 2026년 하반기 SAP 구축 컨설턴트",
+          "summary": "SAP 구축 프로젝트 컨설턴트를 모집하는 공고입니다. 경력 3년 이상, 정규직입니다. 근무지, 마감일, 담당 모듈은 목록에 표시되지 않았습니다.",
+          "why": "경력 3년 이상이면 지원할 수 있는 정규직 구축 포지션이나, 2026년 하반기 채용 건이므로 모집 지속 여부와 MM 포함 여부를 함께 확인하는 것이 좋습니다.",
+          "article": {
+            "source": "원티드",
+            "title": "26년 하반기 SAP 구축 컨설턴트",
+            "company": "딜로이트(Deloitte)",
+            "link": "https://www.wanted.co.kr/wd/386705",
+            "published": "2026-12-30T21:31:12.001Z",
+            "snippet": "회사: 딜로이트(Deloitte) / 경력: 3~100년 / 정규직",
+            "jobHistory": {
+              "count": 4,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EB%94%9C%EB%A1%9C%EC%9D%B4%ED%8A%B8(Deloitte)"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 11,
+          "title_ko": "딜로이트 · SAP 모듈 유지보수(AMS) 전문인력",
+          "summary": "SAP 모듈 유지보수(Application Management Service) 전문인력을 모집하는 공고입니다. 경력 하한이 없고 정규직입니다. 근무지, 마감일, 담당 모듈은 목록에 표시되지 않았습니다.",
+          "why": "경력 요건이 0년부터 열려 있는 정규직 운영 포지션이며, MM 모집 여부는 확인이 필요합니다.",
+          "article": {
+            "source": "원티드",
+            "title": "SAP 모듈 유지보수 (Application Management Service) 전문인력",
+            "company": "딜로이트(Deloitte)",
+            "link": "https://www.wanted.co.kr/wd/396016",
+            "published": "2026-12-30T21:31:12.001Z",
+            "snippet": "회사: 딜로이트(Deloitte) / 경력: 0~100년 / 정규직",
+            "jobHistory": {
+              "count": 4,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EB%94%9C%EB%A1%9C%EC%9D%B4%ED%8A%B8(Deloitte)"
+            },
+            "isNew": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "동국제강·동국씨엠·동국시스템즈 소식",
+      "items": [
+        {
+          "index": 83,
+          "title_ko": "[동국씨엠] '글로벌 영업통' 이현식 사장, 신임 대표이사 선임",
+          "summary": "동국씨엠이 컬러강판 영업 전문가인 이현식 사장을 신임 대표이사로 선임했습니다. 이 대표는 아주스틸 대표를 지내며 통합을 이끈 인물로 소개됐습니다. 생산·영업·구매를 연결한 경쟁력 강화와 수익성 개선, 아주스틸과의 시너지가 주요 과제로 꼽힙니다.",
+          "why": "3분기 적자 돌파가 과제로 지목된 가운데 수익성 중심 경영과 아주스틸 통합에 무게를 둔 인사로 풀이됩니다.",
+          "article": {
+            "source": "Google News 동국씨엠",
+            "title": "동국씨엠 새 대표에 '영업통' 이현식 사장 선임…생산·영업·구매 연결해 경쟁력 강화\" - 이데일리",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaSmdiZ2JjWEE4REZTc3R1aDBrLWQ1VXZvaXl4SGpTcGU5djh4YmVFWEFJY2g2WW5VVmZJUzZ1Q2NET3Azc0ZRb3JldV9nRFpBMVVweVhmdkhKc1hkMFRTX0pyZXdCc3hYZVc4?oc=5",
+            "published": "2026-12-30T02:00:19.000Z",
+            "snippet": "동국씨엠 새 대표에 '영업통' 이현식 사장 선임…생산·영업·구매 연결해 경쟁력 강화\" 이데일리",
+            "isNew": true
+          }
+        },
+        {
+          "index": 76,
+          "title_ko": "[동국제강] 이치광 전무 대표이사 선임, 장선익 사장과 투톱 체제 추진",
+          "summary": "동국제강이 임시주주총회와 이사회를 거쳐 이치광 전무를 대표이사로 선임했습니다. 이 대표는 포항제강소장을 지냈으며 생산부문을 맡습니다. 오너 4세 장선익 사장과의 각자대표 체제는 2027년 3월 출범을 목표로 추진됩니다.",
+          "why": "생산과 경영의 책임을 나누는 각자대표 체제로 전환해 현장 중심 경영과 체질 개선에 속도를 내려는 움직임입니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "동국제강, 이치광 전무 대표이사 선임…'4세 장선익' 사장과 투톱 - 철강금속신문",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lckNSb2REZEg3eGZvVk1nZXNvUVV3cS1tcFQ4X1Eydm9rVGcxUUpWR0VRR0xxVDM1eW13Vm5ReW43LWQ0dHdUY0RTMXItU3pSVkk4NjBYRC0wYWkybW1mSmtORlVDd1paMHc?oc=5",
+            "published": "2026-12-30T02:15:00.000Z",
+            "snippet": "동국제강, 이치광 전무 대표이사 선임…'4세 장선익' 사장과 투톱 철강금속신문",
+            "isNew": true
+          }
+        },
+        {
+          "index": 35,
+          "title_ko": "[동국제강] '기업 재창립' 선언 반년, 인사로 본 그룹의 본업 재정비",
+          "summary": "동국제강그룹이 '기업 재창립'을 선언한 지 반년이 지난 시점에서 최근 인사의 의미를 짚은 분석 기사입니다. 이번 인사를 그룹의 본업 재정비라는 흐름에서 해석했습니다.",
+          "why": "계열사 대표 교체가 개별 인사를 넘어 그룹 차원의 철강 본업 강화와 맞물려 있음을 보여줍니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "[분석] ‘기업 재창립’ 선언 반년…인사로 본 동국제강그룹의 본업 재정비 - 비즈트리뷴",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XajNVZkd3ZnRjNlhBdWdWQXBiWWNuRzZET1FmOTZLbGZWQndIN20tMTlSMlZMTnN4c2d1Y3BLWnNjdlVSVjhEZFhobkxNTW1ldm56QVdOaTh0TmJqcTZoMEJnTExzQ3NPVE5NYXBQRzI?oc=5",
+            "published": "2026-12-30T06:35:42.000Z",
+            "snippet": "[분석] ‘기업 재창립’ 선언 반년…인사로 본 동국제강그룹의 본업 재정비 비즈트리뷴",
+            "isNew": true
+          }
+        },
+        {
+          "index": 29,
+          "title_ko": "[동국씨엠] 컬러강판 도장공정 에너지 최적화 기술 확보",
+          "summary": "동국씨엠이 컬러강판 도장공정의 에너지 사용을 최적화하는 기술을 확보했습니다. 이 기술은 생산 현장에 순차적으로 적용될 예정입니다.",
+          "why": "수익성 개선이 과제인 상황에서 주력 제품인 컬러강판의 제조 원가 절감에 도움이 될 수 있는 기술입니다.",
+          "article": {
+            "source": "Google News 동국씨엠",
+            "title": "동국씨엠, 컬러강판 도장공정 에너지 최적화 기술 확보…현장 순차 적용 - 전자신문",
+            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xWmU3UTZPMWUwQzNrMnhKVnhIZGc2bWhzUnpWSGt5OXJwOS1KNkgtdVRrLVZNUlVtRDRUR1h0d1RIbmU1YURWMEhGT1Ixdw?oc=5",
+            "published": "2026-12-30T08:00:00.000Z",
+            "snippet": "동국씨엠, 컬러강판 도장공정 에너지 최적화 기술 확보…현장 순차 적용 전자신문",
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "아주스틸 소식",
+      "items": [
+        {
+          "index": 89,
+          "title_ko": "[아주스틸] 정수환 신임 대표 선임, 동국제강과 나란히 '생산통' 배치",
+          "summary": "아주스틸과 동국제강이 나란히 생산 전문가를 대표로 선임한 배경을 다룬 기사입니다. 아주스틸은 이현식 전 대표의 사임에 따라 냉연도금 생산 전문가인 정수환 대표를 선임했습니다. 이 전 대표는 동국씨엠 대표로 자리를 옮겼습니다.",
+          "why": "영업은 동국씨엠, 생산은 아주스틸에 전문가를 배치한 구도로, 양사 통합 과정에서 아주스틸의 생산 경쟁력 강화에 무게가 실릴 것으로 보입니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "동국제강·아주스틸, 나란히 생산통 대표 선임 왜? - 에너지경제신문",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BQU5oVVRqY2dqbFFXa09wQ2NqMU9kTF8yODJ4SGZXUWR3MjBvVVZvd1RkaHQtM1NtMEl5WmlyS0RVQWEwcnZFbkhEdUtCUUstalVMaW9mWlhWZlU?oc=5",
+            "published": "2026-12-30T01:49:37.000Z",
+            "snippet": "동국제강·아주스틸, 나란히 생산통 대표 선임 왜? 에너지경제신문",
+            "isNew": true
+          }
+        }
+      ]
+    }
+  ]
+}
