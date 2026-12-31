@@ -1,0 +1,167 @@
+{
+  "overview": "오늘 새로 올라온 관련 공고는 비즈테크아이(LG CNS 자회사)의 SAP SM 모듈 운영 담당자 1건으로, 경력 3년 이상을 뽑지만 MM 포함 여부는 공고 정보에서 확인되지 않습니다. 이미 안내한 공고 중에서는 MM을 명시한 롯데바이오로직스(PP/QM/MM), 모베이스시스템(PP·MM), 제이투이(SD/MM/PP 개발)가 계속 모집 중이고, 온리원파트너스의 SM 모듈 운영은 1월 14일 마감입니다. 경력이 숫자로 표시된 공고의 요구 수준은 3~6년 이상이며, 신규 공고는 운영(SM) 쪽이고 신규 구축·S/4HANA 전환 공고는 없습니다. 동국제강은 이치광 대표, 동국씨엠은 이현식 대표를 각각 선임했으며, 동국씨엠은 아주스틸과의 시너지 강화를 과제로 내세웠습니다.",
+  "categories": [
+    {
+      "name": "운영(SM)·유지보수",
+      "items": [
+        {
+          "index": 21,
+          "title_ko": "비즈테크아이 · SAP SM 모듈 운영 담당자(경력)",
+          "summary": "LG CNS 자회사 비즈테크아이가 SAP SM 모듈 운영 담당자를 모집합니다. 근무지는 서울 마포구이며 경력 3년 이상, 대졸 이상, 정규직·계약직 조건입니다. 마감은 1월 30일(토)입니다.",
+          "why": "경력 3년 이상이면 지원할 수 있으나, 모집 모듈에 MM이 포함되는지와 정규직·계약직 구분 기준을 먼저 확인해야 합니다.",
+          "article": {
+            "source": "사람인",
+            "title": "[LG CNS 자회사] SAP SM 모듈 운영 담당자 모집(경력)",
+            "company": "(주)비즈테크아이",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55975242",
+            "published": "2026-12-31T00:00:00.000Z",
+            "snippet": "회사: (주)비즈테크아이 / 조건: 서울 마포구 경력3년↑ 대졸↑ 정규직·계약직 / 마감: ~ 01/30(토) / 분야: SAP , 솔루션 , 웹개발 , BC , SM 외",
+            "jobHistory": {
+              "count": 7,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=(%EC%A3%BC)%EB%B9%84%EC%A6%88%ED%85%8C%ED%81%AC%EC%95%84%EC%9D%B4"
+            },
+            "isNew": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "계속 모집 중",
+      "items": [
+        {
+          "index": 92,
+          "title_ko": "온리원파트너스 · 대기업 자회사 글로벌 IT 전문기업 SAP SM 모듈 운영",
+          "summary": "대기업 자회사인 글로벌 IT 전문기업의 SAP SM 모듈 운영 인력을 모집합니다. 근무지는 서울 중구이며 경력 4~6년, 대졸 이상, 정규직 조건입니다. 마감은 1월 14일(목)입니다.",
+          "why": "마감이 2주가 채 남지 않은 정규직 운영 공고로, 담당 모듈에 MM이 포함되는지와 실제 소속 회사를 확인한 뒤 지원하는 것이 좋습니다.",
+          "article": {
+            "source": "사람인",
+            "title": "대기업 자회사 Global IT 전문 기업 SAP SM 모듈 운영",
+            "company": "온리원파트너스(주)",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55965872",
+            "published": "2026-12-30T00:00:00.000Z",
+            "snippet": "회사: 온리원파트너스(주) / 조건: 서울 중구 경력 4~6년 대졸↑ 정규직 / 마감: ~ 01/14(목) / 분야: SAP , IT컨설팅",
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EC%98%A8%EB%A6%AC%EC%9B%90%ED%8C%8C%ED%8A%B8%EB%84%88%EC%8A%A4(%EC%A3%BC)"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 116,
+          "title_ko": "롯데바이오로직스 · SAP(PP/QM/MM 모듈) 경력사원",
+          "summary": "롯데바이오로직스가 2026년 12월 경력사원 채용에서 SAP PP/QM/MM 모듈 담당자를 정규직 일반직군으로 모집합니다. 근무지는 인천 연수구이며 회사 홈페이지에서 지원합니다. 구체적인 경력 연수와 마감일은 표시되어 있지 않습니다.",
+          "why": "MM이 명시된 정규직 공고이지만 12월 채용분이므로 홈페이지에서 접수가 계속되는지부터 확인해야 합니다.",
+          "article": {
+            "source": "잡코리아",
+            "title": "2026년 12월 경력사원 채용(정규직 일반직군) - SAP(PP/QM/MM 모듈)",
+            "company": "롯데바이오로직스",
+            "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50613079",
+            "published": "2026-12-29T06:33:44.630Z",
+            "jkCompanyNo": "38756974",
+            "snippet": "회사: 롯데바이오로직스 / 인천 연수구 / 컨설팅·연구·조사, 시스템엔지니어 / 홈페이지 지원 / 경력 / 회사정보: 사원수 740명 / 매출액 2,059억 2천만원 (2025년) / 영업이익 -1,497억 5천만원 (2025년)",
+            "companyInfo": {
+              "title": "롯데바이오로직스",
+              "employees": "740명",
+              "revenue": "2,059억 2천만원 (2025년)",
+              "operatingProfit": "-1,497억 5천만원 (2025년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/38756974"
+            },
+            "jobHistory": {
+              "count": 1,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%EB%A1%AF%EB%8D%B0%EB%B0%94%EC%9D%B4%EC%98%A4%EB%A1%9C%EC%A7%81%EC%8A%A4"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 36,
+          "title_ko": "모베이스시스템 · SAP(PP, MM) 모듈 컨설팅/ABAP",
+          "summary": "모베이스시스템이 SAP PP·MM 모듈 컨설팅 및 ABAP 인력을 모집합니다. 근무지는 경기 수원시이며 경력 3년 이상으로, 잡코리아에서 즉시 지원할 수 있습니다. 고용형태와 마감일은 표시되어 있지 않습니다.",
+          "why": "MM 컨설팅이 명시되고 경력 3년부터 지원할 수 있으나, 사원수 12명의 소규모 회사이고 ABAP 역량을 함께 요구하는지 확인이 필요합니다.",
+          "article": {
+            "source": "잡코리아",
+            "title": "모베이스시스템 SAP(PP,MM) 모듈컨설팅/ ABAP",
+            "company": "㈜모베이스시스템",
+            "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50619143",
+            "published": "2026-12-30T06:33:44.537Z",
+            "jkCompanyNo": "47241197",
+            "snippet": "회사: ㈜모베이스시스템 / 경기 수원시 / 솔루션·SI·CRM·ERP, IT컨설팅 / 즉시 지원 / 경력3년↑ / 회사정보: 사원수 12명 / 매출액 - / 영업이익 -",
+            "companyInfo": {
+              "title": "㈜모베이스시스템",
+              "employees": "12명",
+              "revenue": "-",
+              "operatingProfit": "",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/47241197"
+            },
+            "jobHistory": {
+              "count": 3,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%E3%88%9C%EB%AA%A8%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%8B%9C%EC%8A%A4%ED%85%9C"
+            },
+            "isNew": false
+          }
+        },
+        {
+          "index": 40,
+          "title_ko": "제이투이 · 대기업 SAP SD/MM/PP 개발(양재)",
+          "summary": "제이투이가 대기업 SAP SI 프로젝트의 SD/MM/PP 개발 인력을 모집합니다. 근무지는 서울 서초구 양재이며 경력 6년 이상으로, 잡코리아에서 즉시 지원할 수 있습니다. 고용형태와 마감일은 표시되어 있지 않습니다.",
+          "why": "MM이 포함되지만 제목상 컨설팅이 아닌 개발 포지션이므로, 경력 6년 이상이면서 개발 역량을 갖춘 경우에 적합합니다.",
+          "article": {
+            "source": "잡코리아",
+            "title": "[SAP SI 양재] 대기업 SAP SD/MM/PP 개발 (1)",
+            "company": "㈜제이투이",
+            "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50618440",
+            "published": "2026-12-30T05:23:44.563Z",
+            "jkCompanyNo": "98114",
+            "snippet": "회사: ㈜제이투이 / 서울 서초구 / 솔루션·SI·CRM·ERP, IT컨설팅 / 즉시 지원 / 경력6년↑ / 회사정보: 사원수 120명 / 매출액 97억 6천만원 (2025년) / 영업이익 1억 1,482만원 (2025년)",
+            "companyInfo": {
+              "title": "㈜제이투이",
+              "employees": "120명",
+              "revenue": "97억 6천만원 (2025년)",
+              "operatingProfit": "1억 1,482만원 (2025년)",
+              "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/98114"
+            },
+            "jobHistory": {
+              "count": 3,
+              "url": "https://sunguphong.github.io/sapinfoagent/jobs.html?agent=sapmm-jobs&company=%E3%88%9C%EC%A0%9C%EC%9D%B4%ED%88%AC%EC%9D%B4"
+            },
+            "isNew": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "동국제강·동국씨엠·동국시스템즈 소식",
+      "items": [
+        {
+          "index": 22,
+          "title_ko": "[동국제강] 이치광 대표이사 선임, 장선익은 경영·이치광은 생산 맡는 책임경영 추진",
+          "summary": "동국제강이 포항 출신 이치광 대표이사를 선임했습니다. 오너 4세 장선익 사장이 경영을, 이치광 대표가 생산을 맡는 구도로, 회사의 첫 각자대표 체제 출범이 추진되고 있습니다. 뉴스웨이는 이를 그룹 책임경영의 시험대로 평가했습니다.",
+          "why": "생산과 경영의 책임을 나누어 현장 중심의 본업 경쟁력을 강화하려는 변화로 볼 수 있습니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "장선익은 경영, 이치광은 생산···동국제강그룹 책임경영 시험대 - 뉴스웨이",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02dmNEYVJFSHI5eWh0TjUyaGxBRHZpcFJ6MlRtVmpKbkpwcTdVY0k1M1VlV1F2dUMwODY2Ymp6bVBNMFp6NndrMDF1X3J2TGI1UVgzWGdBUGNQN3lxMXFOdE94U25DVWlKb3c?oc=5",
+            "published": "2026-12-30T23:53:02.000Z",
+            "snippet": "장선익은 경영, 이치광은 생산···동국제강그룹 책임경영 시험대 뉴스웨이",
+            "isNew": true
+          }
+        },
+        {
+          "index": 73,
+          "title_ko": "[동국씨엠] '글로벌 영업통' 이현식 대표이사 선임, 아주스틸 시너지 강화",
+          "summary": "동국씨엠이 영업 전문가로 꼽히는 이현식 사장을 대표이사로 선임했습니다. 언론은 수익성 개선과 아주스틸 통합 시너지 강화, 글로벌 사업 확대를 새 대표의 주요 과제로 전했습니다.",
+          "why": "영업 전문가를 전면에 세운 인사로, 아주스틸 통합 효과를 실제 수익성 개선으로 연결하는 것이 관건입니다.",
+          "article": {
+            "source": "Google News 동국제강",
+            "title": "동국씨엠, 이현식 대표이사 선임…아주스틸과 시너지 강화 - 연합뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VWjd3N2pKM2tZVUhsSHdET3Qyb2h5alBpWVlnSG5qeXdrbWtnTmtDeEpVV29hdnNReGJvaVQ1aEJLVE1xNHZRdUdLZTJIdlBzWWlYXzBCdmJyaUnSAWBBVV95cUxPV2o3STRrWThBUmZEU2ZBWTJxdzhmb1ZqVHNENmNlNkNqaXQ4MWdnN2ZlM09kaEotUnpRZVlRYTFSWlBsS1Z3dnh6TnZtWGF6WjFsQlVSREd5djZJblRWSGY?oc=5",
+            "published": "2026-12-30T02:17:04.000Z",
+            "snippet": "동국씨엠, 이현식 대표이사 선임…아주스틸과 시너지 강화 연합뉴스",
+            "isNew": true
+          }
+        }
+      ]
+    }
+  ]
+}
