@@ -1,0 +1,119 @@
+{
+  "overview": "■ 오늘 챙길 지원 혜택\n[화성시] 새로 확인된 지원 없음 / [경기도] 새로 확인된 지원 없음 / [정부·금융권] 새출발기금 개편(마감일 원문 확인), 소상공인 정책금융·대출이자 지원(마감일 원문 확인), 저신용자 연 4.5% 긴급대출·근로장려금(신청 시기 원문 확인), 은행연합회 소상공인 일대일 상담(일정 원문 확인)\n■ 정책 흐름\n새해 첫날이라 채무조정, 저금리 대출, 산재보험 등 2027년에 달라지는 제도 소식이 많습니다. 경기도시장상권진흥원도 올해 권역센터 운영이 달라진다고 안내했습니다. 소상공인 경영안정 바우처는 12월 31일 오후 6시에 신청이 마감된 것으로 보도됐습니다. 오늘 목록은 대부분 제목만 제공돼, 세부 조건은 신청 전에 원문에서 확인하셔야 합니다.",
+  "categories": [
+    {
+      "name": "신청 가능한 지원사업",
+      "items": [
+        {
+          "index": 58,
+          "title_ko": "[정부] 2027년 새출발기금 개편 안내 (소상공인·자영업자 채무조정)",
+          "summary": "빚 상환이 어려운 소상공인·자영업자의 채무를 조정해 주는 새출발기금이 2027년부터 개편된다는 안내로, 경기도시장상권진흥원이 공지했습니다. 관련 보도는 새해 첫날부터 빚을 최대 90%까지 감면받을 수 있는지를 다뤘지만, 구체적인 대상과 감면 조건은 목록에 나와 있지 않습니다. 마감일과 신청 방법도 목록에 없음 — 원문 확인.",
+          "why": "대상 여부 확인 필요 — 대출을 연체 중이거나 상환이 어려운 경우에 해당할 수 있으니, 공지 원문에서 자격과 신청 창구를 확인하세요.",
+          "article": {
+            "source": "경기도시장상권진흥원 공지 (공식)",
+            "title": "유관공고 📢 소상공인·자영업자 주목! 2027년 새출발기금 개편 안내",
+            "link": "https://www.gmr.or.kr/base/board/read?boardManagementNo=1&boardNo=11059&searchCategory=&page=1&searchType=&searchWord=&menuLevel=2&menuNo=14",
+            "published": "2026-12-29T09:00:00+09:00",
+            "snippet": "경기도시장상권진흥원 공지 / 등록일: 2026-12-29"
+          }
+        },
+        {
+          "index": 10,
+          "title_ko": "[정부] 소상공인 정책금융 16조6500억원 신규 공급, 최대 1억원 대출에 이자 지원",
+          "summary": "소상공인 정책금융 16조6500억원을 새로 공급하고, 최대 1억원 대출에 이자를 지원한다는 보도입니다. 금리, 지원 대상, 취급 기관은 제목만으로 확인되지 않습니다. 신청 기간은 목록에 없음 — 원문 확인.",
+          "why": "대상 여부 확인 필요 — 전국 사업인지와 업종·매출 조건이 확인되지 않으니, 운영자금이 필요하면 원문을 본 뒤 소상공인시장진흥공단이나 경기신용보증재단에 문의하세요.",
+          "article": {
+            "source": "Google News 소상공인 지원사업 신청·공고 (KR)",
+            "title": "소상공인 정책금융 16조6500억원 신규 공급…최대 1억원 대출에 이자 지원 - 자치의정브리핑",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RdldETk9PcFBzYWt0RUpObHZ1SFNqZ3cyTng0OE1sTF9nUWZKLVBoOEdYbTdna25LU1hvMnRMdkYzT3hDakVhOWh6eUk0cFAwMl9BYmxCdm40OTZ3VFdrSw?oc=5",
+            "published": "2026-12-31T13:32:26.000Z",
+            "snippet": "소상공인 정책금융 16조6500억원 신규 공급…최대 1억원 대출에 이자 지원 자치의정브리핑"
+          }
+        },
+        {
+          "index": 5,
+          "title_ko": "[정부] 2027년 달라지는 제도: 저신용자 연 4.5% 긴급대출, 근로장려금 최대 360만원",
+          "summary": "2027년 달라지는 경제제도 가운데 저신용자 대상 연 4.5% 긴급대출과 최대 360만원의 근로장려금을 소개한 기사입니다. 대출 한도와 신용 기준, 장려금의 소득·재산 요건은 목록에 없습니다. 신청 시기와 방법도 원문 확인이 필요합니다.",
+          "why": "대상 여부 확인 필요 — 대출은 신용 수준, 근로장려금은 가구 소득·재산에 따라 달라지니 원문에서 본인 조건과 맞는지 확인하세요.",
+          "article": {
+            "source": "Google News 소상공인 정책자금·지원금 (KR)",
+            "title": "[27년 달라지는 경제제도②] 저신용자에 연 4.5% 긴급대출…근로장려금 최대 360만원 - 인더뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HSXFaeWNkNkdJYWUzRDdCRW9Wb01QTzJBNENiZmtnV0tQenV5dTRTM3hNZ191bUF2RzYwVUZfWlVrNE4zcWtDM2hVaFJJSXdjc0FUUUFjMzByelloM2JJZGVTNno?oc=5",
+            "published": "2026-12-31T15:03:52.000Z",
+            "snippet": "[27년 달라지는 경제제도②] 저신용자에 연 4.5% 긴급대출…근로장려금 최대 360만원 인더뉴스"
+          }
+        },
+        {
+          "index": 0,
+          "title_ko": "[정부] 은행연합회, 소상공인 일대일 상담 지원 (은행권 사업)",
+          "summary": "은행연합회가 소상공인을 대상으로 일대일 상담을 지원한다는 소식입니다. 정부가 아닌 은행권 사업이며, 상담 분야와 비용, 장소는 목록에 나와 있지 않습니다. 신청 기간과 방법도 목록에 없음 — 원문 확인.",
+          "why": "대상 여부 확인 필요 — 소상공인 대상이라 가능성은 있으나 지역·업종 조건이 확인되지 않으니, 원문이나 은행연합회에서 신청 방법을 확인하세요.",
+          "article": {
+            "source": "Google News 소상공인 정책자금·지원금 (KR)",
+            "title": "은행연합회, 소상공인 대상 일대일 상담 지원 - 매일경제 마켓",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qUFJKb3YzVnR1aEJwUld0UVJOQTJkYWFMVFJFcklYaHAxYUF0aEh1MHZWU2I0b1M0bDJLcGJiT1FKVS04M1ZOMXRnVnpLamxGbVE?oc=5",
+            "published": "2026-12-31T21:31:14.000Z",
+            "snippet": "은행연합회, 소상공인 대상 일대일 상담 지원 매일경제 마켓"
+          }
+        }
+      ]
+    },
+    {
+      "name": "소상공인 정책 동향",
+      "items": [
+        {
+          "index": 57,
+          "title_ko": "2027년 경기도시장상권진흥원 권역센터 운영 개편",
+          "summary": "경기도시장상권진흥원이 2027년부터 권역센터가 달라진다고 공지했습니다. 구체적인 변경 내용은 목록에 없어 공지 원문에서 확인해야 합니다.",
+          "why": "경기도 소상공인 지원을 상담하거나 신청할 때 영향이 있을 수 있으니, 화성시를 맡는 센터와 연락처가 바뀌는지 확인해 두세요.",
+          "article": {
+            "source": "경기도시장상권진흥원 공지 (공식)",
+            "title": "기관공지 2027년, 경기도시장상권진흥원 권역센터가 이렇게 달라집니다",
+            "link": "https://www.gmr.or.kr/base/board/read?boardManagementNo=1&boardNo=11061&searchCategory=&page=1&searchType=&searchWord=&menuLevel=2&menuNo=14",
+            "published": "2026-12-30T09:00:00+09:00",
+            "snippet": "경기도시장상권진흥원 공지 / 등록일: 2026-12-30"
+          }
+        },
+        {
+          "index": 1,
+          "title_ko": "새해 달라지는 소상공인 지원: 배달앱 수수료 부담 완화, 산재 문턱 낮춰",
+          "summary": "새해부터 배달앱 수수료 부담을 덜고 산재 관련 문턱을 낮추는 등 소상공인 지원이 달라진다는 보도입니다. 세부 요건과 시행 시기는 원문에서 확인해야 합니다.",
+          "why": "배달앱 수수료는 피부관리샵과 관련이 적지만, 산재 부분은 1인 사장님에게도 해당될 수 있으니 가입 조건을 확인해 보세요.",
+          "article": {
+            "source": "Google News 소상공인 정책자금·지원금 (KR)",
+            "title": "배달앱 수수료 덜고 산재 문턱 낮춘다…새해 달라지는 소상공인 지원 - 뉴스1",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xd1R4RTBoZHpXWFdkZ25tTWZVWENJeVFiNVdkcXdHdk9jLWtndWNpcmE5MTZPT01ENnRVWGRabmg1UElVRVA2ZDQyQlNHWDlISmNSVWRtY0RWM3N1?oc=5",
+            "published": "2026-12-31T21:10:00.000Z",
+            "snippet": "배달앱 수수료 덜고 산재 문턱 낮춘다…새해 달라지는 소상공인 지원 뉴스1"
+          }
+        },
+        {
+          "index": 29,
+          "title_ko": "정부 100대 민생사업: 소상공인·중소기업 지원 편",
+          "summary": "대한민국 정책브리핑이 수혜자별 100대 민생사업 중 소상공인·중소기업 지원 내용을 카드뉴스로 정리했습니다. 개별 사업의 조건과 일정은 원문에서 확인할 수 있습니다.",
+          "why": "정부 지원사업을 한눈에 훑어보기 좋은 자료이니, 서비스업 소상공인이 신청할 수 있는 사업이 있는지 살펴보세요.",
+          "article": {
+            "source": "Google News 자영업자 대책 (KR)",
+            "title": "수혜자별 100대 민생사업 - 소상공인·중소기업 지원 ② - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTnFRdzZKQ29qZWdlZDRGOUVRMVE0bUdwaGowbHFVdk5Maks5ZFpjZlJLUjE2NG1lUEVLNGZnSGhqVFZ4c2E2UWdoZFFQZUIwbGYzN0pMU0JrdUtZbmItS0tkaWNHNUgzQXlGYUVneS1jdVdoNWpUVDV5MzFsUXVLZWwtVDJCb1l1UFE?oc=5",
+            "published": "2026-12-31T08:33:46.000Z",
+            "snippet": "수혜자별 100대 민생사업 - 소상공인·중소기업 지원 ② - 카드/한컷 | 멀티미디어 대한민국 정책브리핑"
+          }
+        },
+        {
+          "index": 13,
+          "title_ko": "최혜경 경기도의원, 악성 리뷰·부당 환불 관련 소상공인 보호 간담회 개최",
+          "summary": "최혜경 경기도의원이 악성 리뷰와 부당 환불로부터 소상공인을 보호하기 위한 정책 간담회를 열었습니다. 제목상 정책 논의 단계로, 신청할 수 있는 지원은 확인되지 않습니다.",
+          "why": "예약·후기·환불 문제를 겪기 쉬운 피부관리샵과 관련 있는 논의이며, 지금 신청할 것은 없으니 후속 대책을 지켜보시면 됩니다.",
+          "article": {
+            "source": "Google News 소상공인 정책자금·지원금 (KR)",
+            "title": "최혜경 경기도의원, 악성 리뷰·부당 환불 근절!! 소상공인 보호를 위한 정책 간담회 개최 > 뉴스 - 더코리아",
+            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qZnhwU3FMSHp5eHh2cTkyMW80Tk44UnZrUTdPQ3FfMHlqXzNmQ3o5dGw5bjNncmZFSGFzclBfSnFVUzB6MWxvTHNjNA?oc=5",
+            "published": "2026-12-31T12:20:09.000Z",
+            "snippet": "최혜경 경기도의원, 악성 리뷰·부당 환불 근절!! 소상공인 보호를 위한 정책 간담회 개최 > 뉴스 더코리아"
+          }
+        }
+      ]
+    }
+  ]
+}
