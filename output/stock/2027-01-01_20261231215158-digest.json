@@ -1,0 +1,59 @@
+{
+  "overview": "■ 전날 미국 증시: 오늘 제공된 기사에는 12월 31일(현지) 미국 증시 마감 결과가 없어 다우·S&P500·나스닥 등락률과 업종별 흐름, 국채금리·달러·유가 수치는 싣지 못했습니다. 정확한 마감 수치는 증권사 앱이나 거래소 자료로 확인하시기 바랍니다. 확인되는 핵심 이슈는 12월 30일(현지) 공개된 연준의 12월 8~9일 회의 의사록입니다. 연준 위원들은 추가 금리 인상을 예상했고, 일부는 더 큰 폭의 인상에도 열려 있는 것으로 나타났습니다. 예측시장에서는 2027년 인상 폭이 0.25%p, 0.50%p, 0.75%p일 확률이 서로 비슷하게 나타나 금리 경로의 불확실성이 큰 상황입니다.\n■ 오늘 국내 증시 전망: 오늘은 신정 휴장일로 코스피·코스닥이 열리지 않으며, 다음 거래일은 1월 4일(월요일)입니다. 미국 증시도 1월 1일 새해 첫날 휴장합니다. 외국인 수급·환율·야간선물 자료가 기사에 없어 방향성 판단의 근거는 제한적이지만, 연준의 긴축 신호만 놓고 보면 새해 첫 거래일에는 보합 속 경계 심리가 나타날 가능성이 있습니다. 추가 인상 우려가 미국 국채금리 상승과 달러 강세로 이어지면 원화 약세와 외국인 매도 압력이 커질 수 있고, 금리에 민감한 바이오·인터넷·2차전지 등 성장주의 부담이 상대적으로 클 수 있습니다. 월요일 개장 전에는 12월 31일 미국 증시 마감 결과와 원/달러 환율, 미국 국채금리를 먼저 확인할 필요가 있습니다.",
+  "categories": [
+    {
+      "name": "매크로·금리·환율",
+      "items": [
+        {
+          "index": 2,
+          "title_ko": "연준 위원들, 추가 금리 인상 전망…일부는 더 큰 폭 인상에도 열린 입장",
+          "summary": "연준이 12월 30일(현지) 공개한 12월 8~9일 회의 의사록에서 위원들은 앞으로 금리 인상이 더 있을 것으로 내다봤습니다. 일부 위원은 더 큰 폭의 인상에도 열려 있는 것으로 나타났습니다.",
+          "why": "긴축 우려가 미국 금리와 달러를 밀어 올리면 외국인 수급에 부담이 되고, 바이오·2차전지·인터넷 등 성장주가 상대적으로 약세를 보일 가능성이 있습니다.",
+          "article": {
+            "source": "CNBC Markets",
+            "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+            "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+            "published": "2026-12-30T19:43:41.000Z",
+            "snippet": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting."
+          }
+        }
+      ]
+    },
+    {
+      "name": "국내 증시 전망",
+      "items": [
+        {
+          "index": 1,
+          "title_ko": "예측시장 참가자들, 2027년 금리 전망 엇갈려",
+          "summary": "예측시장 참가자들은 연준이 2027년에 금리를 0.25%p, 0.50%p, 0.75%p 올릴 확률을 서로 비슷하게 보고 있습니다. 국내 증시를 직접 다룬 기사는 아니지만, 휴장 후 첫 거래일인 1월 4일의 투자심리에 영향을 줄 수 있는 금리 변수입니다. 코스피·코스닥 전망치나 환율·야간선물 수치는 오늘 기사 목록에 없습니다.",
+          "why": "인상 폭에 대한 시각이 갈린 만큼 미국 지표와 연준 발언에 따라 환율과 외국인 수급의 변동성이 커질 수 있어, 새해 초 코스피·코스닥의 상단이 제한될 가능성이 있습니다.",
+          "article": {
+            "source": "CNBC Markets",
+            "title": "Prediction market traders are split on rate outlook for 2027",
+            "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+            "published": "2026-12-30T19:47:49.000Z",
+            "snippet": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year."
+          }
+        }
+      ]
+    },
+    {
+      "name": "반도체·주요 업종",
+      "items": [
+        {
+          "index": 0,
+          "title_ko": "중국 이항, 스리랑카서 항공운항증명 취득…에어택시 관광 비행 추진",
+          "summary": "중국 에어택시 업체 이항(Ehang)이 12월 30일(현지) 스리랑카에서 항공운항증명을 받았습니다. 중국 밖에서 받은 첫 사례로, 스리랑카는 에어택시로 관광객을 태우는 첫 국가가 될 전망입니다.",
+          "why": "국내 도심항공교통(UAM) 관련 업종에 대한 관심을 환기할 수 있으나, 국내 기업의 실적과 직접 연결되는 소식은 아니어서 영향은 제한적일 전망입니다.",
+          "article": {
+            "source": "CNBC Markets",
+            "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+            "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+            "published": "2026-12-30T23:13:14.000Z",
+            "snippet": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China."
+          }
+        }
+      ]
+    }
+  ]
+}
