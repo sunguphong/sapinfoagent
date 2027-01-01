@@ -1688,5 +1688,29 @@
     "mailTo": "upsan77@gmail.com",
     "mailSentAt": "2026-12-31T21:52:32.037Z",
     "finishedAt": "2026-12-31T21:52:32.037Z"
+  },
+  {
+    "id": "20270101215152",
+    "agent": "sapmm-jobs",
+    "startedAt": "2027-01-01T21:51:52.256Z",
+    "date": "2027-01-02",
+    "source": "github",
+    "mode": "send",
+    "status": "success",
+    "log": "run-20270101215152.log",
+    "base": "2027-01-02_20270101215152",
+    "fetched": 255,
+    "selected": 120,
+    "usedHours": 336,
+    "feedErrors": [
+      "사람인: fetch failed",
+      "리멤버: HTTP 403"
+    ],
+    "picked": 6,
+    "html": "2027-01-02_20270101215152.html",
+    "mailId": "<b0473d0d-8001-2f03-6898-1d9d83a63d59@gmail.com>",
+    "mailTo": "upsan77@gmail.com",
+    "mailSentAt": "2027-01-01T21:52:31.073Z",
+    "finishedAt": "2027-01-01T21:52:31.073Z"
   }
 ]
